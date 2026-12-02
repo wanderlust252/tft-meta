@@ -57,7 +57,12 @@
       { "name": "Arcanist", "breakpoints": [2, 4, 6], "emblem_recipe": ["Frying Pan", "Needlessly Large Rod"] },
       { "name": "Bodyguard", "breakpoints": [2, 4, 6], "emblem_recipe": ["Frying Pan", "Chain Vest"] },
       { "name": "Choreographer", "breakpoints": [2, 3, 4, 5], "emblem_recipe": null },
-      { "name": "Collab", "breakpoints": [3, 5], "emblem_recipe": null, "note": "Randomized pool of champions each game." },
+      {
+        "name": "Collab",
+        "breakpoints": [3, 5],
+        "emblem_recipe": null,
+        "note": "Randomized pool of 5-6 champions each game from 40 preset variations (+ Sona 7G always Collab). Grants 12%/22% AD & AP; Collab units become Inspired after dealing/taking damage 8 times in PvP (max 1/round), dropping a Loot Orb every 7 Inspirations. No Collab Crest/Crown augments exist; Patch 19.1 reduced Bonus Gifts proc rate on non-PvE orbs."
+      },
       { "name": "Encore", "breakpoints": [2, 4], "emblem_recipe": null },
       { "name": "Frontman", "breakpoints": [2, 4, 6], "emblem_recipe": ["Frying Pan", "Giant's Belt"] },
       { "name": "Hitmaker", "breakpoints": [2, 4], "emblem_recipe": ["Frying Pan", "B.F. Sword"] },

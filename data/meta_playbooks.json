@@ -455,6 +455,48 @@
         "augment": "Buried Treasures III (Kho Báu Chôn Giấu III)",
         "synergy_unlock": "Kobuko (1G), Ashe (2G), Samira (2G), Tibbers (3G), Jinx (4G)",
         "tactical_exploit": "Nhận 1 mảnh trang bị ngẫu nhiên ngay lập tức và đầu 5 vòng kế tiếp (tổng 6 mảnh). Lõi Tempo số 1 để kích hoạt các nhiệm vụ Mở Khóa yêu cầu lắp đồ (Ziggs 2* cầm 1 đồ mở Kobuko, Taric/Zoe cầm 2 đồ mở Ashe, Katarina cầm 2 đồ mở Samira, Annie 2* cầm 1 đồ mở Tibbers, và tướng Ionic Spark cầm đủ 3 đồ mở Jinx ngay khi chạm Cấp 7)."
+      },
+      {
+        "augment": "Bonus Gifts / Quà Tặng Thêm (Lõi Vàng)",
+        "synergy_unlock": "Sona (7G - Collab), Gwen (5G - Ionic Spark)",
+        "tactical_exploit": "Mỗi khi mở Loot Orb có 35% tỉ lệ nhận thêm 1 Orb xám (Patch 19.1 buff từ 25% -> 35%, nhưng đã giảm riêng tỉ lệ kích hoạt trên non-PvE orbs như Orb từ Collab). Chỉ nên lấy ở 2-1 khi mở sẵn khung 3 Collab hoặc Ionic Spark để snowball tài nguyên; không ép lấy ở 3-2/4-2 khi thiếu sức mạnh giao tranh trực tiếp."
+      },
+      {
+        "augment": "Flexible / Invested+ / Birthday Present / Subscription Service (Lõi Collab Flex & Fast 9/10)",
+        "synergy_unlock": "Smeech (7G - Jazz), Sona (7G - Collab)",
+        "tactical_exploit": "Nhóm lõi Kim Cương tối ưu cho Collab Flex: Flexible cho Ấn ngẫu nhiên mỗi Stage + Máu (dễ chạm 8 hệ gọi Smeech 7G); Invested+ cho 26G/45G + roll free mỗi vòng ở mốc 50-80G để đẩy Cấp 10 bắt Sona 7G; Birthday Present cho tướng 2* mỗi khi lên cấp; Subscription Service mở shop 4G mỗi Stage giúp bắt sớm tướng Collab 4G/Tank 4G."
+      }
+    ],
+    "econ_fast8_flex_augments": [
+      {
+        "augment": "Clear Mind / Thông Thoáng",
+        "flex_mode": true,
+        "allow_early_lock": false,
+        "tactical_exploit": "Hàng chờ phải TRỐNG mỗi cuối round (+3 XP/vòng). KHÔNG PHẢI lõi giữ máu — tuyệt đối không ôm cặp trên hàng chờ và không khóa cứng 1 bài ở Stage 2-3. Đánh đổi máu hợp lý để lên Cấp 8 ở 4-1/4-2 rồi xả tiền Flex theo dàn 4G tự nhiên ra 2* trước (Jinx, Jhin, Xayah, Yasuo, Yone, Shyvana, Leona)."
+      },
+      {
+        "augment": "Cluttered Mind / Bừa Bộn",
+        "flex_mode": true,
+        "allow_early_lock": false,
+        "tactical_exploit": "Hàng chờ phải ĐẦY mỗi cuối round (+3 XP/vòng). Có thể giữ cặp nâng 2* để giữ máu Stage 2-3 trong khi vẫn vượt cấp lên 8 ở 4-1/4-2, sau đó xả tiền Flex theo shop 4-5G."
+      },
+      {
+        "augment": "Level Up! / Khuyến Mãi Kinh Nghiệm",
+        "flex_mode": true,
+        "allow_early_lock": false,
+        "tactical_exploit": "Mua XP nhận thêm XP thưởng -> Đẩy thẳng Fast 8/9 đánh đội hình nhiều tướng 4-5-7 vàng. Không khóa cứng bài từ Stage 2; giữ đồ linh hoạt cho tới khi xả tiền ở Cấp 8/9."
+      },
+      {
+        "augment": "Upward Mobility / Thăng Tiến Vượt Bậc",
+        "flex_mode": true,
+        "allow_early_lock": false,
+        "tactical_exploit": "Mỗi lần lên cấp được hồi máu và lượt roll miễn phí -> Lên thẳng Cấp 8/9 xoay Flex theo Carry 4G/5G ra sớm nhất ở 4-1/4-2."
+      },
+      {
+        "augment": "Patient Study / Học Hỏi Kiên Nhẫn",
+        "flex_mode": true,
+        "allow_early_lock": false,
+        "tactical_exploit": "Thua cho +3 XP, thắng cho +2 XP -> Nếu bàn yếu đầu trận có thể chủ động đánh chuỗi thua Stage 2 lấy XP + tiền lên thẳng Cấp 8 ở 4-1 xoay Flex 4G."
       }
     ]
   }

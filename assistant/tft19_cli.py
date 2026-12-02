@@ -82,6 +82,7 @@ def cmd_advise(
     items: str,
     units: str,
     collab: str,
+    encounter: str = "",
 ) -> None:
     item_list = [x.strip() for x in items.split(",") if x.strip()] if items else []
     unit_list = [x.strip() for x in units.split(",") if x.strip()] if units else []
@@ -92,12 +93,27 @@ def cmd_advise(
         items=item_list,
         early_units=unit_list,
         collab_units=collab_list,
+        encounter=encounter or None,
     )
 
     print("=" * 88)
     print("🧠 PHÁC ĐỒ CHIẾN THUẬT AI CHO VÁN ĐẤU CỦA BẠN")
     print("=" * 88)
-    print(f"• Input: Lõi='{augment or 'Bất kỳ'}' | Đồ={item_list} | Tướng={unit_list} | Collab={collab_list}\n")
+    print(f"• Input: Map='{encounter or 'Không rõ'}' | Lõi='{augment or 'Bất kỳ'}' | Đồ={item_list} | Tướng={unit_list} | Collab={collab_list}\n")
+
+    if res.get("encounter_info"):
+        enc = res["encounter_info"]
+        if enc.get("matched"):
+            print(f"🗺️  KỲ NGỘ / MAP: [{enc['name']}] (Mốc: {enc['trigger_stage']})")
+            print(f"   • Cơ chế    : {enc['reward']}")
+            print(f"   • Chiến thuật: {enc['tactical_rule']}\n")
+        else:
+            print(f"⚠️  {enc['warning']}\n")
+
+    if res.get("flex_guidance"):
+        fg = res["flex_guidance"]
+        print(f"🌊 CHẾ ĐỘ FAST-8 FLEX ({', '.join(fg['matched_flex_augments'])})")
+        print(f"   • {fg['rule']}\n")
 
     if res.get("augment_stage_conflict"):
         print(f"🚨 {res['augment_stage_conflict']}\n")
@@ -117,7 +133,8 @@ def cmd_advise(
             print(f"   • Đội hình tối ưu : {ag['best_comp']}")
             print(f"   • Trang bị chuẩn  : {', '.join(ag['items'])}\n")
         elif "tactical_exploit" in ag:
-            print(f"   • Tướng 5G-7G Mở khóa: {ag['synergy_unlock']}")
+            if ag.get("synergy_unlock"):
+                print(f"   • Tướng 5G-7G Mở khóa: {ag['synergy_unlock']}")
             if "primary_carry_and_tank_override" in ag:
                 ov = ag["primary_carry_and_tank_override"]
                 print(f"   • 🎯 QUY TẮC CARRY/TANK BẮT BUỘC: {ov['rule']}")
@@ -398,7 +415,11 @@ def cmd_history(riot_id: str, region: str, use_lcu: bool, count: int) -> None:
         s = summarize_match(raw_m, result["puuid"])
         me = s["me"]
         print(f"\n[{idx}] Match: {s['match_id']} | Set {s['tft_set']} | Thời lượng: {s['game_length_min']}p")
-        print(f"    • Hạng của bạn: TOP {me.get('placement')} (Lv{me.get('level')} | Round {me.get('last_round')} | Dmg: {me.get('damage_to_players')})")
+        print(
+            f"    • Hạng của bạn: TOP {me.get('placement')} "
+            f"(Lv{me.get('level')} | Round {me.get('last_round')} [Stage {me.get('stage_round')}] | "
+            f"Vàng dư: {me.get('gold_left')} | Thời gian: {me.get('time_eliminated_min')}p | Dmg: {me.get('damage_to_players')})"
+        )
         print(f"      - Lõi   : {', '.join(me.get('augments', [])) or 'N/A'}")
         print(f"      - Tộc/Hệ: {', '.join(me.get('traits', []))}")
         units_str = ", ".join(
@@ -408,7 +429,10 @@ def cmd_history(riot_id: str, region: str, use_lcu: bool, count: int) -> None:
         print(f"      - Tướng : {units_str}")
         if s.get("top1"):
             t1 = s["top1"]
-            print(f"    • Đối thủ TOP 1 (Lv{t1.get('level')} | Round {t1.get('last_round')} | Dmg: {t1.get('damage_to_players')}):")
+            print(
+                f"    • Đối thủ TOP 1 (Lv{t1.get('level')} | Round {t1.get('last_round')} [Stage {t1.get('stage_round')}] | "
+                f"Vàng dư: {t1.get('gold_left')} | Thời gian: {t1.get('time_eliminated_min')}p | Dmg: {t1.get('damage_to_players')}):"
+            )
             print(f"      - Lõi   : {', '.join(t1.get('augments', [])) or 'N/A'}")
             print(f"      - Tộc/Hệ: {', '.join(t1.get('traits', []))}")
             t1_units = ", ".join(
@@ -416,6 +440,13 @@ def cmd_history(riot_id: str, region: str, use_lcu: bool, count: int) -> None:
                 for u in t1.get("units", [])
             )
             print(f"      - Tướng : {t1_units}")
+        if s.get("lobby_tempo"):
+            print("    • Nhịp độ Lobby (8 nhà):")
+            for lp in s["lobby_tempo"]:
+                print(
+                    f"      - TOP {lp['placement']}: Lv{lp['level']} | R{lp['last_round']} (Stage {lp['stage_round']}) | "
+                    f"Vàng dư: {lp['gold_left']} | {lp['time_eliminated_min']}p | {lp['riot_id']}"
+                )
     print()
 
 
@@ -431,6 +462,7 @@ def main() -> None:
     p_adv.add_argument("--items", type=str, default="", help="Các mảnh đồ/trang bị đang có, cách nhau dấu phẩy (vd: 'Blue Buff,Rabadon')")
     p_adv.add_argument("--units", type=str, default="", help="Các tướng đang có ở Stage 2 (vd: 'Annie,Elise,Varus')")
     p_adv.add_argument("--collab", type=str, default="", help="Các tướng có tag Collab trong trận (vd: 'Karthus,Yuumi,Ahri')")
+    p_adv.add_argument("--encounter", type=str, default="", help="Map / Kỳ Ngộ đầu trận (vd: 'Lò rèn', 'Đầm cua', 'Braum')")
 
     p_unl = sub.add_parser("unlock", help="Tra cứu chuỗi Mở khóa & Danh sách CẤM MỞ KHÓA cho một đội hình/tướng")
     p_unl.add_argument("query", type=str, help="Tên đội hình hoặc tướng chủ lực (vd: 'Jinx', 'Hyperpop', 'Baron', 'Aphelios')")
@@ -467,7 +499,7 @@ def main() -> None:
     elif args.command == "def":
         cmd_def(engine)
     elif args.command == "advise":
-        cmd_advise(engine, args.augment, args.items, args.units, args.collab)
+        cmd_advise(engine, args.augment, args.items, args.units, args.collab, args.encounter)
     elif args.command == "unlock":
         cmd_unlock(engine, args.query)
     elif args.command == "odds":

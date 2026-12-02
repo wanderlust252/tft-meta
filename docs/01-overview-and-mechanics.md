@@ -73,3 +73,13 @@ Mùa 19 loại bỏ hoàn toàn các tướng 6 vàng từng xuất hiện ở c
 | **5 Vàng** | 19 | 8 | 11 (*Akali K/DA, Akali TD, Aphelios, Gwen, Janna, Lee Sin, Mordekaiser, Pyke, Taliyah, Teemo, Vladimir*) | 57.9% |
 | **7 Vàng** | 4 | 0 | 4 (*Baron Nashor, Rakan, Smeech, Sona*) | 100% |
 | **Tổng cộng** | **94** | **62** | **32** | **34.0%** |
+
+---
+
+## 6. Kỳ Ngộ Đầu Trận (Opening Encounters / Maps) & Nguyên tắc Đối soát
+
+> **Quy tắc Đối soát Dữ liệu:** Nếu gặp Map/Kỳ ngộ chưa được ghi chép đầy đủ chi tiết vòng trả thưởng trong tài liệu này hoặc `data/`, trợ lý AI **tuyệt đối không tự suy diễn** thời điểm kích hoạt hay phần thưởng mà phải hỏi lại người chơi.
+
+- **Map Lò Rèn Trang Bị:** Tại vòng **`3-3`**, tất cả người chơi nhận **2 Mảnh Trang Bị + 2 Búa Rèn (*Reforgers*)**.
+  - *Ý nghĩa chiến thuật:* Stage 2 **không** có lợi thế chọn đồ từ Map; ngược lại, bạn có thể **chủ động ghép đồ tạm** ở Stage 2 để giữ máu hoặc ép chuỗi, rồi tận dụng **2 Búa Rèn ở `3-3`** rèn lại mảnh/đồ cho khớp hướng Flex ở Stage 3–4.
+- **Kỳ Ngộ Braum (`Beat Drop`):** Khi Máu Linh Thú tụt xuống mốc **`<= 40 Máu`**, nhận 1 viên ngọc nổ hũ lớn (chi tiết bảng tỉ lệ xem tại [07-reward-milestones-and-loot-tables.md](docs/07-reward-milestones-and-loot-tables.md)).

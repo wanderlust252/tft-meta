@@ -1,0 +1,115 @@
+{
+  "set": 19,
+  "patch": "19.1",
+  "note": "Bảng đối soát Kỳ Ngộ Đầu Trận (Opening Encounters / Maps). Nếu gặp Map chưa có trong danh sách hoặc chưa xác minh chi tiết vòng trả thưởng, AI bắt buộc phải hỏi lại người chơi thay vì tự suy diễn.",
+  "encounters": [
+    {
+      "id": "enc_item_anvil_reforger",
+      "aliases": ["lò rèn", "lò rèn trang bị", "búa rèn", "anvil", "reforger", "poppy"],
+      "name": "Map Lò Rèn Trang Bị (2 Mảnh + 2 Búa Rèn tại 3-3)",
+      "trigger_stage": "3-3",
+      "reward": "Tất cả người chơi nhận 2 Mảnh Trang Bị + 2 Búa Rèn (Reforgers) ở vòng 3-3.",
+      "tactical_rule": "Stage 2 KHÔNG có thêm đồ từ Map. Có thể ghép đồ tạm giữ máu/ép chuỗi ở Stage 2, sau đó dùng 2 Búa Rèn tại 3-3 để đập lại đồ/mảnh cho khớp bài Flex Stage 3-4.",
+      "verified": true
+    },
+    {
+      "id": "enc_braum_beat_drop",
+      "aliases": ["braum", "beat drop", "khúc dạo đầu", "40 máu", "40 hp"],
+      "name": "Braum — Beat Drop (Mốc 40 Máu Linh Thú)",
+      "trigger_stage": "Khi <= 40 Máu Linh Thú",
+      "reward": "Nhận 1 viên ngọc nổ hũ lớn (xem chi tiết trong docs/07-reward-milestones-and-loot-tables.md).",
+      "tactical_rule": "Không cần bán máu cố ý quá sâu, nhưng khi tụt xuống <= 40 HP sẽ có pha bật lại cực mạnh nhờ hũ Braum.",
+      "verified": true
+    },
+    {
+      "id": "enc_prismatic_tour",
+      "aliases": ["prismatic tour", "tour diễn kim cương", "bữa tiệc kim cương", "seraphine", "3 lõi kim cương"],
+      "name": "Tour Diễn Kim Cương / Bữa Tiệc Kim Cương (Seraphine)",
+      "trigger_stage": "2-1, 3-2, 4-2",
+      "reward": "Toàn bộ 3 Lõi Nâng Cấp trong trận đều là bậc Kim Cương (Prismatic).",
+      "tactical_rule": "Lobby lạm phát sức mạnh rất cao; ưu tiên lõi kinh tế vượt cấp hoặc lõi giao tranh/Ấn Kim Cương để giữ trần sức mạnh late-game.",
+      "verified": true
+    },
+    {
+      "id": "enc_golden_gala",
+      "aliases": ["gala hoàng kim", "twisted fate", "3 lõi vàng", "golden gala"],
+      "name": "Gala Hoàng Kim (Twisted Fate)",
+      "trigger_stage": "2-1, 3-2, 4-2",
+      "reward": "Toàn bộ 3 Lõi Nâng Cấp trong trận đều là bậc Vàng (Gold).",
+      "tactical_rule": "Nhịp độ chuẩn, phù hợp cả bài Reroll lẫn Fast 8 Flex.",
+      "verified": true
+    },
+    {
+      "id": "enc_galio_prismatic_opener",
+      "aliases": ["galio", "khúc dạo tối thượng", "lõi đầu kim cương"],
+      "name": "Khúc Dạo Tối Thượng (Galio)",
+      "trigger_stage": "2-1",
+      "reward": "Lõi nâng cấp đầu tiên (2-1) là bậc Kim Cương.",
+      "tactical_rule": "Cẩn thận các lõi 2-1 Exclusive ở bậc Kim Cương (Prismatic Tour, Booster Box, Buried Treasures III) hoặc lõi kinh tế Kim Cương (Clear Mind / Level Up! / Hedge Fund).",
+      "verified": true
+    },
+    {
+      "id": "enc_zilean_prismatic_finale",
+      "aliases": ["zilean", "kết thúc tối thượng", "lõi cuối kim cương"],
+      "name": "Kết Thúc Tối Thượng (Zilean)",
+      "trigger_stage": "4-2",
+      "reward": "Lõi nâng cấp cuối cùng (4-2) là bậc Kim Cương.",
+      "tactical_rule": "Giữ máu vừa đủ vào 4-2 để tận dụng pha bùng nổ sức mạnh từ lõi Kim Cương cuối trận.",
+      "verified": true
+    },
+    {
+      "id": "enc_malzahar_ascension",
+      "aliases": ["malzahar", "bạc vàng kim cương"],
+      "name": "Malzahar (Thăng Tiến Lõi)",
+      "trigger_stage": "2-1, 3-2, 4-2",
+      "reward": "Thứ tự Lõi Nâng Cấp cố định: Bạc (2-1) -> Vàng (3-2) -> Kim Cương (4-2).",
+      "tactical_rule": "2-1 là lõi Bạc (nhịp độ đầu trận thấp); không chốt cứng bài quá sớm nếu chỉ cầm lõi Bạc.",
+      "verified": true
+    },
+    {
+      "id": "enc_scuttle_puddle",
+      "aliases": ["đầm cua", "cua khiêu vũ", "sứ giả khe nứt", "scuttle"],
+      "name": "Đầm Cua / Sứ Giả Khe Nứt (Scuttle Puddle)",
+      "trigger_stage": "Các vòng quái PvE",
+      "reward": "Thay thế vòng quái bằng Cua mang nhiều vàng và chiến lợi phẩm hơn.",
+      "tactical_rule": "Lobby rất giàu vàng và đồ -> ưu tiên Fast 8/9 đánh bài cap cao (4-5-7 vàng) thay vì bài 1-2 vàng yếu ở late.",
+      "verified": true
+    },
+    {
+      "id": "enc_tahm_gold_sub",
+      "aliases": ["tahm kench", "gói đăng ký vàng", "gold subscription"],
+      "name": "Tahm Kench — Gói Đăng Ký Vàng",
+      "trigger_stage": "Đầu mỗi Stage",
+      "reward": "Mọi người chơi nhận cùng một lượng vàng ngẫu nhiên ở đầu mỗi Stage.",
+      "tactical_rule": "Tận dụng vàng phụ để lên cấp giữ chuỗi hoặc cán mốc lợi tức sớm.",
+      "verified": true
+    },
+    {
+      "id": "enc_zoe_loot_sub",
+      "aliases": ["zoe", "đăng ký báu vật", "loot subscription"],
+      "name": "Zoe — Đăng Ký Báu Vật",
+      "trigger_stage": "Đầu mỗi Stage",
+      "reward": "Mọi người chơi nhận cùng một gói phần thưởng (mảnh đồ/vàng/máy nhân bản) ở đầu mỗi Stage.",
+      "tactical_rule": "Giữ đội hình linh hoạt theo tài nguyên rơi ra ở mỗi Stage.",
+      "verified": true
+    },
+    {
+      "id": "enc_emblem_start",
+      "aliases": ["smeech", "ryze", "3 ấn", "tập hợp ấn"],
+      "name": "Khởi Đầu 3 Ấn (Smeech / Ryze)",
+      "trigger_stage": "1-1",
+      "reward": "Mỗi người chơi nhận 3 Ấn Tộc/Hệ ngẫu nhiên ở đầu trận.",
+      "tactical_rule": "Rất dễ kích mốc tộc/hệ lớn hoặc chạm 8 hệ ở Cấp 9 để mở khóa Smeech (7G) + tối ưu Jazz.",
+      "verified": true
+    },
+    {
+      "id": "enc_ekko_2star_start",
+      "aliases": ["ekko", "nâng cấp khởi đầu", "tướng 2 sao"],
+      "name": "Ekko — Nâng Cấp Khởi Đầu",
+      "trigger_stage": "1-1",
+      "reward": "Tướng khởi đầu được nâng lên thẳng 2-sao.",
+      "tactical_rule": "Ưu tiên giữ chuỗi thắng sớm ở Stage 2 nếu tướng 2-sao khởi đầu hợp khung.",
+      "verified": true
+    }
+  ]
+}

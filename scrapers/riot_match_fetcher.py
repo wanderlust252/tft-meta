@@ -204,8 +204,20 @@ def fetch_riot_api_matches(
     }
 
 
+def _round_to_stage(last_round: int) -> str:
+    """Convert raw Riot API last_round integer into TFT Stage-Round (e.g. 26 -> '5-1')."""
+    if last_round <= 0:
+        return "?"
+    if last_round <= 4:
+        return f"1-{last_round}"
+    offset = last_round - 5
+    stage = 2 + (offset // 7)
+    sub = 1 + (offset % 7)
+    return f"{stage}-{sub}"
+
+
 def summarize_match(match_data: Dict[str, Any], target_puuid: str) -> Dict[str, Any]:
-    """Extract a clean comparison between target player and Top 1 opponent."""
+    """Extract a clean comparison between target player, Top 1, and full lobby tempo."""
     champ_map, item_map = _build_name_maps()
     info = match_data.get("info", match_data.get("json", match_data))
     participants = info.get("participants", [])
@@ -227,26 +239,45 @@ def summarize_match(match_data: Dict[str, Any], target_puuid: str) -> Dict[str, 
         ]
         augments = [
             re.sub(r"^(TFT\d+_Augment_|DA_Augment_)", "", a)
-            for a in p.get("augments", [])
+            for a in (p.get("augments") or [])
         ]
+        last_round = p.get("last_round", 0)
         return {
             "puuid": p.get("puuid", ""),
+            "riot_id": p.get("riotIdGameName", "?"),
             "placement": p.get("placement", 0),
             "level": p.get("level", 0),
-            "last_round": p.get("last_round", 0),
+            "last_round": last_round,
+            "stage_round": _round_to_stage(last_round),
+            "gold_left": p.get("gold_left", 0),
+            "players_eliminated": p.get("players_eliminated", 0),
+            "time_eliminated_min": round(p.get("time_eliminated", 0) / 60, 1),
             "damage_to_players": p.get("total_damage_to_players", 0),
             "augments": augments,
             "traits": traits,
             "units": units,
         }
 
-    parsed = [parse_participant(p) for p in participants]
+    parsed = sorted([parse_participant(p) for p in participants], key=lambda x: x["placement"])
     me = next((x for x in parsed if x["puuid"] == target_puuid), parsed[0] if parsed else {})
     top1 = next((x for x in parsed if x["placement"] == 1), {})
+    lobby_tempo = [
+        {
+            "placement": x["placement"],
+            "riot_id": x["riot_id"],
+            "level": x["level"],
+            "last_round": x["last_round"],
+            "stage_round": x["stage_round"],
+            "gold_left": x["gold_left"],
+            "time_eliminated_min": x["time_eliminated_min"],
+        }
+        for x in parsed
+    ]
     return {
         "match_id": match_data.get("metadata", {}).get("match_id", match_data.get("gameId", "unknown")),
         "game_length_min": round(info.get("game_length", 0) / 60, 1),
         "tft_set": info.get("tft_set_number", info.get("tft_set_core_name", "")),
         "me": me,
         "top1": top1 if top1.get("puuid") != me.get("puuid") else None,
+        "lobby_tempo": lobby_tempo,
     }

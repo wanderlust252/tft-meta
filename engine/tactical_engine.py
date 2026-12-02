@@ -17,6 +17,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SCHEMA_PATH = BASE_DIR / "data" / "set19_schema.json"
 PLAYBOOK_PATH = BASE_DIR / "data" / "meta_playbooks.json"
 CATALOG_PATH = BASE_DIR / "data" / "pbe_19.1.0.json"
+ENCOUNTERS_PATH = BASE_DIR / "data" / "encounters.json"
 
 # Bag sizes chuẩn của TFT theo bậc giá (1G -> 7G)
 BAG_SIZES = {
@@ -46,6 +47,27 @@ class TFTSet19Engine:
             self.schema: Dict[str, Any] = json.load(f)
         with open(PLAYBOOK_PATH, "r", encoding="utf-8") as f:
             self.playbooks: Dict[str, Any] = json.load(f)
+        if ENCOUNTERS_PATH.exists():
+            with open(ENCOUNTERS_PATH, "r", encoding="utf-8") as f:
+                self.encounters: List[Dict[str, Any]] = json.load(f).get("encounters", [])
+        else:
+            self.encounters = []
+
+    def lookup_encounter(self, query: str) -> Dict[str, Any]:
+        """Đối soát Kỳ Ngộ/Map đầu trận với data/encounters.json; cấm suy diễn nếu chưa xác minh."""
+        q = query.lower().strip()
+        for enc in self.encounters:
+            if q in enc["name"].lower() or any(alias in q or q in alias for alias in enc.get("aliases", [])):
+                return {**enc, "matched": True}
+        return {
+            "matched": False,
+            "verified": False,
+            "query": query,
+            "warning": (
+                f"CHƯA CÓ DỮ LIỆU XÁC MINH cho Kỳ Ngộ/Map '{query}' trong data/encounters.json. "
+                "Tuyệt đối không tự suy diễn thời điểm hay phần thưởng — hãy hỏi lại người chơi!"
+            ),
+        }
 
     # -------------------------------------------------------------------------
     # 1. PERSONAL SHOP POOL ANALYZER (Phân tích xác suất Bể tướng cá nhân)
@@ -167,6 +189,7 @@ class TFTSet19Engine:
         items: Optional[List[str]] = None,
         early_units: Optional[List[str]] = None,
         collab_units: Optional[List[str]] = None,
+        encounter: Optional[str] = None,
     ) -> Dict[str, Any]:
         """
         Nhận tình huống đầu trận (Stage 2-1) và gợi ý:
@@ -251,7 +274,7 @@ class TFTSet19Engine:
             if aug_norm and aug_norm in c_text:
                 score += 35
                 reasons.append(f"Lõi trấn phái '{augment}'")
-            elif augment_match and augment_match.get("recommended_comp", "").lower() in comp["name"].lower():
+            elif augment_match and augment_match.get("recommended_comp") and augment_match["recommended_comp"].lower() in comp["name"].lower():
                 score += 40
                 reasons.append(f"Đội hình chỉ định cho lõi '{augment_match['augment']}'")
             scored_comps.append({"score": score, "reasons": reasons, "comp": comp})
@@ -266,7 +289,26 @@ class TFTSet19Engine:
                 "smeech_7g_jazz_bridge": "Kẹp khung Classical Jazz (Lucian, Bard, Galio + Swain, Thresh, Jhin, Vladimir) hoặc các tướng Collab đa hệ để chạm mốc 8 Tộc/Hệ ở Cấp 9 -> Mở khóa Smeech (7G - Jazz/Slayer). Lắp Cuồng Đao + Huyết Kiếm để Smeech tích 15+ Beats in thêm Ấn Tộc/Hệ mới!",
             }
 
+        # 5. Đối soát Kỳ Ngộ / Map đầu trận & Chế độ Fast-8 Flex
+        encounter_info = self.lookup_encounter(encounter) if encounter else None
+        flex_augments = [m for m in matched_augments if m.get("flex_mode")]
+        flex_guidance = None
+        if flex_augments:
+            flex_guidance = {
+                "flex_mode": True,
+                "allow_early_lock": False,
+                "rule": (
+                    "CHẾ ĐỘ FAST-8 FLEX: Lõi kinh tế/XP KHÔNG PHẢI lõi giữ máu và KHÔNG dùng để chốt cứng 1 bài từ Stage 2. "
+                    "Stage 2-3 chỉ định hướng nhóm đồ linh hoạt (AD chí mạng/tốc đánh hoặc AP), giữ vàng/XP lên Cấp 8 ở 4-1/4-2 "
+                    "rồi xả tiền chốt theo Carry 4G ra 2* trước hoặc mở khóa 1 bước đơn giản (Jinx, Jhin, Xayah, Yasuo, Yone, Kayle). "
+                    "Không ép đợi tướng 5G nhiều tầng điều kiện (Aphelios/Smeech/Baron) khi máu đã thấp."
+                ),
+                "matched_flex_augments": [m["augment"] for m in flex_augments],
+            }
+
         return {
+            "encounter_info": encounter_info,
+            "flex_guidance": flex_guidance,
             "matched_augment_guide": augment_match,
             "augment_stage_conflict": augment_stage_conflict,
             "recommended_early_def": scored_defs[0],
