@@ -1,0 +1,2034 @@
+{
+  "patch": "19.1.0",
+  "item_tier_list": {
+    "version": "19.1 (Community MetaTFT / TFTactics / Mobalytics)",
+    "tiers": {
+      "S": [
+        {
+          "name": "Guinsoo's Rageblade",
+          "role": "Offensive",
+          "recipe": "Rod + Bow",
+          "note": "Trấn phái mọi Carry tốc đánh (Jinx, Zeri, Smeech, Xayah, Aphelios, Kayle)."
+        },
+        {
+          "name": "Infinity Edge",
+          "role": "Offensive AD",
+          "recipe": "Sword + Glove",
+          "note": "Chí mạng kỹ năng cho cả AD Carry lẫn AD Caster (Jhin, Jinx, Zeri, Yasuo)."
+        },
+        {
+          "name": "Deathblade",
+          "role": "Offensive AD",
+          "recipe": "Sword + Sword",
+          "note": "Lượng SMCK thuần cao nhất cho Jhin, Aphelios, Graves."
+        },
+        {
+          "name": "Giant Slayer",
+          "role": "Offensive Flex",
+          "recipe": "Sword + Bow",
+          "note": "Khắc chế dàn Tank nhiều máu (Tibbers, Mundo, Baron, Shyvana)."
+        },
+        {
+          "name": "Last Whisper",
+          "role": "Offensive AD",
+          "recipe": "Bow + Glove",
+          "note": "Bắt buộc để xuyên Giáp ở đội hình sát thương vật lý."
+        },
+        {
+          "name": "Jeweled Gauntlet",
+          "role": "Offensive AP",
+          "recipe": "Rod + Glove",
+          "note": "Chí mạng phép cốt lõi cho mọi Pháp sư & Đấu sĩ phép."
+        },
+        {
+          "name": "Rabadon's Deathcap",
+          "role": "Offensive AP",
+          "recipe": "Rod + Rod",
+          "note": "Đã được buff mạnh ở Set 19 — cực khỏe cho Ahri, Malzahar, Vladimir, Sona."
+        },
+        {
+          "name": "Gargoyle Stoneplate",
+          "role": "Tank",
+          "recipe": "Vest + Cloak",
+          "note": "Đồ Tank S-tier cho solo tanker đầu trận và tuyến đầu cuối trận."
+        },
+        {
+          "name": "Warmog's Armor",
+          "role": "Tank",
+          "recipe": "Belt + Belt",
+          "note": "Lượng máu cơ bản khổng lồ, kết hợp hoàn hảo với Crownguard & Gargoyle."
+        },
+        {
+          "name": "Protector's Vow",
+          "role": "Tank",
+          "recipe": "Vest + Tear",
+          "note": "Tạo giáp & giúp Tank ra chiêu sớm (Thresh, Leona, Rell, Shyvana)."
+        },
+        {
+          "name": "Ionic Spark",
+          "role": "Tank / Utility",
+          "recipe": "Rod + Cloak",
+          "note": "Giảm Kháng Phép diện rộng, ưu tiên cao trong meta nhiều bài AP."
+        },
+        {
+          "name": "Morellonomicon",
+          "role": "AP / Utility",
+          "recipe": "Belt + Rod",
+          "note": "Vết Thương Sâu & đốt máu diện rộng (Vladimir, Seraphine, Morgana)."
+        },
+        {
+          "name": "Red Buff",
+          "role": "AD / Utility",
+          "recipe": "Bow + Bow",
+          "note": "Vết Thương Sâu + Tốc đánh cho Carry/Phụ đam tuyến sau."
+        },
+        {
+          "name": "Thief's Gloves",
+          "role": "Flex",
+          "recipe": "Glove + Glove",
+          "note": "Tối ưu kinh tế đồ trên đấu sĩ/tướng phụ 4-5G (Yone, Vi, Shyvana)."
+        }
+      ],
+      "A": [
+        {
+          "name": "Spear of Shojin",
+          "role": "AP / Mana",
+          "recipe": "Sword + Tear",
+          "note": "Hồi năng lượng chuẩn cho tướng Max Mana >= 60 (Malzahar, Sona, Taliyah)."
+        },
+        {
+          "name": "Blue Buff",
+          "role": "AP / Mana",
+          "recipe": "Tear + Tear",
+          "note": "Đã được rework cho tướng Max Mana thấp (Ahri, Ziggs, Lulu, Teemo, Ezreal)."
+        },
+        {
+          "name": "Crownguard",
+          "role": "Tank",
+          "recipe": "Vest + Rod",
+          "note": "Đã rework thành thuần Tank — giải phóng Gậy Quá Khổ thừa cực tốt."
+        },
+        {
+          "name": "Steadfast Heart",
+          "role": "Tank",
+          "recipe": "Vest + Glove",
+          "note": "Giảm sát thương nhận vào ổn định cho mọi Tanker."
+        },
+        {
+          "name": "Bramble Vest",
+          "role": "Tank",
+          "recipe": "Vest + Vest",
+          "note": "Chống chí mạng từ Jinx, Jhin, Infinity Edge."
+        },
+        {
+          "name": "Dragon's Claw",
+          "role": "Tank",
+          "recipe": "Cloak + Cloak",
+          "note": "Kháng phép & hồi máu khắc chế Hyperpop, K/DA, Prodigy."
+        },
+        {
+          "name": "Evenshroud",
+          "role": "Tank / Utility",
+          "recipe": "Belt + Cloak",
+          "note": "Giảm Giáp diện rộng cho bài Smeech, Zeri, Slayers nếu thiếu Cung Xanh."
+        },
+        {
+          "name": "Sunfire Cape",
+          "role": "Tank / Utility",
+          "recipe": "Vest + Belt",
+          "note": "Giữ máu cực mạnh Stage 2-3 và cấp Vết Thương Sâu."
+        },
+        {
+          "name": "Bloodthirster",
+          "role": "Fighter",
+          "recipe": "Sword + Cloak",
+          "note": "Trấn phái Đấu sĩ/Sát thủ (Smeech, Yone, Yasuo, Lillia, Baron)."
+        },
+        {
+          "name": "Titan's Resolve",
+          "role": "Fighter",
+          "recipe": "Vest + Bow",
+          "note": "Cộng dồn chống chịu & sát thương cho Smeech, Lillia, Yone, Mordekaiser."
+        },
+        {
+          "name": "Hand of Justice",
+          "role": "Fighter / Flex",
+          "recipe": "Glove + Tear",
+          "note": "Hút máu + khuếch đại sát thương cho Gwen, Akali, Elise, Smeech."
+        },
+        {
+          "name": "Archangel's Staff",
+          "role": "AP",
+          "recipe": "Rod + Tear",
+          "note": "Mạnh trong giao tranh kéo dài (Renata Glasc, Swain, Vladimir)."
+        },
+        {
+          "name": "Adaptive Helm",
+          "role": "Flex",
+          "recipe": "Cloak + Tear",
+          "note": "Linh hoạt Tank tuyến đầu hoặc hồi mana tuyến sau."
+        },
+        {
+          "name": "Hextech Gunblade",
+          "role": "Flex",
+          "recipe": "Sword + Rod",
+          "note": "Hồi máu cho tuyến đầu khi đánh Renata, Malzahar, Kayle."
+        },
+        {
+          "name": "Void Staff",
+          "role": "AP / Utility",
+          "recipe": "Bow + Tear",
+          "note": "Xuyên Kháng Phép tuyến sau khi không có Ionic Spark."
+        },
+        {
+          "name": "Sterak's Gage",
+          "role": "Fighter",
+          "recipe": "Sword + Belt",
+          "note": "Chống sốc sát thương cho Baron Nashor, Smeech, Darius, Vi."
+        }
+      ],
+      "B": [
+        {
+          "name": "Nashor's Tooth",
+          "role": "AP",
+          "recipe": "Belt + Bow",
+          "note": "Tốc đánh + AP cho tướng xả chiêu liên tục (Teemo, Azir, Lux)."
+        },
+        {
+          "name": "Edge of Night",
+          "role": "Fighter / AD",
+          "recipe": "Sword + Vest",
+          "note": "Bảo hiểm cho Akali, Pyke, Yasuo, Viego tránh bị dồn sát thương."
+        },
+        {
+          "name": "Quicksilver",
+          "role": "Fighter / AD",
+          "recipe": "Cloak + Glove",
+          "note": "Miễn khống chế cho Smeech, Yone, Baron khi gặp nhiều CC."
+        },
+        {
+          "name": "Kraken's Fury",
+          "role": "AD",
+          "recipe": "Cloak + Bow",
+          "note": "Tăng SMCK theo đòn đánh cho Carry tốc đánh (Ashe, Zeri, Xayah)."
+        },
+        {
+          "name": "Striker's Flail",
+          "role": "Offensive Flex",
+          "recipe": "Belt + Glove",
+          "note": "Khuếch đại sát thương khi đánh vào khiên (Guardbreaker-style)."
+        },
+        {
+          "name": "Spirit Visage",
+          "role": "Tank",
+          "recipe": "Belt + Tear",
+          "note": "Hồi máu theo % máu tối đa cho Juggernaut/Bodyguard."
+        }
+      ]
+    },
+    "notable_artifacts": {
+      "S": [
+        "Blighting Jewel (Giảm Kháng Phép + Hồi Mana cho AP)",
+        "Zhonya's Paradox (Bảo kê Pháp sư/Đấu sĩ phép)"
+      ],
+      "A": [
+        "Aegis of Dawn / Aegis of Dusk (Tank cướp giáp/kháng phép)",
+        "Cappa Juice (Snowball Carry tuyến sau)",
+        "Dawncore (Giảm Max Mana cho Caster)",
+        "Death's Defiance (Đấu sĩ như Smeech/Yone)"
+      ]
+    }
+  },
+  "champion_bis": {
+    "Elise": {
+      "cost": 1,
+      "role": "APTank",
+      "traits": [
+        "IonicSpark",
+        "Frontman"
+      ],
+      "bis": [
+        "Jeweled Gauntlet",
+        "Ionic Spark",
+        "Hand of Justice"
+      ],
+      "flex": [
+        "Crownguard",
+        "Warmog's Armor",
+        "Rabadon's Deathcap"
+      ],
+      "note": "Tank đầu trận / Hero Augment Carry"
+    },
+    "Gnar": {
+      "cost": 1,
+      "role": "HSpecialist",
+      "traits": [
+        "Pentakill",
+        "Trickshot"
+      ],
+      "bis": [
+        "Guinsoo's Rageblade",
+        "Jeweled Gauntlet",
+        "Hand of Justice"
+      ],
+      "flex": [
+        "Rabadon's Deathcap",
+        "Hextech Gunblade",
+        "Void Staff"
+      ],
+      "note": "HSpecialist Linh hoạt"
+    },
+    "Katarina": {
+      "cost": 1,
+      "role": "APFighter",
+      "traits": [
+        "Mosher",
+        "Virtuosos"
+      ],
+      "bis": [
+        "Jeweled Gauntlet",
+        "Hand of Justice",
+        "Crownguard"
+      ],
+      "flex": [
+        "Bloodthirster",
+        "Titan's Resolve",
+        "Edge of Night"
+      ],
+      "note": "APFighter Đấu sĩ phép"
+    },
+    "Kayn": {
+      "cost": 1,
+      "role": "ADFighter",
+      "traits": [
+        "Heartsteel",
+        "Mosher"
+      ],
+      "bis": [
+        "Bloodthirster",
+        "Titan's Resolve",
+        "Sterak's Gage"
+      ],
+      "flex": [
+        "Infinity Edge",
+        "Edge of Night",
+        "Hand of Justice"
+      ],
+      "note": "ADFighter Cận chiến"
+    },
+    "Kennen": {
+      "cost": 1,
+      "role": "APTank",
+      "traits": [
+        "TrueDamage",
+        "Bodyguard"
+      ],
+      "bis": [
+        "Warmog's Armor",
+        "Gargoyle Stoneplate",
+        "Crownguard"
+      ],
+      "flex": [
+        "Protector's Vow",
+        "Bramble Vest",
+        "Dragon's Claw"
+      ],
+      "note": "APTank Tuyến đầu"
+    },
+    "Kobuko": {
+      "cost": 1,
+      "role": "APTank",
+      "traits": [
+        "GlitterBomb",
+        "Frontman"
+      ],
+      "bis": [
+        "Warmog's Armor",
+        "Crownguard",
+        "Gargoyle Stoneplate"
+      ],
+      "flex": [
+        "Bramble Vest",
+        "Dragon's Claw",
+        "Ionic Spark"
+      ],
+      "note": "Hyperpop Tank chính 1G"
+    },
+    "Lillia": {
+      "cost": 1,
+      "role": "APTank",
+      "traits": [
+        "KDA",
+        "Bodyguard"
+      ],
+      "bis": [
+        "Bloodthirster",
+        "Jeweled Gauntlet",
+        "Titan's Resolve"
+      ],
+      "flex": [
+        "Crownguard",
+        "Warmog's Armor",
+        "Ionic Spark"
+      ],
+      "note": "K/DA Carry 1G (Early Learnings) / Tank"
+    },
+    "Neeko": {
+      "cost": 1,
+      "role": "APCaster",
+      "traits": [
+        "KDA",
+        "Prodigy",
+        "Encore"
+      ],
+      "bis": [
+        "Crownguard",
+        "Ionic Spark",
+        "Warmog's Armor"
+      ],
+      "flex": [
+        "Gargoyle Stoneplate",
+        "Blue Buff",
+        "Jeweled Gauntlet"
+      ],
+      "note": "K/DA Tank chính 1G / AP Caster"
+    },
+    "Olaf": {
+      "cost": 1,
+      "role": "ADTank",
+      "traits": [
+        "Pentakill",
+        "DemonVision",
+        "Juggernaut"
+      ],
+      "bis": [
+        "Warmog's Armor",
+        "Gargoyle Stoneplate",
+        "Crownguard"
+      ],
+      "flex": [
+        "Protector's Vow",
+        "Bramble Vest",
+        "Dragon's Claw"
+      ],
+      "note": "ADTank Tuyến đầu"
+    },
+    "Sett": {
+      "cost": 1,
+      "role": "ADTank",
+      "traits": [
+        "Heartsteel",
+        "Frontman"
+      ],
+      "bis": [
+        "Warmog's Armor",
+        "Gargoyle Stoneplate",
+        "Crownguard"
+      ],
+      "flex": [
+        "Protector's Vow",
+        "Bramble Vest",
+        "Dragon's Claw"
+      ],
+      "note": "ADTank Tuyến đầu"
+    },
+    "Taric": {
+      "cost": 1,
+      "role": "APTank",
+      "traits": [
+        "OceanSong",
+        "Juggernaut"
+      ],
+      "bis": [
+        "Warmog's Armor",
+        "Gargoyle Stoneplate",
+        "Crownguard"
+      ],
+      "flex": [
+        "Protector's Vow",
+        "Bramble Vest",
+        "Dragon's Claw"
+      ],
+      "note": "APTank Tuyến đầu"
+    },
+    "Varus": {
+      "cost": 1,
+      "role": "ADCaster",
+      "traits": [
+        "DemonVision",
+        "Encore"
+      ],
+      "bis": [
+        "Spear of Shojin",
+        "Infinity Edge",
+        "Last Whisper"
+      ],
+      "flex": [
+        "Giant Slayer",
+        "Deathblade",
+        "Red Buff"
+      ],
+      "note": "AD Caster"
+    },
+    "Yunara": {
+      "cost": 1,
+      "role": "ADCarry",
+      "traits": [
+        "Swiftstriker",
+        "IonicSpark"
+      ],
+      "bis": [
+        "Guinsoo's Rageblade",
+        "Infinity Edge",
+        "Last Whisper"
+      ],
+      "flex": [
+        "Giant Slayer",
+        "Deathblade",
+        "Red Buff"
+      ],
+      "note": "AD Carry Tốc đánh"
+    },
+    "Ziggs": {
+      "cost": 1,
+      "role": "APCarry",
+      "traits": [
+        "Swiftstriker",
+        "GlitterBomb",
+        "Arcanist"
+      ],
+      "bis": [
+        "Blue Buff",
+        "Jeweled Gauntlet",
+        "Rabadon's Deathcap"
+      ],
+      "flex": [
+        "Spear of Shojin",
+        "Nashor's Tooth",
+        "Giant Slayer"
+      ],
+      "note": "Hyperpop Carry 1G"
+    },
+    "Zoe": {
+      "cost": 1,
+      "role": "APCaster",
+      "traits": [
+        "OceanSong",
+        "Arcanist"
+      ],
+      "bis": [
+        "Spear of Shojin",
+        "Jeweled Gauntlet",
+        "Rabadon's Deathcap"
+      ],
+      "flex": [
+        "Morellonomicon",
+        "Void Staff",
+        "Archangel's Staff"
+      ],
+      "note": "AP Caster"
+    },
+    "Annie": {
+      "cost": 2,
+      "role": "APTank",
+      "traits": [
+        "IonicSpark",
+        "Juggernaut",
+        "Arcanist"
+      ],
+      "bis": [
+        "Spear of Shojin",
+        "Jeweled Gauntlet",
+        "Nashor's Tooth"
+      ],
+      "flex": [
+        "Warmog's Armor",
+        "Crownguard",
+        "Ionic Spark"
+      ],
+      "note": "AP Caster / Hero Augment Tank-Carry"
+    },
+    "Ashe": {
+      "cost": 2,
+      "role": "ADCarry",
+      "traits": [
+        "OceanSong",
+        "Swiftstriker"
+      ],
+      "bis": [
+        "Guinsoo's Rageblade",
+        "Infinity Edge",
+        "Last Whisper"
+      ],
+      "flex": [
+        "Giant Slayer",
+        "Deathblade",
+        "Red Buff"
+      ],
+      "note": "AD Carry Tốc đánh"
+    },
+    "Camille": {
+      "cost": 2,
+      "role": "ADFighter",
+      "traits": [
+        "Mosher",
+        "DemonVision"
+      ],
+      "bis": [
+        "Bloodthirster",
+        "Titan's Resolve",
+        "Sterak's Gage"
+      ],
+      "flex": [
+        "Infinity Edge",
+        "Edge of Night",
+        "Hand of Justice"
+      ],
+      "note": "ADFighter Cận chiến"
+    },
+    "Ezreal": {
+      "cost": 2,
+      "role": "ADCaster",
+      "traits": [
+        "Heartsteel",
+        "Encore"
+      ],
+      "bis": [
+        "Infinity Edge",
+        "Last Whisper",
+        "Blue Buff"
+      ],
+      "flex": [
+        "Deathblade",
+        "Giant Slayer",
+        "Striker's Flail"
+      ],
+      "note": "AD Caster Mana thấp"
+    },
+    "Gragas": {
+      "cost": 2,
+      "role": "APTank",
+      "traits": [
+        "KDA",
+        "Juggernaut"
+      ],
+      "bis": [
+        "Warmog's Armor",
+        "Gargoyle Stoneplate",
+        "Crownguard"
+      ],
+      "flex": [
+        "Protector's Vow",
+        "Bramble Vest",
+        "Dragon's Claw"
+      ],
+      "note": "APTank Tuyến đầu"
+    },
+    "Illaoi": {
+      "cost": 2,
+      "role": "APTank",
+      "traits": [
+        "Illbeats",
+        "Frontman"
+      ],
+      "bis": [
+        "Warmog's Armor",
+        "Gargoyle Stoneplate",
+        "Crownguard"
+      ],
+      "flex": [
+        "Protector's Vow",
+        "Bramble Vest",
+        "Dragon's Claw"
+      ],
+      "note": "APTank Tuyến đầu"
+    },
+    "Jax": {
+      "cost": 2,
+      "role": "APFighter",
+      "traits": [
+        "Swiftstriker",
+        "Bodyguard",
+        "EDM"
+      ],
+      "bis": [
+        "Jeweled Gauntlet",
+        "Hand of Justice",
+        "Crownguard"
+      ],
+      "flex": [
+        "Bloodthirster",
+        "Titan's Resolve",
+        "Edge of Night"
+      ],
+      "note": "APFighter Đấu sĩ phép"
+    },
+    "Karthus": {
+      "cost": 2,
+      "role": "APCaster",
+      "traits": [
+        "Pentakill",
+        "Arcanist"
+      ],
+      "bis": [
+        "Blue Buff",
+        "Jeweled Gauntlet",
+        "Rabadon's Deathcap"
+      ],
+      "flex": [
+        "Morellonomicon",
+        "Void Staff",
+        "Archangel's Staff"
+      ],
+      "note": "AP Caster"
+    },
+    "Lucian": {
+      "cost": 2,
+      "role": "ADCaster",
+      "traits": [
+        "Jazz",
+        "Hitmaker",
+        "Encore"
+      ],
+      "bis": [
+        "Infinity Edge",
+        "Last Whisper",
+        "Blue Buff"
+      ],
+      "flex": [
+        "Deathblade",
+        "Giant Slayer",
+        "Striker's Flail"
+      ],
+      "note": "AD Caster Mana thấp"
+    },
+    "Lulu": {
+      "cost": 2,
+      "role": "APCaster",
+      "traits": [
+        "Choreographer",
+        "GlitterBomb"
+      ],
+      "bis": [
+        "Blue Buff",
+        "Jeweled Gauntlet",
+        "Rabadon's Deathcap"
+      ],
+      "flex": [
+        "Morellonomicon",
+        "Void Staff",
+        "Archangel's Staff"
+      ],
+      "note": "AP Caster"
+    },
+    "Lux": {
+      "cost": 2,
+      "role": "APCaster",
+      "traits": [
+        "Prodigy",
+        "IonicSpark"
+      ],
+      "bis": [
+        "Blue Buff",
+        "Jeweled Gauntlet",
+        "Rabadon's Deathcap"
+      ],
+      "flex": [
+        "Morellonomicon",
+        "Void Staff",
+        "Archangel's Staff"
+      ],
+      "note": "AP Caster"
+    },
+    "Nasus": {
+      "cost": 2,
+      "role": "APTank",
+      "traits": [
+        "Bodyguard",
+        "Virtuosos"
+      ],
+      "bis": [
+        "Gargoyle Stoneplate",
+        "Dragon's Claw",
+        "Warmog's Armor"
+      ],
+      "flex": [
+        "Crownguard",
+        "Bramble Vest",
+        "Steadfast Heart"
+      ],
+      "note": "Classical Tank chính 2G"
+    },
+    "Qiyana": {
+      "cost": 2,
+      "role": "ADFighter",
+      "traits": [
+        "Renegade",
+        "TrueDamage"
+      ],
+      "bis": [
+        "Bloodthirster",
+        "Titan's Resolve",
+        "Sterak's Gage"
+      ],
+      "flex": [
+        "Infinity Edge",
+        "Edge of Night",
+        "Hand of Justice"
+      ],
+      "note": "ADFighter Cận chiến"
+    },
+    "Renata Glasc": {
+      "cost": 2,
+      "role": "APCaster",
+      "traits": [
+        "Choreographer",
+        "Virtuosos"
+      ],
+      "bis": [
+        "Spear of Shojin",
+        "Archangel's Staff",
+        "Hextech Gunblade"
+      ],
+      "flex": [
+        "Morellonomicon",
+        "Rabadon's Deathcap",
+        "Blue Buff"
+      ],
+      "note": "Classical AP Carry 2G"
+    },
+    "Renekton": {
+      "cost": 2,
+      "role": "ADTank",
+      "traits": [
+        "OceanSong",
+        "Frontman"
+      ],
+      "bis": [
+        "Warmog's Armor",
+        "Gargoyle Stoneplate",
+        "Crownguard"
+      ],
+      "flex": [
+        "Protector's Vow",
+        "Bramble Vest",
+        "Dragon's Claw"
+      ],
+      "note": "ADTank Tuyến đầu"
+    },
+    "Samira": {
+      "cost": 2,
+      "role": "ADCaster",
+      "traits": [
+        "Renegade",
+        "Virtuosos",
+        "Trickshot"
+      ],
+      "bis": [
+        "Spear of Shojin",
+        "Infinity Edge",
+        "Last Whisper"
+      ],
+      "flex": [
+        "Giant Slayer",
+        "Deathblade",
+        "Red Buff"
+      ],
+      "note": "AD Caster"
+    },
+    "Seraphine": {
+      "cost": 2,
+      "role": "APCaster",
+      "traits": [
+        "Seraphine_IndieTrait"
+      ],
+      "bis": [
+        "Blue Buff",
+        "Jeweled Gauntlet",
+        "Rabadon's Deathcap"
+      ],
+      "flex": [
+        "Morellonomicon",
+        "Void Staff",
+        "Archangel's Staff"
+      ],
+      "note": "AP Caster"
+    },
+    "Tristana": {
+      "cost": 2,
+      "role": "ADCaster",
+      "traits": [
+        "GlitterBomb",
+        "Hitmaker"
+      ],
+      "bis": [
+        "Spear of Shojin",
+        "Infinity Edge",
+        "Last Whisper"
+      ],
+      "flex": [
+        "Giant Slayer",
+        "Deathblade",
+        "Red Buff"
+      ],
+      "note": "AD Caster"
+    },
+    "Amumu": {
+      "cost": 3,
+      "role": "APTank",
+      "traits": [
+        "Amumu_UniqueTrait"
+      ],
+      "bis": [
+        "Warmog's Armor",
+        "Gargoyle Stoneplate",
+        "Crownguard"
+      ],
+      "flex": [
+        "Protector's Vow",
+        "Bramble Vest",
+        "Dragon's Claw"
+      ],
+      "note": "APTank Tuyến đầu"
+    },
+    "Bard": {
+      "cost": 3,
+      "role": "APCarry",
+      "traits": [
+        "Swiftstriker",
+        "Jazz"
+      ],
+      "bis": [
+        "Guinsoo's Rageblade",
+        "Jeweled Gauntlet",
+        "Hand of Justice"
+      ],
+      "flex": [
+        "Rabadon's Deathcap",
+        "Hextech Gunblade",
+        "Void Staff"
+      ],
+      "note": "APCarry Linh hoạt"
+    },
+    "Braum": {
+      "cost": 3,
+      "role": "APTank",
+      "traits": [
+        "Illbeats",
+        "Juggernaut"
+      ],
+      "bis": [
+        "Warmog's Armor",
+        "Gargoyle Stoneplate",
+        "Crownguard"
+      ],
+      "flex": [
+        "Protector's Vow",
+        "Bramble Vest",
+        "Dragon's Claw"
+      ],
+      "note": "APTank Tuyến đầu"
+    },
+    "Briar": {
+      "cost": 3,
+      "role": "ADReaper",
+      "traits": [
+        "Mosher",
+        "IonicSpark"
+      ],
+      "bis": [
+        "Bloodthirster",
+        "Titan's Resolve",
+        "Sterak's Gage"
+      ],
+      "flex": [
+        "Infinity Edge",
+        "Edge of Night",
+        "Hand of Justice"
+      ],
+      "note": "ADReaper Cận chiến"
+    },
+    "Draven": {
+      "cost": 3,
+      "role": "ADCaster",
+      "traits": [
+        "Illbeats",
+        "Trickshot"
+      ],
+      "bis": [
+        "Spear of Shojin",
+        "Infinity Edge",
+        "Last Whisper"
+      ],
+      "flex": [
+        "Giant Slayer",
+        "Deathblade",
+        "Red Buff"
+      ],
+      "note": "AD Caster"
+    },
+    "Ekko": {
+      "cost": 3,
+      "role": "APTank",
+      "traits": [
+        "TrueDamage",
+        "Prodigy",
+        "Juggernaut"
+      ],
+      "bis": [
+        "Warmog's Armor",
+        "Gargoyle Stoneplate",
+        "Crownguard"
+      ],
+      "flex": [
+        "Protector's Vow",
+        "Bramble Vest",
+        "Dragon's Claw"
+      ],
+      "note": "APTank Tuyến đầu"
+    },
+    "Evelynn": {
+      "cost": 3,
+      "role": "APFighter",
+      "traits": [
+        "Renegade",
+        "KDA"
+      ],
+      "bis": [
+        "Jeweled Gauntlet",
+        "Hand of Justice",
+        "Crownguard"
+      ],
+      "flex": [
+        "Bloodthirster",
+        "Titan's Resolve",
+        "Edge of Night"
+      ],
+      "note": "APFighter Đấu sĩ phép"
+    },
+    "Galio": {
+      "cost": 3,
+      "role": "APTank",
+      "traits": [
+        "Jazz",
+        "Frontman"
+      ],
+      "bis": [
+        "Warmog's Armor",
+        "Gargoyle Stoneplate",
+        "Crownguard"
+      ],
+      "flex": [
+        "Protector's Vow",
+        "Bramble Vest",
+        "Dragon's Claw"
+      ],
+      "note": "APTank Tuyến đầu"
+    },
+    "K'Sante": {
+      "cost": 3,
+      "role": "ADTank",
+      "traits": [
+        "Heartsteel",
+        "Bodyguard"
+      ],
+      "bis": [
+        "Warmog's Armor",
+        "Gargoyle Stoneplate",
+        "Crownguard"
+      ],
+      "flex": [
+        "Protector's Vow",
+        "Bramble Vest",
+        "Dragon's Claw"
+      ],
+      "note": "ADTank Tuyến đầu"
+    },
+    "Kai'Sa": {
+      "cost": 3,
+      "role": "ADCarry",
+      "traits": [
+        "KDA",
+        "Trickshot"
+      ],
+      "bis": [
+        "Guinsoo's Rageblade",
+        "Infinity Edge",
+        "Last Whisper"
+      ],
+      "flex": [
+        "Giant Slayer",
+        "Deathblade",
+        "Red Buff"
+      ],
+      "note": "AD Carry Tốc đánh"
+    },
+    "Malzahar": {
+      "cost": 3,
+      "role": "APCaster",
+      "traits": [
+        "Prodigy",
+        "Malzahar_UniqueTrait"
+      ],
+      "bis": [
+        "Spear of Shojin",
+        "Jeweled Gauntlet",
+        "Hextech Gunblade"
+      ],
+      "flex": [
+        "Rabadon's Deathcap",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "note": "Prodigy Carry 3G (Mở Baron)"
+    },
+    "Senna": {
+      "cost": 3,
+      "role": "ADCaster",
+      "traits": [
+        "TrueDamage",
+        "Hitmaker"
+      ],
+      "bis": [
+        "Infinity Edge",
+        "Last Whisper",
+        "Blue Buff"
+      ],
+      "flex": [
+        "Deathblade",
+        "Giant Slayer",
+        "Striker's Flail"
+      ],
+      "note": "AD Caster Mana thấp"
+    },
+    "Swain": {
+      "cost": 3,
+      "role": "APTank",
+      "traits": [
+        "DemonVision",
+        "Frontman",
+        "Arcanist"
+      ],
+      "bis": [
+        "Warmog's Armor",
+        "Gargoyle Stoneplate",
+        "Crownguard"
+      ],
+      "flex": [
+        "Protector's Vow",
+        "Bramble Vest",
+        "Dragon's Claw"
+      ],
+      "note": "APTank Tuyến đầu"
+    },
+    "Syndra": {
+      "cost": 3,
+      "role": "APCaster",
+      "traits": [
+        "OceanSong",
+        "Choreographer"
+      ],
+      "bis": [
+        "Blue Buff",
+        "Jeweled Gauntlet",
+        "Rabadon's Deathcap"
+      ],
+      "flex": [
+        "Morellonomicon",
+        "Void Staff",
+        "Archangel's Staff"
+      ],
+      "note": "AP Caster"
+    },
+    "Tibbers": {
+      "cost": 3,
+      "role": "ADTank",
+      "traits": [
+        "Bodyguard",
+        "IonicSpark"
+      ],
+      "bis": [
+        "Crownguard",
+        "Bramble Vest",
+        "Dragon's Claw"
+      ],
+      "flex": [
+        "Warmog's Armor",
+        "Gargoyle Stoneplate",
+        "Sunfire Cape"
+      ],
+      "note": "Tank 3G (Ionic/Bodyguard)"
+    },
+    "Viego": {
+      "cost": 3,
+      "role": "ADFighter",
+      "traits": [
+        "Pentakill",
+        "Mosher",
+        "Choreographer"
+      ],
+      "bis": [
+        "Bloodthirster",
+        "Titan's Resolve",
+        "Sterak's Gage"
+      ],
+      "flex": [
+        "Infinity Edge",
+        "Edge of Night",
+        "Hand of Justice"
+      ],
+      "note": "ADFighter Cận chiến"
+    },
+    "Ahri": {
+      "cost": 4,
+      "role": "APCaster",
+      "traits": [
+        "KDA",
+        "Choreographer"
+      ],
+      "bis": [
+        "Blue Buff",
+        "Jeweled Gauntlet",
+        "Rabadon's Deathcap"
+      ],
+      "flex": [
+        "Spear of Shojin",
+        "Nashor's Tooth",
+        "Hextech Gunblade"
+      ],
+      "note": "K/DA AP Carry 4G"
+    },
+    "Alistar": {
+      "cost": 4,
+      "role": "APTank",
+      "traits": [
+        "Alistar_UniqueTrait"
+      ],
+      "bis": [
+        "Warmog's Armor",
+        "Gargoyle Stoneplate",
+        "Crownguard"
+      ],
+      "flex": [
+        "Protector's Vow",
+        "Bramble Vest",
+        "Dragon's Claw"
+      ],
+      "note": "APTank Tuyến đầu"
+    },
+    "Alune": {
+      "cost": 4,
+      "role": "APCaster",
+      "traits": [
+        "Heartsteel",
+        "Prodigy",
+        "Manager"
+      ],
+      "bis": [
+        "Spear of Shojin",
+        "Morellonomicon",
+        "Void Staff"
+      ],
+      "flex": [
+        "Jeweled Gauntlet",
+        "Adaptive Helm",
+        "Rabadon's Deathcap"
+      ],
+      "note": "Prodigy Support/AP 4G"
+    },
+    "Aurora": {
+      "cost": 4,
+      "role": "APCaster",
+      "traits": [
+        "Renegade",
+        "IonicSpark"
+      ],
+      "bis": [
+        "Spear of Shojin",
+        "Jeweled Gauntlet",
+        "Rabadon's Deathcap"
+      ],
+      "flex": [
+        "Morellonomicon",
+        "Void Staff",
+        "Archangel's Staff"
+      ],
+      "note": "AP Caster"
+    },
+    "Garen": {
+      "cost": 4,
+      "role": "ADTank",
+      "traits": [
+        "Choreographer",
+        "Garen_UniqueTrait"
+      ],
+      "bis": [
+        "Warmog's Armor",
+        "Gargoyle Stoneplate",
+        "Crownguard"
+      ],
+      "flex": [
+        "Protector's Vow",
+        "Bramble Vest",
+        "Dragon's Claw"
+      ],
+      "note": "ADTank Tuyến đầu"
+    },
+    "Graves": {
+      "cost": 4,
+      "role": "ADFighter",
+      "traits": [
+        "Renegade",
+        "OceanSong"
+      ],
+      "bis": [
+        "Infinity Edge",
+        "Bloodthirster",
+        "Last Whisper"
+      ],
+      "flex": [
+        "Deathblade",
+        "Sterak's Gage",
+        "Titan's Resolve"
+      ],
+      "note": "Beach Pop AD Carry 4G"
+    },
+    "Jhin": {
+      "cost": 4,
+      "role": "ADSpecialist",
+      "traits": [
+        "Virtuosos",
+        "Encore"
+      ],
+      "bis": [
+        "Infinity Edge",
+        "Last Whisper",
+        "Giant Slayer"
+      ],
+      "flex": [
+        "Deathblade",
+        "Spear of Shojin",
+        "Striker's Flail"
+      ],
+      "note": "AD Caster 4G (Classical)"
+    },
+    "Jinx": {
+      "cost": 4,
+      "role": "ADCarry",
+      "traits": [
+        "Hitmaker",
+        "IonicSpark"
+      ],
+      "bis": [
+        "Guinsoo's Rageblade",
+        "Infinity Edge",
+        "Last Whisper"
+      ],
+      "flex": [
+        "Giant Slayer",
+        "Deathblade",
+        "Red Buff"
+      ],
+      "note": "AD Carry chính (Ionic Spark)"
+    },
+    "Kayle": {
+      "cost": 4,
+      "role": "APCarry",
+      "traits": [
+        "Pentakill",
+        "Swiftstriker"
+      ],
+      "bis": [
+        "Guinsoo's Rageblade",
+        "Hextech Gunblade",
+        "Archangel's Staff"
+      ],
+      "flex": [
+        "Jeweled Gauntlet",
+        "Void Staff",
+        "Red Buff"
+      ],
+      "note": "AP/Hybrid Carry 4G"
+    },
+    "Leona": {
+      "cost": 4,
+      "role": "APTank",
+      "traits": [
+        "KDA",
+        "Bodyguard",
+        "Manager"
+      ],
+      "bis": [
+        "Crownguard",
+        "Warmog's Armor",
+        "Gargoyle Stoneplate"
+      ],
+      "flex": [
+        "Protector's Vow",
+        "Bramble Vest",
+        "Steadfast Heart"
+      ],
+      "note": "Tank chính 4G (Bodyguard/Manager)"
+    },
+    "Locke": {
+      "cost": 4,
+      "role": "APReaper",
+      "traits": [
+        "Swiftstriker",
+        "DemonVision"
+      ],
+      "bis": [
+        "Jeweled Gauntlet",
+        "Hand of Justice",
+        "Crownguard"
+      ],
+      "flex": [
+        "Bloodthirster",
+        "Titan's Resolve",
+        "Edge of Night"
+      ],
+      "note": "APReaper Đấu sĩ phép"
+    },
+    "Mel": {
+      "cost": 4,
+      "role": "APCaster",
+      "traits": [
+        "RnB",
+        "Arcanist"
+      ],
+      "bis": [
+        "Blue Buff",
+        "Jeweled Gauntlet",
+        "Rabadon's Deathcap"
+      ],
+      "flex": [
+        "Morellonomicon",
+        "Void Staff",
+        "Archangel's Staff"
+      ],
+      "note": "AP Caster"
+    },
+    "Shyvana": {
+      "cost": 4,
+      "role": "APTank",
+      "traits": [
+        "IonicSpark",
+        "Frontman"
+      ],
+      "bis": [
+        "Warmog's Armor",
+        "Gargoyle Stoneplate",
+        "Crownguard"
+      ],
+      "flex": [
+        "Bramble Vest",
+        "Dragon's Claw",
+        "Ionic Spark"
+      ],
+      "note": "Tank chính 4G (Ionic/Frontman)"
+    },
+    "Thresh": {
+      "cost": 4,
+      "role": "APTank",
+      "traits": [
+        "Virtuosos",
+        "Frontman"
+      ],
+      "bis": [
+        "Warmog's Armor",
+        "Gargoyle Stoneplate",
+        "Protector's Vow"
+      ],
+      "flex": [
+        "Crownguard",
+        "Evenshroud",
+        "Bramble Vest"
+      ],
+      "note": "Tank chính 4G"
+    },
+    "Vayne": {
+      "cost": 4,
+      "role": "ADCarry",
+      "traits": [
+        "DemonVision",
+        "Trickshot"
+      ],
+      "bis": [
+        "Guinsoo's Rageblade",
+        "Infinity Edge",
+        "Last Whisper"
+      ],
+      "flex": [
+        "Giant Slayer",
+        "Deathblade",
+        "Red Buff"
+      ],
+      "note": "AD Carry Tốc đánh"
+    },
+    "Wukong": {
+      "cost": 4,
+      "role": "ADTank",
+      "traits": [
+        "Heavenscale"
+      ],
+      "bis": [
+        "Bloodthirster",
+        "Titan's Resolve",
+        "Sterak's Gage"
+      ],
+      "flex": [
+        "Warmog's Armor",
+        "Gargoyle Stoneplate",
+        "Evenshroud"
+      ],
+      "note": "Gu Feng Fighter/Tank 5G"
+    },
+    "Xayah": {
+      "cost": 4,
+      "role": "ADCaster",
+      "traits": [
+        "Heavenscale",
+        "Hitmaker"
+      ],
+      "bis": [
+        "Guinsoo's Rageblade",
+        "Infinity Edge",
+        "Last Whisper"
+      ],
+      "flex": [
+        "Giant Slayer",
+        "Deathblade",
+        "Red Buff"
+      ],
+      "note": "Gu Feng AD Carry 4G"
+    },
+    "Yasuo": {
+      "cost": 4,
+      "role": "ADFighter",
+      "traits": [
+        "TrueDamage",
+        "Mosher"
+      ],
+      "bis": [
+        "Bloodthirster",
+        "Titan's Resolve",
+        "Sterak's Gage"
+      ],
+      "flex": [
+        "Infinity Edge",
+        "Edge of Night",
+        "Hand of Justice"
+      ],
+      "note": "ADFighter Cận chiến"
+    },
+    "Yone": {
+      "cost": 4,
+      "role": "ADFighter",
+      "traits": [
+        "Heartsteel",
+        "Mosher"
+      ],
+      "bis": [
+        "Bloodthirster",
+        "Titan's Resolve",
+        "Sterak's Gage"
+      ],
+      "flex": [
+        "Infinity Edge",
+        "Edge of Night",
+        "Hand of Justice"
+      ],
+      "note": "ADFighter Cận chiến"
+    },
+    "Yorick": {
+      "cost": 4,
+      "role": "APTank",
+      "traits": [
+        "Pentakill",
+        "Juggernaut"
+      ],
+      "bis": [
+        "Warmog's Armor",
+        "Gargoyle Stoneplate",
+        "Crownguard"
+      ],
+      "flex": [
+        "Protector's Vow",
+        "Bramble Vest",
+        "Dragon's Claw"
+      ],
+      "note": "APTank Tuyến đầu"
+    },
+    "Yuumi": {
+      "cost": 4,
+      "role": "APCaster",
+      "traits": [
+        "Illbeats",
+        "Encore"
+      ],
+      "bis": [
+        "Blue Buff",
+        "Jeweled Gauntlet",
+        "Rabadon's Deathcap"
+      ],
+      "flex": [
+        "Morellonomicon",
+        "Void Staff",
+        "Archangel's Staff"
+      ],
+      "note": "AP Caster"
+    },
+    "Zac": {
+      "cost": 4,
+      "role": "APTank",
+      "traits": [
+        "OceanSong",
+        "Juggernaut"
+      ],
+      "bis": [
+        "Warmog's Armor",
+        "Gargoyle Stoneplate",
+        "Crownguard"
+      ],
+      "flex": [
+        "Protector's Vow",
+        "Bramble Vest",
+        "Dragon's Claw"
+      ],
+      "note": "APTank Tuyến đầu"
+    },
+    "Aphelios": {
+      "cost": 5,
+      "role": "ADCarry",
+      "traits": [
+        "Heartsteel"
+      ],
+      "bis": [
+        "Guinsoo's Rageblade",
+        "Infinity Edge",
+        "Last Whisper"
+      ],
+      "flex": [
+        "Deathblade",
+        "Giant Slayer",
+        "Kraken's Fury"
+      ],
+      "note": "Heartsteel AD Carry 5G"
+    },
+    "Dr. Mundo": {
+      "cost": 5,
+      "role": "APTank",
+      "traits": [
+        "Manager",
+        "DrMundo_UniqueTrait"
+      ],
+      "bis": [
+        "Warmog's Armor",
+        "Crownguard",
+        "Gargoyle Stoneplate"
+      ],
+      "flex": [
+        "Bramble Vest",
+        "Dragon's Claw",
+        "Evenshroud"
+      ],
+      "note": "Tank chính 5G (Manager)"
+    },
+    "Gwen": {
+      "cost": 5,
+      "role": "APFighter",
+      "traits": [
+        "IonicSpark",
+        "Gwen_UniqueTrait"
+      ],
+      "bis": [
+        "Jeweled Gauntlet",
+        "Hand of Justice",
+        "Crownguard"
+      ],
+      "flex": [
+        "Bloodthirster",
+        "Rabadon's Deathcap",
+        "Titan's Resolve"
+      ],
+      "note": "AP Fighter tuyến đầu (Ionic Spark)"
+    },
+    "Janna": {
+      "cost": 5,
+      "role": "APCaster",
+      "traits": [
+        "Heavenscale",
+        "Prodigy",
+        "Janna_UniqueTrait"
+      ],
+      "bis": [
+        "Blue Buff",
+        "Jeweled Gauntlet",
+        "Rabadon's Deathcap"
+      ],
+      "flex": [
+        "Morellonomicon",
+        "Void Staff",
+        "Archangel's Staff"
+      ],
+      "note": "AP Caster"
+    },
+    "K/DA Akali": {
+      "cost": 5,
+      "role": "ADReaper",
+      "traits": [
+        "KDA"
+      ],
+      "bis": [
+        "Bloodthirster",
+        "Titan's Resolve",
+        "Sterak's Gage"
+      ],
+      "flex": [
+        "Infinity Edge",
+        "Edge of Night",
+        "Hand of Justice"
+      ],
+      "note": "ADReaper Cận chiến"
+    },
+    "Lee Sin": {
+      "cost": 5,
+      "role": "ADFighter",
+      "traits": [
+        "Heavenscale"
+      ],
+      "bis": [
+        "Bloodthirster",
+        "Titan's Resolve",
+        "Sterak's Gage"
+      ],
+      "flex": [
+        "Infinity Edge",
+        "Edge of Night",
+        "Hand of Justice"
+      ],
+      "note": "ADFighter Cận chiến"
+    },
+    "Miss Fortune": {
+      "cost": 5,
+      "role": "ADCaster",
+      "traits": [
+        "Hitmaker",
+        "MissFortune_UniqueTrait"
+      ],
+      "bis": [
+        "Infinity Edge",
+        "Last Whisper",
+        "Blue Buff"
+      ],
+      "flex": [
+        "Deathblade",
+        "Giant Slayer",
+        "Striker's Flail"
+      ],
+      "note": "AD Caster Mana thấp"
+    },
+    "Mordekaiser": {
+      "cost": 5,
+      "role": "APFighter",
+      "traits": [
+        "Pentakill"
+      ],
+      "bis": [
+        "Jeweled Gauntlet",
+        "Hand of Justice",
+        "Crownguard"
+      ],
+      "flex": [
+        "Bloodthirster",
+        "Titan's Resolve",
+        "Edge of Night"
+      ],
+      "note": "APFighter Đấu sĩ phép"
+    },
+    "Nidalee": {
+      "cost": 5,
+      "role": "APFighter",
+      "traits": [
+        "Choreographer",
+        "Nidalee_UniqueTrait"
+      ],
+      "bis": [
+        "Jeweled Gauntlet",
+        "Hand of Justice",
+        "Crownguard"
+      ],
+      "flex": [
+        "Bloodthirster",
+        "Titan's Resolve",
+        "Edge of Night"
+      ],
+      "note": "APFighter Đấu sĩ phép"
+    },
+    "Nunu & Willump": {
+      "cost": 5,
+      "role": "APSpecialist",
+      "traits": [
+        "Frontman",
+        "Nunu_UniqueTrait"
+      ],
+      "bis": [
+        "Guinsoo's Rageblade",
+        "Jeweled Gauntlet",
+        "Hand of Justice"
+      ],
+      "flex": [
+        "Rabadon's Deathcap",
+        "Hextech Gunblade",
+        "Void Staff"
+      ],
+      "note": "APSpecialist Linh hoạt"
+    },
+    "Pyke": {
+      "cost": 5,
+      "role": "ADFighter",
+      "traits": [
+        "Renegade",
+        "DemonVision"
+      ],
+      "bis": [
+        "Infinity Edge",
+        "Bloodthirster",
+        "Edge of Night"
+      ],
+      "flex": [
+        "Hand of Justice",
+        "Titan's Resolve",
+        "Sterak's Gage"
+      ],
+      "note": "Renegade Sát thủ 5G"
+    },
+    "Rell": {
+      "cost": 5,
+      "role": "APTank",
+      "traits": [
+        "RnB",
+        "Rell_UniqueTrait"
+      ],
+      "bis": [
+        "Warmog's Armor",
+        "Gargoyle Stoneplate",
+        "Crownguard"
+      ],
+      "flex": [
+        "Protector's Vow",
+        "Bramble Vest",
+        "Dragon's Claw"
+      ],
+      "note": "APTank Tuyến đầu"
+    },
+    "Taliyah": {
+      "cost": 5,
+      "role": "APCaster",
+      "traits": [
+        "OceanSong",
+        "Encore"
+      ],
+      "bis": [
+        "Spear of Shojin",
+        "Jeweled Gauntlet",
+        "Rabadon's Deathcap"
+      ],
+      "flex": [
+        "Morellonomicon",
+        "Void Staff",
+        "Archangel's Staff"
+      ],
+      "note": "Beach Pop AP Carry 5G"
+    },
+    "Teemo": {
+      "cost": 5,
+      "role": "APCaster",
+      "traits": [
+        "GlitterBomb",
+        "Teemo_UniqueTrait"
+      ],
+      "bis": [
+        "Blue Buff",
+        "Morellonomicon",
+        "Rabadon's Deathcap"
+      ],
+      "flex": [
+        "Jeweled Gauntlet",
+        "Void Staff",
+        "Nashor's Tooth"
+      ],
+      "note": "Hyperpop AP Carry 5G"
+    },
+    "True Damage Akali": {
+      "cost": 5,
+      "role": "APFighter",
+      "traits": [
+        "TrueDamage",
+        "Akali_TrueDamage_UniqueTrait"
+      ],
+      "bis": [
+        "Jeweled Gauntlet",
+        "Hand of Justice",
+        "Crownguard"
+      ],
+      "flex": [
+        "Bloodthirster",
+        "Titan's Resolve",
+        "Edge of Night"
+      ],
+      "note": "APFighter Đấu sĩ phép"
+    },
+    "Twisted Fate": {
+      "cost": 5,
+      "role": "APCarry",
+      "traits": [
+        "Trickshot",
+        "TwistedFate_UniqueTrait"
+      ],
+      "bis": [
+        "Guinsoo's Rageblade",
+        "Jeweled Gauntlet",
+        "Hand of Justice"
+      ],
+      "flex": [
+        "Rabadon's Deathcap",
+        "Hextech Gunblade",
+        "Void Staff"
+      ],
+      "note": "APCarry Linh hoạt"
+    },
+    "Vi": {
+      "cost": 5,
+      "role": "ADFighter",
+      "traits": [
+        "EDM",
+        "Juggernaut"
+      ],
+      "bis": [
+        "Bloodthirster",
+        "Titan's Resolve",
+        "Sterak's Gage"
+      ],
+      "flex": [
+        "Infinity Edge",
+        "Edge of Night",
+        "Hand of Justice"
+      ],
+      "note": "ADFighter Cận chiến"
+    },
+    "Vladimir": {
+      "cost": 5,
+      "role": "APFighter",
+      "traits": [
+        "Virtuosos",
+        "Arcanist"
+      ],
+      "bis": [
+        "Morellonomicon",
+        "Void Staff",
+        "Rabadon's Deathcap"
+      ],
+      "flex": [
+        "Adaptive Helm",
+        "Archangel's Staff",
+        "Hextech Gunblade"
+      ],
+      "note": "AP Caster 5G (Classical)"
+    },
+    "Zeri": {
+      "cost": 5,
+      "role": "ADCaster",
+      "traits": [
+        "Swiftstriker",
+        "Zeri_UniqueTrait"
+      ],
+      "bis": [
+        "Guinsoo's Rageblade",
+        "Infinity Edge",
+        "Last Whisper"
+      ],
+      "flex": [
+        "Spear of Shojin",
+        "Giant Slayer",
+        "Deathblade"
+      ],
+      "note": "AD Carry 5G (Swiftstriker)"
+    },
+    "Baron Nashor": {
+      "cost": 7,
+      "role": "ADFighter",
+      "traits": [
+        "BaronNashor_UniqueTrait"
+      ],
+      "bis": [
+        "Bloodthirster",
+        "Sterak's Gage",
+        "Titan's Resolve"
+      ],
+      "flex": [
+        "Infinity Edge",
+        "Quicksilver",
+        "Giant Slayer"
+      ],
+      "note": "Siêu quái vật 7G"
+    },
+    "Rakan": {
+      "cost": 7,
+      "role": "APReaper",
+      "traits": [
+        "Choreographer",
+        "Rakan_UniqueTrait"
+      ],
+      "bis": [
+        "Jeweled Gauntlet",
+        "Hand of Justice",
+        "Crownguard"
+      ],
+      "flex": [
+        "Bloodthirster",
+        "Titan's Resolve",
+        "Edge of Night"
+      ],
+      "note": "Choreographer AP Reaper 7G"
+    },
+    "Smeech": {
+      "cost": 7,
+      "role": "ADSpecialist",
+      "traits": [
+        "Mosher",
+        "Jazz"
+      ],
+      "bis": [
+        "Guinsoo's Rageblade",
+        "Bloodthirster",
+        "Titan's Resolve"
+      ],
+      "flex": [
+        "Sterak's Gage",
+        "Quicksilver",
+        "Hand of Justice"
+      ],
+      "note": "AD Fighter 7G (Tích Beats in Ấn)"
+    },
+    "Sona": {
+      "cost": 7,
+      "role": "APSpecialist",
+      "traits": [
+        "Collab",
+        "Sona_UniqueTrait"
+      ],
+      "bis": [
+        "Spear of Shojin",
+        "Guinsoo's Rageblade",
+        "Rabadon's Deathcap"
+      ],
+      "flex": [
+        "Archangel's Staff",
+        "Hextech Gunblade",
+        "Morellonomicon"
+      ],
+      "note": "Collab Hỗ trợ/AP 7G"
+    }
+  }
+}

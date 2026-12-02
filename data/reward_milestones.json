@@ -1,0 +1,371 @@
+{
+  "set_number": 19,
+  "set_name": "Prismatic Tour",
+  "patch": "19.1",
+  "description": "Tổng hợp toàn bộ dữ liệu các Tộc/Hệ, Tướng Độc Quyền, Lõi Nâng Cấp và Kỳ Ngộ có cơ chế Mốc Quà (Milestone / Cashout / Loot Table / Quest Rewards) trong TFT Mùa 19.",
+  "trait_reward_milestones": {
+    "true_damage_bling": {
+      "trait": "True Damage",
+      "currency": "Bling",
+      "mechanic": "Người chơi chọn lật mặt đĩa A-Side (tích Bling khi hạ gục & thắng giao tranh + gây thêm sát thương chuẩn) hoặc B-Side (tích Bling theo chuỗi thua; ở mốc 5 hồi 2 Máu Linh thú + 2 XP mỗi round, nhưng nếu thắng nhầm khi đang ở B-Side sẽ bị mất 50% tổng Bling đang tích!). Mỗi 4 vòng đấu, người chơi được chọn Nổ Hũ (Cashout) hoặc Tiếp Tục Tích (Keep Rising).",
+      "unlock_milestone": {
+        "threshold": 350,
+        "reward": "Mở khóa Akali (True Damage - 5 Vàng) trong cửa hàng kế tiếp (nếu chưa mở khóa Akali K/DA)."
+      },
+      "cashout_tiers": [
+        {
+          "tier": 0,
+          "bling_required": 0,
+          "avg_gold_value": 1,
+          "rewards": [
+            { "odds": "50%", "drop": "1x Nam Châm Tháo Đồ (Item Remover)" },
+            { "odds": "50%", "drop": "1x Búa Rèn (Reforger)" }
+          ]
+        },
+        {
+          "tier": 1,
+          "bling_required": 30,
+          "avg_gold_value": 2,
+          "rewards": [
+            { "odds": "33.3%", "drop": "2 Vàng" },
+            { "odds": "33.3%", "drop": "1x Tướng 2 Vàng ngẫu nhiên" },
+            { "odds": "33.3%", "drop": "1x Qiyana (2G)" }
+          ]
+        },
+        {
+          "tier": 2,
+          "bling_required": 60,
+          "avg_gold_value": 5,
+          "rewards": [
+            { "odds": "33.3%", "drop": "5 Vàng" },
+            { "odds": "33.3%", "drop": "2x Tướng (2G / 3G)" },
+            { "odds": "33.3%", "drop": "1x Máy Nhân Bản Tướng Nhỏ (Lesser Champion Duplicator)" }
+          ]
+        },
+        {
+          "tier": 3,
+          "bling_required": 100,
+          "avg_gold_value": 8,
+          "rewards": [
+            { "odds": "25%", "drop": "1x Mảnh Trang Bị (Item Component)" },
+            { "odds": "25%", "drop": "9 Vàng" },
+            { "odds": "25%", "drop": "3x Tướng 3 Vàng" },
+            { "odds": "25%", "drop": "3 Vàng + 2x Tướng 3 Vàng" }
+          ]
+        },
+        {
+          "tier": 4,
+          "bling_required": 150,
+          "avg_gold_value": 12,
+          "rewards": [
+            { "odds": "25%", "drop": "6 Vàng + 2x Tướng 3 Vàng" },
+            { "odds": "25%", "drop": "6 Vàng + 1x Máy Nhân Bản Tướng Nhỏ" },
+            { "odds": "25%", "drop": "1x Mảnh Trang Bị + 4 Vàng" },
+            { "odds": "25%", "drop": "1x Qiyana + 1x Ekko + 1x Mảnh Trang Bị" }
+          ]
+        },
+        {
+          "tier": 5,
+          "bling_required": 225,
+          "avg_gold_value": 18,
+          "rewards": [
+            { "odds": "25%", "drop": "1x Ấn Tộc/Hệ (Emblem) + 2 Vàng" },
+            { "odds": "25%", "drop": "1x Mảnh Trang Bị + 1x Tướng 4 Vàng + 4 Vàng" },
+            { "odds": "25%", "drop": "2x Mảnh Trang Bị + 2 Vàng" },
+            { "odds": "25%", "drop": "18 Vàng" }
+          ]
+        },
+        {
+          "tier": 6,
+          "bling_required": 300,
+          "avg_gold_value": 26,
+          "rewards": [
+            { "odds": "25%", "drop": "2x Mảnh Trang Bị + 10 Vàng" },
+            { "odds": "25%", "drop": "2x Tướng 4 Vàng + 1x Mảnh Trang Bị + 7 Vàng" },
+            { "odds": "25%", "drop": "1x Trang Bị Hoàn Chỉnh + 1x Tướng 4 Vàng + 6 Vàng" },
+            { "odds": "25%", "drop": "1x Găng Đạo Tặc (Thief's Gloves) + 12 Vàng" }
+          ]
+        },
+        {
+          "tier": 7,
+          "bling_required": 400,
+          "avg_gold_value": 40,
+          "rewards": [
+            { "odds": "20%", "drop": "4x Mảnh Trang Bị + 8 Vàng" },
+            { "odds": "20%", "drop": "2x Tướng 4-5 Vàng + 1x Rương Trang Bị May Mắn (Lucky Item Chest)" },
+            { "odds": "20%", "drop": "1x Xẻng Vàng (Spatula) + 1x Chảo Vàng (Frying Pan) + 15 Vàng" },
+            { "odds": "20%", "drop": "1x Ấn True Damage + 2x Mảnh Trang Bị + 1x Tướng 5 Vàng (Akali TD)" },
+            { "odds": "20%", "drop": "1x Đe Tạo Tác (Artifact Anvil) + 18 Vàng" }
+          ]
+        },
+        {
+          "tier": 8,
+          "bling_required": 500,
+          "avg_gold_value": 65,
+          "rewards": [
+            { "odds": "25%", "drop": "45 Vàng + 1x Rương Trang Bị Ánh Sáng May Mắn (Radiant Lucky Item Chest)" },
+            { "odds": "25%", "drop": "1x Vương Miện Chiến Thuật (Tactician's Crown) + 25 Vàng" },
+            { "odds": "25%", "drop": "2x Trang Bị Ánh Sáng + 10 Vàng" },
+            { "odds": "25%", "drop": "3x Trang Bị Tạo Tác + 1x Nam Châm Hoàng Kim" }
+          ]
+        },
+        {
+          "tier": 9,
+          "bling_required": 600,
+          "avg_gold_value": 100,
+          "rewards": [
+            { "odds": "33.3%", "drop": "1x Vương Miện Chiến Thuật + 25 Vàng + 1x Rương Đồ May Mắn + 1x Rương Đồ Ánh Sáng + Nam Châm" },
+            { "odds": "33.3%", "drop": "2x Máy Nhân Bản Tướng Lớn + 3x Trang Bị Hoàn Chỉnh + 35 Vàng" },
+            { "odds": "33.3%", "drop": "1x Yasuo 2-sao + 1x Akali TD 2-sao + 2x Trang Bị Ánh Sáng" }
+          ]
+        },
+        {
+          "tier": 10,
+          "bling_required": 800,
+          "avg_gold_value": 200,
+          "rewards": [
+            { "odds": "50%", "drop": "1x Nunu & Willump 2-sao (5G) + Găng Tay Nhỏ (Mittens) + Kính Nhắm Ma Pháp (Horizon Focus) + Vương Miện Chiến Thuật" },
+            { "odds": "50%", "drop": "2x Vương Miện Chiến Thuật + 3x Trang Bị Ánh Sáng + 50 Vàng" }
+          ]
+        },
+        {
+          "tier": 11,
+          "bling_required": 1000,
+          "avg_gold_value": 500,
+          "rewards": [
+            { "odds": "50%", "drop": "100 Vàng + 8x Máy Nhân Bản Tướng Lớn (Champion Duplicators) + 3x Trang Bị Ánh Sáng + Bộ Vương Miện/Áo Choàng/Khiên Chiến Thuật" },
+            { "odds": "50%", "drop": "9x Tướng 5 Vàng + Bộ 3 Trang Bị Chiến Thuật (Tactician's Items) + Bùa Xanh Ánh Sáng (Radiant Blue Buff)" }
+          ]
+        }
+      ]
+    },
+    "hyperpop_hype": {
+      "trait": "Hyperpop",
+      "currency": "Hype",
+      "mechanic": "Sau mỗi giao tranh người chơi, các tướng Hyperpop tạo ra điểm Hype dựa trên Cấp Sao của chúng và số mạng hạ gục, nhân với hệ số mốc kích hoạt: Mốc (2) = 1x; Mốc (3) = 1.5x–2x; Mốc (4) = 2.5x–3x; Mốc (5) = 3x–4x. Cứ mỗi khi tổng Hype tích lũy vượt qua một cột mốc, người chơi nhận ngay phần thưởng tương ứng.",
+      "unlock_milestone": {
+        "threshold": 900,
+        "reward": "Mở khóa Teemo (5 Vàng - Hyperpop / Hype Man) trong cửa hàng kế tiếp."
+      },
+      "milestones": [
+        { "hype_required": 5, "reward": "Vàng (2-3 Vàng)" },
+        { "hype_required": 15, "reward": "1x Máy Nhân Bản Tướng Tí Hon (Tiny Champion Duplicator - dùng cho tướng 1-2 vàng)" },
+        { "hype_required": 50, "reward": "Vàng (4-5 Vàng)" },
+        { "hype_required": 100, "reward": "Vàng (6-8 Vàng)" },
+        { "hype_required": 200, "reward": "1x Máy Nhân Bản Tướng Nhỏ (Lesser Champion Duplicator - dùng cho tướng <= 3 vàng)" },
+        { "hype_required": 350, "reward": "Gói Tướng Giá Thấp (1-2 Vàng thuộc khung Hyperpop)" },
+        { "hype_required": 450, "reward": "1x Nam Châm Tháo Đồ (Item Remover) + Vàng" },
+        { "hype_required": 600, "reward": "1x Máy Nhân Bản Tướng Nhỏ (Lesser Champion Duplicator)" },
+        { "hype_required": 750, "reward": "1x Mảnh Trang Bị (Item Component)" },
+        { "hype_required": 900, "reward": "Vàng lớn + KÍCH HOẠT MỞ KHÓA TEEMO (5 VÀNG) ở cửa hàng kế tiếp!" },
+        { "hype_required": 1050, "reward": "Gói Tướng 4 Vàng (Ahri, Garen, Xayah...)" },
+        { "hype_required": 1300, "reward": "1x Đe Mảnh Trang Bị (Component Anvil) + Vàng" },
+        { "hype_required": 1600, "reward": "Gói Tướng 4 Vàng & 5 Vàng (bao gồm bản sao Teemo)" },
+        { "hype_required": 2050, "reward": "2x Mảnh Trang Bị (Duplicate Item Components)" },
+        { "hype_required": 2500, "reward": "1x Ấn Hệ Cao Cấp (Arcanist, Choreographer, Frontman, Hitmaker hoặc Swiftstriker Emblem)" },
+        { "hype_required": 3000, "reward": "Trang bị Ánh Sáng / Vương Miện Chiến Thuật & Mưa Vàng cuối trận" }
+      ]
+    },
+    "eight_bit_high_scores": {
+      "trait": "8-Bit (Miss Fortune 5 Vàng)",
+      "currency": "Điểm Kỷ Lục (High Score Damage)",
+      "mechanic": "Ghi nhận tổng sát thương toàn đội gây ra (sát thương của riêng Miss Fortune được NHÂN 3). Mỗi lần vượt qua một cột mốc High Score mới, bạn nhận thưởng 1 lần duy nhất.",
+      "milestones": [
+        { "high_score": 1, "damage_required": 50000, "avg_gold_value": 4, "reward": "4 Vàng" },
+        { "high_score": 2, "damage_required": 80000, "avg_gold_value": 7, "reward": "1x Máy Nhân Bản Tướng Nhỏ (Lesser Duplicator) + 4 Vàng" },
+        { "high_score": 3, "damage_required": 125000, "avg_gold_value": 9, "reward": "2x Tướng (4-5 Vàng)" },
+        { "high_score": 4, "damage_required": 175000, "avg_gold_value": 14, "reward": "1x Găng Đạo Tặc (Thief's Gloves)" },
+        { "high_score": 5, "damage_required": 275000, "avg_gold_value": 16, "reward": "2x Búa Rèn (Reforgers) + 1x Trang Bị Hoàn Chỉnh" },
+        { "high_score": 6, "damage_required": 500000, "avg_gold_value": 20, "reward": "1x Trang Bị Tạo Tác (Random Artifact / Artifact Anvil)" },
+        { "high_score": 7, "damage_required": 700000, "avg_gold_value": 200, "reward": "Chọn 1 Trang Bị Ánh Sáng (Ngọn Giáo Shojin Ánh Sáng, Vô Cực Kiếm Ánh Sáng, hoặc Kiếm Tử Thần Ánh Sáng) + 1x Nam Châm Hoàng Kim (Golden Remover)" },
+        { "high_score": 8, "damage_required": 1000000, "avg_gold_value": 200, "reward": "9x Máy Nhân Bản Tướng Lớn (9x Champion Duplicators -> Đủ lên thẳng Miss Fortune 3-sao!)" }
+      ]
+    },
+    "tango_wildcard_cortado": {
+      "trait": "Tango (Twisted Fate 5 Vàng — Wildcard Cortado)",
+      "currency": "Bộ Bài Cửa Hàng (Shop Card Hands)",
+      "mechanic": "Đầu giao tranh, Twisted Fate rút 1 lá bài tương ứng với mỗi tướng đang có trong cửa hàng của bạn. NẾU BẠN ĐÃ BẤM LÀM MỚI (REROLL) CỬA HÀNG TRONG VÒNG ĐÓ, bộ bài sẽ trả thưởng theo các liên kết bài ghép được:",
+      "hands": [
+        { "hand": "1 or 2 of a Kind (1 lá lẻ hoặc 1 Đôi)", "type": "Standard", "reward": "1 Vàng" },
+        { "hand": "3 of a Kind (Sám Cô - 3 tướng giống nhau/cùng nhóm)", "type": "Standard", "reward": "1x Tướng ngẫu nhiên (Tỉ lệ: 75% ra tướng 3 vàng, 20% ra tướng 4 vàng, 5% ra tướng 5 vàng)" },
+        { "hand": "4 of a Kind (Tứ Quý)", "type": "Standard", "reward": "1x Mảnh Trang Bị (Item Component)" },
+        { "hand": "5 of a Kind (Ngũ Quý)", "type": "Standard", "reward": "1x Hộp Bí Ẩn (Mystery Box: chứa Vàng, Mảnh đồ, Trang bị hoàn chỉnh hoặc Rương Trang Bị May Mắn)" },
+        { "hand": "Royal Flush (Thùng Phá Sảnh Hoàng Gia)", "type": "Special Easter Egg", "reward": "1x Vương Miện Chiến Thuật (Tactician's Crown)" },
+        { "hand": "FOUR! (4 Tướng 4 Vàng / Liên kết Jhin)", "type": "Special Easter Egg", "reward": "4x Kiếm B.F. (B.F. Swords) + 4x Lượt Roll Miễn Phí + 4 Vàng" },
+        { "hand": "<3 (Cặp đôi Twisted Fate & Graves)", "type": "Special Easter Egg", "reward": "1x Graves 2-sao + 1x Ấn Beach Pop + 40 Vàng + Rìu Địa Ngục (Hellfire Hatchet) + 2x Búa Rèn + Lõi/Hiệu ứng Eternal Pact, Lucky 7s, Fire Started" }
+      ]
+    },
+    "indie_seraphine_subscribers": {
+      "trait": "Indie (Seraphine 2 Vàng - Mở khóa khi Roll 4 lần trước 2-4)",
+      "currency": "Followers & Số lượng Tướng 3-Sao trên bàn",
+      "mechanic": "Sau mỗi vòng giao tranh người chơi, Seraphine thu hút thêm Followers và tặng bạn 1 tướng ngẫu nhiên (có cơ chế chống trùng lặp). Khi bạn nâng cấp các tướng trong đội hình lên 3-sao, Seraphine thăng hạng danh hiệu, nâng cấp kỹ năng Livestream of Note và phát Quà Subscriber (Subscriber Rewards):",
+      "milestones": [
+        {
+          "stage_title": "Indie (Khởi đầu - 0 Tướng 3-sao)",
+          "condition": "Mở khóa và triển khai Seraphine",
+          "ability_effect": "Kỹ năng cơ bản + Sau mỗi giao tranh tặng 1 tướng ngẫu nhiên (Follower Gift).",
+          "subscriber_reward": "Tướng ngẫu nhiên sau mỗi giao tranh người chơi"
+        },
+        {
+          "stage_title": "Rising Star (Ngôi Sao Đang Lên)",
+          "condition": "Sở hữu Tướng 3-Sao đầu tiên (1x 3-Star Champion)",
+          "ability_effect": "Phóng thêm các nốt nhạc phụ tấn công kẻ địch xung quanh mục tiêu.",
+          "subscriber_reward": "1x Máy Nhân Bản Tướng Nhỏ (Lesser Champion Duplicator)"
+        },
+        {
+          "stage_title": "Superstar (Siêu Sao Toàn Cầu)",
+          "condition": "Sở hữu tổng cộng 4 Tướng 3-Sao (4x 3-Star Champions)",
+          "ability_effect": "Ném các nốt nhạc cao trào vào TẤT CẢ kẻ địch trên toàn bàn đấu.",
+          "subscriber_reward": "1x Găng Đạo Tặc (Thief's Gloves)"
+        }
+      ]
+    },
+    "ionic_spark_fan_gifts": {
+      "trait": "Ionic Spark",
+      "currency": "Lượt Fan Cổ Vũ (Fan Cheers) & Mốc Tộc",
+      "mechanic": "Định kỳ vài giây trong giao tranh, Fan hâm mộ cổ vũ và ném Quà tặng (Gifts) vào sân cho tướng Ionic Spark. Tích đủ 250 lượt Fan Cheer sẽ mở khóa Gwen (5 Vàng).",
+      "breakpoints": [
+        { "tier": 3, "gift_type": "Thư Hâm Mộ (Letters)", "reward": "Hồi Máu và tăng Tốc Độ Đánh cho tướng nhận quà." },
+        { "tier": 5, "gift_type": "Quà Cá Nhân Hóa (Personalized Gifts)", "reward": "Cộng trực tiếp SMCK (AD) hoặc SMPT (AP) cho tướng nhận quà." },
+        { "tier": 7, "gift_type": "Quà Cống Hiến (Dedication Loot)", "reward": "Cứ sau mỗi vài vòng giao tranh người chơi, Fan tặng thêm Vàng và 1 Vật phẩm Tiêu thụ (Consumable: Nam châm, Búa rèn, Máy nhân bản nhỏ...)." },
+        { "tier": 10, "gift_type": "Fan Rush (Mốc Kim Cương từ Prismatic Quest)", "reward": "Fan tràn lên sân khấu! Toàn bộ quà tặng nâng lên mức tối đa và dội bão sát thương/buff lên toàn bàn đấu." }
+      ]
+    },
+    "kda_star_level_songs": {
+      "trait": "K/DA",
+      "currency": "Tổng Cấp Sao K/DA (Total Star Levels)",
+      "mechanic": "Đếm tổng số sao của tất cả tướng K/DA trên bàn (bao gồm cả tướng cầm Ấn K/DA). Mỗi mốc sao phát hành 1 bài hát mới, cộng dồn toàn bộ hiệu ứng các bài trước đó. Đạt 12 sao mở khóa Akali (K/DA) 5 Vàng.",
+      "milestones": [
+        { "stars": 3, "song": "POP/STARS", "reward": "Giảm 10% Năng lượng tối đa (Max Mana)." },
+        { "stars": 5, "song": "DRUM GO DUM", "reward": "Nhận Lá Chắn bằng 12% Máu tối đa trong 8 giây." },
+        { "stars": 7, "song": "VILLAIN", "reward": "Nhận lượng lớn Tốc Độ Đánh giảm dần trong 8 giây." },
+        { "stars": 10, "song": "I'LL SHOW YOU", "reward": "Khuếch đại hiệu ứng của TẤT CẢ các bài hát trước đó lên 1.25 lần (125%)." },
+        { "stars": 12, "song": "UNLOCK MILESTONE", "reward": "Mở khóa Akali (K/DA - 5 Vàng) ở cửa hàng kế tiếp!" },
+        { "stars": 13, "song": "WATCH ME", "reward": "Làm Choáng toàn bộ kẻ địch trên sân trong 1.25 giây." },
+        { "stars": 15, "song": "FIRESTARTER", "reward": "Thiêu đốt kẻ địch, gây sát thương phép bằng 16% Máu tối đa của chúng trong 8 giây." },
+        { "stars": 21, "song": "GIRLS (Prismatic Quest Tier)", "reward": "Toàn bộ thành viên K/DA thăng hoa lên cấp độ 4-SAO (4-Star Status)!" }
+      ]
+    },
+    "manager_spotlight_hex": {
+      "trait": "Manager (Alune 4G, Leona 4G, Dr. Mundo 5G)",
+      "currency": "Ô Ánh Đèn Sân Khấu (Spotlight Hex)",
+      "mechanic": "Tạo ra 1 Ô Spotlight trên bàn đấu. Đồng minh bắt đầu giao tranh trong ô này nhận buff cộng dồn đầu trận và định kỳ mỗi vài giây:",
+      "breakpoints": [
+        { "tier": 2, "reward": "Cộng SMCK (AD) và SMPT (AP) theo nhịp." },
+        { "tier": 3, "reward": "Cộng SMCK (AD), SMPT (AP) và Hồi Năng Lượng (Mana)." },
+        { "tier": 4, "reward": "Cộng AD, AP, Hồi Mana VÀ định kỳ rơi ra VÀNG (Gold Drops) trong giao tranh!" }
+      ]
+    },
+    "composer_mystical_instruments": {
+      "trait": "Composer (Malzahar 3 Vàng -> Baron Nashor 7 Vàng)",
+      "currency": "5 Nhạc Cụ Thần Bí (Mystical Instruments) + 60.000 Sát Thương",
+      "mechanic": "Khi có Malzahar trên sân, 5 Nhạc cụ Thần bí ở 5 bậc giá (1G, 2G, 3G, 4G, 5G) sẽ xuất hiện ngẫu nhiên trong cửa hàng để bạn mua. Mỗi nhạc cụ cung cấp hiệu ứng/chỉ số nhạc giao hưởng. Khi mua đủ 5 nhạc cụ VÀ Malzahar mạnh nhất gây đủ 60.000 sát thương, bạn mở khóa siêu tướng 7 Vàng Baron Nashor (chiếm 2 ô đội hình, thừa hưởng toàn bộ 5 nhạc cụ)."
+    }
+  },
+  "augment_reward_milestones": {
+    "prismatic_tour_quest_augments": [
+      {
+        "name": "K/DA Prismatic Tour / Tour+",
+        "starting_reward": "Lillia, Neeko, Gragas + 2x Máy Nhân Bản Tí Hon (Tiny Duplicators) + 1x Máy Nhân Bản Nhỏ (Lesser Duplicator) + 10 Vàng",
+        "quest_milestone": "Đạt tổng cộng 21 Cấp Sao K/DA trên bàn đấu.",
+        "completion_reward": "Kích hoạt mốc Kim Cương (21) K/DA - Bài hát 'GIRLS': Toàn bộ tướng K/DA nâng lên 4-SAO!"
+      },
+      {
+        "name": "True Damage Prismatic Tour / Tour+",
+        "starting_reward": "Kennen, Qiyana, Ekko + Kiếm B.F. + Giáp Lưới + Găng Đấu Tập + 2 Vàng",
+        "quest_milestone": "Hoàn thành đúng chuỗi Thắng/Thua yêu cầu trong khi kích hoạt 5 True Damage.",
+        "completion_reward": "Kích hoạt mốc Kim Cương 5 True Damage: A-Side ('KNOW MY NAME') gây 99% sát thương chuẩn & NHÂN ĐÔI lượng Bling nhận được; B-Side ('GIANTS') gây 99% sát thương chuẩn & RƠI VÀNG mỗi khi hạ gục!"
+      },
+      {
+        "name": "Heartsteel Prismatic Tour / Tour+",
+        "starting_reward": "Bản thường: Kayn, Sett, Ezreal + Rương Đồ May Mắn + 7 Vàng | Bản Tour+: K'Sante, Sett, Ezreal + Gậy Quá Khổ + Cung Gỗ + Giáp Lưới",
+        "quest_milestone": "Kích hoạt 7 Heartsteel và tích lũy đủ mốc Sát thương gây ra, Sát thương chống chịu và Hồi máu cho các tướng Heartsteel.",
+        "completion_reward": "Kích hoạt mốc Kim Cương Heartsteel (Mở toàn bộ hiệu ứng Bias cho cả đội và nhận mưa phần thưởng/chỉ số gấp bội)."
+      },
+      {
+        "name": "Ionic Spark Prismatic Tour / Tour+",
+        "starting_reward": "Bản thường: Yunara, Elise, Annie + Rương Đồ May Mắn + 7 Vàng | Bản Tour+: Annie, Lux, Briar + Gậy Quá Khổ + Áo Choàng Bạc + 10 Vàng",
+        "quest_milestone": "Thu thập chữ ký album trong 10 vòng đấu khi đang kích hoạt 7 Ionic Spark, sau đó ra sân đủ 10 Ionic Spark.",
+        "completion_reward": "Kích hoạt mốc 10 Ionic Spark Kim Cương (Fans Rush The Stage)."
+      },
+      {
+        "name": "Pentakill Prismatic Tour / Tour+",
+        "starting_reward": "Bản thường: Olaf, Gnar, Karthus + Rương Đồ May Mắn + 7 Vàng | Bản Tour+: Olaf 2-sao, Gnar 2-sao, Viego + Kiếm B.F. + Giáp Lưới",
+        "quest_milestone": "Đạt Cấp 10 và để các tướng Pentakill đạt đủ chuỗi hạ gục/đa sát (multikills) khi đang kích hoạt 7 Pentakill.",
+        "completion_reward": "Kích hoạt mốc Kim Cương Pentakill (Ngưỡng hành quyết khổng lồ & triệu hồi binh đoàn Ghoul bất tận)."
+      }
+    ],
+    "stage_milestone_augments": [
+      {
+        "name": "Cheat Code I / II / III (Mã Gian Lận)",
+        "mechanic": "Ngay khi chọn và ở ĐẦU MỖI STAGE, nhận 1 chuỗi thao tác mật mã (Mua tướng / Mua XP / Roll / Bán tướng). Lần đầu tiên thực hiện đúng thứ tự trong Stage đó sẽ nổ quà ngay lập tức (Làm sai tự reset về bước 1; ở Cấp 10 tự bỏ qua bước Mua XP).",
+        "milestones_cheat_code_iii": [
+          { "stage": "Stage 2", "sequence": "Mua tướng -> Mua XP -> Roll -> Bán tướng", "reward": "1x Mảnh Trang Bị + 6 Vàng" },
+          { "stage": "Stage 3", "sequence": "1 trong 3 mã ngẫu nhiên (33.3%)", "reward": "3x Tướng 3 Vàng + 6 Vàng" },
+          { "stage": "Stage 4", "sequence": "1 trong 2 mã ngẫu nhiên (50%)", "reward": "5x Tướng 4 Vàng" },
+          { "stage": "Stage 5", "sequence": "1 trong 2 mã ngẫu nhiên (50%)", "reward": "10 Vàng + 4x Tướng 5 Vàng" },
+          { "stage": "Stage 6+", "sequence": "Mã cuối trận", "reward": "28 Vàng mỗi Stage" }
+        ]
+      },
+      {
+        "name": "Booster Box (Kim Cương) & Booster Pack / Pack+ / Pack++",
+        "mechanic": "Nhận các gói bài tướng theo từng mốc Stage (Mỗi gói trong Booster Box đảm bảo có ít nhất 1 tướng Holographic lấp lánh, tổng giá trị 56 Vàng tướng):",
+        "milestones": [
+          { "stage": "Stage 2-1 (Booster Pack)", "reward": "Gói 12 Vàng tướng (Đảm bảo >= 1 tướng 3 Vàng; có tỉ lệ ra tướng 1G/2G/3G 2-sao sẵn)." },
+          { "stage": "Stage 3-1 (Booster Pack+)", "reward": "Gói 18 Vàng tướng (Đảm bảo >= 1 tướng 4 Vàng; 10% ra tướng 1G 3-sao, 16% ra tướng 3G 2-sao)." },
+          { "stage": "Stage 4-1 (Booster Pack++)", "reward": "Gói 26 Vàng tướng (Đảm bảo >= 1 tướng 5 Vàng; 28% ra tướng 1G 3-sao, 12% ra tướng 2G 3-sao, 7% ra tướng 4G 2-sao, 1% ra tướng 5G 2-sao!)." }
+        ]
+      },
+      {
+        "name": "Buried Treasures III (Kho Báu Chôn Giấu III)",
+        "mechanic": "Trả thưởng theo từng vòng đấu đầu trận.",
+        "milestones": [
+          { "stage": "Ngay khi chọn (2-1) & đầu 5 vòng tiếp theo (2-2 đến 2-6)", "reward": "Mỗi vòng rơi 1x Mảnh Trang Bị ngẫu nhiên (Tổng cộng 6 Mảnh Trang Bị)." }
+        ]
+      }
+    ],
+    "combat_stat_milestone_augments": [
+      { "name": "Backup Bows (Bạc)", "initial": "1x Cung Gỗ (Recurve Bow)", "milestone": "Sau khi đội hình đánh thường đủ 1.000 đòn", "reward": "Nhận thêm 2x Cung Gỗ" },
+      { "name": "Carve a Path (Bạc)", "initial": "1x Kiếm B.F. (B.F. Sword)", "milestone": "Sau khi đội hình gây đủ 65.000 sát thương vật lý", "reward": "Nhận thêm 2x Kiếm B.F." },
+      { "name": "Continuous Conjuration (Bạc)", "initial": "1x Gậy Quá Khổ (Needlessly Large Rod)", "milestone": "Sau khi đội hình gây đủ ~38.000–42.000 sát thương phép", "reward": "Nhận thêm 2x Gậy Quá Khổ" },
+      { "name": "Flowing Tears (Bạc)", "initial": "1x Nước Mắt Nữ Thần (Tear of the Goddess)", "milestone": "Sau khi đội hình tiêu hao đủ ~6.500–7.000 Năng lượng (Mana)", "reward": "Nhận thêm 2x Nước Mắt Nữ Thần" },
+      { "name": "Extra Buckles (Bạc)", "initial": "1x Đai Khổng Lồ (Giant's Belt)", "milestone": "Sau khi đội hình nhận đủ 75.000 sát thương", "reward": "Nhận thêm 2x Đai Khổng Lồ" },
+      { "name": "Critical Success (Bạc)", "initial": "1x Găng Đấu Tập (Sparring Gloves)", "milestone": "Sau khi đòn đánh của đội hình chí mạng đủ 320 lần", "reward": "Nhận thêm 2x Găng Đấu Tập" },
+      { "name": "3-Combat Component Augments (Bạc)", "initial": "1x Mảnh trang bị (vd: Găng Đấu Tập / Đai Khổng Lồ)", "milestone": "Sau 3 vòng giao tranh người chơi", "reward": "Nhận thêm 1x Giáp Lưới (Chain Vest) hoặc 1x Áo Choàng Bạc (Negatron Cloak)" }
+    ]
+  },
+  "encounter_reward_milestones": {
+    "braum_beat_drop": {
+      "name": "Beat Drop (Kỳ Ngộ Braum — Mốc 40 Máu Linh Thú)",
+      "condition": "Khi Máu Linh Thú của bạn tụt xuống mốc <= 40 HP, Braum quăng một Hộp Quà Beat Drop khổng lồ vào sân.",
+      "tiers": [
+        {
+          "tier_name": "Standard Tier (Hộp Tiêu Chuẩn — 82% Xác Suất)",
+          "table": [
+            { "odds": "20%", "reward": "25 Vàng" },
+            { "odds": "15%", "reward": "1x Găng Đạo Tặc (Thief's Gloves) + 5 Vàng" },
+            { "odds": "15%", "reward": "2x Mảnh Trang Bị + 3 Vàng" },
+            { "odds": "10%", "reward": "1x Xẻng Vàng (Spatula) + 10 Vàng" },
+            { "odds": "10%", "reward": "1x Chảo Vàng (Frying Pan) + 10 Vàng" },
+            { "odds": "10%", "reward": "Gói Mảnh Trang Bị + 4 Vàng" },
+            { "odds": "10%", "reward": "4x Tướng + 10 Vàng" },
+            { "odds": "10%", "reward": "2x Tướng giá cao + 10 Vàng" }
+          ]
+        },
+        {
+          "tier_name": "High Quality Tier (Hộp Cao Cấp — 18% Xác Suất)",
+          "table": [
+            { "odds": "30%", "reward": "40 Vàng" },
+            { "odds": "15%", "reward": "2x Găng Đạo Tặc (Thief's Gloves)" },
+            { "odds": "15%", "reward": "2x Trang Bị Hoàn Chỉnh + 4 Vàng" },
+            { "odds": "15%", "reward": "2x Mảnh Trang Bị + 17 Vàng" },
+            { "odds": "10%", "reward": "20 Vàng + 2x Tướng 5 Vàng" },
+            { "odds": "5%", "reward": "1x Trang Bị Ánh Sáng (Radiant Item) + 5 Vàng" },
+            { "odds": "5%", "reward": "1x Vương Miện Chiến Thuật (Tactician's Crown) + 5 Vàng" },
+            { "odds": "5%", "reward": "1x Găng Đạo Tặc Ánh Sáng (Radiant Thief's Gloves) + 3 Vàng" }
+          ]
+        }
+      ]
+    }
+  }
+}

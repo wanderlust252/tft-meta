@@ -1,0 +1,252 @@
+"""
+TFT Set 19: Match History Fetcher (Riot Official API + Local LCU Client)
+========================================================================
+Tự lấy dữ liệu trận đấu trực tiếp từ Riot Official API (ACCOUNT-V1 + TFT-MATCH-V1)
+hoặc từ League/TFT Client đang mở trên máy (Local LCU lockfile), không qua bên thứ 3.
+"""
+
+from __future__ import annotations
+import base64
+import json
+import os
+import re
+import ssl
+import subprocess
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+from typing import Any, Dict, List, Optional, Tuple
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+ENV_PATH = BASE_DIR / ".env"
+PBE_PATH = BASE_DIR / "data" / "pbe_19.1.0.json"
+
+LCU_LOCKFILE_CANDIDATES = [
+    Path("/Applications/League of Legends.app/Contents/LoL/lockfile"),
+    Path.home() / "Applications" / "League of Legends.app" / "Contents" / "LoL" / "lockfile",
+    Path("/Applications/Riot Games/League of Legends/lockfile"),
+]
+
+
+def load_dotenv(env_path: Path = ENV_PATH) -> Dict[str, str]:
+    """Load simple KEY=VALUE pairs from .env without external dependencies."""
+    loaded: Dict[str, str] = {}
+    if not env_path.exists():
+        return loaded
+    for raw_line in env_path.read_text(encoding="utf-8").splitlines():
+        line = raw_line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        k, v = line.split("=", 1)
+        k, v = k.strip(), v.strip().strip('"').strip("'")
+        if k and k not in os.environ and v:
+            os.environ[k] = v
+        loaded[k] = v
+    return loaded
+
+
+def _build_name_maps() -> Tuple[Dict[str, str], Dict[str, str]]:
+    """Build ID -> display name maps from pbe_19.1.0.json."""
+    champ_map: Dict[str, str] = {}
+    item_map: Dict[str, str] = {}
+    if not PBE_PATH.exists():
+        return champ_map, item_map
+    data = json.loads(PBE_PATH.read_text(encoding="utf-8"))
+    for c in data.get("champions", []):
+        cid = c.get("id", "")
+        name = c.get("name", cid)
+        if cid:
+            champ_map[cid.lower()] = name
+    for it in data.get("items", []):
+        iid = it.get("id", "")
+        name = it.get("name", iid)
+        if iid:
+            item_map[iid.lower()] = name
+    return champ_map, item_map
+
+
+def _clean_id(raw_id: str, lookup: Dict[str, str]) -> str:
+    if not raw_id:
+        return ""
+    low = raw_id.lower()
+    if low in lookup:
+        return lookup[low]
+    cleaned = re.sub(r"^(TFT\d+_|TFT_Item_|DA_|DA_Item_)", "", raw_id, flags=re.IGNORECASE)
+    cleaned = re.sub(r"19$", "", cleaned)
+    return cleaned
+
+
+def _http_json(
+    url: str,
+    headers: Optional[Dict[str, str]] = None,
+    verify_ssl: bool = True,
+) -> Any:
+    req_headers = {"User-Agent": "TFT-Set19-Analyzer/1.0"}
+    if headers:
+        req_headers.update(headers)
+    req = urllib.request.Request(url, headers=req_headers)
+    ctx = None
+    if not verify_ssl:
+        ctx = ssl._create_unverified_context()
+    try:
+        with urllib.request.urlopen(req, context=ctx, timeout=10) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", errors="replace")
+        raise RuntimeError(f"HTTP {e.code} from {url}: {body[:200]}") from e
+
+
+# ---------------------------------------------------------------------------
+# MODE 1: LOCAL LCU CLIENT (Không cần API Key)
+# ---------------------------------------------------------------------------
+def find_lcu_credentials() -> Optional[Tuple[int, str]]:
+    """Find running League/TFT Client port and auth token via lockfile or process args."""
+    for path in LCU_LOCKFILE_CANDIDATES:
+        if path.exists():
+            parts = path.read_text(encoding="utf-8", errors="ignore").strip().split(":")
+            if len(parts) >= 4:
+                return int(parts[2]), parts[3]
+
+    try:
+        out = subprocess.check_output(["ps", "aux"], text=True, stderr=subprocess.DEVNULL)
+        for line in out.splitlines():
+            if "LeagueClientUx" in line:
+                port_m = re.search(r"--app-port=(\d+)", line)
+                tok_m = re.search(r"--remoting-auth-token=([^\s]+)", line)
+                if port_m and tok_m:
+                    return int(port_m.group(1)), tok_m.group(1)
+    except Exception:
+        pass
+    return None
+
+
+def fetch_lcu_matches(count: int = 5) -> Dict[str, Any]:
+    """Read current summoner PUUID and recent TFT matches from local LCU."""
+    creds = find_lcu_credentials()
+    if not creds:
+        raise RuntimeError(
+            "Không tìm thấy League/TFT Client đang mở trên máy (không có lockfile hoặc LeagueClientUx)."
+        )
+    port, token = creds
+    auth = base64.b64encode(f"riot:{token}".encode("utf-8")).decode("ascii")
+    headers = {"Authorization": f"Basic {auth}", "Accept": "application/json"}
+    base = f"https://127.0.0.1:{port}"
+
+    summoner = _http_json(f"{base}/lol-summoner/v1/current-summoner", headers=headers, verify_ssl=False)
+    puuid = summoner.get("puuid", "")
+    riot_id = f"{summoner.get('gameName', summoner.get('displayName', 'Unknown'))}#{summoner.get('tagLine', '')}".rstrip("#")
+
+    history = _http_json(
+        f"{base}/lol-match-history/v1/products/tft/{puuid}/matches?begin=0&count={count}",
+        headers=headers,
+        verify_ssl=False,
+    )
+    games = history.get("games", []) if isinstance(history, dict) else history
+    return {"source": "lcu", "riot_id": riot_id, "puuid": puuid, "matches": games[:count]}
+
+
+# ---------------------------------------------------------------------------
+# MODE 2: RIOT OFFICIAL API (ACCOUNT-V1 + TFT-MATCH-V1)
+# ---------------------------------------------------------------------------
+def _riot_headers(api_key: str) -> Dict[str, str]:
+    return {"X-Riot-Token": api_key, "Accept": "application/json"}
+
+
+def fetch_riot_api_matches(
+    game_name: str,
+    tag_line: str,
+    region: str = "sea",
+    count: int = 5,
+    api_key: Optional[str] = None,
+) -> Dict[str, Any]:
+    """Fetch recent TFT matches via Riot Official ACCOUNT-V1 + TFT-MATCH-V1."""
+    load_dotenv()
+    key = api_key or os.environ.get("RIOT_API_KEY", "").strip()
+    if not key:
+        raise RuntimeError("Thiếu RIOT_API_KEY trong môi trường hoặc file .env.")
+
+    headers = _riot_headers(key)
+    enc_name = urllib.parse.quote(game_name)
+    enc_tag = urllib.parse.quote(tag_line)
+
+    # ACCOUNT-V1 prefers asia/americas/europe (sea is not always an account routing host)
+    acct_regions = ["asia", region] if region == "sea" else [region, "asia", "americas", "europe"]
+    account = None
+    last_err = None
+    for ar in dict.fromkeys(acct_regions):
+        try:
+            account = _http_json(
+                f"https://{ar}.api.riotgames.com/riot/account/v1/accounts/by-riot-id/{enc_name}/{enc_tag}",
+                headers=headers,
+            )
+            break
+        except Exception as exc:
+            last_err = exc
+    if not account:
+        raise RuntimeError(f"Không tìm thấy Riot ID {game_name}#{tag_line}: {last_err}")
+
+    puuid = account["puuid"]
+    match_ids = _http_json(
+        f"https://{region}.api.riotgames.com/tft/match/v1/matches/by-puuid/{puuid}/ids?count={count}",
+        headers=headers,
+    )
+    matches = []
+    for mid in match_ids[:count]:
+        matches.append(
+            _http_json(f"https://{region}.api.riotgames.com/tft/match/v1/matches/{mid}", headers=headers)
+        )
+    return {
+        "source": f"riot_api ({region})",
+        "riot_id": f"{account.get('gameName', game_name)}#{account.get('tagLine', tag_line)}",
+        "puuid": puuid,
+        "matches": matches,
+    }
+
+
+def summarize_match(match_data: Dict[str, Any], target_puuid: str) -> Dict[str, Any]:
+    """Extract a clean comparison between target player and Top 1 opponent."""
+    champ_map, item_map = _build_name_maps()
+    info = match_data.get("info", match_data.get("json", match_data))
+    participants = info.get("participants", [])
+
+    def parse_participant(p: Dict[str, Any]) -> Dict[str, Any]:
+        units = []
+        for u in p.get("units", []):
+            cname = _clean_id(u.get("character_id", ""), champ_map)
+            items = [_clean_id(it, item_map) for it in u.get("itemNames", []) if it]
+            units.append({
+                "name": cname,
+                "tier": u.get("tier", 1),
+                "items": items,
+            })
+        traits = [
+            f"{t.get('name', '').replace('TFT19_', '').replace('DA_', '')}({t.get('num_units', 0)})"
+            for t in p.get("traits", [])
+            if t.get("tier_current", 0) > 0
+        ]
+        augments = [
+            re.sub(r"^(TFT\d+_Augment_|DA_Augment_)", "", a)
+            for a in p.get("augments", [])
+        ]
+        return {
+            "puuid": p.get("puuid", ""),
+            "placement": p.get("placement", 0),
+            "level": p.get("level", 0),
+            "last_round": p.get("last_round", 0),
+            "damage_to_players": p.get("total_damage_to_players", 0),
+            "augments": augments,
+            "traits": traits,
+            "units": units,
+        }
+
+    parsed = [parse_participant(p) for p in participants]
+    me = next((x for x in parsed if x["puuid"] == target_puuid), parsed[0] if parsed else {})
+    top1 = next((x for x in parsed if x["placement"] == 1), {})
+    return {
+        "match_id": match_data.get("metadata", {}).get("match_id", match_data.get("gameId", "unknown")),
+        "game_length_min": round(info.get("game_length", 0) / 60, 1),
+        "tft_set": info.get("tft_set_number", info.get("tft_set_core_name", "")),
+        "me": me,
+        "top1": top1 if top1.get("puuid") != me.get("puuid") else None,
+    }
