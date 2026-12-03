@@ -1,10 +1,11 @@
 """
-TFT Set 19: Prismatic Tour — Targeted Live Scrapers (TFTAcademy, MetaTFT, CoachingTFT)
-======================================================================================
+TFT Set 19: Prismatic Tour — Targeted Live Scrapers (TFTAcademy, MetaTFT, CoachingTFT, DataTFT)
+===============================================================================================
 Cào dữ liệu meta Set 19 theo từng nguồn được chỉ định (nhắc nguồn nào cào nguồn đó):
 - tftacademy  : https://tftacademy.com/tierlist/comps (SvelteKit JSON guides)
 - metatft     : https://api-hc.metatft.com/tft-comps-api/comps_data + comps_stats
 - coachingtft : https://api.coachingtft.vn/api/public/tft/comps?set=19
+- datatft     : https://api.datatft.com/team/findTips (Tricks / Tips Set 19)
 """
 
 from __future__ import annotations
@@ -38,9 +39,13 @@ SOURCE_ALIASES: Dict[str, str] = {
     "coachingtft": "coachingtft",
     "coaching": "coachingtft",
     "ctft": "coachingtft",
+    "datatft": "datatft",
+    "dtft": "datatft",
+    "tips": "datatft",
+    "tricks": "datatft",
 }
 
-ALL_SOURCES = ("tftacademy", "metatft", "coachingtft")
+ALL_SOURCES = ("tftacademy", "metatft", "coachingtft", "datatft")
 
 
 def _clean_api_name(raw: Any) -> str:
@@ -332,10 +337,68 @@ def scrape_coachingtft(timeout: int = 20) -> Dict[str, Any]:
     return payload
 
 
+# ---------------------------------------------------------------------------
+# 4. DataTFT Tricks / Tips Scraper
+# ---------------------------------------------------------------------------
+def scrape_datatft(timeout: int = 20) -> Dict[str, Any]:
+    """Cào danh sách Tricks / Tips Set 19 từ https://api.datatft.com/team/findTips."""
+    url = "https://api.datatft.com/team/findTips"
+    headers = {**DEFAULT_HEADERS, "Accept-Language": "en"}
+    resp = requests.post(
+        url,
+        json={"gamePlatform": 1, "season": 19},
+        headers=headers,
+        timeout=timeout,
+    )
+    resp.raise_for_status()
+    body = resp.json()
+    if body.get("code") != 1:
+        raise RuntimeError(f"DataTFT API trả về lỗi: {body.get('message', 'Unknown error')}")
+
+    raw_list = (body.get("data") or {}).get("list") or []
+    tips: List[Dict[str, Any]] = []
+    for item in raw_list:
+        labels = []
+        for lbl in item.get("labels") or []:
+            key = lbl.get("key") or ""
+            labels.append({
+                "type": lbl.get("type", ""),
+                "key": key,
+                "name": _clean_api_name(key),
+            })
+        raw_type = item.get("type") or ""
+        types = [t.strip() for t in raw_type.split(",") if t.strip()]
+        tips.append({
+            "id": item.get("id"),
+            "types": types,
+            "labels": labels,
+            "description": (item.get("description") or "").strip(),
+            "author": item.get("author") or "",
+            "update_time": item.get("updateTime") or "",
+            "likes": item.get("like") or 0,
+            "vip": bool(item.get("vipStatus", False)),
+            "comment": (item.get("comment") or "").strip(),
+        })
+
+    tips.sort(key=lambda t: t.get("update_time", ""), reverse=True)
+
+    payload = {
+        "source": "datatft",
+        "source_url": "https://www.datatft.com/tip",
+        "scraped_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+        "set": "TFTSet19",
+        "total_tips": len(tips),
+        "tips": tips,
+    }
+    _save_source_payload("datatft", payload)
+    return payload
+
+
 SCRAPER_REGISTRY: Dict[str, Callable[[int], Dict[str, Any]]] = {
     "tftacademy": scrape_tftacademy,
     "metatft": scrape_metatft,
     "coachingtft": scrape_coachingtft,
+    "datatft": scrape_datatft,
 }
 
 
@@ -374,6 +437,22 @@ def format_scrape_summary(results: Dict[str, Dict[str, Any]], top_n: int = 10) -
     """Định dạng báo cáo ngắn gọn kết quả vừa cào cho từng nguồn."""
     lines: List[str] = []
     for src, data in results.items():
+        if src == "datatft":
+            tips = data.get("tips", [])
+            lines.append(
+                f"=== [DATATFT] {data.get('total_tips', len(tips))} tricks/tips Set 19 "
+                f"(Lưu tại: data/scraped_datatft.json) ==="
+            )
+            for idx, t in enumerate(tips[:top_n], start=1):
+                lbls = ", ".join(lbl["name"] for lbl in t.get("labels", []) if lbl.get("name"))
+                tag_str = f"[{lbls}] " if lbls else ""
+                first_line = (t.get("description") or "").splitlines()[0] if t.get("description") else ""
+                if len(first_line) > 120:
+                    first_line = first_line[:117] + "..."
+                lines.append(f"  {idx:2d}. {tag_str}{first_line}")
+            lines.append("")
+            continue
+
         comps = data.get("comps", [])
         lines.append(
             f"=== [{src.upper()}] {data.get('total_comps', len(comps))} đội hình "
@@ -404,14 +483,14 @@ def format_scrape_summary(results: Dict[str, Dict[str, Any]], top_n: int = 10) -
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="Cào dữ liệu TFT Set 19 theo đúng nguồn được chỉ định (TFTAcademy, MetaTFT, CoachingTFT)"
+        description="Cào dữ liệu TFT Set 19 theo đúng nguồn được chỉ định (TFTAcademy, MetaTFT, CoachingTFT, DataTFT)"
     )
     parser.add_argument(
         "--source",
         "-s",
         action="append",
         required=True,
-        help="Nguồn cần cào: tftacademy, metatft, coachingtft, hoặc all (có thể ngăn cách bằng dấu phẩy)",
+        help="Nguồn cần cào: tftacademy, metatft, coachingtft, datatft, hoặc all (có thể ngăn cách bằng dấu phẩy)",
     )
     parser.add_argument("--top", type=int, default=10, help="Số đội hình top đầu hiển thị tóm tắt (mặc định: 10)")
     parser.add_argument("--timeout", type=int, default=20, help="HTTP timeout tính bằng giây (mặc định: 20)")

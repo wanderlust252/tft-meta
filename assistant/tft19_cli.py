@@ -491,10 +491,10 @@ def main() -> None:
     p_hist.add_argument("--lcu", action="store_true", help="Đọc trực tiếp từ League/TFT Client đang mở trên máy")
     p_hist.add_argument("--count", type=int, default=3, help="Số trận gần nhất muốn xem")
 
-    p_scrape = sub.add_parser("scrape", help="Cào dữ liệu live theo từng nguồn: tftacademy, metatft, coachingtft")
+    p_scrape = sub.add_parser("scrape", help="Cào dữ liệu live theo từng nguồn: tftacademy, metatft, coachingtft, datatft")
     p_scrape.add_argument(
         "--source", "-s", action="append", required=True,
-        help="Nguồn cần cào: tftacademy, metatft, coachingtft, hoặc all"
+        help="Nguồn cần cào: tftacademy, metatft, coachingtft, datatft, hoặc all"
     )
     p_scrape.add_argument("--top", type=int, default=10, help="Số đội hình top đầu hiển thị (mặc định: 10)")
     p_scrape.add_argument("--timeout", type=int, default=20, help="HTTP timeout (giây)")

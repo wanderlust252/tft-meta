@@ -64,12 +64,13 @@ Mọi câu trả lời tư vấn chiến thuật, cập nhật dữ liệu (`dat
   - **Minh bạch phạm vi & thời điểm số liệu:** Khi đưa số liệu thống kê (`Avg Place`, `Top 4%`, `Winrate`, `Item Delta`), luôn ghi rõ nguồn, phiên bản/thời điểm (PBE hay Live), và thừa nhận thẳng nếu chỉ số cụ thể (như `Item Delta` từng món) chưa được kiểm tra trực tiếp.
 
 ## 10. Cào Dữ Liệu Live Theo Đúng Nguồn Được Nhắc (`Targeted Live Scraping`)
-- **Nhắc nguồn nào — chạy ngay tool cào đúng nguồn đó (không dùng `search_web` hay `browser` mò thủ công):** Khi người dùng nhắc tới **TFTAcademy**, **MetaTFT**, hoặc **CoachingTFT** (để tra meta, tier list, đồ, lõi, hoặc cập nhật dữ liệu), BẮT BUỘC chạy ngay lệnh CLI tương ứng bằng `run_command`:
+- **Nhắc nguồn nào — chạy ngay tool cào đúng nguồn đó (không dùng `search_web` hay `browser` mò thủ công):** Khi người dùng nhắc tới **TFTAcademy**, **MetaTFT**, **CoachingTFT**, hoặc **DataTFT** (để tra meta, tier list, đồ, lõi, tricks/tips, hoặc cập nhật dữ liệu), BẮT BUỘC chạy ngay lệnh CLI tương ứng bằng `run_command`:
   - **TFTAcademy:** `python3 assistant/tft19_cli.py scrape --source tftacademy` -> đọc kết quả tại `data/scraped_tftacademy.json`.
   - **MetaTFT:** `python3 assistant/tft19_cli.py scrape --source metatft` -> đọc kết quả tại `data/scraped_metatft.json`.
   - **CoachingTFT:** `python3 assistant/tft19_cli.py scrape --source coachingtft` -> đọc kết quả tại `data/scraped_coachingtft.json`.
-  - **Nhiều nguồn cùng lúc:** `--source tftacademy,metatft` hoặc `--source all` (CHỈ dùng `all` khi người dùng yêu cầu tổng hợp/đối chiếu cả 3 nguồn; nếu chỉ nhắc 1 nguồn thì tuyệt đối chỉ cào 1 nguồn đó để tối ưu tốc độ).
-- Có thể truyền thêm `--json` hoặc `--top <N>` (hoặc đọc trực tiếp file `data/scraped_<source>.json` vừa xuất) để lấy chi tiết từng bài đấu, trang bị, lõi và tips trước khi trả lời.
+  - **DataTFT (Tricks / Tips):** `python3 assistant/tft19_cli.py scrape --source datatft` -> đọc kết quả tại `data/scraped_datatft.json`.
+  - **Nhiều nguồn cùng lúc:** `--source tftacademy,metatft` hoặc `--source all` (CHỈ dùng `all` khi người dùng yêu cầu tổng hợp/đối chiếu tất cả các nguồn; nếu chỉ nhắc 1 nguồn thì tuyệt đối chỉ cào 1 nguồn đó để tối ưu tốc độ).
+- Có thể truyền thêm `--json` hoặc `--top <N>` (hoặc đọc trực tiếp file `data/scraped_<source>.json` vừa xuất) để lấy chi tiết từng bài đấu, trang bị, lõi và tips/tricks trước khi trả lời.
 
 ## 11. Lộ trình Lên bài qua Các Giai đoạn (`Stage-by-Stage Progression`)
 - **Stage 2 (`2-1` → `2-7`) — Định hướng đồ Flex & Mở mồi rẻ:** Không chốt cứng 1 đội hình (trừ khi lấy lõi khóa bài ở `2-1`), chỉ ghép nhóm đồ linh hoạt giữ máu và mở khóa các mảnh mồi sớm nếu khớp khung (`Kobuko`, `Ashe`, `Tibbers`, `Evelynn`, hoặc `3 Collab` farm Orb). Nếu cầm `Clear Mind`, chấp nhận mất máu nhẹ vì trống hàng chờ thay vì cố roll/giữ cặp.

@@ -67,6 +67,7 @@ python3 assistant/tft19_cli.py history --count 1
 python3 assistant/tft19_cli.py scrape --source tftacademy
 python3 assistant/tft19_cli.py scrape --source metatft
 python3 assistant/tft19_cli.py scrape --source coachingtft
+python3 assistant/tft19_cli.py scrape --source datatft
 ```
 
 ## 📦 Catalog dữ liệu Set 19 (`data/pbe_19.1.0.json`)
