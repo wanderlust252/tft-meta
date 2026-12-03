@@ -1,26 +1,47 @@
 {
-  "version": "19.1-PBE-1125",
+  "version": "19.1-Live-1203",
   "early_defense_forms": [
     {
       "id": "def_ionic_frontman",
       "name": "Khung Ionic Spark + Frontman (Def Chuẩn Nhất Mùa 19 — Linh hoạt AD/AP)",
       "stage": "Stage 2 (Lv4 - Lv5)",
-      "core_units": ["Elise (1G)", "Annie (2G)", "Yunara (1G) hoặc Varus (1G)", "Sett (1G) hoặc Lux (2G)"],
-      "active_traits": ["3 Ionic Spark", "2 Frontman", "2 Arcanist hoặc 2 Swiftstriker"],
+      "core_units": [
+        "Elise (1G)",
+        "Annie (2G)",
+        "Yunara (1G) hoặc Varus (1G)",
+        "Sett (1G) hoặc Lux (2G)"
+      ],
+      "active_traits": [
+        "3 Ionic Spark",
+        "2 Frontman",
+        "2 Arcanist hoặc 2 Swiftstriker"
+      ],
       "unlock_trigger": "Khi Annie lên 2-sao cầm 1 đồ Tank -> Mở khóa ngay Tibbers (3G) ở shop kế tiếp, tạo dàn chắn bất tử ở Stage 2-3.",
       "item_holders": {
         "tank": "Annie 2* (Crownguard, Giáp Máu, Giáp Lửa) hoặc Elise 2*",
         "ad_carry": "Varus 2* / Yunara 2* (Cuồng Đao, Vô Cực, Cung Xanh -> cầm hộ cho Jinx/Aphelios/Xayah)",
         "ap_carry": "Lux 2* (Bùa Xanh, Găng Bảo Thạch, Mũ Phù Thủy -> cầm hộ cho Ahri/Malzahar/Gwen)"
       },
-      "pivot_paths": ["Ionic Icons (Jinx & Gwen)", "Prodigy Malzahar", "Heartsteel Aphelios"]
+      "pivot_paths": [
+        "Ionic Icons (Jinx & Gwen)",
+        "Prodigy Malzahar",
+        "Heartsteel Aphelios"
+      ]
     },
     {
       "id": "def_beach_pop_juggernaut",
       "name": "Khung Beach Pop + Juggernaut (Trụ Máu & Win-Streak bằng Nhạc Cụ Bãi Biển)",
       "stage": "Stage 2 (Lv4 - Lv5)",
-      "core_units": ["Taric (1G)", "Zoe (1G)", "Renekton (2G) hoặc Ashe (2G - Unlock)", "Olaf (1G) hoặc Gragas (2G)"],
-      "active_traits": ["3 Beach Pop", "2 Juggernaut"],
+      "core_units": [
+        "Taric (1G)",
+        "Zoe (1G)",
+        "Renekton (2G) hoặc Ashe (2G - Unlock)",
+        "Olaf (1G) hoặc Gragas (2G)"
+      ],
+      "active_traits": [
+        "3 Beach Pop",
+        "2 Juggernaut"
+      ],
       "unlock_trigger": "Lắp 2 trang bị bất kỳ lên Taric hoặc Zoe -> Mở khóa ngay Ashe (2G) ở shop kế tiếp để kích 3 Beach Pop cực sớm từ 2-1/2-2.",
       "positioning_tip": "Đặt Tanker và Carry đứng sát Ô Nhạc Cụ Beach Pop để nhận Hồi Máu liên tục + Tốc đánh & Hồi năng lượng.",
       "item_holders": {
@@ -28,48 +49,88 @@
         "ad_carry": "Ashe 2* (Cuồng Đao, Kiếm Tử Thần -> cầm hộ cho Xayah/Jinx/Kayle)",
         "ap_carry": "Zoe 2* (Shojin/Bùa Xanh, Quỷ Thư -> cầm hộ cho Taliyah/Ahri/Vladimir)"
       },
-      "pivot_paths": ["Beach Pop Taliyah & Zac", "Gu Feng Xayah & Wukong", "Pentakill Kayle"]
+      "pivot_paths": [
+        "Beach Pop Taliyah & Zac",
+        "Gu Feng Xayah & Wukong",
+        "Pentakill Kayle"
+      ]
     },
     {
       "id": "def_kda_bodyguard",
       "name": "Khung K/DA + Bodyguard + Prodigy (Khung AP / Reroll / Mở Evelynn Sớm)",
       "stage": "Stage 2 (Lv4 - Lv5)",
-      "core_units": ["Lillia (1G)", "Neeko (1G)", "Kennen (1G)", "Gragas (2G) hoặc Ekko (3G)"],
-      "active_traits": ["3-5 Sao K/DA", "2 Bodyguard", "2 Prodigy"],
+      "core_units": [
+        "Lillia (1G)",
+        "Neeko (1G)",
+        "Kennen (1G)",
+        "Gragas (2G) hoặc Ekko (3G)"
+      ],
+      "active_traits": [
+        "3-5 Sao K/DA",
+        "2 Bodyguard",
+        "2 Prodigy"
+      ],
       "unlock_trigger": "Ra sân đủ 3 tướng K/DA (Lillia + Neeko + Gragas) -> Mở khóa ngay Evelynn (3G) ở shop kế tiếp, đẩy mốc sao K/DA vọt lên 5-7 sao ngay Stage 2!",
       "item_holders": {
         "tank": "Lillia 2* / Neeko 2* (Vương Miện Hoàng Gia, Giáp Máu, Nỏ Sét)",
         "ap_carry": "Evelynn / Neeko / Kai'Sa (Bùa Xanh, Găng Bảo Thạch, Kiếm Súng)"
       },
-      "pivot_paths": ["Nine at the Disco (K/DA Reroll -> Akali)", "Prodigy Malzahar & Alune"]
+      "pivot_paths": [
+        "Nine at the Disco (K/DA Reroll -> Akali)",
+        "Prodigy Malzahar & Alune"
+      ]
     },
     {
       "id": "def_true_damage_slayer",
       "name": "Khung True Damage + Slayer (Đánh Chuỗi Thắng A-Side hoặc Chuỗi Thua B-Side)",
       "stage": "Stage 2 (Lv4 - Lv5)",
-      "core_units": ["Kennen (1G)", "Qiyana (2G)", "Kayn (1G) hoặc Katarina (1G)", "Senna (3G) hoặc Ekko (3G)"],
-      "active_traits": ["3 True Damage", "2 Slayer"],
+      "core_units": [
+        "Kennen (1G)",
+        "Qiyana (2G)",
+        "Kayn (1G) hoặc Katarina (1G)",
+        "Senna (3G) hoặc Ekko (3G)"
+      ],
+      "active_traits": [
+        "3 True Damage",
+        "2 Slayer"
+      ],
       "unlock_trigger": "Lắp 2 đồ lên Qiyana hoặc Katarina -> Mở khóa luôn Samira (2G) nếu muốn kẹp thêm Renegade/Classical.",
       "tactical_tip": "Nếu bài mạnh (nhiều 2-sao + đồ đẹp): Bật đĩa A-Side để lấy Sát thương chuẩn đè bẹp lobby và tích Bling. Nếu bài yếu: Bật ngay B-Side từ 2-1 để đánh chuỗi thua 5 trận tích Bling + XP/Kinh tế nổ hũ!",
       "item_holders": {
         "tank": "Kennen 2*",
         "ad_carry": "Qiyana 2* / Kayn 2* (Huyết Kiếm, Quyền Năng Khổng Lồ, Móng Vuốt Sterak -> cầm hộ cho Yasuo/Yone/Akali TD)"
       },
-      "pivot_paths": ["Slayin' Alive (Yasuo & Yone & Akali TD)", "Heartsteel Cashout"]
+      "pivot_paths": [
+        "Slayin' Alive (Yasuo & Yone & Akali TD)",
+        "Heartsteel Cashout"
+      ]
     },
     {
       "id": "def_classical_renegade",
       "name": "Khung Classical + Bodyguard (Tích 300s Captivated Mở Khóa Thresh)",
       "stage": "Stage 2 (Lv4 - Lv5)",
-      "core_units": ["Katarina (1G)", "Nasus (2G)", "Renata Glasc (2G)", "Samira (2G - Unlock)"],
-      "active_traits": ["2/4 Classical", "2 Bodyguard", "2 Renegade"],
+      "core_units": [
+        "Katarina (1G)",
+        "Nasus (2G)",
+        "Renata Glasc (2G)",
+        "Samira (2G - Unlock)"
+      ],
+      "active_traits": [
+        "2/4 Classical",
+        "2 Bodyguard",
+        "2 Renegade"
+      ],
       "unlock_trigger": "Lắp 2 đồ lên Katarina -> Mở khóa Samira (2G) ngay shop sau. Kẹp 4 Classical từ Stage 2 sẽ giúp tích cực nhanh 300 giây Captivated để lấy Thresh (4G) miễn phí ở Stage 3-4.",
       "item_holders": {
         "tank": "Nasus 2*",
         "ap_carry": "Renata Glasc 2* / Katarina 2*",
         "ad_carry": "Samira 2* (Cung Xanh, Vô Cực -> cầm hộ cho Jhin)"
       },
-      "pivot_paths": ["Renata & The Bouncers", "Classical Carnage (Jhin & Vladimir)", "Classical Jazz (Smeech 7G Emblem-Printer)"]
+      "pivot_paths": [
+        "Renata & The Bouncers",
+        "Classical Carnage (Jhin & Vladimir)",
+        "Classical Jazz (Smeech 7G Emblem-Printer)"
+      ]
     }
   ],
   "meta_comps": [
@@ -79,8 +140,23 @@
       "tier": "S",
       "playstyle": "Slow-roll Level 5 & Level 6",
       "difficulty": "Medium",
-      "final_board": ["Ziggs (1G)", "Kobuko (1G-Unlock)", "Lulu (2G-Unlock)", "Tristana (2G-Unlock)", "Seraphine (2G-Unlock)", "Teemo (5G-Unlock)", "Amumu (3G)", "Kennen (1G)"],
-      "core_traits": ["5 Hyperpop", "2 Frontman", "2 Bodyguard", "2 Swiftstriker", "2 Trickshot"],
+      "final_board": [
+        "Ziggs (1G)",
+        "Kobuko (1G-Unlock)",
+        "Lulu (2G-Unlock)",
+        "Tristana (2G-Unlock)",
+        "Seraphine (2G-Unlock)",
+        "Teemo (5G-Unlock)",
+        "Amumu (3G)",
+        "Kennen (1G)"
+      ],
+      "core_traits": [
+        "5 Hyperpop",
+        "2 Frontman",
+        "2 Bodyguard",
+        "2 Swiftstriker",
+        "2 Trickshot"
+      ],
       "unlock_sequence": [
         "Bước 1 (Stage 2-1/2-2): Lên Ziggs 2-sao + lắp 1 đồ -> Shop sau mua Kobuko (1G).",
         "Bước 2 (Trước 2-4): Bấm Reroll 4 lần trước vòng đi chợ Stage 2 -> Shop sau mua Seraphine (2G).",
@@ -89,11 +165,29 @@
         "Bước 5 (Stage 4-5): Đạt 900 điểm Hyperpop Hype -> Shop sau xuất hiện Teemo (5G) để chốt bài."
       ],
       "bis_items": {
-        "Ziggs 3* / Lulu 3*": ["Blue Buff (Bùa Xanh)", "Jeweled Gauntlet (Găng Bảo Thạch)", "Nashor's Tooth (Nanh Nashor) — Lưu ý: Khi cầm lõi Bài Học Sơ Khai, BẮT BUỘC dồn 3 đồ công đầu tiên cho Ziggs 3* (1G) để hưởng x2 AP/AD!"],
-        "Kobuko 3* (Tank Chính 1G)": ["Crownguard (Vương Miện Hoàng Gia)", "Warmog's Armor (Giáp Máu)", "Gargoyle Stoneplate (Thú Tượng)"],
-        "Tristana 3* / Teemo 2* (Carry Phụ)": ["Guinsoo's Rageblade / Morellonomicon", "Rabadon's Deathcap", "Red Buff / Giant Slayer"]
+        "Ziggs 3* / Lulu 3*": [
+          "Blue Buff (Bùa Xanh)",
+          "Jeweled Gauntlet (Găng Bảo Thạch)",
+          "Nashor's Tooth (Nanh Nashor) — Lưu ý: Khi cầm lõi Bài Học Sơ Khai, BẮT BUỘC dồn 3 đồ công đầu tiên cho Ziggs 3* (1G) để hưởng x2 AP/AD!"
+        ],
+        "Kobuko 3* (Tank Chính 1G)": [
+          "Crownguard (Vương Miện Hoàng Gia)",
+          "Warmog's Armor (Giáp Máu)",
+          "Gargoyle Stoneplate (Thú Tượng)"
+        ],
+        "Tristana 3* / Teemo 2* (Carry Phụ)": [
+          "Guinsoo's Rageblade / Morellonomicon",
+          "Rabadon's Deathcap",
+          "Red Buff / Giant Slayer"
+        ]
       },
-      "best_augments": ["Early Learnings (Bài Học Sơ Khai - 2-1)", "Featherweights", "Prismatic Ticket (Vé Kim Cương)", "Prodigy Emblem", "Blue Battery"]
+      "best_augments": [
+        "Early Learnings (Bài Học Sơ Khai - 2-1)",
+        "Featherweights",
+        "Prismatic Ticket (Vé Kim Cương)",
+        "Prodigy Emblem",
+        "Blue Battery"
+      ]
     },
     {
       "id": "comp_nine_at_the_disco",
@@ -101,8 +195,21 @@
       "tier": "S",
       "playstyle": "Slow-roll Level 5/6 -> Fast Unlock Akali K/DA",
       "difficulty": "Easy-Medium",
-      "final_board": ["Lillia (1G)", "Neeko (1G)", "Gragas (2G)", "Evelynn (3G-Unlock)", "Kai'Sa (3G)", "Ahri (4G)", "Leona (4G)", "Akali K/DA (5G-Unlock)"],
-      "core_traits": ["15-21 Star K/DA", "2 Bodyguard", "2 Choreographer"],
+      "final_board": [
+        "Lillia (1G)",
+        "Neeko (1G)",
+        "Gragas (2G)",
+        "Evelynn (3G-Unlock)",
+        "Kai'Sa (3G)",
+        "Ahri (4G)",
+        "Leona (4G)",
+        "Akali K/DA (5G-Unlock)"
+      ],
+      "core_traits": [
+        "15-21 Star K/DA",
+        "2 Bodyguard",
+        "2 Choreographer"
+      ],
       "unlock_sequence": [
         "Bước 1 (Stage 2): Cho Lillia + Neeko + Gragas vào sân -> Mở khóa Evelynn (3G).",
         "Bước 2 (Stage 3-1/3-2): Slow-roll ở Cấp 5 để đẩy Lillia 3* (3 sao) + Neeko 3* (3 sao).",
@@ -110,11 +217,29 @@
         "Bước 4 (Đột biến Stage 4): Ngay khi chạm 12 sao K/DA, Akali (K/DA) 5 vàng chắc chắn xuất hiện ở shop kế tiếp dù bạn mới Cấp 6-7! (Cấm mở Akali True Damage trước đó)."
       ],
       "bis_items": {
-        "Lillia 3* (Carry Chính 1G khi có Bài Học Sơ Khai / Hero Augment)": ["Bloodthirster (Huyết Kiếm)", "Jeweled Gauntlet (Găng Bảo Thạch)", "Titan's Resolve (Quyền Năng) / Crownguard"],
-        "Neeko 3* (Tank Chính 1G)": ["Crownguard (Vương Miện Hoàng Gia)", "Ionic Spark (Nỏ Sét)", "Warmog's Armor (Giáp Máu)"],
-        "Akali (K/DA) / Ahri (Carry Cuối Trận / Phụ Đam)": ["Bloodthirster / Blue Buff", "Titan's Resolve / Rabadon's Deathcap", "Hand of Justice (Bàn Tay Công Lý)"]
+        "Lillia 3* (Carry Chính 1G khi có Bài Học Sơ Khai / Hero Augment)": [
+          "Bloodthirster (Huyết Kiếm)",
+          "Jeweled Gauntlet (Găng Bảo Thạch)",
+          "Titan's Resolve (Quyền Năng) / Crownguard"
+        ],
+        "Neeko 3* (Tank Chính 1G)": [
+          "Crownguard (Vương Miện Hoàng Gia)",
+          "Ionic Spark (Nỏ Sét)",
+          "Warmog's Armor (Giáp Máu)"
+        ],
+        "Akali (K/DA) / Ahri (Carry Cuối Trận / Phụ Đam)": [
+          "Bloodthirster / Blue Buff",
+          "Titan's Resolve / Rabadon's Deathcap",
+          "Hand of Justice (Bàn Tay Công Lý)"
+        ]
       },
-      "best_augments": ["K/DA Prismatic Tour (2-1)", "Early Learnings (Bài Học Sơ Khai - 2-1)", "K/DA Emblem (Xẻng + Gậy -> lắp cho tướng 3-sao ngoài tộc cộng thẳng 3 sao!)", "Starry Night", "Trade Sector"]
+      "best_augments": [
+        "K/DA Prismatic Tour (2-1)",
+        "Early Learnings (Bài Học Sơ Khai - 2-1)",
+        "K/DA Emblem (Xẻng + Gậy -> lắp cho tướng 3-sao ngoài tộc cộng thẳng 3 sao!)",
+        "Starry Night",
+        "Trade Sector"
+      ]
     },
     {
       "id": "comp_ionic_icons",
@@ -122,8 +247,24 @@
       "tier": "S",
       "playstyle": "Standard / Fast 8",
       "difficulty": "Medium",
-      "final_board": ["Elise (1G)", "Annie (2G)", "Lux (2G)", "Briar (3G)", "Tibbers (3G-Unlock)", "Aurora (4G)", "Shyvana (4G)", "Jinx (4G-Unlock)", "Gwen (5G-Unlock)"],
-      "core_traits": ["7/10 Ionic Spark", "2 Frontman", "2 Bodyguard", "2 Hitmaker", "2 Arcanist"],
+      "final_board": [
+        "Elise (1G)",
+        "Annie (2G)",
+        "Lux (2G)",
+        "Briar (3G)",
+        "Tibbers (3G-Unlock)",
+        "Aurora (4G)",
+        "Shyvana (4G)",
+        "Jinx (4G-Unlock)",
+        "Gwen (5G-Unlock)"
+      ],
+      "core_traits": [
+        "7/10 Ionic Spark",
+        "2 Frontman",
+        "2 Bodyguard",
+        "2 Hitmaker",
+        "2 Arcanist"
+      ],
       "unlock_sequence": [
         "Bước 1 (Stage 2): Lên Annie 2-sao cầm 1 đồ Tank -> Mở khóa Tibbers (3G) làm dàn chắn.",
         "Bước 2 (Stage 2-3): Kích 3/5 Ionic Spark càng sớm càng tốt để tích lượt Fan Cheer. Lắp đủ 3 đồ AD lên Varus/Briar.",
@@ -131,11 +272,28 @@
         "Bước 4 (Stage 4-5): Đạt đủ 250 lượt Fan Cheer -> Shop sau chắc chắn ra Gwen (5G)."
       ],
       "bis_items": {
-        "Jinx": ["Guinsoo's Rageblade (Cuồng Đao)", "Infinity Edge (Vô Cực Kiếm)", "Last Whisper (Cung Xanh)"],
-        "Gwen": ["Jeweled Gauntlet (Găng Bảo Thạch)", "Hand of Justice (Bàn Tay Công Lý)", "Crownguard / Bloodthirster"],
-        "Tibbers / Shyvana": ["Crownguard", "Bramble Vest", "Dragon's Claw"]
+        "Jinx": [
+          "Guinsoo's Rageblade (Cuồng Đao)",
+          "Infinity Edge (Vô Cực Kiếm)",
+          "Last Whisper (Cung Xanh)"
+        ],
+        "Gwen": [
+          "Jeweled Gauntlet (Găng Bảo Thạch)",
+          "Hand of Justice (Bàn Tay Công Lý)",
+          "Crownguard / Bloodthirster"
+        ],
+        "Tibbers / Shyvana": [
+          "Crownguard",
+          "Bramble Vest",
+          "Dragon's Claw"
+        ]
       },
-      "best_augments": ["Ionic Spark Prismatic Tour", "Ionic Spark Emblem (Xẻng + Áo Choàng)", "Swiftstriker/Hitmaker Emblem", "Upward Mobility"]
+      "best_augments": [
+        "Ionic Spark Prismatic Tour",
+        "Ionic Spark Emblem (Xẻng + Áo Choàng)",
+        "Swiftstriker/Hitmaker Emblem",
+        "Upward Mobility"
+      ]
     },
     {
       "id": "comp_renata_bouncers",
@@ -143,8 +301,22 @@
       "tier": "S-",
       "playstyle": "Slow-roll Level 6",
       "difficulty": "Easy",
-      "final_board": ["Renata Glasc (2G)", "Nasus (2G)", "Jax (2G)", "Karthus (2G)", "Thresh (4G-Unlock)", "Jhin (4G)", "Leona (4G)", "Vladimir (5G-Unlock)"],
-      "core_traits": ["4 Classical", "4 Bodyguard", "2 Choreographer", "2 Arcanist"],
+      "final_board": [
+        "Renata Glasc (2G)",
+        "Nasus (2G)",
+        "Jax (2G)",
+        "Karthus (2G)",
+        "Thresh (4G-Unlock)",
+        "Jhin (4G)",
+        "Leona (4G)",
+        "Vladimir (5G-Unlock)"
+      ],
+      "core_traits": [
+        "4 Classical",
+        "4 Bodyguard",
+        "2 Choreographer",
+        "2 Arcanist"
+      ],
       "unlock_sequence": [
         "Bước 1 (Stage 2-3): Kích 2/4 Classical với Nasus + Renata Glasc để tích hiệu ứng Captivated lên địch.",
         "Bước 2 (Stage 3-2): Slow-roll ở Cấp 6 tìm Renata Glasc 3* và Nasus 3* (có thể kẹp Jax 3*).",
@@ -152,11 +324,27 @@
         "Bước 4 (Stage 4-5, Cấp 8): Kéo toàn bộ đội hình xuống 2 hàng dưới, chỉ để duy nhất Nasus 3* đứng hàng đầu trong 1 round -> Mở khóa ngay Vladimir (5G)!"
       ],
       "bis_items": {
-        "Renata Glasc 3*": ["Spear of Shojin / Blue Buff", "Archangel's Staff (Quyền Trượng Thiên Thần)", "Hextech Gunblade (Kiếm Súng)"],
-        "Nasus 3*": ["Gargoyle Stoneplate", "Dragon's Claw", "Warmog's Armor / Crownguard"],
-        "Vladimir / Jhin": ["Rabadon's Deathcap / Infinity Edge", "Last Whisper / Morellonomicon"]
+        "Renata Glasc 3*": [
+          "Spear of Shojin / Blue Buff",
+          "Archangel's Staff (Quyền Trượng Thiên Thần)",
+          "Hextech Gunblade (Kiếm Súng)"
+        ],
+        "Nasus 3*": [
+          "Gargoyle Stoneplate",
+          "Dragon's Claw",
+          "Warmog's Armor / Crownguard"
+        ],
+        "Vladimir / Jhin": [
+          "Rabadon's Deathcap / Infinity Edge",
+          "Last Whisper / Morellonomicon"
+        ]
       },
-      "best_augments": ["Bodyguard Emblem (Chảo + Giáp)", "Classical Emblem (Xẻng + Cung)", "Hero Augment: Nasus/Lillia", "Ascension (Thăng Hoa)"]
+      "best_augments": [
+        "Bodyguard Emblem (Chảo + Giáp)",
+        "Classical Emblem (Xẻng + Cung)",
+        "Hero Augment: Nasus/Lillia",
+        "Ascension (Thăng Hoa)"
+      ]
     },
     {
       "id": "comp_slayin_alive",
@@ -164,18 +352,44 @@
       "tier": "S-",
       "playstyle": "Level 7/8 Tempo Roll -> Smeech 7G",
       "difficulty": "Medium-Hard",
-      "final_board": ["Kayn (1G)", "Qiyana (2G)", "Briar (3G)", "Viego (3G)", "Ekko (3G)", "Yasuo (4G-Unlock)", "Yone (4G)", "Akali TD (5G-Unlock) hoặc Smeech (7G-Unlock)"],
-      "core_traits": ["6 Slayer", "3/5 True Damage", "2 Heartsteel"],
+      "final_board": [
+        "Kayn (1G)",
+        "Qiyana (2G)",
+        "Briar (3G)",
+        "Viego (3G)",
+        "Ekko (3G)",
+        "Yasuo (4G-Unlock)",
+        "Yone (4G)",
+        "Akali TD (5G-Unlock) hoặc Smeech (7G-Unlock)"
+      ],
+      "core_traits": [
+        "6 Slayer",
+        "3/5 True Damage",
+        "2 Heartsteel"
+      ],
       "unlock_sequence": [
         "Bước 1 (Stage 2-3): Tích điểm True Damage Bling (chọn A-Side nếu chuỗi thắng, B-Side nếu chuỗi thua).",
         "Bước 2 (Stage 4-1, Cấp 7): Đạt tổng 7 cấp sao tướng True Damage/Slayer trên sân (ví dụ Kayn 2* + Qiyana 2* + Viego 2* + Ekko 1*) -> Mở khóa Yasuo (4G).",
         "Bước 3 (Stage 4): Khi Yone lên 2-sao -> Mở khóa luôn Aphelios (5G) nếu muốn xoay flex, hoặc tích đủ 350 Bling -> Mở khóa Akali True Damage (5G)."
       ],
       "bis_items": {
-        "Yasuo / Yone": ["Bloodthirster (Huyết Kiếm)", "Titan's Resolve (Quyền Năng)", "Edge of Night (Áo Choàng Bóng Tối) / Sterak's"],
-        "Akali (True Damage)": ["Infinity Edge (Vô Cực)", "Hand of Justice (Bàn Tay Công Lý)", "Guardbreaker (Chùy Đoản Côn)"]
+        "Yasuo / Yone": [
+          "Bloodthirster (Huyết Kiếm)",
+          "Titan's Resolve (Quyền Năng)",
+          "Edge of Night (Áo Choàng Bóng Tối) / Sterak's"
+        ],
+        "Akali (True Damage)": [
+          "Infinity Edge (Vô Cực)",
+          "Hand of Justice (Bàn Tay Công Lý)",
+          "Guardbreaker (Chùy Đoản Côn)"
+        ]
       },
-      "best_augments": ["True Damage Prismatic Tour", "Slayer Emblem (Chảo + Áo Choàng)", "Unleashed", "Healing Orbs"]
+      "best_augments": [
+        "True Damage Prismatic Tour",
+        "Slayer Emblem (Chảo + Áo Choàng)",
+        "Unleashed",
+        "Healing Orbs"
+      ]
     },
     {
       "id": "comp_prodigy_baron",
@@ -183,8 +397,24 @@
       "tier": "S-",
       "playstyle": "Slow-roll Level 7 -> Chase 7-Cost Baron Nashor",
       "difficulty": "Hard",
-      "final_board": ["Neeko (1G)", "Ekko (3G)", "Malzahar (3G)", "K'Sante (3G)", "Alune (4G-Unlock)", "Xayah (4G)", "Janna (5G-Unlock)", "Baron Nashor (7G-Unlock)"],
-      "core_traits": ["1 Composer", "1 One Monster Band", "4/5 Prodigy", "3 Heartsteel", "2 Gu Feng", "2 Bodyguard"],
+      "final_board": [
+        "Neeko (1G)",
+        "Ekko (3G)",
+        "Malzahar (3G)",
+        "K'Sante (3G)",
+        "Alune (4G-Unlock)",
+        "Xayah (4G)",
+        "Janna (5G-Unlock)",
+        "Baron Nashor (7G-Unlock)"
+      ],
+      "core_traits": [
+        "1 Composer",
+        "1 One Monster Band",
+        "4/5 Prodigy",
+        "3 Heartsteel",
+        "2 Gu Feng",
+        "2 Bodyguard"
+      ],
       "unlock_sequence": [
         "Bước 1 (Stage 2-3): Ra sân Malzahar càng sớm càng tốt để các Nhạc cụ Thần bí (Mystical Instruments) bắt đầu xuất hiện trong shop và tích lũy 60.000 sát thương cho Malzahar.",
         "Bước 2 (Stage 4-1, Cấp 7): Đặt 4 tướng Heartsteel/Prodigy (Neeko, Ekko, K'Sante, Sett/Kayn) -> Mở khóa Alune (4G) để kích 4/5 Prodigy (Tránh mở khóa các tướng 3G/4G ngoài bài như Tibbers, Kayle, Vayne để không làm loãng bể roll Malzahar/Alune).",
@@ -192,11 +422,28 @@
         "Bước 4 (Stage 5): Mua đủ 5 Nhạc cụ Thần bí ở cả 5 bậc giá + Malzahar đạt 60.000 sát thương -> Mở khóa Baron Nashor (7G) ở shop kế tiếp!"
       ],
       "bis_items": {
-        "Malzahar 3*": ["Jeweled Gauntlet (Găng Bảo Thạch)", "Guardbreaker (Chùy Đoản Côn) / Rabadon's Deathcap (Mũ Phù Thủy)", "Hextech Gunblade (Kiếm Súng) / Morellonomicon"],
-        "Alune 2*": ["Archangel's Staff", "Statikk Shiv / Void Staff", "Rabadon's Deathcap"],
-        "Ekko 3* / K'Sante 3*": ["Crownguard", "Warmog's Armor", "Gargoyle Stoneplate"]
+        "Malzahar 3*": [
+          "Jeweled Gauntlet (Găng Bảo Thạch)",
+          "Guardbreaker (Chùy Đoản Côn) / Rabadon's Deathcap (Mũ Phù Thủy)",
+          "Hextech Gunblade (Kiếm Súng) / Morellonomicon"
+        ],
+        "Alune 2*": [
+          "Archangel's Staff",
+          "Statikk Shiv / Void Staff",
+          "Rabadon's Deathcap"
+        ],
+        "Ekko 3* / K'Sante 3*": [
+          "Crownguard",
+          "Warmog's Armor",
+          "Gargoyle Stoneplate"
+        ]
       },
-      "best_augments": ["Prodigy Emblem (Chảo + Nước Mắt -> Kích 5 Prodigy cực sớm)", "Lesser Champion Duplicators", "Pandora's Bench", "Learning to Spell"]
+      "best_augments": [
+        "Prodigy Emblem (Chảo + Nước Mắt -> Kích 5 Prodigy cực sớm)",
+        "Lesser Champion Duplicators",
+        "Pandora's Bench",
+        "Learning to Spell"
+      ]
     },
     {
       "id": "comp_heartsteel_aphelios_gufeng",
@@ -204,19 +451,50 @@
       "tier": "A+",
       "playstyle": "Econ Scaling -> Fast 8/9 Legendaries",
       "difficulty": "Hard",
-      "final_board": ["K'Sante (3G)", "Alune (4G-Unlock)", "Yone (4G)", "Xayah (4G)", "Wukong (4G-Unlock)", "Aphelios (5G-Unlock)", "Janna (5G-Unlock)", "Lee Sin (5G-Unlock)"],
-      "core_traits": ["3/5 Heartsteel", "4 Gu Feng", "2 Hitmaker", "2 Prodigy"],
+      "final_board": [
+        "K'Sante (3G)",
+        "Alune (4G-Unlock)",
+        "Yone (4G)",
+        "Xayah (4G)",
+        "Wukong (4G-Unlock)",
+        "Aphelios (5G-Unlock)",
+        "Janna (5G-Unlock)",
+        "Lee Sin (5G-Unlock)"
+      ],
+      "core_traits": [
+        "3/5 Heartsteel",
+        "4 Gu Feng",
+        "2 Hitmaker",
+        "2 Prodigy"
+      ],
       "unlock_sequence": [
         "Bước 1 (Stage 2-3): Kích 3/5 Heartsteel (Kayn, Sett, Ezreal, K'Sante), chọn Bias để nổ hũ kinh tế.",
         "Bước 2 (Stage 4-1, Cấp 7): Mở khóa Alune (4G). Khi lên được Alune 2-sao HOẶC Yone 2-sao -> Mở khóa ngay Aphelios (5G)!",
         "Bước 3 (Stage 4): Cho Xayah vào sân -> Gây 25.000 sát thương mở Wukong (4G); tích 25 vàng lãi mở Janna (5G); gây 40 sát thương người chơi mở Lee Sin (5G)."
       ],
       "bis_items": {
-        "Aphelios 2*": ["Guinsoo's Rageblade", "Infinity Edge", "Deathblade / Giant Slayer"],
-        "Xayah 2* / Lee Sin 2*": ["Last Whisper (Cung Xanh)", "Infinity Edge", "Hand of Justice / Bloodthirster"],
-        "Wukong 2* / K'Sante 2*": ["Crownguard", "Evenshroud (Giáp Vai Nguyệt Thần)", "Warmog's Armor"]
+        "Aphelios 2*": [
+          "Guinsoo's Rageblade",
+          "Infinity Edge",
+          "Deathblade / Giant Slayer"
+        ],
+        "Xayah 2* / Lee Sin 2*": [
+          "Last Whisper (Cung Xanh)",
+          "Infinity Edge",
+          "Hand of Justice / Bloodthirster"
+        ],
+        "Wukong 2* / K'Sante 2*": [
+          "Crownguard",
+          "Evenshroud (Giáp Vai Nguyệt Thần)",
+          "Warmog's Armor"
+        ]
       },
-      "best_augments": ["Heartsteel Prismatic Tour", "Heartsteel Emblem (Xẻng + Giáp)", "Level Up! (Khuyến Mãi Kinh Nghiệm)", "Hedge Fund (Quỹ Phòng Hộ -> Mở thêm Pyke 5G ở 85 vàng!)"]
+      "best_augments": [
+        "Heartsteel Prismatic Tour",
+        "Heartsteel Emblem (Xẻng + Giáp)",
+        "Level Up! (Khuyến Mãi Kinh Nghiệm)",
+        "Hedge Fund (Quỹ Phòng Hộ -> Mở thêm Pyke 5G ở 85 vàng!)"
+      ]
     },
     {
       "id": "comp_classical_jazz_smeech",
@@ -224,8 +502,26 @@
       "tier": "S",
       "playstyle": "Fast 8 Classical Carnage -> Level 9 Multi-Trait Web Smeech 7G",
       "difficulty": "Hard",
-      "final_board": ["Lucian (2G)", "Camille (2G) hoặc Viego (3G)", "Bard (3G)", "Galio (3G)", "Swain (3G)", "Thresh (4G-Unlock)", "Jhin (4G)", "Vladimir (5G-Unlock)", "Smeech (7G-Unlock)"],
-      "core_traits": ["4 Classical", "4 Jazz", "2 Slayer", "2 Frontman", "2 Encore", "2 Arcanist", "2 Rock"],
+      "final_board": [
+        "Lucian (2G)",
+        "Camille (2G) hoặc Viego (3G)",
+        "Bard (3G)",
+        "Galio (3G)",
+        "Swain (3G)",
+        "Thresh (4G-Unlock)",
+        "Jhin (4G)",
+        "Vladimir (5G-Unlock)",
+        "Smeech (7G-Unlock)"
+      ],
+      "core_traits": [
+        "4 Classical",
+        "4 Jazz",
+        "2 Slayer",
+        "2 Frontman",
+        "2 Encore",
+        "2 Arcanist",
+        "2 Rock"
+      ],
       "unlock_sequence": [
         "Bước 1 (Stage 2-3): Khởi đầu bằng 2/4 Classical (Katarina, Nasus, Renata Glasc, lắp 2 đồ mở Samira) để tích đủ 275-300 giây Captivated -> Mở khóa Thresh (4G) làm Tank chính (Giữ khóa các tướng 4G khác để roll Jhin 2* + Thresh 2* cực dễ ở Cấp 8).",
         "Bước 2 (Stage 4, Cấp 8): Thu thập bộ 3 Jazz (Lucian, Bard, Galio) + Swain + Jhin. Kéo toàn bộ đội hình xuống 2 hàng dưới, chỉ để duy nhất 1 mình Thresh đứng ở 2 hàng đầu trong đúng 1 round -> Mở khóa ngay Vladimir (5G) ở shop kế tiếp!",
@@ -233,11 +529,28 @@
         "Bước 4 (Snowball Cuối Trận): Thay Smeech vào kích 4 Jazz. Nhờ kỹ năng Upswing (Mana 0/4) tích Beats trên mỗi đòn đánh, mỗi khi xả đủ ngưỡng Beats (bắt đầu từ 15 Beats), Smeech sẽ IN RA 1 ẤN TỘC/HỆ chưa kích hoạt, đẩy số lượng hệ của 4 Jazz tăng tiến vô hạn!"
       ],
       "bis_items": {
-        "Smeech 2* (Carry Chính 7G - In Ấn bằng Tốc Đánh)": ["Guinsoo's Rageblade (Cuồng Đao Guinsoo - Tối quan trọng để quạt tích 15+ Beats in Ấn nhanh nhất)", "Bloodthirster (Huyết Kiếm)", "Titan's Resolve (Quyền Năng Khổng Lồ) / Sterak's Gage (Móng Vuốt Sterak) / Renegade Emblem"],
-        "Thresh 2* / Galio 2* (Tank Chính)": ["Warmog's Armor (Giáp Máu)", "Gargoyle Stoneplate (Thú Tượng)", "Crownguard / Evenshroud (Giáp Vai Nguyệt Thần)"],
-        "Jhin 2* / Vladimir 2* (Carry Cấp 8)": ["Infinity Edge + Last Whisper + Giant Slayer (Jhin)", "Morellonomicon + Void Staff + Adaptive Helm / Rabadon's (Vladimir)"]
+        "Smeech 2* (Carry Chính 7G - In Ấn bằng Tốc Đánh)": [
+          "Guinsoo's Rageblade (Cuồng Đao Guinsoo - Tối quan trọng để quạt tích 15+ Beats in Ấn nhanh nhất)",
+          "Bloodthirster (Huyết Kiếm)",
+          "Titan's Resolve (Quyền Năng Khổng Lồ) / Sterak's Gage (Móng Vuốt Sterak) / Renegade Emblem"
+        ],
+        "Thresh 2* / Galio 2* (Tank Chính)": [
+          "Warmog's Armor (Giáp Máu)",
+          "Gargoyle Stoneplate (Thú Tượng)",
+          "Crownguard / Evenshroud (Giáp Vai Nguyệt Thần)"
+        ],
+        "Jhin 2* / Vladimir 2* (Carry Cấp 8)": [
+          "Infinity Edge + Last Whisper + Giant Slayer (Jhin)",
+          "Morellonomicon + Void Staff + Adaptive Helm / Rabadon's (Vladimir)"
+        ]
       },
-      "best_augments": ["Stand United (Đoàn Kết)", "Bronze for Life (Không Phải Chuyện Đùa)", "Level Up! (Khuyến Mãi Kinh Nghiệm)", "Duplicator Deal (Nhân bản thẳng Smeech 2-sao ở Cấp 9)", "Slayer / Renegade Emblem"]
+      "best_augments": [
+        "Stand United (Đoàn Kết)",
+        "Bronze for Life (Không Phải Chuyện Đùa)",
+        "Level Up! (Khuyến Mãi Kinh Nghiệm)",
+        "Duplicator Deal (Nhân bản thẳng Smeech 2-sao ở Cấp 9)",
+        "Slayer / Renegade Emblem"
+      ]
     },
     {
       "id": "comp_ionic_jazz_smeech",
@@ -245,8 +558,27 @@
       "tier": "S",
       "playstyle": "Fast 8 Ionic Spark -> Level 9 Heavy Frontline Smeech 7G (khi có Ấn Jazz)",
       "difficulty": "Hard",
-      "final_board": ["Tibbers (3G-Unlock)", "Jinx (4G-Unlock)", "Shyvana (4G)", "Lucian (2G)", "Galio (3G-Unlock)", "Leona (4G)", "Yone (4G)", "Dr. Mundo (5G-Base)", "Smeech (7G-Unlock)"],
-      "core_traits": ["4 Jazz (với Ấn Jazz)", "3 Ionic Spark", "2 Frontman", "2 Bodyguard", "2 Manager", "2 Mosher", "2 Hitmaker", "1 Heartsteel"],
+      "final_board": [
+        "Tibbers (3G-Unlock)",
+        "Jinx (4G-Unlock)",
+        "Shyvana (4G)",
+        "Lucian (2G)",
+        "Galio (3G-Unlock)",
+        "Leona (4G)",
+        "Yone (4G)",
+        "Dr. Mundo (5G-Base)",
+        "Smeech (7G-Unlock)"
+      ],
+      "core_traits": [
+        "4 Jazz (với Ấn Jazz)",
+        "3 Ionic Spark",
+        "2 Frontman",
+        "2 Bodyguard",
+        "2 Manager",
+        "2 Mosher",
+        "2 Hitmaker",
+        "1 Heartsteel"
+      ],
       "unlock_sequence": [
         "Bước 1 (Stage 2-3): Def bằng Annie 2* cầm 1 đồ Tank để mở khóa Tibbers (3G). Lắp đồ AD lên tướng Ionic Spark (Varus/Briar) và kẹp Lucian + Galio + Ấn Jazz.",
         "Bước 2 (Stage 4-1, Cấp 7): Có sẵn tướng Ionic Spark cầm 3 đồ -> Mở khóa Jinx (4G) ở shop kế tiếp, chuyển đồ AD cho Jinx.",
@@ -254,11 +586,30 @@
         "Bước 4 (Stage 5, Cấp 9): Kẹp tạm Viego vào slot thứ 9 (cùng Yone + Tibbers + Jinx + Shyvana + Lucian + Galio + Leona + Dr. Mundo) để chạm đúng 8 Tộc/Hệ không phải duy nhất -> Mở khóa Smeech (7G), rồi bán Viego thay Smeech vào kích 2 Mosher + 4 Jazz."
       ],
       "bis_items": {
-        "Smeech 2* (Carry Chính 7G - Đứng Ô Spotlight)": ["Guinsoo's Rageblade (Cuồng Đao)", "Bloodthirster (Huyết Kiếm)", "Titan's Resolve (Quyền Năng Khổng Lồ) / Sterak's Gage"],
-        "Jinx 2* (Carry Phụ Tuyến Sau)": ["Guinsoo's Rageblade", "Infinity Edge", "Last Whisper"],
-        "Dr. Mundo 2* / Shyvana 2* / Leona 2* (Tank Chính)": ["Warmog's Armor (Giáp Máu)", "Gargoyle Stoneplate (Thú Tượng)", "Crownguard / Evenshroud", "Jazz Emblem (Ấn Jazz)"]
+        "Smeech 2* (Carry Chính 7G - Đứng Ô Spotlight)": [
+          "Guinsoo's Rageblade (Cuồng Đao)",
+          "Bloodthirster (Huyết Kiếm)",
+          "Titan's Resolve (Quyền Năng Khổng Lồ) / Sterak's Gage"
+        ],
+        "Jinx 2* (Carry Phụ Tuyến Sau)": [
+          "Guinsoo's Rageblade",
+          "Infinity Edge",
+          "Last Whisper"
+        ],
+        "Dr. Mundo 2* / Shyvana 2* / Leona 2* (Tank Chính)": [
+          "Warmog's Armor (Giáp Máu)",
+          "Gargoyle Stoneplate (Thú Tượng)",
+          "Crownguard / Evenshroud",
+          "Jazz Emblem (Ấn Jazz)"
+        ]
       },
-      "best_augments": ["Linh Thú Vào Bếp (Ấn Jazz)", "Stand United (Đoàn Kết)", "Level Up!", "Duplicator Deal", "Ionic Spark Emblem"]
+      "best_augments": [
+        "Linh Thú Vào Bếp (Ấn Jazz)",
+        "Stand United (Đoàn Kết)",
+        "Level Up!",
+        "Duplicator Deal",
+        "Ionic Spark Emblem"
+      ]
     },
     {
       "id": "comp_swiftstriker_zeri",
@@ -266,8 +617,26 @@
       "tier": "S-",
       "playstyle": "Fast 8/9 High-Tempo Backline Carry",
       "difficulty": "Medium",
-      "final_board": ["Varus (1G) hoặc Ashe (2G-Unlock)", "Jax (2G)", "Bard (3G)", "Galio (3G)", "Locke (4G)", "Kayle (4G-Unlock)", "Leona (4G) hoặc Shyvana (4G)", "Zeri (5G-Base)", "Dr. Mundo (5G-Base)"],
-      "core_traits": ["5 Swiftstriker", "1 Goth", "1 Record Mogul", "2 Jazz", "2 Rock", "2 Bodyguard", "2 Frontman"],
+      "final_board": [
+        "Varus (1G) hoặc Ashe (2G-Unlock)",
+        "Jax (2G)",
+        "Bard (3G)",
+        "Galio (3G)",
+        "Locke (4G)",
+        "Kayle (4G-Unlock)",
+        "Leona (4G) hoặc Shyvana (4G)",
+        "Zeri (5G-Base)",
+        "Dr. Mundo (5G-Base)"
+      ],
+      "core_traits": [
+        "5 Swiftstriker",
+        "1 Goth",
+        "1 Record Mogul",
+        "2 Jazz",
+        "2 Rock",
+        "2 Bodyguard",
+        "2 Frontman"
+      ],
       "unlock_sequence": [
         "Bước 1 (Stage 2-3): Giữ máu bằng khung Swiftstriker (Varus + Yunara + Jax) hoặc lắp 2 đồ lên Taric/Zoe để mở khóa Ashe (2G - Beach Pop/Swiftstriker) cầm hộ đồ tốc đánh/STVL.",
         "Bước 2 (Stage 4-1, Cấp 7): Triển khai 4 tướng Swiftstriker/Pentakill trên sân (Varus, Jax, Bard, Locke/Olaf) -> Mở khóa ngay Kayle (4G - Pentakill/Swiftstriker) ở shop kế tiếp làm phụ đam/giảm kháng.",
@@ -275,11 +644,29 @@
         "Bước 4 (Chốt bài): Đặt Zeri vào Ô Spotlight của Manager (Dr. Mundo / Alune) để Zeri nhận thêm chỉ số khuếch đại và bắn tia laser xuyên giáp toàn bản đồ."
       ],
       "bis_items": {
-        "Zeri 2* (Carry Chính 5G)": ["Guinsoo's Rageblade (Cuồng Đao) / Spear of Shojin", "Infinity Edge (Vô Cực Kiếm)", "Last Whisper (Cung Xanh) / Giant Slayer (Diệt Khổng Lồ)"],
-        "Dr. Mundo 2* / Leona 2* (Tank Chính)": ["Crownguard (Vương Miện Hoàng Gia)", "Warmog's Armor (Giáp Máu)", "Gargoyle Stoneplate (Thú Tượng) / Evenshroud"],
-        "Kayle 2* / Locke 2* (Carry Phụ)": ["Guinsoo's Rageblade", "Statikk Shiv / Hextech Gunblade", "Archangel's Staff / Guardbreaker"]
+        "Zeri 2* (Carry Chính 5G)": [
+          "Guinsoo's Rageblade (Cuồng Đao) / Spear of Shojin",
+          "Infinity Edge (Vô Cực Kiếm)",
+          "Last Whisper (Cung Xanh) / Giant Slayer (Diệt Khổng Lồ)"
+        ],
+        "Dr. Mundo 2* / Leona 2* (Tank Chính)": [
+          "Crownguard (Vương Miện Hoàng Gia)",
+          "Warmog's Armor (Giáp Máu)",
+          "Gargoyle Stoneplate (Thú Tượng) / Evenshroud"
+        ],
+        "Kayle 2* / Locke 2* (Carry Phụ)": [
+          "Guinsoo's Rageblade",
+          "Statikk Shiv / Hextech Gunblade",
+          "Archangel's Staff / Guardbreaker"
+        ]
       },
-      "best_augments": ["Swiftstriker Emblem (Chảo + Cung)", "Duplicator Deal (Nhân bản thẳng Zeri 2* ở Cấp 8)", "Upward Mobility", "Stand United (Đoàn Kết)", "Cybernetic Implants"]
+      "best_augments": [
+        "Swiftstriker Emblem (Chảo + Cung)",
+        "Duplicator Deal (Nhân bản thẳng Zeri 2* ở Cấp 8)",
+        "Upward Mobility",
+        "Stand United (Đoàn Kết)",
+        "Cybernetic Implants"
+      ]
     },
     {
       "id": "comp_beach_pop_graves",
@@ -287,8 +674,24 @@
       "tier": "A+",
       "playstyle": "Tempo Win-Streak -> Fast 8 Beach Pop & Renegade",
       "difficulty": "Medium",
-      "final_board": ["Taric (1G)", "Zoe (1G)", "Ashe (2G-Unlock)", "Renekton (2G)", "Syndra (3G)", "Graves (4G-Base)", "Zac (4G-Unlock)", "Taliyah (5G-Unlock)", "Pyke (5G-Unlock) hoặc Aurora (4G)"],
-      "core_traits": ["5/7 Beach Pop", "3/4 Renegade", "2 Juggernaut", "2 Encore", "2 Arcanist"],
+      "final_board": [
+        "Taric (1G)",
+        "Zoe (1G)",
+        "Ashe (2G-Unlock)",
+        "Renekton (2G)",
+        "Syndra (3G)",
+        "Graves (4G-Base)",
+        "Zac (4G-Unlock)",
+        "Taliyah (5G-Unlock)",
+        "Pyke (5G-Unlock) hoặc Aurora (4G)"
+      ],
+      "core_traits": [
+        "5/7 Beach Pop",
+        "3/4 Renegade",
+        "2 Juggernaut",
+        "2 Encore",
+        "2 Arcanist"
+      ],
       "unlock_sequence": [
         "Bước 1 (Stage 2-1): Lắp 2 đồ lên Taric hoặc Zoe -> Mở khóa ngay Ashe (2G) ở shop 2-2 để kích 3 Beach Pop lấy chuỗi thắng sớm.",
         "Bước 2 (Stage 4-1, Cấp 7): Kẹp 5 tướng Beach Pop / Juggernaut (Taric, Zoe, Ashe, Renekton, Syndra/Olaf) -> Mở khóa ngay Zac (4G - Beach Pop/Juggernaut) làm Tank chính. Trong khi đó Graves (4G - Beach Pop/Renegade) mở sẵn trong shop nên có thể roll bắt luôn mà không cần mở khóa các tướng 4G khác!",
@@ -296,11 +699,29 @@
         "Bước 4 (Nếu giàu / có lõi kinh tế): Giữ >= 85 vàng qua 1 round ở Cấp 7+ để mở khóa thêm Pyke (5G - Rock/Renegade) kẹp cặp song sát Renegade cùng Graves."
       ],
       "bis_items": {
-        "Graves 2* (Carry Chính 4G)": ["Bloodthirster (Huyết Kiếm)", "Infinity Edge (Vô Cực Kiếm) / Sterak's Gage", "Titan's Resolve (Quyền Năng Khổng Lồ) / Last Whisper"],
-        "Zac 2* / Taric 3* (Tank Chính)": ["Warmog's Armor (Giáp Máu)", "Crownguard (Vương Miện Hoàng Gia)", "Gargoyle Stoneplate / Redemption"],
-        "Taliyah 2* (Carry Phép 5G)": ["Spear of Shojin / Blue Buff", "Jeweled Gauntlet (Găng Bảo Thạch)", "Morellonomicon / Rabadon's Deathcap"]
+        "Graves 2* (Carry Chính 4G)": [
+          "Bloodthirster (Huyết Kiếm)",
+          "Infinity Edge (Vô Cực Kiếm) / Sterak's Gage",
+          "Titan's Resolve (Quyền Năng Khổng Lồ) / Last Whisper"
+        ],
+        "Zac 2* / Taric 3* (Tank Chính)": [
+          "Warmog's Armor (Giáp Máu)",
+          "Crownguard (Vương Miện Hoàng Gia)",
+          "Gargoyle Stoneplate / Redemption"
+        ],
+        "Taliyah 2* (Carry Phép 5G)": [
+          "Spear of Shojin / Blue Buff",
+          "Jeweled Gauntlet (Găng Bảo Thạch)",
+          "Morellonomicon / Rabadon's Deathcap"
+        ]
       },
-      "best_augments": ["Beach Pop Emblem (Xẻng + Nước Mắt -> Kích 7 Beach Pop)", "Renegade Emblem (Chảo + Găng)", "Buried Treasures III (Kho Báu Chôn Giấu III - 2-1)", "Hedge Fund (Mở Pyke 5G ở 85 vàng)", "Healing Orbs"]
+      "best_augments": [
+        "Beach Pop Emblem (Xẻng + Nước Mắt -> Kích 7 Beach Pop)",
+        "Renegade Emblem (Chảo + Găng)",
+        "Buried Treasures III (Kho Báu Chôn Giấu III - 2-1)",
+        "Hedge Fund (Mở Pyke 5G ở 85 vàng)",
+        "Healing Orbs"
+      ]
     }
   ],
   "augment_to_comp_matrix": {
@@ -310,7 +731,9 @@
     "prismatic_tour_augments": [
       {
         "augment": "K/DA Prismatic Tour",
-        "offered_stages": ["2-1"],
+        "offered_stages": [
+          "2-1"
+        ],
         "granted_bundle": "Lillia, Neeko, Gragas + Máy Nhân Bản Tướng Nhỏ",
         "quest_goal": "Đạt mốc 21 Tổng Cấp Sao K/DA trên bàn đấu",
         "recommended_comp": "Nine at the Disco (K/DA Reroll)",
@@ -318,7 +741,9 @@
       },
       {
         "augment": "Heartsteel Prismatic Tour",
-        "offered_stages": ["2-1"],
+        "offered_stages": [
+          "2-1"
+        ],
         "granted_bundle": "Kayn, Sett, Ezreal + Rương Trang Bị May Mắn + Vàng",
         "quest_goal": "Kích hoạt 7 Heartsteel và hoàn thành mốc sát thương gây ra / chống chịu / hồi máu với Bias",
         "recommended_comp": "Heartsteel & Gu Feng Dynasty (7 Heartsteel + Aphelios)",
@@ -326,7 +751,9 @@
       },
       {
         "augment": "Ionic Spark Prismatic Tour",
-        "offered_stages": ["2-1"],
+        "offered_stages": [
+          "2-1"
+        ],
         "granted_bundle": "Yunara, Elise, Annie + Rương Trang Bị + Vàng",
         "quest_goal": "Tích lũy cực đại số lượt Fan Cheer để Fan tràn lên sân khấu (Mốc 10 Prismatic)",
         "recommended_comp": "Ionic Icons (Jinx & Gwen)",
@@ -334,7 +761,9 @@
       },
       {
         "augment": "Pentakill Prismatic Tour",
-        "offered_stages": ["2-1"],
+        "offered_stages": [
+          "2-1"
+        ],
         "granted_bundle": "Olaf, Gnar, Karthus/Viego + Mảnh trang bị + Vàng",
         "quest_goal": "Kích hoạt 7 Pentakill và hoàn thành chuỗi Hành quyết (Execute) + tổng cấp sao Pentakill",
         "recommended_comp": "7 Pentakill Kayle & Mordekaiser",
@@ -342,7 +771,9 @@
       },
       {
         "augment": "True Damage Prismatic Tour",
-        "offered_stages": ["2-1"],
+        "offered_stages": [
+          "2-1"
+        ],
         "granted_bundle": "Kennen, Qiyana, Ekko/Senna + Vàng",
         "quest_goal": "Lật đĩa A-Side / B-Side tối ưu để tích lũy Bling chạm ngưỡng Prismatic Cashout",
         "recommended_comp": "Slayin' Alive (True Damage + Slayer Yasuo & Akali TD)",
@@ -352,65 +783,109 @@
     "hero_augments": [
       {
         "augment": "Bite Marks (Elise Hero Augment)",
-        "offered_stages": ["2-1"],
+        "offered_stages": [
+          "2-1"
+        ],
         "champion": "Elise (1G - Ionic Spark / Frontman)",
         "transformation": "Biến Elise từ Tank thành Sát Thủ Phép (Magic Assassin) nhảy vào tuyến sau.",
         "best_comp": "Slow-roll Cấp 5 Elise 3* + Annie 3* + Tibbers (6 Ionic Spark / 4 Frontman)",
-        "items": ["Jeweled Gauntlet", "Hand of Justice / Bloodthirster", "Crownguard / Rabadon's"]
+        "items": [
+          "Jeweled Gauntlet",
+          "Hand of Justice / Bloodthirster",
+          "Crownguard / Rabadon's"
+        ]
       },
       {
         "augment": "He's Electric (Kennen Hero Augment)",
-        "offered_stages": ["2-1"],
+        "offered_stages": [
+          "2-1"
+        ],
         "champion": "Kennen (1G - True Damage / Bodyguard)",
         "transformation": "Biến Kennen từ Tank thành Sát Thủ Phép sốc điện diện rộng.",
         "best_comp": "Slow-roll Cấp 5 Kennen 3* + Lillia 3* + Neeko 3* (Bodyguard + True Damage A-Side)",
-        "items": ["Jeweled Gauntlet", "Ionic Spark", "Hand of Justice"]
+        "items": [
+          "Jeweled Gauntlet",
+          "Ionic Spark",
+          "Hand of Justice"
+        ]
       },
       {
         "augment": "Axe Crescendo (Olaf Hero Augment)",
-        "offered_stages": ["2-1"],
+        "offered_stages": [
+          "2-1"
+        ],
         "champion": "Olaf (1G - Pentakill / Rock / Juggernaut)",
         "transformation": "Biến Olaf thành Xạ Thủ Tầm Xa (Ranged Attack Marksman) ném rìu liên thanh.",
         "best_comp": "Slow-roll Cấp 5 Olaf 3* + Gnar 3* + 5/7 Pentakill hoặc 4 Juggernaut",
-        "items": ["Guinsoo's Rageblade", "Infinity Edge", "Bloodthirster / Last Whisper"]
+        "items": [
+          "Guinsoo's Rageblade",
+          "Infinity Edge",
+          "Bloodthirster / Last Whisper"
+        ]
       },
       {
         "augment": "Punch Line (Sett Hero Augment)",
-        "offered_stages": ["2-1"],
+        "offered_stages": [
+          "2-1"
+        ],
         "champion": "Sett (1G - Heartsteel / Frontman)",
         "transformation": "Biến Sett thành Đấu Sĩ Vật Lý có khả năng kết liễu mục tiêu.",
         "best_comp": "Slow-roll Cấp 5 Sett 3* + Kayn 3* + 5 Heartsteel / 4 Frontman",
-        "items": ["Bloodthirster", "Sterak's Gage", "Titan's Resolve"]
+        "items": [
+          "Bloodthirster",
+          "Sterak's Gage",
+          "Titan's Resolve"
+        ]
       },
       {
         "augment": "Lifeguard on Duty (Renekton Hero Augment)",
-        "offered_stages": ["2-1"],
+        "offered_stages": [
+          "2-1"
+        ],
         "champion": "Renekton (2G - Beach Pop / Frontman)",
         "transformation": "Biến Renekton thành Đấu Sĩ Chủ Lực quạt lưỡi hái hồi phục cực mạnh trên ô Beach Pop.",
         "best_comp": "Slow-roll Cấp 6 Renekton 3* + Ashe 3* + 5/7 Beach Pop",
-        "items": ["Bloodthirster", "Titan's Resolve", "Quicksilver (Áo Choàng Thủy Ngân)"]
+        "items": [
+          "Bloodthirster",
+          "Titan's Resolve",
+          "Quicksilver (Áo Choàng Thủy Ngân)"
+        ]
       },
       {
         "augment": "Tibbers! I Can't See the Stage (Annie / Tibbers Hero Augment)",
-        "offered_stages": ["2-1"],
+        "offered_stages": [
+          "2-1"
+        ],
         "champion": "Annie (2G) & Tibbers (3G - Ionic Spark)",
         "transformation": "Mở khóa ngay lập tức Tibbers (bỏ qua điều kiện Annie 2* cầm đồ) và biến Tibbers thành quái vật gánh đội.",
         "best_comp": "Slow-roll Cấp 6/7 Annie 3* & Tibbers 3* + 7 Ionic Spark / 4 Arcanist",
-        "items": ["Bloodthirster / Hextech Gunblade", "Titan's Resolve", "Crownguard / Archangel's"]
+        "items": [
+          "Bloodthirster / Hextech Gunblade",
+          "Titan's Resolve",
+          "Crownguard / Archangel's"
+        ]
       },
       {
         "augment": "Lillia Hero Augment",
-        "offered_stages": ["2-1"],
+        "offered_stages": [
+          "2-1"
+        ],
         "champion": "Lillia (1G - K/DA / Bodyguard)",
         "transformation": "Biến Lillia thành Đấu Sĩ Phép tốc độ cao bổ trượng liên hoàn.",
         "best_comp": "Nine at the Disco (K/DA Reroll Lillia 3* + Neeko 3* -> Mở Akali K/DA sớm)",
-        "items": ["Bloodthirster", "Jeweled Gauntlet", "Titan's Resolve / Crownguard"]
+        "items": [
+          "Bloodthirster",
+          "Jeweled Gauntlet",
+          "Titan's Resolve / Crownguard"
+        ]
       }
     ],
     "economy_and_rule_augments": [
       {
         "augment": "Early Learnings / Bài Học Sơ Khai",
-        "offered_stages": ["2-1"],
+        "offered_stages": [
+          "2-1"
+        ],
         "recommended_comp": "Nine at the Disco (K/DA Reroll) hoặc Hype Train (Hyperpop Reroll)",
         "primary_carry_and_tank_override": {
           "rule": "BẮT BUỘC TƯỚNG 1 VÀNG 3-SAO PHẢI LÀ CARRY CHÍNH VÀ TANK CHÍNH (ăn 6 món đồ đầu tiên) để tận dụng 100% hiệu ứng x2 AD/AP (~40-50% AD/AP). Tuyệt đối KHÔNG nhịn đồ chờ tướng 3G-5G!",

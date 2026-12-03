@@ -52,6 +52,65 @@ class TFTSet19Engine:
                 self.encounters: List[Dict[str, Any]] = json.load(f).get("encounters", [])
         else:
             self.encounters = []
+        self.scraped_comps: List[Dict[str, Any]] = self._load_scraped_comps()
+
+    def _load_scraped_comps(self) -> List[Dict[str, Any]]:
+        """Load normalized comp entries from scraped live sources if present."""
+        results: List[Dict[str, Any]] = []
+        data_dir = BASE_DIR / "data"
+
+        tfta_path = data_dir / "scraped_tftacademy.json"
+        if tfta_path.exists():
+            with open(tfta_path, "r", encoding="utf-8") as f:
+                for c in json.load(f).get("comps", []):
+                    units = [
+                        (u.get("unit") or u.get("name", ""))
+                        for u in c.get("final_comp", [])
+                        if (u.get("unit") or u.get("name"))
+                    ]
+                    results.append({
+                        "source": "tftacademy",
+                        "id": c.get("slug") or str(c.get("id", "")),
+                        "name": c.get("name", ""),
+                        "tier": c.get("tier", ""),
+                        "style": c.get("style", ""),
+                        "units": units,
+                        "guide": c.get("augments_tip", ""),
+                    })
+
+        coach_path = data_dir / "scraped_coachingtft.json"
+        if coach_path.exists():
+            with open(coach_path, "r", encoding="utf-8") as f:
+                for c in json.load(f).get("comps", []):
+                    units = [
+                        (ch.get("name", "") if isinstance(ch, dict) else str(ch))
+                        for ch in c.get("champions", [])
+                        if (ch.get("name") if isinstance(ch, dict) else ch)
+                    ]
+                    results.append({
+                        "source": "coachingtft",
+                        "id": str(c.get("id", "")),
+                        "name": c.get("name", ""),
+                        "tier": c.get("tier", ""),
+                        "style": c.get("style", ""),
+                        "units": units,
+                        "guide": c.get("guide", ""),
+                    })
+
+        meta_path = data_dir / "scraped_metatft.json"
+        if meta_path.exists():
+            with open(meta_path, "r", encoding="utf-8") as f:
+                for c in json.load(f).get("comps", []):
+                    results.append({
+                        "source": "metatft",
+                        "id": str(c.get("cluster_id", "")),
+                        "name": c.get("name", ""),
+                        "tier": f"Avg {c.get('avg_placement')}",
+                        "style": c.get("levelling", ""),
+                        "units": list(c.get("units", [])),
+                        "guide": f"Avg {c.get('avg_placement')} | Top4 {c.get('top4_rate_pct')}% | Win {c.get('win_rate_pct')}%",
+                    })
+        return results
 
     def lookup_encounter(self, query: str) -> Dict[str, Any]:
         """Đối soát Kỳ Ngộ/Map đầu trận với data/encounters.json; cấm suy diễn nếu chưa xác minh."""
@@ -306,6 +365,38 @@ class TFTSet19Engine:
                 "matched_flex_augments": [m["augment"] for m in flex_augments],
             }
 
+        # 6. Đối chiếu thêm với dữ liệu Live vừa cào (TFTAcademy, CoachingTFT, MetaTFT)
+        live_scored = []
+        for sc in self.scraped_comps:
+            if not sc.get("units"):
+                continue
+            tier_str = str(sc.get("tier", ""))
+            score = 20 if tier_str == "S" else (14 if tier_str == "A" else 8)
+            sc_text = f"{sc.get('name', '')} {' '.join(sc.get('units', []))} {sc.get('guide', '')}".lower()
+            reasons = []
+            for u in units_norm:
+                if u in sc_text:
+                    score += 12
+                    reasons.append(f"Khớp tướng '{u.title()}'")
+            for it in items_norm:
+                if it in sc_text:
+                    score += 6
+                    reasons.append(f"Khớp trang bị/hướng '{it}'")
+            if aug_norm and aug_norm in sc_text:
+                score += 25
+                reasons.append(f"Khớp lõi '{augment}'")
+            if reasons or tier_str in ("S", "A"):
+                live_scored.append({
+                    "score": score,
+                    "source": sc["source"],
+                    "tier": sc["tier"],
+                    "name": sc["name"],
+                    "style": sc["style"],
+                    "units": sc["units"],
+                    "reasons": reasons,
+                })
+        live_scored.sort(key=lambda x: x["score"], reverse=True)
+
         return {
             "encounter_info": encounter_info,
             "flex_guidance": flex_guidance,
@@ -314,6 +405,7 @@ class TFTSet19Engine:
             "recommended_early_def": scored_defs[0],
             "alternative_early_def": scored_defs[1],
             "top_meta_comps": scored_comps[:2],
+            "live_meta_matches": live_scored[:3],
             "collab_solver": collab_advice,
         }
 
@@ -394,13 +486,24 @@ class TFTSet19Engine:
         }
 
     def get_team_planner_code_for_comp(self, comp_query: str) -> Optional[Dict[str, Any]]:
-        """Find a meta comp in playbooks by id/name and generate its Team Planner code."""
+        """Find a meta comp in playbooks or live scraped sources by id/name and generate its Team Planner code."""
         q = comp_query.strip().lower()
         for comp in self.playbooks.get("meta_comps", []):
             if q == comp["id"].lower() or q in comp["name"].lower():
                 res = self.generate_team_planner_code(comp.get("final_board", []))
+                res["source"] = "meta_playbooks"
                 res["comp_id"] = comp["id"]
                 res["comp_name"] = comp["name"]
+                return res
+        for sc in self.scraped_comps:
+            if not sc.get("units"):
+                continue
+            if q == sc["id"].lower() or q in sc["name"].lower():
+                res = self.generate_team_planner_code(sc["units"])
+                res["source"] = sc["source"]
+                res["comp_id"] = sc["id"]
+                res["comp_name"] = sc["name"]
+                res["tier"] = sc.get("tier", "")
                 return res
         return None
 

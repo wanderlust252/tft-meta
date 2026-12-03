@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-26T01:35:32.588959+00:00",
-  "patch": "19.1 (PBE 11/25 Holiday Patch — Pre-Launch Final Weekend)",
+  "updated_at": "2026-12-03T08:10:13.991044+00:00",
+  "patch": "19.1 (Live — Synced 2026-12-03 from TFTAcademy, MetaTFT & CoachingTFT)",
   "pbe_balance_highlights": [
     "PBE 11/25 Holiday Update (Mortdog / Riot Balance Team): Đợt tinh chỉnh cuối trước kỳ nghỉ Lễ Tạ Ơn nhằm tăng sự đa dạng đội hình cuối trận trước bản Live tuần tới.",
     "Nerf 2 thế lực thống trị Late-game là Zeri (5 Swiftstriker + Manager Spotlight) và hệ Classical / Classical Jazz (Jhin / Vladimir) vốn đang lấn át các hướng build Fast 8/9 khác.",
@@ -8,176 +8,315 @@
     "Kế hoạch ra mắt: Chỉ còn 1 bản vá khẩn cấp/dọn lỗi nhỏ (Emergency/Cleanup Patch) vào đầu tuần sau trước khi chính thức lên Live Patch 19.1 (01-02/12/2026)."
   ],
   "sources_monitored": [
-    "MetaTFT Set 19 Comps & Augment Stats",
-    "Mobalytics TFT Set 19 Prismatic Tour Meta Tier List",
-    "Blitz.gg Set 19 Champions, 32 Unlocks & 7 Hero Augments",
-    "Tactics.tools Set 19 Explorer & Item Deltas"
+    "TFTAcademy Set 19 Tier List (49 comps)",
+    "MetaTFT Set 19 Live Stats (60 comps)",
+    "CoachingTFT Set 19 Guides (39 comps)"
   ],
   "comp_stats_leaderboard": [
     {
       "rank": 1,
-      "comp_id": "comp_hype_train",
-      "name": "Hype Train (5 Hyperpop Reroll Kobuko/Ziggs/Lulu/Teemo)",
-      "tier": "S",
-      "avg_placement": 3.74,
-      "top4_rate_pct": 65.1,
-      "win_rate_pct": 16.5,
-      "pick_rate": 0.95,
-      "key_unlocks": [
-        "Kobuko (1G)",
-        "Lulu (2G)",
-        "Tristana (2G)",
-        "Seraphine (2G)",
-        "Teemo (5G)"
-      ],
-      "best_opener": "Ziggs 2* cầm 1 đồ ở 2-1 -> Mở Kobuko ngay 2-2 + Roll 4 lần trước 2-4 mở Seraphine."
+      "cluster_id": "429018",
+      "name": "Arcanist, Shyvana",
+      "games_count": 175670,
+      "avg_placement": 3.85,
+      "top4_rate_pct": 62.49,
+      "win_rate_pct": 15.89,
+      "pick_rate_pct": 46.96,
+      "units": [
+        "Annie",
+        "Braum",
+        "Galio",
+        "Jinx",
+        "Lucian",
+        "Mel",
+        "Shyvana",
+        "Smeech",
+        "Yuumi"
+      ]
     },
     {
       "rank": 2,
-      "comp_id": "comp_nine_at_the_disco",
-      "name": "Nine at the Disco (K/DA Star-Level Reroll -> Akali 5G)",
-      "tier": "S",
-      "avg_placement": 3.82,
-      "top4_rate_pct": 63.0,
-      "win_rate_pct": 18.4,
-      "pick_rate": 1.02,
-      "key_unlocks": [
-        "Evelynn (3G)",
-        "Akali K/DA (5G)"
-      ],
-      "best_opener": "Lillia + Neeko + Gragas ở Stage 2 mở Evelynn; Slow-roll Lv5 lấy 9-12 sao K/DA gọi Akali 5G ở Stage 3-4 (Cấm tích 350 Bling TD trước đó)."
+      "cluster_id": "429005",
+      "name": "Renekton19_HeroAugment, Zac",
+      "games_count": 14474,
+      "avg_placement": 3.86,
+      "top4_rate_pct": 64.95,
+      "win_rate_pct": 10.43,
+      "pick_rate_pct": 3.87,
+      "units": [
+        "Ashe",
+        "Graves",
+        "Renekton",
+        "Swain",
+        "Syndra",
+        "Taric",
+        "Zac",
+        "Zoe"
+      ]
     },
     {
       "rank": 3,
-      "comp_id": "comp_classical_jazz_smeech",
-      "name": "Classical Carnage & Jazz (Jhin + Thresh + Vladimir -> Smeech 7G)",
-      "tier": "S",
-      "avg_placement": 3.87,
-      "top4_rate_pct": 61.8,
-      "win_rate_pct": 20.9,
-      "pick_rate": 0.74,
-      "key_unlocks": [
-        "Samira (2G)",
-        "Thresh (4G)",
-        "Vladimir (5G)",
-        "Smeech (7G)"
-      ],
-      "best_opener": "4 Classical đầu trận cầm hộ Cuồng Đao/Vô Cực tích 300s Captivated mở Thresh; Lv8 xếp 1 tướng hàng đầu mở Vladimir; Lv9 bật 8 hệ gọi Smeech 7G in Ấn."
+      "cluster_id": "429006",
+      "name": "DemonVision, Vayne, Yorick",
+      "games_count": 144492,
+      "avg_placement": 3.98,
+      "top4_rate_pct": 61.36,
+      "win_rate_pct": 12.08,
+      "pick_rate_pct": 38.63,
+      "units": [
+        "Camille",
+        "Gnar",
+        "Locke",
+        "Olaf",
+        "Pyke",
+        "Swain",
+        "Varus",
+        "Vayne",
+        "Yorick"
+      ]
     },
     {
       "rank": 4,
-      "comp_id": "comp_ionic_icons",
-      "name": "Ionic Icons (7 Ionic Spark Fast 8 Jinx & Gwen)",
-      "tier": "S",
-      "avg_placement": 3.92,
-      "top4_rate_pct": 61.0,
-      "win_rate_pct": 15.7,
-      "pick_rate": 1.1,
-      "key_unlocks": [
-        "Tibbers (3G)",
-        "Jinx (4G)",
-        "Gwen (5G)"
-      ],
-      "best_opener": "Annie 2* cầm 1 đồ Tank mở Tibbers ở Stage 2; Varus cầm 3 đồ AD lên Lv7 tự mở Jinx ở shop kế tiếp."
+      "cluster_id": "429001",
+      "name": "Prodigy, Malzahar, Amumu",
+      "games_count": 66642,
+      "avg_placement": 4.01,
+      "top4_rate_pct": 59.51,
+      "win_rate_pct": 14.25,
+      "pick_rate_pct": 17.82,
+      "units": [
+        "Alune",
+        "BaronNashor",
+        "Braum",
+        "Ekko",
+        "Lux",
+        "Malzahar",
+        "Neeko"
+      ]
     },
     {
       "rank": 5,
-      "comp_id": "comp_prodigy_baron",
-      "name": "Malzart / Prodigy Masterclass (Malzahar 3* -> Baron Nashor 7G)",
-      "tier": "S-",
-      "avg_placement": 3.96,
-      "top4_rate_pct": 59.8,
-      "win_rate_pct": 21.8,
-      "pick_rate": 0.65,
-      "key_unlocks": [
-        "Alune (4G)",
-        "Janna (5G)",
-        "Baron Nashor (7G)"
-      ],
-      "best_opener": "Ra sân Malzahar ngay khi bắt được ở Stage 2/3 để mua 5 Nhạc cụ Thần bí trong shop và tích 60.000 sát thương gọi Baron Nashor."
+      "cluster_id": "429015",
+      "name": "KDA, Ahri, Garen",
+      "games_count": 213054,
+      "avg_placement": 4.04,
+      "top4_rate_pct": 58.23,
+      "win_rate_pct": 18.0,
+      "pick_rate_pct": 56.96,
+      "units": [
+        "Ahri",
+        "Galio",
+        "Garen",
+        "KSante",
+        "Leona",
+        "Mel",
+        "Smeech",
+        "Swain",
+        "Viego"
+      ]
     },
     {
       "rank": 6,
-      "comp_id": "comp_swiftstriker_zeri",
-      "name": "Lasers After Midnight (5 Swiftstriker Zeri & Kayle Fast 8/9)",
-      "tier": "S-",
-      "avg_placement": 4.01,
-      "top4_rate_pct": 59.1,
-      "win_rate_pct": 17.5,
-      "pick_rate": 0.78,
-      "key_unlocks": [
-        "Ashe (2G)",
-        "Seraphine (2G)",
-        "Kayle (4G)"
-      ],
-      "best_opener": "Varus/Yunara hoặc Ashe 2* cầm hộ Cuồng Đao + Vô Cực + Cung Xanh; lên Lv7 kích 4 Swiftstriker mở Kayle (4G); Lv8/9 tìm Zeri (5G mở sẵn, không cần unlock!)."
+      "cluster_id": "429028",
+      "name": "OceanSong, Zac, Graves",
+      "games_count": 97167,
+      "avg_placement": 4.07,
+      "top4_rate_pct": 59.15,
+      "win_rate_pct": 13.32,
+      "pick_rate_pct": 25.98,
+      "units": [
+        "Graves",
+        "Illaoi",
+        "Renekton",
+        "Syndra",
+        "Taliyah",
+        "Taric",
+        "Yuumi",
+        "Zac",
+        "Zoe"
+      ]
     },
     {
       "rank": 7,
-      "comp_id": "comp_renata_bouncers",
-      "name": "Renata & The Bouncers (4 Classical 4 Bodyguard Reroll)",
-      "tier": "S-",
-      "avg_placement": 4.04,
-      "top4_rate_pct": 58.9,
-      "win_rate_pct": 13.4,
-      "pick_rate": 0.62,
-      "key_unlocks": [
-        "Thresh (4G)",
-        "Vladimir (5G)"
-      ],
-      "best_opener": "Nasus + Renata Glasc tích 300s Captivated mở Thresh; lên Lv8 xếp 1 mình Nasus hàng đầu trong 1 round để lấy Vladimir 5G."
+      "cluster_id": "429002",
+      "name": "Mosher, Viego, Amumu",
+      "games_count": 56871,
+      "avg_placement": 4.08,
+      "top4_rate_pct": 58.31,
+      "win_rate_pct": 13.41,
+      "pick_rate_pct": 15.2,
+      "units": [
+        "Amumu",
+        "Briar",
+        "Camille",
+        "Garen",
+        "Kayn",
+        "Viego",
+        "Yasuo",
+        "Yone"
+      ]
     },
     {
       "rank": 8,
-      "comp_id": "comp_slayin_alive",
-      "name": "Slayin' Alive (6 Slayer + True Damage Yasuo/Yone/Akali TD)",
-      "tier": "A+",
-      "avg_placement": 4.09,
-      "top4_rate_pct": 57.6,
-      "win_rate_pct": 14.9,
-      "pick_rate": 0.76,
-      "key_unlocks": [
-        "Yasuo (4G)",
-        "Akali True Damage (5G)",
-        "Smeech (7G)"
-      ],
-      "best_opener": "Kennen + Qiyana + Kayn bật đĩa A-Side (nếu thắng) hoặc B-Side (nếu thua) tích 350 Bling mở Akali TD."
+      "cluster_id": "429040",
+      "name": "Mosher, Viego, Choreographer",
+      "games_count": 23295,
+      "avg_placement": 4.1,
+      "top4_rate_pct": 56.68,
+      "win_rate_pct": 18.32,
+      "pick_rate_pct": 6.23,
+      "units": [
+        "Braum",
+        "Draven",
+        "Garen",
+        "Gnar",
+        "TwistedFate",
+        "Viego",
+        "Yone",
+        "Yorick"
+      ]
     },
     {
       "rank": 9,
-      "comp_id": "comp_heartsteel_aphelios_gufeng",
-      "name": "Heartsteel & Gu Feng Dynasty (Aphelios + Xayah + 5-Costs)",
-      "tier": "A+",
+      "cluster_id": "429007",
+      "name": "Bodyguard, RenataGlasc",
+      "games_count": 44351,
       "avg_placement": 4.13,
-      "top4_rate_pct": 56.2,
-      "win_rate_pct": 19.8,
-      "pick_rate": 0.82,
-      "key_unlocks": [
-        "Alune (4G)",
-        "Aphelios (5G)",
-        "Wukong (4G)",
-        "Janna (5G)",
-        "Lee Sin (5G)"
-      ],
-      "best_opener": "3 Heartsteel tích Bias đầu trận -> Lv7 lên Yone 2* hoặc Alune 2* mở khóa ngay Aphelios 5G."
+      "top4_rate_pct": 58.12,
+      "win_rate_pct": 13.87,
+      "pick_rate_pct": 11.86,
+      "units": [
+        "Garen",
+        "Jax",
+        "KSante",
+        "Leona",
+        "Lillia",
+        "Nasus",
+        "RenataGlasc",
+        "Tibbers"
+      ]
     },
     {
       "rank": 10,
-      "comp_id": "comp_beach_pop_graves",
-      "name": "Beach Pop Renegade (Fast 8 Graves & Taliyah 5G + Pyke 5G)",
-      "tier": "A+",
-      "avg_placement": 4.16,
-      "top4_rate_pct": 55.4,
-      "win_rate_pct": 16.2,
-      "pick_rate": 0.58,
-      "key_unlocks": [
-        "Ashe (2G)",
-        "Samira (2G)",
-        "Zac (4G)",
-        "Taliyah (5G)",
-        "Pyke (5G)"
-      ],
-      "best_opener": "Taric/Zoe cầm 2 đồ ở 2-1 mở Ashe kích 3 Beach Pop win-streak; Lv7 kẹp 5 Beach Pop/Juggernaut mở Zac (4G) và đặt đủ tướng 1-2-3-4G lên ô nhạc cụ mở Taliyah (5G)."
+      "cluster_id": "429008",
+      "name": "GlitterBomb, Kobuko",
+      "games_count": 196731,
+      "avg_placement": 4.17,
+      "top4_rate_pct": 55.49,
+      "win_rate_pct": 18.8,
+      "pick_rate_pct": 52.59,
+      "units": [
+        "Garen",
+        "Kobuko",
+        "Lulu",
+        "Seraphine19_Indie",
+        "Swain",
+        "Teemo",
+        "Tristana",
+        "Ziggs"
+      ]
+    },
+    {
+      "rank": 11,
+      "cluster_id": "429003",
+      "name": "Virtuosos, Thresh",
+      "games_count": 204925,
+      "avg_placement": 4.18,
+      "top4_rate_pct": 55.36,
+      "win_rate_pct": 16.92,
+      "pick_rate_pct": 54.78,
+      "units": [
+        "Galio",
+        "Jhin",
+        "KSante",
+        "Lucian",
+        "Mel",
+        "Nasus",
+        "Smeech",
+        "Thresh",
+        "Vladimir"
+      ]
+    },
+    {
+      "rank": 12,
+      "cluster_id": "429049",
+      "name": "Annie19_HeroAugment",
+      "games_count": 26209,
+      "avg_placement": 4.18,
+      "top4_rate_pct": 58.17,
+      "win_rate_pct": 7.65,
+      "pick_rate_pct": 7.01,
+      "units": [
+        "Annie",
+        "Aurora",
+        "Elise",
+        "Gwen",
+        "KSante",
+        "Lux",
+        "Shyvana",
+        "Tibbers"
+      ]
+    },
+    {
+      "rank": 13,
+      "cluster_id": "429034",
+      "name": "Olaf19_HeroAugment, Taric",
+      "games_count": 11522,
+      "avg_placement": 4.21,
+      "top4_rate_pct": 57.66,
+      "win_rate_pct": 8.84,
+      "pick_rate_pct": 3.08,
+      "units": [
+        "Annie",
+        "Braum",
+        "Graves",
+        "Karthus",
+        "Olaf",
+        "Taric",
+        "Yorick",
+        "Zac"
+      ]
+    },
+    {
+      "rank": 14,
+      "cluster_id": "429024",
+      "name": "Pentakill, Kayle, Olaf",
+      "games_count": 136252,
+      "avg_placement": 4.24,
+      "top4_rate_pct": 55.74,
+      "win_rate_pct": 10.27,
+      "pick_rate_pct": 36.43,
+      "units": [
+        "Gnar",
+        "Karthus",
+        "Kayle",
+        "Locke",
+        "Mordekaiser",
+        "Olaf",
+        "Swain",
+        "Viego",
+        "Yorick"
+      ]
+    },
+    {
+      "rank": 15,
+      "cluster_id": "429011",
+      "name": "Renekton19_HeroAugment, Ashe",
+      "games_count": 20654,
+      "avg_placement": 4.29,
+      "top4_rate_pct": 55.64,
+      "win_rate_pct": 6.98,
+      "pick_rate_pct": 5.52,
+      "units": [
+        "Ashe",
+        "Bard",
+        "Galio",
+        "Jax",
+        "KSante",
+        "Renekton",
+        "Vi",
+        "Zac"
+      ]
     }
   ],
   "high_winrate_augments_2_1": [
@@ -228,6 +367,244 @@
       "tier": "Prismatic",
       "avg_placement": 3.86,
       "comp": "Instant Yone/Alune 2* -> Aphelios 2* hoặc Zeri/Smeech Fast 9"
+    }
+  ],
+  "tftacademy_top_tiers": [
+    {
+      "rank": null,
+      "tier": "S",
+      "name": "Ahri Alune",
+      "style": "4-Cost Fast 8",
+      "difficulty": "EASY",
+      "units": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "rank": null,
+      "tier": "S",
+      "name": "Sona Max Cap",
+      "style": "Fast 9",
+      "difficulty": "HARD",
+      "units": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "rank": null,
+      "tier": "A",
+      "name": "AD Juggs (Vayne)",
+      "style": "4-Cost Fast 8",
+      "difficulty": "MEDIUM",
+      "units": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "rank": null,
+      "tier": "A",
+      "name": "Ahri Yuumi",
+      "style": "4-Cost Fast 8",
+      "difficulty": "EASY",
+      "units": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "rank": null,
+      "tier": "A",
+      "name": "Beach Beats",
+      "style": "4-Cost Fast 8",
+      "difficulty": "MEDIUM",
+      "units": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "rank": null,
+      "tier": "A",
+      "name": "Foxtrot Ahri",
+      "style": "4-Cost Fast 8",
+      "difficulty": "EASY",
+      "units": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "rank": null,
+      "tier": "A",
+      "name": "Goth Baddie",
+      "style": "Fast 9",
+      "difficulty": "HARD",
+      "units": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "rank": null,
+      "tier": "A",
+      "name": "Hyperpop Reroll",
+      "style": "1-Cost Reroll",
+      "difficulty": "EASY",
+      "units": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "rank": null,
+      "tier": "A",
+      "name": "Jazz Jhin",
+      "style": "4-Cost Fast 8",
+      "difficulty": "MEDIUM",
+      "units": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "rank": null,
+      "tier": "A",
+      "name": "Jazz Jinx Yuumi",
+      "style": "4-Cost Fast 8",
+      "difficulty": "MEDIUM",
+      "units": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "rank": null,
+      "tier": "A",
+      "name": "Jazz Vayne",
+      "style": "4-Cost Fast 8",
+      "difficulty": "MEDIUM",
+      "units": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "rank": null,
+      "tier": "A",
+      "name": "K/DA RE/ROLL",
+      "style": "1-Cost Reroll",
+      "difficulty": "EASY",
+      "units": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "rank": null,
+      "tier": "A",
+      "name": "PentaKayle",
+      "style": "4-Cost Fast 8",
+      "difficulty": "EASY",
+      "units": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
     }
   ]
 }

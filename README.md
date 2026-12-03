@@ -62,6 +62,11 @@ python3 assistant/tft19_cli.py code "Smeech"
 python3 assistant/tft19_cli.py code --units "Jhin,Thresh,Vladimir,Smeech,Lucian,Bard,Galio,Swain,Camille"
 # 9. Phân tích lịch sử đấu gần nhất qua Riot API / Local LCU Client
 python3 assistant/tft19_cli.py history --count 1
+
+# 10. Cào dữ liệu live theo từng nguồn (nhắc nguồn nào cào nguồn đó)
+python3 assistant/tft19_cli.py scrape --source tftacademy
+python3 assistant/tft19_cli.py scrape --source metatft
+python3 assistant/tft19_cli.py scrape --source coachingtft
 ```
 
 ## 📦 Catalog dữ liệu Set 19 (`data/pbe_19.1.0.json`)

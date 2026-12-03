@@ -1,6 +1,6 @@
 # TFT Set 19: Prismatic Tour — Tactical Reasoning Rules
 
-Mọi câu trả lời tư vấn chiến thuật, cập nhật dữ liệu (`data/*.json`, `docs/*.md`) và logic code (`engine/`, `assistant/`) trong workspace này BẮT BUỘC phải tuân thủ 8 bước kiểm tra logic (Sanity Checks) dưới đây trước khi xuất kết quả:
+Mọi câu trả lời tư vấn chiến thuật, cập nhật dữ liệu (`data/*.json`, `docs/*.md`) và logic code (`engine/`, `assistant/`) trong workspace này BẮT BUỘC phải tuân thủ 11 bước kiểm tra logic (Sanity Checks) dưới đây trước khi xuất kết quả:
 
 ## 1. Đồng bộ Vai trò Carry/Tank với Lõi Nâng Cấp (Augment-to-Carry Alignment)
 - **Cấm bê nguyên bảng đồ mặc định (`bis_items`) của đội hình khi đang đánh theo Lõi đặc thù.** Trước khi chỉ định Carry chính (ăn 3 đồ công đầu tiên) và Tank chính (ăn 3 đồ thủ đầu tiên), phải xét cơ chế cộng chỉ số của Lõi:
@@ -15,8 +15,13 @@ Mọi câu trả lời tư vấn chiến thuật, cập nhật dữ liệu (`dat
 - Các lõi có `offered_stages = ["2-1"]` — bao gồm **toàn bộ 7 Lõi Anh Hùng (1–2G)**, **5 Lõi Nhiệm vụ `Prismatic Tour` gốc**, **`Bài Học Sơ Khai (Early Learnings)`**, `Buried Treasures III`, `Booster Box` — CHỈ xuất hiện duy nhất ở vòng `2-1`.
 - **Không bao giờ** gợi ý kết hợp hai lõi cùng thuộc nhóm `2-1 Exclusive` trong một trận đấu. Khi người chơi đã chốt một lõi `2-1 Exclusive`, chỉ gợi ý các lõi bổ trợ có thể xuất hiện ở `3-2` và `4-2` (lõi lượt roll, kinh tế, trang bị, ấn tộc/hệ, lõi giao tranh tổng).
 
-## 3. Kỷ luật Mở Khóa & Bể Tướng Cá Nhân (`Unlock & Shop Pool Hygiene`)
-- **Bảo vệ xác suất roll:** Khi người chơi đang roll Carry ở bậc giá `C`, luôn nhắc tránh kích hoạt điều kiện mở khóa của các tướng `C` vàng ngoài đội hình để không làm loãng bể shop cá nhân.
+## 3. Kỷ luật Mở Khóa, Bể Tướng Cá Nhân & Phân tầng Khả năng Lên bài (`Unlock, Shop Pool & Comp Feasibility`)
+- **Tận dụng `Next-Shop Guarantee`:** Tướng vừa hoàn thành điều kiện mở khóa (và đạt đủ *Yêu cầu Cấp độ*) chắc chắn xuất hiện **1 bản sao ở cửa hàng kế tiếp**. Chủ động căn round hoàn thành nhiệm vụ (như lên 12 sao K/DA ở Stage 3–4 mở `Akali K/DA`, hoặc để 1 tank hàng đầu ở Lv8 mở `Vladimir`) để lấy tướng 5G/7G với 0 vàng roll.
+- **Bảo vệ xác suất roll (`Shop Pool Hygiene`):** Tướng chưa mở khóa không tồn tại trong bể shop cá nhân (trong đó bậc 4G có 9/22 tướng khóa, 5G có 11/19 tướng khóa, 7G có 4/4 tướng khóa). Khi đang roll Carry ở bậc giá `C`, luôn nhắc tránh kích hoạt điều kiện mở khóa của các tướng `C` vàng ngoài đội hình để không làm loãng shop (ví dụ đánh `Zeri 5G` thì giữ nguyên bể 8 tướng 5G mở sẵn, không mở thêm trong 11 tướng 5G khóa).
+- **Phân tầng Khả năng Lên bài theo điều kiện mở khóa:**
+  - *Tướng mở sẵn / Mở khóa 1 bước (dễ chốt):* Như `Jinx` (Lv7 + 3 đồ), `Kayle` (Lv7 + 4 Swiftstriker/Pentakill), hoặc 4G mở sẵn (`Ahri`, `Xayah`, `Jhin`, `Graves`) -> ưu tiên chốt giữ bàn khi máu thấp hoặc cần xoay bài nhanh ở Stage 4.
+  - *Tướng tích lũy từ Stage 2–3:* Như `Thresh` (275–300s *Captivated*), `Gwen` (250 *Fan Cheer*), `Teemo` (900 *Hyperpop Hype*) -> chỉ định hướng khi đã có khung mồi tích lũy từ đầu/giữa trận.
+  - *Tướng nhiều tầng điều kiện (rủi ro cao):* Như `Aphelios 5G` (`Alune 2*` hoặc `Yone 2*`), `Baron Nashor 7G` (60.000 sát thương `Malzahar` + 5 nhạc cụ), `Sona 7G` (Lv10 + 15 *Inspired*) -> tuyệt đối không ép người chơi đang ít máu theo đuổi.
 - **Loại trừ Akali 5G:** Khi đánh form K/DA hướng tới `Akali (K/DA)` (12 sao K/DA), luôn nhắc không được tích đủ 350 Bling của True Damage trước đó (và ngược lại), vì mở khóa một phiên bản sẽ khóa vĩnh viễn phiên bản kia trong trận đấu.
 
 ## 4. Nâng Cap Đội Hình Cấp 9 & Chống Mỏng Tank Tuyến Đầu (`Level 9 Board Cap & Frontline Integrity`)
@@ -51,3 +56,23 @@ Mọi câu trả lời tư vấn chiến thuật, cập nhật dữ liệu (`dat
 ## 8. Bắt Buộc Kèm Mã Đội (`Team Planner Code`) Khi Tư Vấn Đội Hình
 - **Mọi câu trả lời gợi ý đội hình, form bài, hoặc khung Cấp 8/9 BẮT BUỘC phải kèm theo Mã Team Planner Set 19 (`02...TFTSet19`)** để người chơi copy dán thẳng vào client TFT mà không cần hỏi lại.
 - **Cách sinh mã chuẩn:** Luôn chạy `python3 assistant/tft19_cli.py code --comp "<tên>"` hoặc `python3 assistant/tft19_cli.py code --units "<danh sách tướng>"` (dùng `engine/tactical_engine.py`), tuyệt đối không tự bịa chuỗi hex. Nếu khung có 2 biến thể (ví dụ Cấp 8 và Cấp 9), xuất rõ mã cho khung chính (và khung mở rộng nếu khác tướng).
+
+## 9. Minh bạch Nguồn Dữ liệu & Tách bạch Suy luận (`Source Attribution & Inference Discipline`)
+- **Tách bạch Dữ kiện quan sát được vs Suy luận chiến thuật (`Observed vs Inferred`):**
+  - Khi trích dẫn hoặc phân tích nguồn ngoài (`TFTAcademy`, `MetaTFT`, `Tactics.tools`, `Mobalytics`, Patch Notes) hoặc tài liệu nội bộ (`data/*.json`, `docs/*.md`), **CHỈ** gán cho nguồn đó những con số, nhận định, trang bị hoặc lý do được ghi rõ trong nội dung đã đọc.
+  - **Cấm gán ý cho nguồn gốc:** Khi tự giải thích *vì sao* một guide/tác giả chọn hướng build (ví dụ: lý do ghép `Shojin` thay vì `Blue Buff`, lý do xếp bài hoặc đánh giá Tier) mà nguồn không viết ra, BẮT BUỘC phải đánh dấu rõ đó là **suy luận cá nhân** (*"Theo góc nhìn flex..."*, *"Suy luận thêm..."*), tuyệt đối không diễn đạt như thể tác giả/nguồn gốc đã nói điều đó.
+  - **Minh bạch phạm vi & thời điểm số liệu:** Khi đưa số liệu thống kê (`Avg Place`, `Top 4%`, `Winrate`, `Item Delta`), luôn ghi rõ nguồn, phiên bản/thời điểm (PBE hay Live), và thừa nhận thẳng nếu chỉ số cụ thể (như `Item Delta` từng món) chưa được kiểm tra trực tiếp.
+
+## 10. Cào Dữ Liệu Live Theo Đúng Nguồn Được Nhắc (`Targeted Live Scraping`)
+- **Nhắc nguồn nào — chạy ngay tool cào đúng nguồn đó (không dùng `search_web` hay `browser` mò thủ công):** Khi người dùng nhắc tới **TFTAcademy**, **MetaTFT**, hoặc **CoachingTFT** (để tra meta, tier list, đồ, lõi, hoặc cập nhật dữ liệu), BẮT BUỘC chạy ngay lệnh CLI tương ứng bằng `run_command`:
+  - **TFTAcademy:** `python3 assistant/tft19_cli.py scrape --source tftacademy` -> đọc kết quả tại `data/scraped_tftacademy.json`.
+  - **MetaTFT:** `python3 assistant/tft19_cli.py scrape --source metatft` -> đọc kết quả tại `data/scraped_metatft.json`.
+  - **CoachingTFT:** `python3 assistant/tft19_cli.py scrape --source coachingtft` -> đọc kết quả tại `data/scraped_coachingtft.json`.
+  - **Nhiều nguồn cùng lúc:** `--source tftacademy,metatft` hoặc `--source all` (CHỈ dùng `all` khi người dùng yêu cầu tổng hợp/đối chiếu cả 3 nguồn; nếu chỉ nhắc 1 nguồn thì tuyệt đối chỉ cào 1 nguồn đó để tối ưu tốc độ).
+- Có thể truyền thêm `--json` hoặc `--top <N>` (hoặc đọc trực tiếp file `data/scraped_<source>.json` vừa xuất) để lấy chi tiết từng bài đấu, trang bị, lõi và tips trước khi trả lời.
+
+## 11. Lộ trình Lên bài qua Các Giai đoạn (`Stage-by-Stage Progression`)
+- **Stage 2 (`2-1` → `2-7`) — Định hướng đồ Flex & Mở mồi rẻ:** Không chốt cứng 1 đội hình (trừ khi lấy lõi khóa bài ở `2-1`), chỉ ghép nhóm đồ linh hoạt giữ máu và mở khóa các mảnh mồi sớm nếu khớp khung (`Kobuko`, `Ashe`, `Tibbers`, `Evelynn`, hoặc `3 Collab` farm Orb). Nếu cầm `Clear Mind`, chấp nhận mất máu nhẹ vì trống hàng chờ thay vì cố roll/giữ cặp.
+- **Stage 3 (`3-1` → `3-7`) — Phân nhánh nhịp & Tích điều kiện ẩn:** Bài Reroll 1G/2G slow-roll tại Lv5/Lv6; bài Fast 8/9 giữ máu bằng khung sẵn có, không roll cạn vàng và kẹp sẵn hệ để tích tiến trình mở khóa cho Stage 4 (`Classical` -> `Thresh`, `Ionic Spark` -> `Gwen`, `Rock` -> `Vayne`).
+- **Stage 4 (`4-1` → `4-7`) — Điểm gãy Cấp 7 & Chốt Carry 4G ở Cấp 8:** Cấp 7 là ngưỡng mở khóa của đa số tướng 4G — chỉ kích đúng nhiệm vụ Carry/Tank cần dùng, tránh mở nhầm 4G ngoài bài. Lên Cấp 8 (`4-1`/`4-2`), mở 2–3 cửa Carry 4G, chốt theo con ra `2*` trước hoặc mở 1 bước dễ nhất, chuyển đồ và thay dần dàn chắn 1–2G lên 3–4G.
+- **Stage 5+ (`5-1` → End-game) — Nâng Cap Cấp 9 & Xả cạn vàng:** Lên Cấp 9 bổ sung 5G/7G, đảm bảo đủ >= 4 tướng tuyến đầu 3–5G (theo Mục 4), tối ưu đồ Carry tốc đánh bằng `Cuồng Đao Guinsoo` (không lắp `Thief's Gloves` cho chủ lực), và xả sạch vàng từ `5-5` / Stage 6 khi còn 1–2 mạng (`Zero-Gold-Left`).

@@ -34,6 +34,7 @@ sys.path.insert(0, str(BASE_DIR))
 
 from engine.tactical_engine import TFTSet19Engine
 from scrapers.meta_aggregator import LIVE_META_PATH, sync_live_meta
+from scrapers.source_scrapers import format_scrape_summary, run_scrapers
 
 
 def cmd_meta(engine: TFTSet19Engine) -> None:
@@ -490,6 +491,15 @@ def main() -> None:
     p_hist.add_argument("--lcu", action="store_true", help="Đọc trực tiếp từ League/TFT Client đang mở trên máy")
     p_hist.add_argument("--count", type=int, default=3, help="Số trận gần nhất muốn xem")
 
+    p_scrape = sub.add_parser("scrape", help="Cào dữ liệu live theo từng nguồn: tftacademy, metatft, coachingtft")
+    p_scrape.add_argument(
+        "--source", "-s", action="append", required=True,
+        help="Nguồn cần cào: tftacademy, metatft, coachingtft, hoặc all"
+    )
+    p_scrape.add_argument("--top", type=int, default=10, help="Số đội hình top đầu hiển thị (mặc định: 10)")
+    p_scrape.add_argument("--timeout", type=int, default=20, help="HTTP timeout (giây)")
+    p_scrape.add_argument("--json", action="store_true", help="Xuất JSON thay vì tóm tắt")
+
     args = parser.parse_args()
 
     engine = TFTSet19Engine()
@@ -512,6 +522,12 @@ def main() -> None:
         cmd_item(args.query, args.tier)
     elif args.command == "history":
         cmd_history(args.riot_id, args.region, args.lcu, args.count)
+    elif args.command == "scrape":
+        results = run_scrapers(args.source, timeout=args.timeout)
+        if args.json:
+            print(json.dumps(results, indent=2, ensure_ascii=False))
+        else:
+            print(format_scrape_summary(results, top_n=args.top))
     else:
         cmd_meta(engine)
 
