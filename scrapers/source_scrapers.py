@@ -2,7 +2,7 @@
 TFT Set 19: Prismatic Tour — Targeted Live Scrapers (TFTAcademy, MetaTFT, CoachingTFT, DataTFT)
 ===============================================================================================
 Cào dữ liệu meta Set 19 theo từng nguồn được chỉ định (nhắc nguồn nào cào nguồn đó):
-- tftacademy  : https://tftacademy.com/tierlist/comps (SvelteKit JSON guides)
+- tftacademy  : https://tftacademy.com/api/tierlist/comps?set=19 (Direct JSON API)
 - metatft     : https://api-hc.metatft.com/tft-comps-api/comps_data + comps_stats
 - coachingtft : https://api.coachingtft.vn/api/public/tft/comps?set=19
 - datatft     : https://api.datatft.com/team/findTips (Tricks / Tips Set 19)
@@ -14,10 +14,9 @@ import argparse
 import datetime
 import json
 import re
+import urllib.request
 from pathlib import Path
 from typing import Any, Callable, Dict, List, Optional
-
-import requests
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = BASE_DIR / "data"
@@ -70,10 +69,23 @@ def _split_csv_names(raw: str) -> List[str]:
     return [_clean_api_name(part) for part in raw.split(",") if part.strip()]
 
 
-def _http_get(url: str, timeout: int = 20) -> requests.Response:
-    resp = requests.get(url, headers=DEFAULT_HEADERS, timeout=timeout)
-    resp.raise_for_status()
-    return resp
+def _http_get_json(url: str, timeout: int = 20) -> Any:
+    req = urllib.request.Request(url, headers=DEFAULT_HEADERS, method="GET")
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def _http_post_json(
+    url: str,
+    payload: Dict[str, Any],
+    headers: Optional[Dict[str, str]] = None,
+    timeout: int = 20,
+) -> Any:
+    req_headers = {**DEFAULT_HEADERS, "Content-Type": "application/json", **(headers or {})}
+    data = json.dumps(payload).encode("utf-8")
+    req = urllib.request.Request(url, data=data, headers=req_headers, method="POST")
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return json.loads(resp.read().decode("utf-8"))
 
 
 def _save_source_payload(source_id: str, payload: Dict[str, Any]) -> Path:
@@ -88,20 +100,10 @@ def _save_source_payload(source_id: str, payload: Dict[str, Any]) -> Path:
 # 1. TFTAcademy Scraper
 # ---------------------------------------------------------------------------
 def scrape_tftacademy(timeout: int = 20) -> Dict[str, Any]:
-    """Cào bảng xếp hạng & guide Set 19 từ https://tftacademy.com/tierlist/comps."""
+    """Cào bảng xếp hạng & guide Set 19 trực tiếp từ JSON API của TFTAcademy."""
     url = "https://tftacademy.com/tierlist/comps"
-    resp = _http_get(url, timeout=timeout)
-
-    m = re.search(
-        r'<script[^>]*>(\{"status":200,"statusText":"","headers":\{\},"body":.*?\})</script>',
-        resp.text,
-        re.S,
-    )
-    if not m:
-        raise RuntimeError("Không tìm thấy payload SvelteKit JSON trên trang TFTAcademy.")
-
-    outer = json.loads(m.group(1))
-    inner = json.loads(outer["body"])
+    api_url = "https://tftacademy.com/api/tierlist/comps?set=19"
+    inner = _http_get_json(api_url, timeout=timeout)
     raw_guides = inner.get("guides", [])
 
     comps: List[Dict[str, Any]] = []
@@ -182,8 +184,8 @@ def scrape_metatft(timeout: int = 20) -> Dict[str, Any]:
     data_url = "https://api-hc.metatft.com/tft-comps-api/comps_data"
     stats_url = "https://api-hc.metatft.com/tft-comps-api/comps_stats"
 
-    comps_data = _http_get(data_url, timeout=timeout).json()
-    comps_stats = _http_get(stats_url, timeout=timeout).json()
+    comps_data = _http_get_json(data_url, timeout=timeout)
+    comps_stats = _http_get_json(stats_url, timeout=timeout)
 
     results_data = comps_data.get("results", {}).get("data", {})
     cluster_details = results_data.get("cluster_details", {})
@@ -271,9 +273,9 @@ def scrape_coachingtft(timeout: int = 20) -> Dict[str, Any]:
     comps_url = "https://api.coachingtft.vn/api/public/tft/comps?set=19"
     aug_url = "https://api.coachingtft.vn/api/public/tft/augment-tier-list"
 
-    raw_comps = _http_get(comps_url, timeout=timeout).json()
+    raw_comps = _http_get_json(comps_url, timeout=timeout)
     try:
-        raw_aug = _http_get(aug_url, timeout=timeout).json()
+        raw_aug = _http_get_json(aug_url, timeout=timeout)
         set19_aug_tiers = raw_aug.get("set19") or {}
     except Exception:
         set19_aug_tiers = {}
@@ -343,15 +345,12 @@ def scrape_coachingtft(timeout: int = 20) -> Dict[str, Any]:
 def scrape_datatft(timeout: int = 20) -> Dict[str, Any]:
     """Cào danh sách Tricks / Tips Set 19 từ https://api.datatft.com/team/findTips."""
     url = "https://api.datatft.com/team/findTips"
-    headers = {**DEFAULT_HEADERS, "Accept-Language": "en"}
-    resp = requests.post(
+    body = _http_post_json(
         url,
-        json={"gamePlatform": 1, "season": 19},
-        headers=headers,
+        payload={"gamePlatform": 1, "season": 19},
+        headers={"Accept-Language": "en"},
         timeout=timeout,
     )
-    resp.raise_for_status()
-    body = resp.json()
     if body.get("code") != 1:
         raise RuntimeError(f"DataTFT API trả về lỗi: {body.get('message', 'Unknown error')}")
 
