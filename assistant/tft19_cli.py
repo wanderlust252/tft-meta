@@ -381,16 +381,50 @@ def cmd_item(query: str, show_tiers: bool) -> None:
         print(f"❌ Không tìm thấy tướng hoặc trang bị khớp '{query}'.")
 
 
-def cmd_history(riot_id: str, region: str, use_lcu: bool, count: int) -> None:
+def cmd_history(
+    riot_id: str,
+    region: str,
+    use_lcu: bool,
+    count: int,
+    account: str = "",
+    check: bool = False,
+) -> None:
     """Xem lịch sử đấu gần nhất từ Local LCU Client hoặc Riot Official API."""
     from scrapers.riot_match_fetcher import (
+        check_riot_api_key,
         fetch_lcu_matches,
         fetch_riot_api_matches,
         load_dotenv,
+        resolve_riot_account_config,
         summarize_match,
     )
 
     load_dotenv()
+    if check:
+        active_acc = os.environ.get("RIOT_ACTIVE_ACCOUNT", "").strip()
+        print("\n" + "=" * 72)
+        print("🔑 KIỂM TRA TRẠNG THÁI RIOT API KEY (.env)")
+        print("=" * 72)
+        checked_any = False
+        for idx in ("1", "2", "3"):
+            if not (os.environ.get(f"RIOT_API_KEY_{idx}") or os.environ.get(f"RIOT_GAME_NAME_{idx}")):
+                continue
+            checked_any = True
+            cfg = resolve_riot_account_config(account=idx, default_region=region)
+            ok, status_msg = check_riot_api_key(cfg["api_key"], cfg["region"])
+            is_active = " [ĐANG CHỌN]" if active_acc == idx else ""
+            rid = f"{cfg['game_name']}#{cfg['tag_line']}" if cfg["game_name"] and cfg["tag_line"] else "(chưa điền Riot ID)"
+            icon = "✅" if ok else "❌"
+            print(f"{icon} Acc {idx}{is_active}: {rid} | Key: {cfg['key_env_name']} -> {status_msg}")
+        if not checked_any:
+            cfg = resolve_riot_account_config(default_region=region)
+            ok, status_msg = check_riot_api_key(cfg["api_key"], cfg["region"])
+            rid = f"{cfg['game_name']}#{cfg['tag_line']}" if cfg["game_name"] and cfg["tag_line"] else "(chưa điền Riot ID)"
+            icon = "✅" if ok else "❌"
+            print(f"{icon} Default: {rid} | Key: {cfg['key_env_name']} -> {status_msg}")
+        print()
+        return
+
     result = None
     if use_lcu:
         result = fetch_lcu_matches(count=count)
@@ -399,13 +433,30 @@ def cmd_history(riot_id: str, region: str, use_lcu: bool, count: int) -> None:
             print("❌ Riot ID phải có dạng Ten#TAG (ví dụ: TenBan#VN2).")
             return
         name, tag = riot_id.split("#", 1)
-        result = fetch_riot_api_matches(name.strip(), tag.strip(), region=region, count=count)
+        cfg = resolve_riot_account_config(account=account, default_region=region)
+        result = fetch_riot_api_matches(
+            name.strip(),
+            tag.strip(),
+            region=cfg["region"],
+            count=count,
+            account=account,
+        )
     else:
-        env_name = os.environ.get("RIOT_GAME_NAME", "").strip()
-        env_tag = os.environ.get("RIOT_TAG_LINE", "").strip()
-        env_region = os.environ.get("RIOT_REGION", region).strip() or region
-        if env_name and env_tag:
-            result = fetch_riot_api_matches(env_name, env_tag, region=env_region, count=count)
+        cfg = resolve_riot_account_config(account=account, default_region=region)
+        if cfg["game_name"] and cfg["tag_line"]:
+            result = fetch_riot_api_matches(
+                cfg["game_name"],
+                cfg["tag_line"],
+                region=cfg["region"],
+                count=count,
+                account=account,
+            )
+        elif cfg["account"]:
+            print(
+                f"❌ Acc {cfg['account']} chưa có RIOT_GAME_NAME_{cfg['account']} / RIOT_TAG_LINE_{cfg['account']} trong .env.\n"
+                f"   Hãy điền vào .env hoặc truyền trực tiếp: --riot-id 'Ten#TAG' --account {cfg['account']}"
+            )
+            return
         else:
             result = fetch_lcu_matches(count=count)
 
@@ -490,6 +541,8 @@ def main() -> None:
     p_hist.add_argument("--region", type=str, default="sea", help="Khu vực match routing: sea, asia, americas, europe")
     p_hist.add_argument("--lcu", action="store_true", help="Đọc trực tiếp từ League/TFT Client đang mở trên máy")
     p_hist.add_argument("--count", type=int, default=3, help="Số trận gần nhất muốn xem")
+    p_hist.add_argument("--account", "-a", type=str, default="", help="Chọn tài khoản trong .env (vd: '1' hoặc '2')")
+    p_hist.add_argument("--check", action="store_true", help="Kiểm tra hạn sử dụng API Key của các tài khoản trong .env")
 
     p_scrape = sub.add_parser("scrape", help="Cào dữ liệu live theo từng nguồn: tftacademy, metatft, coachingtft, datatft")
     p_scrape.add_argument(
@@ -521,7 +574,7 @@ def main() -> None:
     elif args.command == "item":
         cmd_item(args.query, args.tier)
     elif args.command == "history":
-        cmd_history(args.riot_id, args.region, args.lcu, args.count)
+        cmd_history(args.riot_id, args.region, args.lcu, args.count, args.account, args.check)
     elif args.command == "scrape":
         results = run_scrapers(args.source, timeout=args.timeout)
         if args.json:

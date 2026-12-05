@@ -1,10 +1,84 @@
 {
   "source": "datatft",
   "source_url": "https://www.datatft.com/tip",
-  "scraped_at": "2026-12-04T01:48:21.340005+00:00",
+  "scraped_at": "2026-12-05T03:09:06.816212+00:00",
   "set": "TFTSet19",
-  "total_tips": 28,
+  "total_tips": 31,
   "tips": [
+    {
+      "id": 2482,
+      "types": [
+        "unit"
+      ],
+      "labels": [
+        {
+          "type": "hero",
+          "key": "DA_Seraphine19_Indie",
+          "name": "Seraphine19_Indie"
+        }
+      ],
+      "description": "Rift vs. Soda differences:\nIn TFT, Seraphine grants a champion after each player combat round, 5 times per stage.\nIn Soda, Seraphine doesn't count the round before a Riftbeast, granting 4 times per stage.\n\nSeraphine's trait Indie Musician: After combat, [Seraphine] attracts new fans, granting you 1 random champion.",
+      "author": "云顶精神力",
+      "update_time": "2026-12-04T14:55:21",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2483,
+      "types": [
+        "unit",
+        "trait"
+      ],
+      "labels": [
+        {
+          "type": "hero",
+          "key": "DA_Seraphine19_Indie",
+          "name": "Seraphine19_Indie"
+        }
+      ],
+      "description": "Differences between TFT and Wild Rift:\nIn TFT, Seraphine's per-stage champion distribution is cost-capped.\nIn Wild Rift, Seraphine's champion distribution has no cap, and the average value of each distribution is higher than in TFT.\n\nSeraphine's trait, Independent Musician: After combat, [Seraphine] attracts new fans, granting you 1 random champion.",
+      "author": "云顶精神力",
+      "update_time": "2026-12-04T14:55:07",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2484,
+      "types": [
+        "unit",
+        "trait"
+      ],
+      "labels": [
+        {
+          "type": "hero",
+          "key": "DA_Seraphine19_Indie",
+          "name": "Seraphine19_Indie"
+        },
+        {
+          "type": "trait",
+          "key": "DA_Seraphine19_IndieTrait",
+          "name": "Seraphine19_IndieTrait"
+        },
+        {
+          "type": "trait",
+          "key": "DA_Seraphine19_RisingStarTrait",
+          "name": "Seraphine19_RisingStarTrait"
+        },
+        {
+          "type": "trait",
+          "key": "DA_Seraphine19_SuperstarTrait",
+          "name": "Seraphine19_SuperstarTrait"
+        }
+      ],
+      "description": "Cloud vs. Sha differences:\nTFT Seraphine grants an Artifact Anvil and 5 gold on the fourth 3-star champion\nWild Rift Seraphine grants a Thief's Gloves on the fourth 3-star champion\n\nSeraphine's trait, Indie Musician: When you upgrade 1 champion to 3-star, she becomes \"Rising Star\", upgrading her ability and bringing you exclusive subscriber rewards.\nAfter upgrading 4 champions to 3-star, she becomes \"Superstar\"!",
+      "author": "云顶精神力",
+      "update_time": "2026-12-04T14:54:20",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
     {
       "id": 2460,
       "types": [
@@ -94,22 +168,32 @@
       "comment": ""
     },
     {
-      "id": 2457,
+      "id": 2459,
       "types": [
-        "augment"
+        "item"
       ],
       "labels": [
         {
-          "type": "hex",
-          "key": "DA_InvestedPlus",
-          "name": "InvestedPlus"
+          "type": "equip",
+          "key": "DA_Artifact_BlightingJewel",
+          "name": "Artifact_BlightingJewel"
+        },
+        {
+          "type": "equip",
+          "key": "DA_VoidStaff",
+          "name": "VoidStaff"
+        },
+        {
+          "type": "equip",
+          "key": "DA_IonicSpark",
+          "name": "IonicSpark"
         }
       ],
-      "description": "Investment: Investment must reach 80 gold at round settlement to grant 3 refreshes, not at the start of combat prep.\nCurrently, refreshes are settled before interest.\n\nInvestment: At the start of each round, for every 10 gold you have above 50, gain 1 shop refresh (up to 80 gold).",
-      "author": "王守仁",
+      "description": "Cloud vs Mobile difference:\nOn TFT (Cloud), Blighting Jewel has a bug with percent MR shred - it calculates the percentage MR shred first, then Blighting Jewel's flat MR reduction. Using Void Staff or Ionic Spark can help Blighting Jewel directly reduce a large amount of enemy MR.\nOn Mobile (Tactics), Blighting Jewel interacts normally with MR shred - flat MR reduction is calculated first, then percentage MR shred. Usually you don't run both at the same time.",
+      "author": "沈小夏-海克斯评价",
       "update_time": "2026-12-02T17:26:06",
       "likes": 0,
-      "vip": true,
+      "vip": false,
       "comment": ""
     },
     {
@@ -291,35 +375,6 @@
       "comment": ""
     },
     {
-      "id": 2459,
-      "types": [
-        "item"
-      ],
-      "labels": [
-        {
-          "type": "equip",
-          "key": "DA_Artifact_BlightingJewel",
-          "name": "Artifact_BlightingJewel"
-        },
-        {
-          "type": "equip",
-          "key": "DA_VoidStaff",
-          "name": "VoidStaff"
-        },
-        {
-          "type": "equip",
-          "key": "DA_IonicSpark",
-          "name": "IonicSpark"
-        }
-      ],
-      "description": "Cloud vs Mobile difference:\nOn TFT (Cloud), Blighting Jewel has a bug with percent MR shred - it calculates the percentage MR shred first, then Blighting Jewel's flat MR reduction. Using Void Staff or Ionic Spark can help Blighting Jewel directly reduce a large amount of enemy MR.\nOn Mobile (Tactics), Blighting Jewel interacts normally with MR shred - flat MR reduction is calculated first, then percentage MR shred. Usually you don't run both at the same time.",
-      "author": "沈小夏-海克斯评价",
-      "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
-      "vip": false,
-      "comment": ""
-    },
-    {
       "id": 2438,
       "types": [
         "item"
@@ -341,6 +396,25 @@
       "update_time": "2026-12-02T17:26:06",
       "likes": 0,
       "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2457,
+      "types": [
+        "augment"
+      ],
+      "labels": [
+        {
+          "type": "hex",
+          "key": "DA_InvestedPlus",
+          "name": "InvestedPlus"
+        }
+      ],
+      "description": "Investment: Investment must reach 80 gold at round settlement to grant 3 refreshes, not at the start of combat prep.\nCurrently, refreshes are settled before interest.\n\nInvestment: At the start of each round, for every 10 gold you have above 50, gain 1 shop refresh (up to 80 gold).",
+      "author": "王守仁",
+      "update_time": "2026-12-02T17:26:06",
+      "likes": 0,
+      "vip": true,
       "comment": ""
     },
     {

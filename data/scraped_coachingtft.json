@@ -1,15 +1,15 @@
 {
   "source": "coachingtft",
   "source_url": "https://coachingtft.vn",
-  "scraped_at": "2026-12-04T01:48:21.054125+00:00",
+  "scraped_at": "2026-12-05T03:09:06.521939+00:00",
   "set": "TFTSet19",
-  "total_comps": 39,
+  "total_comps": 41,
   "comps": [
     {
       "id": "613",
       "name": "Ahri Biên Đạo",
       "patch": "19.1",
-      "tier": "A",
+      "tier": "S",
       "category": "fast-8",
       "level_plan": "Cấp 8",
       "difficulty": "Trung bình",
@@ -17,20 +17,23 @@
       "style": "Đội hình fast 8 xoay quanh Ahri. Cuối game kẹp Mundo/Nidalee để hoàn thiện đội hình.",
       "champions": [
         "Garen",
-        "Leona",
         "KSante",
+        "Leona",
+        "Nidalee",
         "Viego",
         "Yone",
-        "Alune",
         "Malzahar",
+        "Alune",
         "Ahri"
       ],
       "traits": [
         "Spellweaver 2",
+        "Adaptor 1",
         "Arbiter 1",
         "Attuned 1",
         "Blossom 1",
         "Lunar 1",
+        "Primal 1",
         "Vanguard 1"
       ],
       "item_priorities": [
@@ -67,8 +70,8 @@
           "role": "Phụ sát thương",
           "items": [
             "Ngọn Giáo Shojin",
-            "Găng Bảo Thạch",
-            "Quỷ Thư Morello"
+            "Quỷ Thư Morello",
+            "Trượng Hư Vô"
           ],
           "alt_items": [
             "Bùa Đỏ",
@@ -82,7 +85,11 @@
           "items": [
             "Lõi Bình Minh|Ngọn Giáo Shojin|Găng Bảo Thạch"
           ],
-          "alt_items": []
+          "alt_items": [
+            "Khế Ước Vĩnh Hằng|Ngọn Giáo Shojin|Găng Bảo Thạch",
+            "Đá Hắc Hóa|Ngọn Giáo Shojin|Găng Bảo Thạch",
+            "Thánh Kiếm Manazane|Găng Bảo Thạch|Mũ Phù Thủy Rabadon"
+          ]
         }
       ],
       "augments": [
@@ -107,6 +114,123 @@
       ],
       "conditions": [],
       "guide": "Đội hình fast 8 xoay quanh Ahri. Cuối game kẹp Mundo/Nidalee để hoàn thiện đội hình.",
+      "rank_avg": 0.0,
+      "pick_rate": 0.0,
+      "win_rate": 0.0,
+      "top4_rate": 0.0
+    },
+    {
+      "id": "574",
+      "name": "K/DA Reroll",
+      "patch": "19.1",
+      "tier": "S",
+      "category": "reroll",
+      "level_plan": "Cấp 5",
+      "difficulty": "Trung bình",
+      "damage_type": "AP",
+      "style": "Đội hình reroll K/DA ở cấp thấp 4/5/6 lên 3*, sau đó up cấp 7 roll nốt Evelynn 3*, đạt đủ 15 cấp sao K/DA để đạt đỉnh sức mạnh đội hình. Ưu tiên chơi với ấn K/DA đầu game.",
+      "champions": [
+        "Evelynn",
+        "Gragas",
+        "Leona",
+        "Akali",
+        "Lillia",
+        "Ekko",
+        "Seraphine",
+        "Neeko"
+      ],
+      "traits": [
+        "Arbiter 1",
+        "Brawler 1",
+        "Defender 1",
+        "Fae 1",
+        "Marauder 1",
+        "N.O.V.A. 1",
+        "Psionic 1",
+        "Vanguard 1"
+      ],
+      "item_priorities": [
+        {
+          "champion": "Gragas",
+          "role": "Chống chịu",
+          "items": [
+            "Thú Tượng Thạch Giáp",
+            "Giáp Máu Warmog",
+            "Giáp Tâm Linh"
+          ],
+          "alt_items": [
+            "Vương Miện Hộ Vệ",
+            "Lời Thề Hộ Vệ",
+            "Trái Tim Kiên Định"
+          ]
+        },
+        {
+          "champion": "Evelynn",
+          "role": "Chủ lực",
+          "items": [
+            "Ngọn Giáo Shojin",
+            "Găng Bảo Thạch",
+            "Chùy Phá Vệ"
+          ],
+          "alt_items": [
+            "Bùa Xanh",
+            "Mũ Phù Thủy Rabadon",
+            "Diệt Khổng Lồ"
+          ]
+        },
+        {
+          "champion": "Seraphine",
+          "role": "Phụ sát thương",
+          "items": [
+            "Ngọn Giáo Shojin",
+            "Trượng Hư Vô",
+            "Quỷ Thư Morello"
+          ],
+          "alt_items": [
+            "Găng Bảo Thạch",
+            "Bùa Đỏ",
+            "Bùa Xanh"
+          ]
+        },
+        {
+          "champion": "Seraphine",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Ấn K/DA|Trượng Hư Vô|Quỷ Thư Morello"
+          ],
+          "alt_items": []
+        },
+        {
+          "champion": "Gragas",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Giáp Đại Hãn|Thú Tượng Thạch Giáp|Giáp Máu Warmog"
+          ],
+          "alt_items": []
+        }
+      ],
+      "augments": [
+        {
+          "name": "Kết Nối Gián Đoạn",
+          "tier": "silver",
+          "round": "2.1",
+          "rank": "S"
+        },
+        {
+          "name": "Sức Mạnh Siêu Sao",
+          "tier": "gold",
+          "round": "3.2",
+          "rank": "S"
+        },
+        {
+          "name": "Túi Đồ Siêu Hùng++",
+          "tier": "gold",
+          "round": "4.2",
+          "rank": "S"
+        }
+      ],
+      "conditions": [],
+      "guide": "Đội hình reroll K/DA ở cấp thấp 4/5/6 lên 3*, sau đó up cấp 7 roll nốt Evelynn 3*, đạt đủ 15 cấp sao K/DA để đạt đỉnh sức mạnh đội hình. Ưu tiên chơi với ấn K/DA đầu game.",
       "rank_avg": 0.0,
       "pick_rate": 0.0,
       "win_rate": 0.0,
@@ -150,7 +274,7 @@
           "items": [
             "Thú Tượng Thạch Giáp",
             "Giáp Máu Warmog",
-            "Giáp Vai"
+            "Vương Miện Hộ Vệ"
           ],
           "alt_items": [
             "Giáp Tâm Linh",
@@ -185,6 +309,22 @@
             "Quyền Trượng Thiên Thần",
             "Chùy Phá Vệ"
           ]
+        },
+        {
+          "champion": "Yuumi",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Ấn Beach Pop|Trượng Hư Vô|Quỷ Thư Morello"
+          ],
+          "alt_items": []
+        },
+        {
+          "champion": "Taliyah",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Ấn Renegade|Ngọn Giáo Shojin|Găng Bảo Thạch"
+          ],
+          "alt_items": []
         }
       ],
       "augments": [
@@ -310,7 +450,7 @@
           "items": [
             "Giáp Đại Hãn|Thú Tượng Thạch Giáp|Giáp Tâm Linh",
             "Huy Hiệu Thánh Khiên|Thú Tượng Thạch Giáp|Giáp Tâm Linh",
-            "Thú Tượng Thạch Giáp Ánh Sáng|Thú Tượng Thạch Giáp|Giáp Tâm Linh"
+            "Găng Hư Không|Thú Tượng Thạch Giáp|Giáp Máu Warmog"
           ],
           "alt_items": []
         },
@@ -319,36 +459,29 @@
           "role": "Tướng cầm Tạo Tác",
           "items": [
             "Dao Điện Statikk|Cuồng Đao Guinsoo|Găng Bảo Thạch",
-            "Chùy Đoản Côn Ánh Sáng|Cuồng Đao Guinsoo|Găng Bảo Thạch"
+            "Kiếm Tai Ương|Cuồng Đao Guinsoo|Găng Bảo Thạch"
           ],
-          "alt_items": []
+          "alt_items": [
+            "Kiếm Của Tay Bạc|Cuồng Đao Guinsoo|Găng Bảo Thạch"
+          ]
         },
         {
           "champion": "Seraphine",
           "role": "Tướng cầm Tạo Tác",
           "items": [
-            "Đá Hắc Hóa|Ngọn Giáo Shojin|Găng Bảo Thạch",
-            "Khế Ước Vĩnh Hằng|Ngọn Giáo Shojin|Găng Bảo Thạch",
-            "Mũ Phù Thủy Rabadon Ánh Sáng|Ngọn Giáo Shojin|Găng Bảo Thạch"
+            "Đá Hắc Hóa|Trượng Hư Vô|Quỷ Thư Morello"
           ],
-          "alt_items": []
+          "alt_items": [
+            "Lõi Bình Minh|Trượng Hư Vô|Quỷ Thư Morello",
+            "Thánh Kiếm Manazane|Trượng Hư Vô|Quỷ Thư Morello",
+            "Khế Ước Vĩnh Hằng|Trượng Hư Vô|Quỷ Thư Morello"
+          ]
         },
         {
           "champion": "Teemo",
           "role": "Tướng cầm Tạo Tác",
           "items": [
-            "Đá Hắc Hóa|Trượng Hư Vô|Quỷ Thư Morello",
-            "Ấn Swiftstriker",
-            "Ấn Arcanist",
-            "Ấn Choreographer"
-          ],
-          "alt_items": []
-        },
-        {
-          "champion": "Garen",
-          "role": "Tướng cầm Tạo Tác",
-          "items": [
-            "Ấn Frontman"
+            "Đá Hắc Hóa|Ngọn Giáo Shojin|Găng Bảo Thạch"
           ],
           "alt_items": []
         }
@@ -430,11 +563,11 @@
           "role": "Phụ sát thương",
           "items": [
             "Bùa Xanh",
-            "Găng Bảo Thạch",
+            "Mũ Thích Nghi",
             "Quỷ Thư Morello"
           ],
           "alt_items": [
-            "Mũ Thích Nghi",
+            "Găng Bảo Thạch",
             "Mũ Phù Thủy Rabadon",
             "Bùa Đỏ"
           ]
@@ -458,26 +591,29 @@
           "role": "Tướng cầm Tạo Tác",
           "items": [
             "Đại Bác Hải Tặc|Vô Cực Kiếm|Cung Xanh",
-            "Ấn Hitmaker",
-            "Ấn Slayer"
+            "Ấn Hitmaker|Vô Cực Kiếm|Gươm Tử Thần",
+            "Ấn Slayer|Vô Cực Kiếm|Cung Xanh"
           ],
-          "alt_items": []
+          "alt_items": [
+            "Pháo Xương Cá|Vô Cực Kiếm|Cung Xanh"
+          ]
         },
         {
           "champion": "Thresh",
           "role": "Tướng cầm Tạo Tác",
           "items": [
-            "Giáp Đại Hãn|Thú Tượng Thạch Giáp|Giáp Tâm Linh",
-            "Thú Tượng Thạch Giáp Ánh Sáng|Giáp Tâm Linh|Vương Miện Hộ Vệ"
+            "Giáp Đại Hãn|Thú Tượng Thạch Giáp|Giáp Tâm Linh"
           ],
-          "alt_items": []
+          "alt_items": [
+            "Bất Khuất|Thú Tượng Thạch Giáp|Giáp Tâm Linh"
+          ]
         },
         {
           "champion": "Vladimir",
           "role": "Tướng cầm Tạo Tác",
           "items": [
-            "Đá Hắc Hóa|Găng Bảo Thạch|Quỷ Thư Morello",
-            "Ấn Slayer"
+            "Đá Hắc Hóa|Bùa Xanh|Quỷ Thư Morello",
+            "Ấn Slayer|Bùa Xanh|Quỷ Thư Morello"
           ],
           "alt_items": []
         },
@@ -485,8 +621,8 @@
           "champion": "Smeech",
           "role": "Tướng cầm Tạo Tác",
           "items": [
-            "Ấn Hitmaker",
-            "Ấn Classical"
+            "Ấn Hitmaker|Huyết Kiếm|Móng Vuốt Sterak",
+            "Ấn Classical|Huyết Kiếm|Móng Vuốt Sterak"
           ],
           "alt_items": []
         }
@@ -519,60 +655,56 @@
       "top4_rate": 0.0
     },
     {
-      "id": "609",
-      "name": "Jinx Jazz",
+      "id": "620",
+      "name": "Kayle Jazz",
       "patch": "19.1",
       "tier": "A",
       "category": "fast-8",
       "level_plan": "Cấp 8",
       "difficulty": "Trung bình",
       "damage_type": "HYBRID",
-      "style": "Đội hình fast 8 kích hoạt nhiều tộc hệ với Jazz.",
+      "style": "Đội hình Kayle Jazz ổn định ở 8, ưu tiên chơi với chuỗi thắng giai đoạn đầu game. Khi đã ổn định thì đẩy cấp 9 mở khóa Smeech: kẹp thêm Heartsteel.",
       "champions": [
-        "Shyvana",
-        "Annie",
+        "Olaf",
         "Galio",
-        "Braum",
-        "Jinx",
-        "Smeech",
+        "Swain",
+        "Locke",
+        "Yorick",
+        "Bard",
         "Mel",
-        "Lucian",
-        "Yuumi"
+        "Kayle"
       ],
       "traits": [
-        "Anima 1",
-        "Challenger 1",
+        "Blossom 1",
+        "Conduit 1",
+        "Juggernaut 1",
         "Mecha 1",
+        "Meeple 1",
+        "Rapidfire 1",
+        "Solar 1",
+        "Summoner 1",
         "Voyager 1"
       ],
       "item_priorities": [
         {
-          "champion": "Shyvana",
-          "role": "Chống chịu",
-          "items": [
-            "Thú Tượng Thạch Giáp",
-            "Giáp Tâm Linh",
-            "Vương Miện Hộ Vệ"
-          ],
-          "alt_items": [
-            "Giáp Máu Warmog",
-            "Lời Thề Hộ Vệ",
-            "Trái Tim Kiên Định"
-          ]
-        },
-        {
-          "champion": "Jinx",
+          "champion": "Kayle",
           "role": "Chủ lực",
           "items": [
             "Cuồng Đao Guinsoo",
-            "Cung Xanh",
-            "Vô Cực Kiếm"
+            "Găng Bảo Thạch",
+            "Chùy Phá Vệ"
           ],
-          "alt_items": [
-            "Thịnh Nộ Thủy Quái",
-            "Gươm Tử Thần",
-            "Diệt Khổng Lồ"
-          ]
+          "alt_items": []
+        },
+        {
+          "champion": "Yorick",
+          "role": "Chống chịu",
+          "items": [
+            "Thú Tượng Thạch Giáp",
+            "Thú Tượng Thạch Giáp",
+            "Lời Thề Hộ Vệ"
+          ],
+          "alt_items": []
         },
         {
           "champion": "Mel",
@@ -582,155 +714,19 @@
             "Trượng Hư Vô",
             "Quỷ Thư Morello"
           ],
-          "alt_items": [
-            "Mũ Thích Nghi",
-            "Mũ Phù Thủy Rabadon",
-            "Bùa Đỏ"
-          ]
-        }
-      ],
-      "augments": [
-        {
-          "name": "Xúc Xắc Hoành Tráng",
-          "tier": "gold",
-          "round": "2.1",
-          "rank": "S"
-        },
-        {
-          "name": "Trung Tâm Thương Mại",
-          "tier": "prismatic",
-          "round": "3.2",
-          "rank": "S"
-        },
-        {
-          "name": "Hạ Đo Ván",
-          "tier": "gold",
-          "round": "4.2",
-          "rank": "S"
-        }
-      ],
-      "conditions": [],
-      "guide": "Đội hình fast 8 kích hoạt nhiều tộc hệ với Jazz.",
-      "rank_avg": 0.0,
-      "pick_rate": 0.0,
-      "win_rate": 0.0,
-      "top4_rate": 0.0
-    },
-    {
-      "id": "564",
-      "name": "Malzahar Phi Thường",
-      "patch": "19.1",
-      "tier": "A",
-      "category": "reroll",
-      "level_plan": "Cấp 7",
-      "difficulty": "Trung bình",
-      "damage_type": "HYBRID",
-      "style": "Ưu tiên 3 trang bị sát thương cho Malzahar để tích sát thương, roll ở 7 để nâng cấp 3 sao và hoàn thành nhiệm vụ tìm 5 Nhạc cụ để mở khóa Baron ở cuối game. (Không ưu tiên trang bị Giảm KP nhờ kỹ năng của Malzahar)",
-      "champions": [
-        "Amumu",
-        "Ekko",
-        "Neeko",
-        "Lux",
-        "Dr Mundo",
-        "Baron Nashor",
-        "Alune",
-        "Malzahar"
-      ],
-      "traits": [
-        "Attuned 1",
-        "Avatar 1",
-        "Inferno 1",
-        "Juggernaut 1",
-        "Lunar 1",
-        "Spellweaver 1"
-      ],
-      "item_priorities": [
-        {
-          "champion": "Amumu",
-          "role": "Chống chịu",
-          "items": [
-            "Thú Tượng Thạch Giáp",
-            "Giáp Máu Warmog",
-            "Vương Miện Hộ Vệ"
-          ],
-          "alt_items": [
-            "Mũ Thích Nghi",
-            "Giáp Tâm Linh",
-            "Lời Thề Hộ Vệ"
-          ]
-        },
-        {
-          "champion": "Malzahar",
-          "role": "Chủ lực",
-          "items": [
-            "Găng Bảo Thạch",
-            "Mũ Phù Thủy Rabadon",
-            "Kiếm Súng Hextech"
-          ],
-          "alt_items": [
-            "Chùy Phá Vệ",
-            "Diệt Khổng Lồ",
-            "Quyền Trượng Thiên Thần"
-          ]
-        },
-        {
-          "champion": "BaronNashor",
-          "role": "Phụ sát thương",
-          "items": [
-            "Vô Cực Kiếm",
-            "Bàn Tay Công Lý",
-            "Gươm Tử Thần"
-          ],
           "alt_items": []
-        },
-        {
-          "champion": "Braum",
-          "role": "Phụ chống chịu",
-          "items": [
-            "Thú Tượng Thạch Giáp",
-            "Giáp Máu Warmog",
-            "Giáp Tâm Linh"
-          ],
-          "alt_items": [
-            "Giáp Lửa",
-            "Vương Miện Hộ Vệ",
-            "Lời Thề Hộ Vệ"
-          ]
-        },
-        {
-          "champion": "Amumu",
-          "role": "Tướng cầm Tạo Tác",
-          "items": [
-            "Ấn Prodigy|Thú Tượng Thạch Giáp|Giáp Tâm Linh",
-            "Kính Nhắm Ma Pháp|Lời Thề Hộ Vệ|Lời Thề Hộ Vệ"
-          ],
-          "alt_items": [
-            "Ấn Juggernaut|Thú Tượng Thạch Giáp|Giáp Tâm Linh",
-            "Huy Hiệu Thánh Khiên|Thú Tượng Thạch Giáp|Giáp Tâm Linh"
-          ]
-        },
-        {
-          "champion": "Malzahar",
-          "role": "Tướng cầm Tạo Tác",
-          "items": [
-            "Găng Bảo Thạch Ánh Sáng|Chùy Phá Vệ|Kiếm Súng Hextech",
-            "Chùy Đoản Côn Ánh Sáng|Găng Bảo Thạch|Kiếm Súng Hextech"
-          ],
-          "alt_items": [
-            "Khế Ước Vĩnh Hằng|Găng Bảo Thạch|Chùy Phá Vệ"
-          ]
         }
       ],
       "augments": [
         {
-          "name": "Túi Đồ Siêu Hùng++",
-          "tier": "gold",
+          "name": "Tinh Túy Kim Long",
+          "tier": "prismatic",
           "round": "2.1",
           "rank": "S"
         },
         {
-          "name": "Xây Dựng Đội Hình",
-          "tier": "silver",
+          "name": "Song Sát Tốc Hành",
+          "tier": "gold",
           "round": "3.2",
           "rank": "S"
         },
@@ -742,41 +738,40 @@
         }
       ],
       "conditions": [],
-      "guide": "Ưu tiên 3 trang bị sát thương cho Malzahar để tích sát thương, roll ở 7 để nâng cấp 3 sao và hoàn thành nhiệm vụ tìm 5 Nhạc cụ để mở khóa Baron ở cuối game. (Không ưu tiên trang bị Giảm KP nhờ kỹ năng của Malzahar)",
+      "guide": "Đội hình Kayle Jazz ổn định ở 8, ưu tiên chơi với chuỗi thắng giai đoạn đầu game. Khi đã ổn định thì đẩy cấp 9 mở khóa Smeech: kẹp thêm Heartsteel.",
       "rank_avg": 0.0,
       "pick_rate": 0.0,
       "win_rate": 0.0,
       "top4_rate": 0.0
     },
     {
-      "id": "574",
-      "name": "Neeko K/DA",
+      "id": "619",
+      "name": "Qiyana Ngoại Đạo",
       "patch": "19.1",
       "tier": "A",
       "category": "reroll",
-      "level_plan": "Cấp 5",
+      "level_plan": "Cấp 6",
       "difficulty": "Trung bình",
-      "damage_type": "AP",
-      "style": "Đội hình reroll Neeko ở cấp thấp 4/5/6 lên 3*, sau đó up cấp hoàn thiện đội hình với các tướng K/DA khác để kích mốc cao.",
+      "damage_type": "HYBRID",
+      "style": "Đội hình Reroll xoay quanh Qiyana, có thể chơi với form Evelynn Gragas hoặc Samira.",
       "champions": [
-        "Evelynn",
+        "Qiyana",
         "Gragas",
-        "Leona",
-        "Ekko",
-        "Lillia",
-        "Neeko",
-        "Seraphine",
-        "Kaisa"
+        "KSante",
+        "Kennen",
+        "Evelynn",
+        "Graves",
+        "Aurora",
+        "Ekko"
       ],
       "traits": [
-        "Arbiter 1",
+        "Anima 1",
         "Brawler 1",
-        "Dark Star 1",
-        "Defender 1",
-        "Fae 1",
+        "Executioner 1",
+        "Factory New 1",
+        "Inferno 1",
         "Psionic 1",
-        "Rogue 1",
-        "Vanguard 1"
+        "Voyager 1"
       ],
       "item_priorities": [
         {
@@ -784,82 +779,74 @@
           "role": "Chống chịu",
           "items": [
             "Thú Tượng Thạch Giáp",
-            "Giáp Máu Warmog",
-            "Giáp Tâm Linh"
+            "Giáp Tâm Linh",
+            "Vương Miện Hộ Vệ"
           ],
           "alt_items": [
-            "Vương Miện Hộ Vệ",
-            "Lời Thề Hộ Vệ",
-            "Trái Tim Kiên Định"
+            "Giáp Vai",
+            "Nỏ Sét Ionic",
+            "Giáp Lửa"
           ]
         },
         {
-          "champion": "Neeko",
+          "champion": "Qiyana",
           "role": "Chủ lực",
           "items": [
-            "Ngọn Giáo Shojin",
-            "Găng Bảo Thạch",
+            "Áo Choàng Bóng Tối",
+            "Bàn Tay Công Lý",
             "Chùy Phá Vệ"
           ],
           "alt_items": [
-            "Bùa Xanh",
-            "Mũ Phù Thủy Rabadon",
-            "Diệt Khổng Lồ"
+            "Gươm Tử Thần",
+            "Vô Cực Kiếm",
+            "Huyết Kiếm"
           ]
         },
         {
-          "champion": "Seraphine",
+          "champion": "Evelynn",
           "role": "Phụ sát thương",
           "items": [
-            "Ngọn Giáo Shojin",
-            "Trượng Hư Vô",
-            "Quỷ Thư Morello"
+            "Mũ Phù Thủy Rabadon",
+            "Chùy Phá Vệ",
+            "Bàn Tay Công Lý"
           ],
           "alt_items": [
-            "Găng Bảo Thạch",
-            "Bùa Đỏ",
-            "Bùa Xanh"
+            "Nanh Nashor",
+            "Diệt Khổng Lồ",
+            "Găng Bảo Thạch"
           ]
         },
         {
-          "champion": "Neeko",
+          "champion": "Qiyana",
           "role": "Tướng cầm Tạo Tác",
           "items": [
-            "Lõi Bình Minh|Ngọn Giáo Shojin|Găng Bảo Thạch"
-          ],
-          "alt_items": []
-        },
-        {
-          "champion": "Seraphine",
-          "role": "Tướng cầm Tạo Tác",
-          "items": [
-            "Ấn K/DA|Trượng Hư Vô|Quỷ Thư Morello"
+            "Ấn K/DA|Áo Choàng Bóng Tối|Bàn Tay Công Lý"
           ],
           "alt_items": []
         }
       ],
       "augments": [
         {
-          "name": "Kết Nối Gián Đoạn",
-          "tier": "silver",
+          "name": "Chơi Lớn",
+          "tier": "gold",
           "round": "2.1",
           "rank": "S"
         },
         {
-          "name": "Sức Mạnh Siêu Sao",
+          "name": "Thợ Rèn Kiếm",
           "tier": "gold",
           "round": "3.2",
           "rank": "S"
         },
         {
-          "name": "Túi Đồ Siêu Hùng++",
-          "tier": "gold",
+          "name": "Báo Oán",
+          "tier": "prismatic",
           "round": "4.2",
           "rank": "S"
         }
       ],
       "conditions": [],
-      "guide": "Đội hình reroll Neeko ở cấp thấp 4/5/6 lên 3*, sau đó up cấp hoàn thiện đội hình với các tướng K/DA khác để kích mốc cao.",
+      "guide": "Đội hình Reroll xoay quanh Qiyana, có thể chơi với form Evelynn Gragas hoặc Samira.",
       "rank_avg": 0.0,
       "pick_rate": 0.0,
       "win_rate": 0.0,
@@ -938,6 +925,24 @@
             "Thịnh Nộ Thủy Quái",
             "Vô Cực Kiếm",
             "Gươm Tử Thần"
+          ]
+        },
+        {
+          "champion": "Renekton",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Đại Bác Hải Tặc|Vô Cực Kiếm|Bàn Tay Công Lý"
+          ],
+          "alt_items": [
+            "Vũ Khúc Tử Thần|Vô Cực Kiếm|Bàn Tay Công Lý"
+          ]
+        },
+        {
+          "champion": "Ashe",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [],
+          "alt_items": [
+            "Đao Chớp|Cung Xanh|Bùa Đỏ"
           ]
         }
       ],
@@ -1043,6 +1048,14 @@
             "Vô Cực Kiếm",
             "Gươm Tử Thần"
           ]
+        },
+        {
+          "champion": "Sett",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [],
+          "alt_items": [
+            "Chùy Bạch Ngân|Vô Cực Kiếm|Bùa Xanh"
+          ]
         }
       ],
       "augments": [
@@ -1104,7 +1117,7 @@
       ],
       "item_priorities": [
         {
-          "champion": "Yorick",
+          "champion": "Zac",
           "role": "Chống chịu",
           "items": [
             "Thú Tượng Thạch Giáp",
@@ -1143,6 +1156,26 @@
             "Kiếm Súng Hextech",
             "Vô Cực Kiếm",
             "Gươm Tử Thần"
+          ]
+        },
+        {
+          "champion": "Vayne",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Đại Bác Hải Tặc|Cuồng Đao Guinsoo|Vô Cực Kiếm",
+            "Cuồng Đao Guinsoo Ánh Sáng|Thịnh Nộ Thủy Quái|Vô Cực Kiếm"
+          ],
+          "alt_items": [
+            "Kiếm Của Tay Bạc|Cuồng Đao Guinsoo|Thịnh Nộ Thủy Quái",
+            "Đao Chớp|Cuồng Đao Guinsoo|Thịnh Nộ Thủy Quái"
+          ]
+        },
+        {
+          "champion": "Zac",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [],
+          "alt_items": [
+            "Giáp Đại Hãn|Thú Tượng Thạch Giáp|Giáp Tâm Linh"
           ]
         }
       ],
@@ -1250,6 +1283,33 @@
             "Vô Cực Kiếm",
             "Gươm Tử Thần"
           ]
+        },
+        {
+          "champion": "Vayne",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Đại Bác Hải Tặc|Cuồng Đao Guinsoo|Vô Cực Kiếm"
+          ],
+          "alt_items": [
+            "Kiếm Của Tay Bạc|Cuồng Đao Guinsoo|Thịnh Nộ Thủy Quái"
+          ]
+        },
+        {
+          "champion": "Graves",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Rìu Đại Mãng Xà|Bàn Tay Công Lý|Móng Vuốt Sterak",
+            "Rìu Hỏa Ngục|Bàn Tay Công Lý|Móng Vuốt Sterak"
+          ],
+          "alt_items": []
+        },
+        {
+          "champion": "Zac",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [],
+          "alt_items": [
+            "Giáp Đại Hãn|Thú Tượng Thạch Giáp|Giáp Tâm Linh"
+          ]
         }
       ],
       "augments": [
@@ -1348,6 +1408,17 @@
             "Diệt Khổng Lồ",
             "Vô Cực Kiếm",
             "Gươm Tử Thần"
+          ]
+        },
+        {
+          "champion": "Vayne",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Đại Bác Hải Tặc|Cuồng Đao Guinsoo|Vô Cực Kiếm"
+          ],
+          "alt_items": [
+            "Kiếm Của Tay Bạc|Cuồng Đao Guinsoo|Thịnh Nộ Thủy Quái",
+            "Đao Chớp|Cuồng Đao Guinsoo|Thịnh Nộ Thủy Quái"
           ]
         }
       ],
@@ -1448,6 +1519,17 @@
             "Móng Vuốt Sterak",
             "Áo Choàng Thủy Ngân",
             "Gươm Tử Thần"
+          ]
+        },
+        {
+          "champion": "Viego",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Đại Bác Hải Tặc|Vô Cực Kiếm|Áo Choàng Bóng Tối"
+          ],
+          "alt_items": [
+            "Tam Luyện Kiếm|Vô Cực Kiếm|Bàn Tay Công Lý",
+            "Pháo Xương Cá|Vô Cực Kiếm|Áo Choàng Bóng Tối"
           ]
         }
       ],
@@ -1558,7 +1640,25 @@
           "champion": "Zeri",
           "role": "Tướng cầm Tạo Tác",
           "items": [
-            "Đại Bác Hải Tặc|Ngọn Giáo Shojin|Vô Cực Kiếm"
+            "Đại Bác Hải Tặc|Ngọn Giáo Shojin|Vô Cực Kiếm",
+            "Ấn Slayer|Ngọn Giáo Shojin|Vô Cực Kiếm"
+          ],
+          "alt_items": []
+        },
+        {
+          "champion": "DrMundo",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Giáp Đại Hãn|Thú Tượng Thạch Giáp|Giáp Máu Warmog",
+            "Ấn Juggernaut|Thú Tượng Thạch Giáp|Giáp Máu Warmog"
+          ],
+          "alt_items": []
+        },
+        {
+          "champion": "Vi",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Ấn Slayer"
           ],
           "alt_items": []
         }
@@ -1585,107 +1685,6 @@
       ],
       "conditions": [],
       "guide": "Đội hình fast 9 cần chuỗi thắng dài đầu game, giữa máu tốt giữa game và xả tiền và cuối giai đoạn 4 hoặc đầu giai đoạn 5 để nâng cấp đội hình với các tướng 5v, sử dụng Zeri làm chủ lực chính. Mở khóa Smeech ở cấp 9 thay cho Gragas và tìm thêm trang bị.",
-      "rank_avg": 0.0,
-      "pick_rate": 0.0,
-      "win_rate": 0.0,
-      "top4_rate": 0.0
-    },
-    {
-      "id": "596",
-      "name": "Annie Anh Hùng",
-      "patch": "19.1",
-      "tier": "B",
-      "category": "reroll",
-      "level_plan": "Cấp 6",
-      "difficulty": "Trung bình",
-      "damage_type": "AP",
-      "style": "Yêu cầu: Bắt buộc có lõi anh hùng của Annie và ưu tiên lấy khi trong sàn đã có sẵn 1 bản sao và mảnh trang bị liên quan. Mở khóa Tibbers và roll ở 6 đến khi Annie lên 3 sao thì up cấp 7 roll nốt Tibbers 3 sao. Hoàn thành đội hình ở cấp 8 với 7 Ionic Spark và Leona.",
-      "champions": [
-        "Shyvana",
-        "Tibbers",
-        "Elise",
-        "Gwen",
-        "KSante",
-        "Annie",
-        "Swain",
-        "Aurora",
-        "Lux"
-      ],
-      "traits": [
-        "Anima 1",
-        "Avatar 1",
-        "Coven 1",
-        "Rogue 1",
-        "Space Groove 1",
-        "Vanguard 1",
-        "Voyager 1"
-      ],
-      "item_priorities": [
-        {
-          "champion": "Tibbers",
-          "role": "Chống chịu",
-          "items": [
-            "Thú Tượng Thạch Giáp",
-            "Giáp Máu Warmog",
-            "Vương Miện Hộ Vệ"
-          ],
-          "alt_items": [
-            "Giáp Tâm Linh",
-            "Lời Thề Hộ Vệ",
-            "Trái Tim Kiên Định"
-          ]
-        },
-        {
-          "champion": "Gwen",
-          "role": "Phụ sát thương",
-          "items": [
-            "Găng Bảo Thạch",
-            "Trượng Hư Vô",
-            "Quỷ Thư Morello"
-          ],
-          "alt_items": [
-            "Bàn Tay Công Lý",
-            "Chùy Phá Vệ",
-            "Huyết Kiếm"
-          ]
-        },
-        {
-          "champion": "Annie",
-          "role": "Chủ lực",
-          "items": [
-            "Ngọn Giáo Shojin",
-            "Găng Bảo Thạch",
-            "Kiếm Súng Hextech"
-          ],
-          "alt_items": [
-            "Chùy Phá Vệ",
-            "Bùa Xanh",
-            "Mũ Phù Thủy Rabadon"
-          ]
-        }
-      ],
-      "augments": [
-        {
-          "name": "Tibbers! Tớ Không Thấy Sân Khấu",
-          "tier": "gold",
-          "round": "2.1",
-          "rank": "S"
-        },
-        {
-          "name": "Túi Đồ Siêu Hùng++",
-          "tier": "gold",
-          "round": "3.2",
-          "rank": "S"
-        },
-        {
-          "name": "Pháp Sư Tập Sự",
-          "tier": "silver",
-          "round": "4.2",
-          "rank": "S"
-        }
-      ],
-      "conditions": [],
-      "guide": "Yêu cầu: Bắt buộc có lõi anh hùng của Annie và ưu tiên lấy khi trong sàn đã có sẵn 1 bản sao và mảnh trang bị liên quan. Mở khóa Tibbers và roll ở 6 đến khi Annie lên 3 sao thì up cấp 7 roll nốt Tibbers 3 sao. Hoàn thành đội hình ở cấp 8 với 7 Ionic Spark và Leona.",
       "rank_avg": 0.0,
       "pick_rate": 0.0,
       "win_rate": 0.0,
@@ -1759,6 +1758,22 @@
             "Bùa Xanh",
             "Trượng Hư Vô"
           ]
+        },
+        {
+          "champion": "Alistar",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Kính Nhắm Ma Pháp|Lời Thề Hộ Vệ|Lời Thề Hộ Vệ"
+          ],
+          "alt_items": []
+        },
+        {
+          "champion": "Mel",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Đá Hắc Hóa|Trượng Hư Vô|Quỷ Thư Morello"
+          ],
+          "alt_items": []
         }
       ],
       "augments": [
@@ -1975,6 +1990,22 @@
             "Bàn Tay Công Lý",
             "Áo Choàng Thủy Ngân"
           ]
+        },
+        {
+          "champion": "Xayah",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Đại Bác Hải Tặc|Ngọn Giáo Shojin|Vô Cực Kiếm"
+          ],
+          "alt_items": []
+        },
+        {
+          "champion": "Wukong",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Giáp Đại Hãn|Thú Tượng Thạch Giáp|Giáp Tâm Linh"
+          ],
+          "alt_items": []
         }
       ],
       "augments": [
@@ -2053,11 +2084,11 @@
           "items": [
             "Bùa Xanh",
             "Vô Cực Kiếm",
-            "Gươm Tử Thần"
+            "Chùy Phá Vệ"
           ],
           "alt_items": [
+            "Gươm Tử Thần",
             "Cung Xanh",
-            "Chùy Phá Vệ",
             "Ngọn Giáo Shojin"
           ]
         },
@@ -2080,6 +2111,23 @@
           "role": "Tướng cầm Tạo Tác",
           "items": [
             "Ấn Illbeats|Cuồng Đao Guinsoo|Cung Xanh"
+          ],
+          "alt_items": []
+        },
+        {
+          "champion": "Draven",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Đại Bác Hải Tặc|Bùa Xanh|Vô Cực Kiếm",
+            "Bùa Xanh Ánh Sáng|Vô Cực Kiếm|Chùy Phá Vệ"
+          ],
+          "alt_items": []
+        },
+        {
+          "champion": "Braum",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Giáp Đại Hãn|Thú Tượng Thạch Giáp|Giáp Máu Warmog"
           ],
           "alt_items": []
         }
@@ -2152,7 +2200,11 @@
             "Giáp Máu Warmog",
             "Vương Miện Hộ Vệ"
           ],
-          "alt_items": []
+          "alt_items": [
+            "Giáp Tâm Linh",
+            "Giáp Lửa",
+            "Giáp Vai"
+          ]
         },
         {
           "champion": "Viego",
@@ -2160,10 +2212,12 @@
           "items": [
             "Vô Cực Kiếm",
             "Áo Choàng Bóng Tối",
-            "Móng Vuốt Sterak"
+            "Bàn Tay Công Lý"
           ],
           "alt_items": [
-            "Bàn Tay Công Lý"
+            "Móng Vuốt Sterak",
+            "Huyết Kiếm",
+            "Quyền Năng Khổng Lồ"
           ]
         },
         {
@@ -2173,6 +2227,36 @@
             "Bùa Xanh",
             "Cung Xanh",
             "Vô Cực Kiếm"
+          ],
+          "alt_items": [
+            "Chùy Phá Vệ",
+            "Gươm Tử Thần",
+            "Ngọn Giáo Shojin"
+          ]
+        },
+        {
+          "champion": "Draven",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Đại Bác Hải Tặc|Bùa Xanh|Vô Cực Kiếm",
+            "Bùa Xanh Ánh Sáng|Vô Cực Kiếm|Cung Xanh"
+          ],
+          "alt_items": []
+        },
+        {
+          "champion": "Braum",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Giáp Đại Hãn|Thú Tượng Thạch Giáp|Giáp Máu Warmog"
+          ],
+          "alt_items": []
+        },
+        {
+          "champion": "Viego",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Bàn Tay Công Lý Ánh Sáng|Vô Cực Kiếm|Áo Choàng Bóng Tối",
+            "Ấn Illbeats|Vô Cực Kiếm|Áo Choàng Bóng Tối"
           ],
           "alt_items": []
         }
@@ -2199,107 +2283,6 @@
       ],
       "conditions": [],
       "guide": "Đội hình reroll ở cấp 7, sử dụng Draven và Viego làm chủ lực chính. Chỉnh Illbeats luôn ở mức cân bằng giữa AD và Máu.",
-      "rank_avg": 0.0,
-      "pick_rate": 0.0,
-      "win_rate": 0.0,
-      "top4_rate": 0.0
-    },
-    {
-      "id": "592",
-      "name": "Elise Anh Hùng",
-      "patch": "19.1",
-      "tier": "B",
-      "category": "reroll",
-      "level_plan": "Cấp 8",
-      "difficulty": "Trung bình",
-      "damage_type": "HYBRID",
-      "style": "Yêu cầu: Bắt buộc có lõi anh hùng của Elise \"Vết Cắn\". Nên lấy khi trong sàn đã có sẵn 2 bản sao của Elise và mảnh trang bị liên quan. Roll 3* Elise ở cấp 5, sau đó up cấp và kẹp thêm các tướng khác để hoàn thiện 7 Ionic Spark.",
-      "champions": [
-        "Tibbers",
-        "Nunu Willump",
-        "Annie",
-        "Swain",
-        "Shyvana",
-        "Elise",
-        "Gwen",
-        "Jinx",
-        "Aurora"
-      ],
-      "traits": [
-        "Anima 2",
-        "Challenger 1",
-        "Coven 1",
-        "Rogue 1",
-        "Space Groove 1",
-        "Vanguard 1",
-        "Voyager 1"
-      ],
-      "item_priorities": [
-        {
-          "champion": "Elise",
-          "role": "Chủ lực",
-          "items": [
-            "Găng Bảo Thạch",
-            "Bàn Tay Công Lý",
-            "Chùy Phá Vệ"
-          ],
-          "alt_items": [
-            "Huyết Kiếm",
-            "Quyền Năng Khổng Lồ",
-            "Diệt Khổng Lồ"
-          ]
-        },
-        {
-          "champion": "Shyvana",
-          "role": "Chống chịu",
-          "items": [
-            "Thú Tượng Thạch Giáp",
-            "Giáp Máu Warmog",
-            "Giáp Lửa"
-          ],
-          "alt_items": [
-            "Giáp Tâm Linh",
-            "Vương Miện Hộ Vệ",
-            "Nỏ Sét Ionic"
-          ]
-        },
-        {
-          "champion": "Gwen",
-          "role": "Phụ sát thương",
-          "items": [
-            "Găng Bảo Thạch",
-            "Bàn Tay Công Lý",
-            "Trượng Hư Vô"
-          ],
-          "alt_items": [
-            "Mũ Phù Thủy Rabadon",
-            "Chùy Phá Vệ",
-            "Huyết Kiếm"
-          ]
-        }
-      ],
-      "augments": [
-        {
-          "name": "Vết Cắn",
-          "tier": "silver",
-          "round": "2.1",
-          "rank": "S"
-        },
-        {
-          "name": "Pháp Sư Tập Sự",
-          "tier": "silver",
-          "round": "3.2",
-          "rank": "S"
-        },
-        {
-          "name": "Kết Nối Gián Đoạn",
-          "tier": "silver",
-          "round": "4.2",
-          "rank": "S"
-        }
-      ],
-      "conditions": [],
-      "guide": "Yêu cầu: Bắt buộc có lõi anh hùng của Elise \"Vết Cắn\". Nên lấy khi trong sàn đã có sẵn 2 bản sao của Elise và mảnh trang bị liên quan. Roll 3* Elise ở cấp 5, sau đó up cấp và kẹp thêm các tướng khác để hoàn thiện 7 Ionic Spark.",
       "rank_avg": 0.0,
       "pick_rate": 0.0,
       "win_rate": 0.0,
@@ -2399,10 +2382,10 @@
           "champion": "Graves",
           "role": "Tướng cầm Tạo Tác",
           "items": [
-            "Rìu Đại Mãng Xà",
-            "Rìu Hỏa Ngục",
-            "Đại Bác Hải Tặc",
-            "Bàn Tay Công Lý Ánh Sáng"
+            "Rìu Đại Mãng Xà|Bàn Tay Công Lý|Móng Vuốt Sterak",
+            "Rìu Hỏa Ngục|Bàn Tay Công Lý|Móng Vuốt Sterak",
+            "Đại Bác Hải Tặc|Bàn Tay Công Lý|Móng Vuốt Sterak",
+            "Bàn Tay Công Lý Ánh Sáng|Cung Xanh|Chùy Phá Vệ"
           ],
           "alt_items": []
         }
@@ -2435,106 +2418,125 @@
       "top4_rate": 0.0
     },
     {
-      "id": "566",
-      "name": "K/DA",
+      "id": "609",
+      "name": "Jinx Jazz",
       "patch": "19.1",
       "tier": "B",
       "category": "fast-8",
       "level_plan": "Cấp 8",
-      "difficulty": "Khó",
+      "difficulty": "Trung bình",
       "damage_type": "HYBRID",
-      "style": "Đội hình triển khai xoay quanh tộc K/DA mốc cao, sử dụng 2 chủ lực chính là Ahri và Akali.",
+      "style": "Đội hình fast 8 kích hoạt nhiều tộc hệ với Jazz.",
       "champions": [
-        "Leona",
-        "Evelynn",
-        "Gragas",
-        "Lillia",
-        "Garen",
-        "Akali",
-        "Ahri",
-        "Neeko",
-        "Kaisa"
+        "Shyvana",
+        "Annie",
+        "Galio",
+        "Braum",
+        "Jinx",
+        "Smeech",
+        "Mel",
+        "Lucian",
+        "Yuumi"
       ],
       "traits": [
-        "Arbiter 1",
-        "Blossom 1",
-        "Brawler 1",
-        "Dark Star 1",
-        "Defender 1",
-        "Fae 1",
-        "Marauder 1",
-        "N.O.V.A. 1",
-        "Psionic 1",
-        "Rogue 1",
-        "Spellweaver 1",
-        "Vanguard 1"
+        "Anima 1",
+        "Challenger 1",
+        "Mecha 1",
+        "Voyager 1"
       ],
       "item_priorities": [
         {
-          "champion": "Leona",
+          "champion": "Shyvana",
           "role": "Chống chịu",
           "items": [
             "Thú Tượng Thạch Giáp",
-            "Giáp Máu Warmog",
-            "Nỏ Sét Ionic"
-          ],
-          "alt_items": [
             "Giáp Tâm Linh",
-            "Vương Miện Hộ Vệ",
-            "Lời Thề Hộ Vệ"
-          ]
-        },
-        {
-          "champion": "Akali",
-          "role": "Phụ sát thương",
-          "items": [
-            "Huyết Kiếm",
-            "Áo Choàng Bóng Tối",
-            "Bùa Đỏ"
+            "Vương Miện Hộ Vệ"
           ],
           "alt_items": [
-            "Vô Cực Kiếm",
-            "Bàn Tay Công Lý",
-            "Móng Vuốt Sterak"
+            "Giáp Máu Warmog",
+            "Lời Thề Hộ Vệ",
+            "Trái Tim Kiên Định"
           ]
         },
         {
-          "champion": "Ahri",
+          "champion": "Jinx",
           "role": "Chủ lực",
           "items": [
-            "Ngọn Giáo Shojin",
-            "Găng Bảo Thạch",
-            "Chùy Phá Vệ"
+            "Cuồng Đao Guinsoo",
+            "Cung Xanh",
+            "Vô Cực Kiếm"
           ],
           "alt_items": [
-            "Diệt Khổng Lồ",
-            "Nanh Nashor",
-            "Bùa Xanh"
+            "Thịnh Nộ Thủy Quái",
+            "Gươm Tử Thần",
+            "Diệt Khổng Lồ"
           ]
+        },
+        {
+          "champion": "Mel",
+          "role": "Phụ sát thương",
+          "items": [
+            "Bùa Xanh",
+            "Trượng Hư Vô",
+            "Quỷ Thư Morello"
+          ],
+          "alt_items": [
+            "Mũ Thích Nghi",
+            "Mũ Phù Thủy Rabadon",
+            "Bùa Đỏ"
+          ]
+        },
+        {
+          "champion": "Jinx",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Đại Bác Hải Tặc|Cuồng Đao Guinsoo|Vô Cực Kiếm",
+            "Ấn Slayer|Cuồng Đao Guinsoo|Vô Cực Kiếm"
+          ],
+          "alt_items": [
+            "Kiếm Của Tay Bạc|Cuồng Đao Guinsoo|Vô Cực Kiếm"
+          ]
+        },
+        {
+          "champion": "Shyvana",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Giáp Đại Hãn|Thú Tượng Thạch Giáp|Giáp Tâm Linh"
+          ],
+          "alt_items": []
+        },
+        {
+          "champion": "Mel",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Đá Hắc Hóa|Trượng Hư Vô|Quỷ Thư Morello"
+          ],
+          "alt_items": []
         }
       ],
       "augments": [
         {
-          "name": "Cố Gắng Lật Kèo",
-          "tier": "prismatic",
+          "name": "Xúc Xắc Hoành Tráng",
+          "tier": "gold",
           "round": "2.1",
           "rank": "S"
         },
         {
-          "name": "Huấn Luyện Cận Vệ",
-          "tier": "gold",
+          "name": "Trung Tâm Thương Mại",
+          "tier": "prismatic",
           "round": "3.2",
           "rank": "S"
         },
         {
-          "name": "Xúc Xắc Hoành Tráng",
+          "name": "Hạ Đo Ván",
           "tier": "gold",
           "round": "4.2",
           "rank": "S"
         }
       ],
       "conditions": [],
-      "guide": "Đội hình triển khai xoay quanh tộc K/DA mốc cao, sử dụng 2 chủ lực chính là Ahri và Akali.",
+      "guide": "Đội hình fast 8 kích hoạt nhiều tộc hệ với Jazz.",
       "rank_avg": 0.0,
       "pick_rate": 0.0,
       "win_rate": 0.0,
@@ -2549,26 +2551,25 @@
       "level_plan": "Cấp 5",
       "difficulty": "Trung bình",
       "damage_type": "HYBRID",
-      "style": "Yêu cầu: Bắt buộc có lõi anh hùng của Lillia \"Nhảy Múa Tung Tăng\" và ưu tiên lấy khi trong sàn đã có sẵn 2 bản sao và mảnh trang bị liên quan. Roll ở 5 đến khi Lillia lên 3 sao thì up cấp vào kẹp thêm các tướng K/DA khác vào để kích mốc cao K/DA lấy thêm các hiệu ứng của tộc.",
+      "style": "Yêu cầu: Bắt buộc có lõi anh hùng của Lillia \"Nhảy Múa Tung Tăng\" và ưu tiên lấy khi trong sàn đã có sẵn 2 bản sao và mảnh trang bị liên quan. Roll ở 5 đến khi các tướng trong K/DA 1,2 vàng lên 3 sao thì up cấp. Khỏe hơn khi có ấn K/DA cho Seraphine.",
       "champions": [
-        "Evelynn",
-        "Leona",
-        "Ekko",
-        "Gragas",
         "Lillia",
-        "Kaisa",
-        "Ahri",
-        "Neeko"
+        "Gragas",
+        "Ekko",
+        "Leona",
+        "Evelynn",
+        "Seraphine",
+        "Neeko",
+        "Ahri"
       ],
       "traits": [
         "Arbiter 1",
         "Blossom 1",
         "Brawler 1",
-        "Dark Star 1",
         "Defender 1",
         "Fae 1",
+        "KDA 1",
         "Psionic 1",
-        "Rogue 1",
         "Spellweaver 1",
         "Vanguard 1"
       ],
@@ -2579,26 +2580,26 @@
           "items": [
             "Thú Tượng Thạch Giáp",
             "Giáp Máu Warmog",
-            "Giáp Lửa"
+            "Giáp Tâm Linh"
           ],
           "alt_items": [
             "Vương Miện Hộ Vệ",
-            "Giáp Tâm Linh",
-            "Nỏ Sét Ionic"
+            "Nỏ Sét Ionic",
+            "Giáp Lửa"
           ]
         },
         {
-          "champion": "Neeko",
+          "champion": "Seraphine",
           "role": "Phụ sát thương",
           "items": [
             "Ngọn Giáo Shojin",
-            "Găng Bảo Thạch",
-            "Trượng Hư Vô"
+            "Trượng Hư Vô",
+            "Quỷ Thư Morello"
           ],
           "alt_items": [
-            "Chùy Phá Vệ",
-            "Mũ Phù Thủy Rabadon",
-            "Nanh Nashor"
+            "Bùa Đỏ",
+            "Găng Bảo Thạch",
+            "Chùy Phá Vệ"
           ]
         },
         {
@@ -2613,6 +2614,14 @@
             "Bàn Tay Công Lý",
             "Mũ Phù Thủy Rabadon",
             "Găng Bảo Thạch"
+          ]
+        },
+        {
+          "champion": "Lillia",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [],
+          "alt_items": [
+            "Giáp Tay Seeker|Huyết Kiếm|Quyền Trượng Thiên Thần"
           ]
         }
       ],
@@ -2637,7 +2646,139 @@
         }
       ],
       "conditions": [],
-      "guide": "Yêu cầu: Bắt buộc có lõi anh hùng của Lillia \"Nhảy Múa Tung Tăng\" và ưu tiên lấy khi trong sàn đã có sẵn 2 bản sao và mảnh trang bị liên quan. Roll ở 5 đến khi Lillia lên 3 sao thì up cấp vào kẹp thêm các tướng K/DA khác vào để kích mốc cao K/DA lấy thêm các hiệu ứng của tộc.",
+      "guide": "Yêu cầu: Bắt buộc có lõi anh hùng của Lillia \"Nhảy Múa Tung Tăng\" và ưu tiên lấy khi trong sàn đã có sẵn 2 bản sao và mảnh trang bị liên quan. Roll ở 5 đến khi các tướng trong K/DA 1,2 vàng lên 3 sao thì up cấp. Khỏe hơn khi có ấn K/DA cho Seraphine.",
+      "rank_avg": 0.0,
+      "pick_rate": 0.0,
+      "win_rate": 0.0,
+      "top4_rate": 0.0
+    },
+    {
+      "id": "564",
+      "name": "Malzahar Phi Thường",
+      "patch": "19.1",
+      "tier": "B",
+      "category": "reroll",
+      "level_plan": "Cấp 7",
+      "difficulty": "Trung bình",
+      "damage_type": "HYBRID",
+      "style": "Ưu tiên 3 trang bị sát thương cho Malzahar để tích sát thương, roll ở 7 để nâng cấp 3 sao và hoàn thành nhiệm vụ tìm 5 Nhạc cụ để mở khóa Baron ở cuối game. (Không ưu tiên trang bị Giảm KP nhờ kỹ năng của Malzahar)",
+      "champions": [
+        "Amumu",
+        "Ekko",
+        "Neeko",
+        "Lux",
+        "Dr Mundo",
+        "Baron Nashor",
+        "Alune",
+        "Malzahar"
+      ],
+      "traits": [
+        "Attuned 1",
+        "Avatar 1",
+        "Inferno 1",
+        "Juggernaut 1",
+        "Lunar 1",
+        "Spellweaver 1"
+      ],
+      "item_priorities": [
+        {
+          "champion": "Amumu",
+          "role": "Chống chịu",
+          "items": [
+            "Thú Tượng Thạch Giáp",
+            "Giáp Máu Warmog",
+            "Vương Miện Hộ Vệ"
+          ],
+          "alt_items": [
+            "Mũ Thích Nghi",
+            "Giáp Tâm Linh",
+            "Lời Thề Hộ Vệ"
+          ]
+        },
+        {
+          "champion": "Malzahar",
+          "role": "Chủ lực",
+          "items": [
+            "Găng Bảo Thạch",
+            "Mũ Phù Thủy Rabadon",
+            "Kiếm Súng Hextech"
+          ],
+          "alt_items": [
+            "Chùy Phá Vệ",
+            "Diệt Khổng Lồ",
+            "Quyền Trượng Thiên Thần"
+          ]
+        },
+        {
+          "champion": "BaronNashor",
+          "role": "Phụ sát thương",
+          "items": [
+            "Vô Cực Kiếm",
+            "Bàn Tay Công Lý",
+            "Gươm Tử Thần"
+          ],
+          "alt_items": []
+        },
+        {
+          "champion": "Braum",
+          "role": "Phụ chống chịu",
+          "items": [
+            "Thú Tượng Thạch Giáp",
+            "Giáp Máu Warmog",
+            "Giáp Tâm Linh"
+          ],
+          "alt_items": [
+            "Giáp Lửa",
+            "Vương Miện Hộ Vệ",
+            "Lời Thề Hộ Vệ"
+          ]
+        },
+        {
+          "champion": "Amumu",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Ấn Prodigy|Thú Tượng Thạch Giáp|Giáp Tâm Linh",
+            "Kính Nhắm Ma Pháp|Lời Thề Hộ Vệ|Lời Thề Hộ Vệ"
+          ],
+          "alt_items": [
+            "Ấn Juggernaut|Thú Tượng Thạch Giáp|Giáp Tâm Linh",
+            "Huy Hiệu Thánh Khiên|Thú Tượng Thạch Giáp|Giáp Tâm Linh"
+          ]
+        },
+        {
+          "champion": "Malzahar",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Găng Bảo Thạch Ánh Sáng|Chùy Phá Vệ|Kiếm Súng Hextech",
+            "Chùy Đoản Côn Ánh Sáng|Găng Bảo Thạch|Kiếm Súng Hextech"
+          ],
+          "alt_items": [
+            "Khế Ước Vĩnh Hằng|Găng Bảo Thạch|Chùy Phá Vệ"
+          ]
+        }
+      ],
+      "augments": [
+        {
+          "name": "Túi Đồ Siêu Hùng++",
+          "tier": "gold",
+          "round": "2.1",
+          "rank": "S"
+        },
+        {
+          "name": "Xây Dựng Đội Hình",
+          "tier": "silver",
+          "round": "3.2",
+          "rank": "S"
+        },
+        {
+          "name": "Thợ Rèn Gậy",
+          "tier": "gold",
+          "round": "4.2",
+          "rank": "S"
+        }
+      ],
+      "conditions": [],
+      "guide": "Ưu tiên 3 trang bị sát thương cho Malzahar để tích sát thương, roll ở 7 để nâng cấp 3 sao và hoàn thành nhiệm vụ tìm 5 Nhạc cụ để mở khóa Baron ở cuối game. (Không ưu tiên trang bị Giảm KP nhờ kỹ năng của Malzahar)",
       "rank_avg": 0.0,
       "pick_rate": 0.0,
       "win_rate": 0.0,
@@ -2711,6 +2852,15 @@
             "Diệt Khổng Lồ",
             "Chùy Phá Vệ"
           ]
+        },
+        {
+          "champion": "Olaf",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Pháo Xương Cá|Cuồng Đao Guinsoo|Vô Cực Kiếm",
+            "Cuồng Đao Guinsoo Ánh Sáng|Thịnh Nộ Thủy Quái|Vô Cực Kiếm"
+          ],
+          "alt_items": []
         }
       ],
       "augments": [
@@ -2928,6 +3078,36 @@
             "Kiếm Súng Hextech",
             "Áo Choàng Bóng Tối"
           ]
+        },
+        {
+          "champion": "RenataGlasc",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Đá Hắc Hóa|Quyền Trượng Thiên Thần|Kiếm Súng Hextech",
+            "Bùa Xanh Ánh Sáng|Quyền Trượng Thiên Thần|Kiếm Súng Hextech"
+          ],
+          "alt_items": [
+            "Thánh Kiếm Manazane|Quyền Trượng Thiên Thần|Kiếm Súng Hextech"
+          ]
+        },
+        {
+          "champion": "Nasus",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [],
+          "alt_items": [
+            "Giáp Đại Hãn|Thú Tượng Thạch Giáp|Giáp Tâm Linh"
+          ]
+        },
+        {
+          "champion": "Jax",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Ngọn Giáo Shojin Ánh Sáng|Huyết Kiếm|Quyền Năng Khổng Lồ"
+          ],
+          "alt_items": [
+            "Đao Tím|Ngọn Giáo Shojin|Quyền Năng Khổng Lồ",
+            "Đao Chớp|Huyết Kiếm|Quyền Năng Khổng Lồ"
+          ]
         }
       ],
       "augments": [
@@ -3027,6 +3207,15 @@
             "Gươm Tử Thần",
             "Diệt Khổng Lồ"
           ]
+        },
+        {
+          "champion": "Vayne",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Đại Bác Hải Tặc|Cuồng Đao Guinsoo|Vô Cực Kiếm",
+            "Ấn Swiftstriker|Cuồng Đao Guinsoo|Thịnh Nộ Thủy Quái"
+          ],
+          "alt_items": []
         }
       ],
       "augments": [
@@ -3232,7 +3421,16 @@
           "champion": "Zeri",
           "role": "Tướng cầm Tạo Tác",
           "items": [
-            "Đại Bác Hải Tặc|Ngọn Giáo Shojin|Vô Cực Kiếm"
+            "Đại Bác Hải Tặc|Ngọn Giáo Shojin|Vô Cực Kiếm",
+            "Ấn Slayer|Ngọn Giáo Shojin|Vô Cực Kiếm"
+          ],
+          "alt_items": []
+        },
+        {
+          "champion": "Vladimir",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Ấn Slayer|Bùa Xanh|Quỷ Thư Morello"
           ],
           "alt_items": []
         }
@@ -3259,6 +3457,116 @@
       ],
       "conditions": [],
       "guide": "Đội hình fast 9 cần chuỗi thắng dài đầu game, giữa máu tốt giữa game và xả tiền và cuối giai đoạn 4 hoặc đầu giai đoạn 5 để nâng cấp đội hình với các tướng 5v, sử dụng Zeri/Vladimir làm chủ lực chính. Mở khóa Smeech ở cấp 9 và tìm thêm trang bị.",
+      "rank_avg": 0.0,
+      "pick_rate": 0.0,
+      "win_rate": 0.0,
+      "top4_rate": 0.0
+    },
+    {
+      "id": "596",
+      "name": "Annie Anh Hùng",
+      "patch": "19.1",
+      "tier": "C",
+      "category": "reroll",
+      "level_plan": "Cấp 6",
+      "difficulty": "Trung bình",
+      "damage_type": "AP",
+      "style": "Yêu cầu: Bắt buộc có lõi anh hùng của Annie và ưu tiên lấy khi trong sàn đã có sẵn 1 bản sao và mảnh trang bị liên quan. Mở khóa Tibbers và roll ở 6 đến khi Annie lên 3 sao thì up cấp 7 roll nốt Tibbers 3 sao. Hoàn thành đội hình ở cấp 8 với 7 Ionic Spark và Leona.",
+      "champions": [
+        "Shyvana",
+        "Tibbers",
+        "Elise",
+        "Gwen",
+        "KSante",
+        "Annie",
+        "Swain",
+        "Aurora",
+        "Lux"
+      ],
+      "traits": [
+        "Anima 1",
+        "Avatar 1",
+        "Coven 1",
+        "Rogue 1",
+        "Space Groove 1",
+        "Vanguard 1",
+        "Voyager 1"
+      ],
+      "item_priorities": [
+        {
+          "champion": "Tibbers",
+          "role": "Chống chịu",
+          "items": [
+            "Thú Tượng Thạch Giáp",
+            "Giáp Máu Warmog",
+            "Vương Miện Hộ Vệ"
+          ],
+          "alt_items": [
+            "Giáp Tâm Linh",
+            "Lời Thề Hộ Vệ",
+            "Trái Tim Kiên Định"
+          ]
+        },
+        {
+          "champion": "Gwen",
+          "role": "Phụ sát thương",
+          "items": [
+            "Găng Bảo Thạch",
+            "Trượng Hư Vô",
+            "Quỷ Thư Morello"
+          ],
+          "alt_items": [
+            "Bàn Tay Công Lý",
+            "Chùy Phá Vệ",
+            "Huyết Kiếm"
+          ]
+        },
+        {
+          "champion": "Annie",
+          "role": "Chủ lực",
+          "items": [
+            "Ngọn Giáo Shojin",
+            "Găng Bảo Thạch",
+            "Kiếm Súng Hextech"
+          ],
+          "alt_items": [
+            "Chùy Phá Vệ",
+            "Bùa Xanh",
+            "Mũ Phù Thủy Rabadon"
+          ]
+        },
+        {
+          "champion": "Annie",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Lõi Bình Minh|Ngọn Giáo Shojin|Găng Bảo Thạch",
+            "Ngọn Giáo Shojin Ánh Sáng|Găng Bảo Thạch|Kiếm Súng Hextech"
+          ],
+          "alt_items": []
+        }
+      ],
+      "augments": [
+        {
+          "name": "Tibbers! Tớ Không Thấy Sân Khấu",
+          "tier": "gold",
+          "round": "2.1",
+          "rank": "S"
+        },
+        {
+          "name": "Túi Đồ Siêu Hùng++",
+          "tier": "gold",
+          "round": "3.2",
+          "rank": "S"
+        },
+        {
+          "name": "Pháp Sư Tập Sự",
+          "tier": "silver",
+          "round": "4.2",
+          "rank": "S"
+        }
+      ],
+      "conditions": [],
+      "guide": "Yêu cầu: Bắt buộc có lõi anh hùng của Annie và ưu tiên lấy khi trong sàn đã có sẵn 1 bản sao và mảnh trang bị liên quan. Mở khóa Tibbers và roll ở 6 đến khi Annie lên 3 sao thì up cấp 7 roll nốt Tibbers 3 sao. Hoàn thành đội hình ở cấp 8 với 7 Ionic Spark và Leona.",
       "rank_avg": 0.0,
       "pick_rate": 0.0,
       "win_rate": 0.0,
@@ -3331,13 +3639,21 @@
           "items": [
             "Cuồng Đao Guinsoo",
             "Thịnh Nộ Thủy Quái",
-            "Vô Cực Kiếm"
+            "Gươm Tử Thần"
           ],
           "alt_items": [
             "Vô Cực Kiếm",
             "Diệt Khổng Lồ",
             "Cung Xanh"
           ]
+        },
+        {
+          "champion": "Ashe",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Đại Bác Hải Tặc|Cuồng Đao Guinsoo|Vô Cực Kiếm"
+          ],
+          "alt_items": []
         }
       ],
       "augments": [
@@ -3415,12 +3731,12 @@
           "champion": "Bard",
           "role": "Chủ lực",
           "items": [
-            "Nanh Nashor",
+            "Cuồng Đao Guinsoo",
             "Găng Bảo Thạch",
             "Chùy Phá Vệ"
           ],
           "alt_items": [
-            "Ngọn Giáo Shojin",
+            "Nanh Nashor",
             "Mũ Phù Thủy Rabadon",
             "Quyền Trượng Thiên Thần"
           ]
@@ -3438,6 +3754,22 @@
             "Găng Bảo Thạch",
             "Quyền Trượng Thiên Thần"
           ]
+        },
+        {
+          "champion": "Bard",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Cuồng Đao Guinsoo Ánh Sáng|Găng Bảo Thạch|Chùy Phá Vệ"
+          ],
+          "alt_items": []
+        },
+        {
+          "champion": "Mel",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Ấn Swiftstriker|Trượng Hư Vô|Quỷ Thư Morello"
+          ],
+          "alt_items": []
         }
       ],
       "augments": [
@@ -3462,6 +3794,115 @@
       ],
       "conditions": [],
       "guide": "Đội hình reroll Bard và Amumu 3 sao ở cấp 7.",
+      "rank_avg": 0.0,
+      "pick_rate": 0.0,
+      "win_rate": 0.0,
+      "top4_rate": 0.0
+    },
+    {
+      "id": "592",
+      "name": "Elise Anh Hùng",
+      "patch": "19.1",
+      "tier": "C",
+      "category": "reroll",
+      "level_plan": "Cấp 8",
+      "difficulty": "Trung bình",
+      "damage_type": "HYBRID",
+      "style": "Yêu cầu: Bắt buộc có lõi anh hùng của Elise \"Vết Cắn\". Nên lấy khi trong sàn đã có sẵn 2 bản sao của Elise và mảnh trang bị liên quan. Roll 3* Elise ở cấp 5, sau đó up cấp và kẹp thêm các tướng khác để hoàn thiện 7 Ionic Spark.",
+      "champions": [
+        "Tibbers",
+        "Nunu Willump",
+        "Annie",
+        "Swain",
+        "Shyvana",
+        "Elise",
+        "Gwen",
+        "Jinx",
+        "Aurora"
+      ],
+      "traits": [
+        "Anima 2",
+        "Challenger 1",
+        "Coven 1",
+        "Rogue 1",
+        "Space Groove 1",
+        "Vanguard 1",
+        "Voyager 1"
+      ],
+      "item_priorities": [
+        {
+          "champion": "Elise",
+          "role": "Chủ lực",
+          "items": [
+            "Găng Bảo Thạch",
+            "Bàn Tay Công Lý",
+            "Chùy Phá Vệ"
+          ],
+          "alt_items": [
+            "Huyết Kiếm",
+            "Quyền Năng Khổng Lồ",
+            "Diệt Khổng Lồ"
+          ]
+        },
+        {
+          "champion": "Shyvana",
+          "role": "Chống chịu",
+          "items": [
+            "Thú Tượng Thạch Giáp",
+            "Giáp Máu Warmog",
+            "Giáp Lửa"
+          ],
+          "alt_items": [
+            "Giáp Tâm Linh",
+            "Vương Miện Hộ Vệ",
+            "Nỏ Sét Ionic"
+          ]
+        },
+        {
+          "champion": "Gwen",
+          "role": "Phụ sát thương",
+          "items": [
+            "Găng Bảo Thạch",
+            "Bàn Tay Công Lý",
+            "Trượng Hư Vô"
+          ],
+          "alt_items": [
+            "Mũ Phù Thủy Rabadon",
+            "Chùy Phá Vệ",
+            "Huyết Kiếm"
+          ]
+        },
+        {
+          "champion": "Elise",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Bàn Tay Công Lý Ánh Sáng|Găng Bảo Thạch|Chùy Phá Vệ"
+          ],
+          "alt_items": []
+        }
+      ],
+      "augments": [
+        {
+          "name": "Vết Cắn",
+          "tier": "silver",
+          "round": "2.1",
+          "rank": "S"
+        },
+        {
+          "name": "Pháp Sư Tập Sự",
+          "tier": "silver",
+          "round": "3.2",
+          "rank": "S"
+        },
+        {
+          "name": "Kết Nối Gián Đoạn",
+          "tier": "silver",
+          "round": "4.2",
+          "rank": "S"
+        }
+      ],
+      "conditions": [],
+      "guide": "Yêu cầu: Bắt buộc có lõi anh hùng của Elise \"Vết Cắn\". Nên lấy khi trong sàn đã có sẵn 2 bản sao của Elise và mảnh trang bị liên quan. Roll 3* Elise ở cấp 5, sau đó up cấp và kẹp thêm các tướng khác để hoàn thiện 7 Ionic Spark.",
       "rank_avg": 0.0,
       "pick_rate": 0.0,
       "win_rate": 0.0,
@@ -3546,12 +3987,14 @@
           "champion": "Ezreal",
           "role": "Tướng cầm Tạo Tác",
           "items": [
-            "Bùa Xanh Ánh Sáng|Vô Cực Kiếm|Chùy Phá Vệ"
+            "Bùa Xanh Ánh Sáng|Vô Cực Kiếm|Chùy Phá Vệ",
+            "Đại Bác Hải Tặc|Bùa Xanh|Vô Cực Kiếm",
+            "Chùy Bạch Ngân|Bùa Xanh|Vô Cực Kiếm"
           ],
           "alt_items": [
-            "Đại Bác Hải Tặc|Bùa Xanh|Vô Cực Kiếm",
             "Lõi Bình Minh|Vô Cực Kiếm|Chùy Phá Vệ",
-            "Vô Cực Kiếm Ánh Sáng|Bùa Xanh|Chùy Phá Vệ"
+            "Vô Cực Kiếm Ánh Sáng|Bùa Xanh|Chùy Phá Vệ",
+            "Ấn Hitmaker|Bùa Xanh|Vô Cực Kiếm"
           ]
         }
       ],
@@ -3657,6 +4100,24 @@
             "Gươm Tử Thần",
             "Bùa Đỏ"
           ]
+        },
+        {
+          "champion": "Aphelios",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Đại Bác Hải Tặc|Cuồng Đao Guinsoo|Vô Cực Kiếm"
+          ],
+          "alt_items": [
+            "Kiếm Của Tay Bạc|Cuồng Đao Guinsoo|Vô Cực Kiếm"
+          ]
+        },
+        {
+          "champion": "DrMundo",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Ấn Heartsteel|Thú Tượng Thạch Giáp|Giáp Máu Warmog"
+          ],
+          "alt_items": []
         }
       ],
       "augments": [
@@ -3770,33 +4231,26 @@
             "Cuồng Đao Guinsoo Ánh Sáng|Cung Xanh|Vô Cực Kiếm"
           ],
           "alt_items": [
-            "Kiếm Của Tay Bạc",
-            "Đao Chớp"
+            "Kiếm Của Tay Bạc|Cuồng Đao Guinsoo|Vô Cực Kiếm",
+            "Đao Chớp|Cuồng Đao Guinsoo|Vô Cực Kiếm",
+            "Pháo Xương Cá|Cuồng Đao Guinsoo|Vô Cực Kiếm"
           ]
         },
         {
           "champion": "Shyvana",
           "role": "Tướng cầm Tạo Tác",
-          "items": [],
-          "alt_items": [
-            "Ấn Bodyguard"
-          ]
-        },
-        {
-          "champion": "Gwen",
-          "role": "Tướng cầm Tạo Tác",
           "items": [
-            "Ấn Renegade"
+            "Giáp Đại Hãn|Thú Tượng Thạch Giáp|Giáp Tâm Linh"
           ],
           "alt_items": []
         },
         {
           "champion": "MissFortune",
           "role": "Tướng cầm Tạo Tác",
-          "items": [],
-          "alt_items": [
-            "Ấn Ionic Spark"
-          ]
+          "items": [
+            "Ấn Ionic Spark|Ngọn Giáo Shojin|Vô Cực Kiếm"
+          ],
+          "alt_items": []
         }
       ],
       "augments": [
@@ -3821,6 +4275,112 @@
       ],
       "conditions": [],
       "guide": "Đội hình triển khai xoay quanh tộc Ionic Spark mốc cao. Sử dụng Jinx và Aurora làm chủ lực chính giữa game và chuyển tiếp sang Gwen cuối game. Linh hoạt chọn giữa Vi và Leona ở vị trí tank linh hoạt.",
+      "rank_avg": 0.0,
+      "pick_rate": 0.0,
+      "win_rate": 0.0,
+      "top4_rate": 0.0
+    },
+    {
+      "id": "566",
+      "name": "K/DA",
+      "patch": "19.1",
+      "tier": "C",
+      "category": "fast-8",
+      "level_plan": "Cấp 8",
+      "difficulty": "Khó",
+      "damage_type": "HYBRID",
+      "style": "Đội hình triển khai xoay quanh tộc K/DA mốc cao, sử dụng 2 chủ lực chính là Ahri và Akali.",
+      "champions": [
+        "Leona",
+        "Evelynn",
+        "Gragas",
+        "Lillia",
+        "Garen",
+        "Akali",
+        "Ahri",
+        "Neeko",
+        "Kaisa"
+      ],
+      "traits": [
+        "Arbiter 1",
+        "Blossom 1",
+        "Brawler 1",
+        "Dark Star 1",
+        "Defender 1",
+        "Fae 1",
+        "Marauder 1",
+        "N.O.V.A. 1",
+        "Psionic 1",
+        "Rogue 1",
+        "Spellweaver 1",
+        "Vanguard 1"
+      ],
+      "item_priorities": [
+        {
+          "champion": "Leona",
+          "role": "Chống chịu",
+          "items": [
+            "Thú Tượng Thạch Giáp",
+            "Giáp Máu Warmog",
+            "Nỏ Sét Ionic"
+          ],
+          "alt_items": [
+            "Giáp Tâm Linh",
+            "Vương Miện Hộ Vệ",
+            "Lời Thề Hộ Vệ"
+          ]
+        },
+        {
+          "champion": "Akali",
+          "role": "Phụ sát thương",
+          "items": [
+            "Huyết Kiếm",
+            "Áo Choàng Bóng Tối",
+            "Bùa Đỏ"
+          ],
+          "alt_items": [
+            "Vô Cực Kiếm",
+            "Bàn Tay Công Lý",
+            "Móng Vuốt Sterak"
+          ]
+        },
+        {
+          "champion": "Ahri",
+          "role": "Chủ lực",
+          "items": [
+            "Ngọn Giáo Shojin",
+            "Găng Bảo Thạch",
+            "Chùy Phá Vệ"
+          ],
+          "alt_items": [
+            "Diệt Khổng Lồ",
+            "Nanh Nashor",
+            "Bùa Xanh"
+          ]
+        }
+      ],
+      "augments": [
+        {
+          "name": "Cố Gắng Lật Kèo",
+          "tier": "prismatic",
+          "round": "2.1",
+          "rank": "S"
+        },
+        {
+          "name": "Huấn Luyện Cận Vệ",
+          "tier": "gold",
+          "round": "3.2",
+          "rank": "S"
+        },
+        {
+          "name": "Xúc Xắc Hoành Tráng",
+          "tier": "gold",
+          "round": "4.2",
+          "rank": "S"
+        }
+      ],
+      "conditions": [],
+      "guide": "Đội hình triển khai xoay quanh tộc K/DA mốc cao, sử dụng 2 chủ lực chính là Ahri và Akali.",
       "rank_avg": 0.0,
       "pick_rate": 0.0,
       "win_rate": 0.0,
@@ -3887,13 +4447,13 @@
           "champion": "Karthus",
           "role": "Chủ lực",
           "items": [
-            "Bùa Xanh",
+            "Ngọn Giáo Shojin",
             "Găng Bảo Thạch",
-            "Mũ Phù Thủy Rabadon"
+            "Chùy Phá Vệ"
           ],
           "alt_items": [
-            "Ngọn Giáo Shojin",
-            "Chùy Phá Vệ",
+            "Bùa Xanh",
+            "Mũ Phù Thủy Rabadon",
             "Diệt Khổng Lồ"
           ]
         }
@@ -4106,11 +4666,9 @@
           "role": "Tướng cầm Tạo Tác",
           "items": [
             "Giáp Tay Seeker|Găng Bảo Thạch|Bàn Tay Công Lý",
-            "Lõi Bình Minh|Găng Bảo Thạch|Bàn Tay Công Lý"
+            "Bàn Tay Công Lý Ánh Sáng|Găng Bảo Thạch|Chùy Phá Vệ"
           ],
-          "alt_items": [
-            "Lưỡng Cực Zhonya|Găng Bảo Thạch|Bàn Tay Công Lý"
-          ]
+          "alt_items": []
         }
       ],
       "augments": [
@@ -4217,9 +4775,11 @@
           "role": "Tướng cầm Tạo Tác",
           "items": [
             "Chùy Bạch Ngân|Bùa Xanh|Vô Cực Kiếm",
-            "Đại Bác Hải Tặc|Ngọn Giáo Shojin|Vô Cực Kiếm"
+            "Kiếm Tử Thần Ánh Sáng|Ngọn Giáo Shojin|Vô Cực Kiếm"
           ],
-          "alt_items": []
+          "alt_items": [
+            "Đại Bác Hải Tặc|Ngọn Giáo Shojin|Vô Cực Kiếm"
+          ]
         }
       ],
       "augments": [

@@ -153,18 +153,104 @@ def _riot_headers(api_key: str) -> Dict[str, str]:
     return {"X-Riot-Token": api_key, "Accept": "application/json"}
 
 
+def resolve_riot_account_config(
+    account: Optional[str] = None,
+    default_region: str = "sea",
+) -> Dict[str, str]:
+    """Resolve Riot API credentials for a specific account profile (e.g. '1', '2') or default."""
+    load_dotenv()
+    raw_acc = (account or os.environ.get("RIOT_ACTIVE_ACCOUNT", "")).strip()
+    if raw_acc.lower().startswith("acc"):
+        raw_acc = raw_acc[3:].strip()
+
+    if raw_acc:
+        key_var = f"RIOT_API_KEY_{raw_acc}"
+        api_key = os.environ.get(key_var, "").strip()
+        if not api_key and raw_acc == "1":
+            key_var = "RIOT_API_KEY"
+            api_key = os.environ.get("RIOT_API_KEY", "").strip()
+
+        region = (
+            os.environ.get(f"RIOT_REGION_{raw_acc}", "").strip()
+            or os.environ.get("RIOT_REGION", "").strip()
+            or default_region
+        )
+        game_name = os.environ.get(f"RIOT_GAME_NAME_{raw_acc}", "").strip()
+        tag_line = os.environ.get(f"RIOT_TAG_LINE_{raw_acc}", "").strip()
+        if not game_name and not tag_line and raw_acc == "1":
+            game_name = os.environ.get("RIOT_GAME_NAME", "").strip()
+            tag_line = os.environ.get("RIOT_TAG_LINE", "").strip()
+
+        return {
+            "account": raw_acc,
+            "key_env_name": key_var,
+            "api_key": api_key,
+            "region": region,
+            "game_name": game_name,
+            "tag_line": tag_line,
+        }
+
+    return {
+        "account": "",
+        "key_env_name": "RIOT_API_KEY",
+        "api_key": os.environ.get("RIOT_API_KEY", "").strip(),
+        "region": os.environ.get("RIOT_REGION", "").strip() or default_region,
+        "game_name": os.environ.get("RIOT_GAME_NAME", "").strip(),
+        "tag_line": os.environ.get("RIOT_TAG_LINE", "").strip(),
+    }
+
+
+def check_riot_api_key(api_key: str, region: str = "sea") -> Tuple[bool, str]:
+    """Check whether a Riot API key is currently valid or expired (401/403)."""
+    if not api_key:
+        return False, "Chưa cấu hình API Key"
+    # Use platform status endpoint (lightweight, works with any valid Riot dev key)
+    platform_host = "vn2" if region == "sea" else region
+    url = f"https://{platform_host}.api.riotgames.com/tft/status/v1/platform-data"
+    req = urllib.request.Request(
+        url,
+        headers={**_riot_headers(api_key), "User-Agent": "TFT-Set19-Analyzer/1.0"},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            if resp.status == 200:
+                return True, "Còn hạn (HTTP 200)"
+            return False, f"HTTP {resp.status}"
+    except urllib.error.HTTPError as e:
+        if e.code in (401, 403):
+            return False, f"Hết hạn / Không hợp lệ (HTTP {e.code}) — cần gen key mới!"
+        return False, f"HTTP {e.code}"
+    except Exception as e:
+        return False, f"Lỗi kết nối: {e}"
+
+
+def _raise_if_auth_error(exc: Exception, key_env_name: str, account: str = "") -> None:
+    msg = str(exc)
+    m = re.search(r"HTTP\s+(401|403)\b", msg)
+    if m:
+        acc_label = f"Acc {account} ({key_env_name})" if account else key_env_name
+        raise RuntimeError(
+            f"⚠️ API Key của {acc_label} đã HẾT HẠN hoặc không hợp lệ (HTTP {m.group(1)}). "
+            "Riot Dev Key chỉ có hạn 24 giờ — hãy vào https://developer.riotgames.com/ gen key mới và cập nhật vào .env!"
+        ) from exc
+
+
 def fetch_riot_api_matches(
     game_name: str,
     tag_line: str,
     region: str = "sea",
     count: int = 5,
     api_key: Optional[str] = None,
+    account: Optional[str] = None,
 ) -> Dict[str, Any]:
     """Fetch recent TFT matches via Riot Official ACCOUNT-V1 + TFT-MATCH-V1."""
-    load_dotenv()
-    key = api_key or os.environ.get("RIOT_API_KEY", "").strip()
+    cfg = resolve_riot_account_config(account=account, default_region=region)
+    key = (api_key or cfg["api_key"]).strip()
+    key_env_name = cfg["key_env_name"]
+    acc_label = cfg["account"]
     if not key:
-        raise RuntimeError("Thiếu RIOT_API_KEY trong môi trường hoặc file .env.")
+        target = f"{key_env_name} (Acc {acc_label})" if acc_label else "RIOT_API_KEY"
+        raise RuntimeError(f"Thiếu {target} trong môi trường hoặc file .env.")
 
     headers = _riot_headers(key)
     enc_name = urllib.parse.quote(game_name)
@@ -172,33 +258,38 @@ def fetch_riot_api_matches(
 
     # ACCOUNT-V1 prefers asia/americas/europe (sea is not always an account routing host)
     acct_regions = ["asia", region] if region == "sea" else [region, "asia", "americas", "europe"]
-    account = None
+    account_data = None
     last_err = None
     for ar in dict.fromkeys(acct_regions):
         try:
-            account = _http_json(
+            account_data = _http_json(
                 f"https://{ar}.api.riotgames.com/riot/account/v1/accounts/by-riot-id/{enc_name}/{enc_tag}",
                 headers=headers,
             )
             break
         except Exception as exc:
+            _raise_if_auth_error(exc, key_env_name, acc_label)
             last_err = exc
-    if not account:
+    if not account_data:
         raise RuntimeError(f"Không tìm thấy Riot ID {game_name}#{tag_line}: {last_err}")
 
-    puuid = account["puuid"]
-    match_ids = _http_json(
-        f"https://{region}.api.riotgames.com/tft/match/v1/matches/by-puuid/{puuid}/ids?count={count}",
-        headers=headers,
-    )
-    matches = []
-    for mid in match_ids[:count]:
-        matches.append(
-            _http_json(f"https://{region}.api.riotgames.com/tft/match/v1/matches/{mid}", headers=headers)
+    puuid = account_data["puuid"]
+    try:
+        match_ids = _http_json(
+            f"https://{region}.api.riotgames.com/tft/match/v1/matches/by-puuid/{puuid}/ids?count={count}",
+            headers=headers,
         )
+        matches = []
+        for mid in match_ids[:count]:
+            matches.append(
+                _http_json(f"https://{region}.api.riotgames.com/tft/match/v1/matches/{mid}", headers=headers)
+            )
+    except Exception as exc:
+        _raise_if_auth_error(exc, key_env_name, acc_label)
+        raise
     return {
-        "source": f"riot_api ({region})",
-        "riot_id": f"{account.get('gameName', game_name)}#{account.get('tagLine', tag_line)}",
+        "source": f"riot_api ({region})" + (f" [Acc {acc_label}]" if acc_label else ""),
+        "riot_id": f"{account_data.get('gameName', game_name)}#{account_data.get('tagLine', tag_line)}",
         "puuid": puuid,
         "matches": matches,
     }
