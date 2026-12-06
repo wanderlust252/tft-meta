@@ -1,9 +1,9 @@
 {
   "source": "tftacademy",
   "source_url": "https://tftacademy.com/tierlist/comps",
-  "scraped_at": "2026-12-05T15:37:51.087913+00:00",
+  "scraped_at": "2026-12-06T04:04:58.903391+00:00",
   "set": "TFTSet19",
-  "total_comps": 52,
+  "total_comps": 53,
   "comps": [
     {
       "id": "53ccuie3gqjfijo",
@@ -113,6 +113,11 @@
         "CyberneticImplants_Gold",
         "ThatsThatEspresso"
       ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "COMBAT"
+      ],
       "augments_tip": "Pyke slot is flexible. Always aim to play 4 Trickshot late game. The composition isn't high cap so make sure to play for a strong Stage 3 + 4 to guarantee good placements. If you are poor, consider an econ augment late to unlock Pyke.",
       "tips": [
         {
@@ -128,7 +133,7 @@
           "tip": "Level and roll for Vayne 2 and 4 Trickshot. You can push 9 when you hit upgraded item holders. Leftover AD items on Pyke / Draven."
         }
       ],
-      "updated": "2026-12-04 15:28:38.463Z",
+      "updated": "2026-12-05 22:14:55.333Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-ad-juggs-vayne"
     },
     {
@@ -148,16 +153,36 @@
       ],
       "final_comp": [
         {
-          "unit": "Leona",
+          "unit": "KSante",
           "stars": 2,
           "items": [],
-          "board_index": 19
+          "board_index": 22
         },
         {
           "unit": "Malzahar",
           "stars": 2,
           "items": [],
           "board_index": 26
+        },
+        {
+          "unit": "Viego",
+          "stars": 2,
+          "items": [],
+          "board_index": 23
+        },
+        {
+          "unit": "Leona",
+          "stars": 2,
+          "items": [],
+          "board_index": 19
+        },
+        {
+          "unit": "Yone",
+          "stars": 2,
+          "items": [
+            "ThiefsGloves"
+          ],
+          "board_index": 24
         },
         {
           "unit": "Ahri",
@@ -170,36 +195,6 @@
           "board_index": 27
         },
         {
-          "unit": "Garen",
-          "stars": 2,
-          "items": [
-            "GargoyleStoneplate",
-            "SteraksGage",
-            "SteraksGage"
-          ],
-          "board_index": 4
-        },
-        {
-          "unit": "KSante",
-          "stars": 2,
-          "items": [],
-          "board_index": 22
-        },
-        {
-          "unit": "Viego",
-          "stars": 2,
-          "items": [],
-          "board_index": 23
-        },
-        {
-          "unit": "Yone",
-          "stars": 2,
-          "items": [
-            "ThiefsGloves"
-          ],
-          "board_index": 24
-        },
-        {
           "unit": "Alune",
           "stars": 2,
           "items": [
@@ -208,6 +203,16 @@
             "JeweledGauntlet"
           ],
           "board_index": 25
+        },
+        {
+          "unit": "Garen",
+          "stars": 2,
+          "items": [
+            "GargoyleStoneplate",
+            "SteraksGage",
+            "SteraksGage"
+          ],
+          "board_index": 4
         }
       ],
       "alt_builds": [],
@@ -220,6 +225,11 @@
         "WandOverflow",
         "CryMeARiver",
         "HoldTheLine"
+      ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "EMBLEM"
       ],
       "augments_tip": "Yone is often fake on this board, so it's okay to drop Viego for strong 5 costs. Make sure to hold Neekos early and unlock Alune before your rolldown.",
       "tips": [
@@ -236,7 +246,7 @@
           "tip": "Level to 8 and roll for Ahri 2, A 2 star frontliner, and Alune 2. Once stable, push 9 for Mundo. Late game drop viego for Nidalee/Rakan."
         }
       ],
-      "updated": "2026-12-05 01:32:33.882Z",
+      "updated": "2026-12-05 22:13:24.180Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-ahri-alune"
     },
     {
@@ -332,6 +342,11 @@
         "CryMeARiver",
         "HoldTheLine"
       ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "EMBLEM"
+      ],
       "augments_tip": "Play this board if you hit yuumi copies instead of Mel. Make sure to hold 1star Illaoi and Lucian. You can drop Smeech on 9 if you don't have good items for him after he farms his first emblem for Mundo or Nidalee/Rakan.",
       "tips": [
         {
@@ -347,7 +362,7 @@
           "tip": "Level to 8 and roll for Ahri 2, A 2 star frontliner and Yuumi 2. Once stable, push 9 for Smeech. "
         }
       ],
-      "updated": "2026-12-04 15:28:38.461Z",
+      "updated": "2026-12-05 22:13:24.180Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-ahri-yuumi"
     },
     {
@@ -480,6 +495,11 @@
         "BaronsLair",
         "PortableForge"
       ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "COMBAT"
+      ],
       "augments_tip": "Best with Beach Pop emblem so you can fit in more traits on level 8. Can also flex in Jazz package if you don't have items for Yuumi. If you highroll a 5 cost early, it may be worth holding to unlock Taliyah (can do on PvE round).",
       "tips": [
         {
@@ -495,7 +515,7 @@
           "tip": "Level to 8 and roll down for 7 Beach Pop and Yuumi. Upgrade all your 4 cost item holders before pushing levels. Save up for Pyke on your way to 9."
         }
       ],
-      "updated": "2026-12-04 15:28:44.795Z",
+      "updated": "2026-12-05 22:14:33.617Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-beach-rock"
     },
     {
@@ -595,6 +615,11 @@
         "CryMeARiver",
         "HoldTheLine"
       ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "EMBLEM"
+      ],
       "augments_tip": "Viego only goes in on 9 after you unlock Smeech. On level 8, play a different Jazz or another Choreographer. Rakan and Sona are the mega max cap of the board.",
       "tips": [
         {
@@ -610,7 +635,7 @@
           "tip": "Level to 8 and roll for Ahri 2, Leona 2, and Mel. Once stable, push 9 for Smeech. Save a Viego on bench for post-Smeech."
         }
       ],
-      "updated": "2026-12-04 15:28:38.461Z",
+      "updated": "2026-12-05 22:13:24.148Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-foxtrot-ahri"
     },
     {
@@ -720,6 +745,11 @@
         "DuoQueue",
         "LevelUp"
       ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "COMBAT"
+      ],
       "augments_tip": "Tank Leona or Galio 2 until you scale Mundo 2 with max HP. Nunu holds utility / mana items. Use Gragas + any Heartsteel / R&B unit to unlock Smeech at 9.",
       "tips": [
         {
@@ -820,6 +850,11 @@
         "EarlyLearnings",
         "NoScoutNoPivot"
       ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "COMBAT"
+      ],
       "augments_tip": "Seraphine is optional carry but she can accelerate your econ heavily. Tristana 3 / Swain 3 is nice to have but luxury. End game, transfer utility items (Void Staff / Morello / Red Buff) to Teemo and carry Seraphine 3 with pure AP items.",
       "tips": [
         {
@@ -835,7 +870,7 @@
           "tip": "Finish your 4th 3* and start leveling for more frontline. Level up for Choreographer or Arcanist. Teemo 2 with items caps your board."
         }
       ],
-      "updated": "2026-12-04 15:28:42.681Z",
+      "updated": "2026-12-05 22:14:56.610Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-hyperpop-reroll"
     },
     {
@@ -936,6 +971,11 @@
         "StatsOnStats",
         "StatsOnStatsII",
         "BoxingLessons"
+      ],
+      "augment_types": [
+        "ITEMS",
+        "ECON",
+        "COMBAT"
       ],
       "augments_tip": "Play when you have good items for Jax or good econ augment. Also good with Star Attraction Vi guarantee on 4-6 for 2 EDM spike. Swiftstriker is not important so only play when you have open flex slot / Zeri.",
       "tips": [
@@ -1051,6 +1091,11 @@
         "EpicRolldown",
         "DeadlierBlades",
         "FocusedFire"
+      ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "COMBAT"
       ],
       "augments_tip": "Early Renata + Nasus is the best way to unlock early Thresh. If you itemize Vlad, make sure he has a mana item so he can cast the Chandelier. Positioning in this way will naturally unlock Vlad but you can move up units if needed. Play 6 Classical only with emblem.",
       "tips": [
@@ -1170,6 +1215,11 @@
         "EpicRolldown",
         "CommerceCore"
       ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "COMBAT"
+      ],
       "augments_tip": "Jazz emblem not necessary, but it is quite strong. ILLBEATS should be even split of AP / HP. Main carries are Mel / Yuumi (AP) + Jinx (AD) > Leftover items on Smeech (AD). ",
       "tips": [
         {
@@ -1185,7 +1235,7 @@
           "tip": "Level and roll for Jinx 2 and upgraded frontline. Play around whoever you upgrade first between Yuumi / Mel. Once stable, go 9 for 5 costs. "
         }
       ],
-      "updated": "2026-12-05 04:27:11.850Z",
+      "updated": "2026-12-05 22:14:58.890Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-ionic-spazz"
     },
     {
@@ -1301,6 +1351,11 @@
         "CheatCode",
         "CapitalGainsI"
       ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "COMBAT"
+      ],
       "augments_tip": "Hold onto an Ezreal and Lucian to unlock Smeech. Yone only goes in after you unlock Smeech. Rell 2 is the end game tank but you may want to tank Swain 2 / Galio 2 until you get upgrades. If you are poor, consider an econ augment late to unlock Pyke.",
       "tips": [
         {
@@ -1316,7 +1371,7 @@
           "tip": "Unlock Pyke + Vlad + roll for Vayne 2 on level 8. You can push levels once you upgrade Vayne + frontline. Leftover AP on Vlad, AD on Pyke"
         }
       ],
-      "updated": "2026-12-04 15:28:38.467Z",
+      "updated": "2026-12-05 22:14:40.531Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-jazz-vayne"
     },
     {
@@ -1414,6 +1469,11 @@
         "StaffSmith1",
         "NoScoutNoPivot"
       ],
+      "augment_types": [
+        "ITEMS",
+        "ECON",
+        "COMBAT"
+      ],
       "augments_tip": "End game transfer Neeko items onto Evelynn 3. Seraphine is optional carry but she can accelerate your econ heavily. Akali can take leftover items / utility.",
       "tips": [
         {
@@ -1429,7 +1489,7 @@
           "tip": "Finish your 4th 3* and start leveling for more frontline. Rush for 15 K/DA and frontline units. Akali 2 with items cap your board."
         }
       ],
-      "updated": "2026-12-04 15:28:57.487Z",
+      "updated": "2026-12-05 22:14:50.094Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-kda-reroll"
     },
     {
@@ -1527,6 +1587,11 @@
         "ShimmerscaleEssence",
         "TacticiansKitchen"
       ],
+      "augment_types": [
+        "ITEMS",
+        "ECON",
+        "EMBLEM"
+      ],
       "augments_tip": "Play any Heartsteel to unlock Smeech. Items on Locke are important ",
       "tips": [
         {
@@ -1542,7 +1607,7 @@
           "tip": "Fast 8 and look for Kayle 2 with upgraded frontline. Once stable enough, start saving and pushing 9 to get to Smeech."
         }
       ],
-      "updated": "2026-12-05 01:32:44.764Z",
+      "updated": "2026-12-05 22:14:55.015Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-jazz-pentakill"
     },
     {
@@ -1647,6 +1712,11 @@
         "SoloPlate",
         "Renegade19_HighRolling"
       ],
+      "augment_types": [
+        "ITEMS",
+        "ECON",
+        "COMBAT"
+      ],
       "augments_tip": "Ideally play win streak True Damage and flip to B-side lose streak when the lobby spikes. But you can also start lose streak if needed. Can also primary tank Illaoi 3.",
       "tips": [
         {
@@ -1662,7 +1732,7 @@
           "tip": "Cash out a big True Damage reward (400+) and finish your 3*. Push levels for more frontline / Renegades. Akali caps your board."
         }
       ],
-      "updated": "2026-12-05 01:32:59.230Z",
+      "updated": "2026-12-05 22:14:55.330Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-samira-qiyana"
     },
     {
@@ -1775,6 +1845,11 @@
         "SwordOverflow",
         "CyberneticImplants_Gold"
       ],
+      "augment_types": [
+        "ITEMS",
+        "ECON",
+        "COMBAT"
+      ],
       "augments_tip": "Comp is good with lots of artifacts. Make sure Amumu has no adjacent allies for Emo. Consider Dropping 6 slayer on level 7 if you highroll an econ generating 5 cost like MF/TF.",
       "tips": [
         {
@@ -1790,7 +1865,7 @@
           "tip": "Aim to have Viego 2, Briar 2, and Amumu 2* by 4-1. Then econ up and slow roll for 3*. "
         }
       ],
-      "updated": "2026-12-04 15:28:57.486Z",
+      "updated": "2026-12-05 22:13:24.193Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-slayer-viego"
     },
     {
@@ -1915,6 +1990,11 @@
         "KnowledgeDownloadII",
         "PyramidScheme"
       ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "COMBAT"
+      ],
       "augments_tip": "Play on heavy resource encounters like Scuttle Party or Prismatic Party. K/DA Sona to unlock Smeech then convert to Heartsteel Sona. Manager spots are flexible. Use Heartsteel and R&B for easy Smeech unlocks on 10.",
       "tips": [
         {
@@ -1930,7 +2010,7 @@
           "tip": "Begin to sac rounds and prepare for a fast 9. You likely will need to roll some on 9 first to stabilze before going to 10."
         }
       ],
-      "updated": "2026-12-05 01:32:35.617Z",
+      "updated": "2026-12-05 22:13:24.147Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-sona-max-cap"
     },
     {
@@ -2052,6 +2132,11 @@
         "BuriedTreasuresIII",
         "CheatCode"
       ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "COMBAT"
+      ],
       "augments_tip": "Items are very flexible so slam anything that make sense. The composition isn't high cap so make sure to play for a strong Stage 3 + 4 to guarantee good placements. If you are poor, consider an econ augment late to unlock Pyke.",
       "tips": [
         {
@@ -2067,7 +2152,7 @@
           "tip": "Level and roll for Vayne 2 and 4 Trickshot. You can push 9 when you hit upgraded item holders. Leftover AD items on Pyke / Draven."
         }
       ],
-      "updated": "2026-12-04 15:28:38.466Z",
+      "updated": "2026-12-05 22:14:40.531Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-vayne-graves"
     },
     {
@@ -2164,6 +2249,11 @@
         "Ascension",
         "HoldTheLine"
       ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "COMBAT"
+      ],
       "augments_tip": "Composition is flexible as long as you get to the upgraded Juggernaut frontline. If you have AP items but no Rageblade, can consider pivoting to Arcanists (Mel + Vlad). Juggernaut emblem is best on a carry. ",
       "tips": [
         {
@@ -2179,7 +2269,7 @@
           "tip": "Level and roll for 6 Juggernauts + Kayle and a duo-carry. You can push 9 when you hit upgraded item holders. Leftover AD items on Vi."
         }
       ],
-      "updated": "2026-12-04 15:28:58.278Z",
+      "updated": "2026-12-05 22:15:07.456Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-ap-juggs-kayle"
     },
     {
@@ -2285,6 +2375,11 @@
         "HoldTheLine",
         "CyberneticUplink_Gold"
       ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "COMBAT"
+      ],
       "augments_tip": "Your choice of AP carry is flexible as long as you get to the upgraded Juggernaut frontline. In this example, Yuumi + Taliyah is core, but you can also play Mel + Vlad, TF + Vayne, etc. It may be worth holding an early 5 cost on Stage 3 to unlock Taliyah during PvE rounds.",
       "tips": [
         {
@@ -2300,7 +2395,7 @@
           "tip": "Level and roll for 6 Juggernauts + Yuumi. You can push 9 when you hit upgraded item holders. Leftover AD items on Vi."
         }
       ],
-      "updated": "2026-12-04 15:28:44.757Z",
+      "updated": "2026-12-05 22:15:02.449Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-ap-juggs-yuumi"
     },
     {
@@ -2415,6 +2510,11 @@
         "WandOverflow",
         "PandorasItemsIIPlus"
       ],
+      "augment_types": [
+        "ITEMS",
+        "ECON",
+        "COMBAT"
+      ],
       "augments_tip": "Positioning shown is to jump on top left enemy carry and combo with Aurora's line ability + Pyke execute. Invert this position for the top right. Prioritize Aurora -> Tank -> Utility on Mel -> Locke takes leftover items. 3x Protector Vow is BIS on Alistar, but it's hard to get.",
       "tips": [
         {
@@ -2430,7 +2530,7 @@
           "tip": "Unlock Pyke as the main priority before your Level 8 roll down. You should be stable on upgraded tank + Locke 2 + Aurora 2. Then go 9 for 5 costs."
         }
       ],
-      "updated": "2026-12-05 01:32:48.260Z",
+      "updated": "2026-12-05 22:14:56.611Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-backstage-access"
     },
     {
@@ -2542,6 +2642,11 @@
         "GildedSteel",
         "BaronsLair"
       ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "COMBAT"
+      ],
       "augments_tip": "End game, if you have Taliyah 2 swap items with Aurora. If you highroll a 5 cost, it may be worth holding to unlock Taliyah (can do on PvE round).",
       "tips": [
         {
@@ -2557,7 +2662,7 @@
           "tip": "Level to 8 and roll down for 7 Beach Pop and Aurora. Upgrade all your 4 cost item holders before pushing to 9. "
         }
       ],
-      "updated": "2026-12-04 15:28:51.972Z",
+      "updated": "2026-12-05 22:14:37.251Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-beach-spark"
     },
     {
@@ -2644,6 +2749,7 @@
       ],
       "alt_builds": [],
       "augments": [],
+      "augment_types": [],
       "augments_tip": "",
       "tips": [
         {
@@ -2659,7 +2765,7 @@
           "tip": ""
         }
       ],
-      "updated": "2026-12-04 15:28:58.274Z",
+      "updated": "2026-12-05 22:14:33.634Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-classic-rock"
     },
     {
@@ -2768,6 +2874,11 @@
         "SmallGrabBag",
         "CyberneticImplants_Gold"
       ],
+      "augment_types": [
+        "ITEMS",
+        "ECON",
+        "COMBAT"
+      ],
       "augments_tip": "Keep the Decibel levels balanced between AD / HP because there are diminishing returns maxing either stat. If you can't get 4 Trickshot, flex in Choreographers. Twisted Fate gives free anti-heal but if you can't reach him build your own anti-heal item.",
       "tips": [
         {
@@ -2783,7 +2894,7 @@
           "tip": "Aim to have Viego 2 and Draven 2 with upgraded frontline tank 2* by 4-1. Then econ up and slow roll for 3*. Once you finish, push levels for 4 Trickshot and Choreographer."
         }
       ],
-      "updated": "2026-12-04 15:28:39.762Z",
+      "updated": "2026-12-05 22:14:46.815Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-draven-viego"
     },
     {
@@ -2874,6 +2985,11 @@
         "SoloPlate",
         "MarksmanApprentice"
       ],
+      "augment_types": [
+        "ITEMS",
+        "ECON",
+        "COMBAT"
+      ],
       "augments_tip": "Keep the Decibel levels balanced between AD / HP because there are diminishing returns maxing either stat. K/DA unit slos are flexible -> Can flex in more Juggernauts or flexible tanks like Amumu + Alistar. Twisted Fate gives free anti-heal but if you can't reach him, build your own anti-heal item.",
       "tips": [
         {
@@ -2889,7 +3005,7 @@
           "tip": "Aim to have Kai'Sa 2 and Draven 2 with upgraded frontline tank 2* by 4-1. Then econ up and slow roll for 3*. Once you finish, push levels for 4 Trickshot."
         }
       ],
-      "updated": "2026-12-04 15:28:52.128Z",
+      "updated": "2026-12-05 22:15:06.022Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-draven-kaisa"
     },
     {
@@ -2990,6 +3106,11 @@
         "SwordOverflow",
         "Augment19_Heartsteel_SmallSquad"
       ],
+      "augment_types": [
+        "ITEMS",
+        "ECON",
+        "COMBAT"
+      ],
       "augments_tip": "Nasus is the default tank, but you can also play for Galio / Ksante 3 main tank. Ezreal 3 is the main carry but ideally you have both Ezreal / Lucian fully itemized end game. Always end the game on 4 Encore.",
       "tips": [
         {
@@ -3005,7 +3126,7 @@
           "tip": "Finish your 3* then push levels for more 4 Encore. Leftover utility / AD on Lucian. Any 4 Encore will do, but Jhin / Yuumi are best."
         }
       ],
-      "updated": "2026-12-04 15:28:42.683Z",
+      "updated": "2026-12-05 22:15:02.449Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-lucian-ez"
     },
     {
@@ -3115,6 +3236,11 @@
         "DuoQueue",
         "LevelUp"
       ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "COMBAT"
+      ],
       "augments_tip": "Before rolling on 9 for 5 costs, unlock Smeech with 9 traits (Ezreal + Lucian + Hitmaker can get this easily). Rell is good for +1 trait in R&B but your tank is flexible. Can also go for Thresh + Mel variation.",
       "tips": [
         {
@@ -3130,7 +3256,7 @@
           "tip": "Unlock Vlad on 8 and immediately transfer AP items. If healthy, you can sac Stage 4 and push level 9 by 5-1 / 5-2. Aim for around 70+ gold for the rolldown. "
         }
       ],
-      "updated": "2026-12-04 15:28:38.463Z",
+      "updated": "2026-12-05 22:14:33.973Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-vlad-romance"
     },
     {
@@ -3227,6 +3353,11 @@
         "IonicSpark19_OurHeartsAligned",
         "IonicSparkCrown"
       ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "COMBAT"
+      ],
       "augments_tip": "Leona is flex. Gwen's Shroud gets max value if you clump, but greed it less if facing big AOE spells. Annie provides free anti-heal, but its not very reliable late game.",
       "tips": [
         {
@@ -3242,7 +3373,7 @@
           "tip": "Level to 8 and look for Jinx 2 and Shyvana 2. Aurora holds items until you unlock Gwen. Cap the board with Miss Fortune on 9."
         }
       ],
-      "updated": "2026-12-04 15:28:42.042Z",
+      "updated": "2026-12-05 22:15:04.730Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-ionic-spark"
     },
     {
@@ -3353,6 +3484,11 @@
         "BackupBows",
         "AllThatShimmers"
       ],
+      "augment_types": [
+        "ITEMS",
+        "ECON",
+        "COMBAT"
+      ],
       "augments_tip": "Comp is very item and econ intensive so ideally play when you have early Kai'Sa orb to unlock Eve + slammable items to win streak. Akali with items caps your board.",
       "tips": [
         {
@@ -3368,7 +3504,7 @@
           "tip": "Aim to have Kai'Sa 2 and Evelynn 2 with upgraded frontline tank 2* by 4-1. Then econ up and slow roll for 3*. Once you finish, push levels for 15 K/DA + Akali."
         }
       ],
-      "updated": "2026-12-04 15:28:43.475Z",
+      "updated": "2026-12-05 22:15:06.177Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-kda-eve-kaisa"
     },
     {
@@ -3473,6 +3609,11 @@
         "SoloPlate",
         "HeroicGrabBagPlusPlus"
       ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "COMBAT"
+      ],
       "augments_tip": "Malzahar provides free Shred so Void Staff / Ionic Spark is lower priority. Prodigy emblem is +1 tier in strength. True max cap of the board is Baron Nashor but many games you will end on Managers. You can tank Ekko 3 if Amumu is contested.",
       "tips": [
         {
@@ -3488,7 +3629,7 @@
           "tip": "Aim to have Malazahar 2 and upgraded frontline tank 2* by 4-1. Then econ up and slow roll for 3*. Once you finish, push levels for Managers or Baron Nashor."
         }
       ],
-      "updated": "2026-12-04 15:28:38.495Z",
+      "updated": "2026-12-05 22:15:05.370Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-malzahar-prodigy"
     },
     {
@@ -3589,6 +3730,11 @@
         "ComebackStory",
         "BaronsLair"
       ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "COMBAT"
+      ],
       "augments_tip": "Pentakill emblem very good to get star levels for Mordekaiser unlock. The Rock unit slots are flexible -> can replace them late game with Choreographers or upgraded 5 costs.",
       "tips": [
         {
@@ -3604,7 +3750,7 @@
           "tip": "Level to 8 and roll for 7 Pentakill to unlock Mordekaiser. Once stable, go 9 for 5 costs / Choreographers."
         }
       ],
-      "updated": "2026-12-04 15:28:56.127Z",
+      "updated": "2026-12-05 22:14:58.889Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-pentakayle"
     },
     {
@@ -3700,6 +3846,11 @@
         "HoldTheLine",
         "CyberneticUplink_Gold"
       ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "COMBAT"
+      ],
       "augments_tip": "Core of the comp is Mel + Rell + Vlad. Every other unit is a flex slot. Managers are the most common cap option but you can also play more Frontman, Classical, Choreographers, or even push for Sona if you can get to 10.",
       "tips": [
         {
@@ -3715,7 +3866,7 @@
           "tip": "Level and roll for Mel 2 and upgraded frontline. Once stable, go 9 for 5 costs. Always itemize your upgraded units as a priority."
         }
       ],
-      "updated": "2026-12-04 15:28:43.000Z",
+      "updated": "2026-12-05 22:14:37.250Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-r-and-b-arcanist"
     },
     {
@@ -3819,6 +3970,11 @@
         "ArmedAndGenerous",
         "BoxingLessons"
       ],
+      "augment_types": [
+        "ITEMS",
+        "ECON",
+        "COMBAT"
+      ],
       "augments_tip": "Play when you have high likelihood of hitting Renata BIS and can win streak. Jax takes whatever leftover items. Can also ditch Jax 3 and push for 5 cost duo carry instead.",
       "tips": [
         {
@@ -3834,7 +3990,7 @@
           "tip": "Finish your 3* then level for 6 Bodyguard. If you have Jax 3 fully itemized, look for Vi for 2 EDM. Can also cap the board with Zeri."
         }
       ],
-      "updated": "2026-12-04 15:28:57.412Z",
+      "updated": "2026-12-05 22:13:24.197Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-renata-guards"
     },
     {
@@ -3948,6 +4104,11 @@
         "EpicRolldown",
         "RenegadeCrown"
       ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "COMBAT"
+      ],
       "augments_tip": "BIS Graves is somewhat fake so just slam relevant AD Fighter items for win streak. Leftover AD on Pyke. Leftover AP on Aurora. Econ augment is helpful to reach Pyke unlock condition.",
       "tips": [
         {
@@ -3963,7 +4124,7 @@
           "tip": "Level to 8 and roll down for Graves 2 and a 4-cost Juggernaut tank upgrade. If you don't have Pyke unlocked, play any Renegade instead."
         }
       ],
-      "updated": "2026-12-04 15:28:43.164Z",
+      "updated": "2026-12-05 22:14:54.374Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-graves-juggs"
     },
     {
@@ -4076,6 +4237,11 @@
         "SwiftstrikerCirclet",
         "SwiftstrikerCrown"
       ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "COMBAT"
+      ],
       "augments_tip": "Best with Swiftstriker emblem on Graves. Leftover AD on Pyke. Leftover AP on Aurora. Econ augment is helpful to reach Pyke unlock condition.",
       "tips": [
         {
@@ -4091,7 +4257,7 @@
           "tip": "Level to 8 and roll down for Graves 2 and a 4-cost Juggernaut tank upgrade. If you don't have Pyke unlocked, play any Renegade instead."
         }
       ],
-      "updated": "2026-12-05 00:19:45.709Z",
+      "updated": "2026-12-05 22:14:33.935Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-swiftstriker-graves"
     },
     {
@@ -4193,6 +4359,11 @@
         "PrismaticTicket",
         "SoloPlate"
       ],
+      "augment_types": [
+        "ITEMS",
+        "ECON",
+        "COMBAT"
+      ],
       "augments_tip": "Play when you have Ziggs 2 opener with AP items because you want to prioritize Lulu items > tank > Ashe items. Lulu buffs = more Ashe DPS.",
       "tips": [
         {
@@ -4208,7 +4379,7 @@
           "tip": "Finish your 3* then push levels for more frontline / Beachpop. Leftover carry items on Taliyah."
         }
       ],
-      "updated": "2026-12-04 15:28:49.079Z",
+      "updated": "2026-12-05 22:14:50.091Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-ashe-lulu"
     },
     {
@@ -4315,6 +4486,11 @@
         "StatsOnStatsII",
         "TradeSector"
       ],
+      "augment_types": [
+        "ITEMS",
+        "ECON",
+        "COMBAT"
+      ],
       "augments_tip": "Renekton is the default tank, but you can also play for Ksante 3 / Galio 3 / Zac 2 as an alternative. Ashe 3 is the main carry but ideally you have both Ashe + Jax fully itemized end game. Zeri caps the board.",
       "tips": [
         {
@@ -4330,7 +4506,7 @@
           "tip": "Finish your 3* then push levels for more frontline. Leftover carry items on Jax. Zeri and Vi cap your board."
         }
       ],
-      "updated": "2026-12-04 15:28:57.413Z",
+      "updated": "2026-12-05 22:15:11.379Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-ashe-reroll"
     },
     {
@@ -4435,6 +4611,11 @@
         "TradeSector",
         "CommerceCore"
       ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "EMBLEM"
+      ],
       "augments_tip": "Your duo carry is very flexible since it scales off star level and not unit count. For example, if Kai'Sa 3 -> look for TF / Trickshot. If Evelynn 3 -> add Aurora or Pyke. Rakan and Sona are the mega max cap of the board.",
       "tips": [
         {
@@ -4450,7 +4631,7 @@
           "tip": "Level to 8 and roll for Ahri 2, Leona 2, and unlock Akali. If you're not chasing a 3* 3 cost, push 9 for 5 costs."
         }
       ],
-      "updated": "2026-12-04 15:28:56.127Z",
+      "updated": "2026-12-05 22:14:33.935Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-firestarter"
     },
     {
@@ -4559,6 +4740,11 @@
         "BodyguardTraining",
         "ZZRotAugment"
       ],
+      "augment_types": [
+        "ITEMS",
+        "EMBLEM",
+        "ECON"
+      ],
       "augments_tip": "Only Recommended with Hearthsteel Emblem. Bias Alune + Yone. Swap Yone Bias to Aphelios 2 lategame if you have items for him.",
       "tips": [
         {
@@ -4574,7 +4760,7 @@
           "tip": "Level to 8 and roll for Yone 2 / Alune 2 to unlock Aphelios. "
         }
       ],
-      "updated": "2026-12-04 15:28:57.411Z",
+      "updated": "2026-12-05 22:15:05.376Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-heartsteel"
     },
     {
@@ -4675,6 +4861,11 @@
         "CyberneticUplink_Gold",
         "GlassCannon_Gold"
       ],
+      "augment_types": [
+        "ITEMS",
+        "ECON",
+        "COMBAT"
+      ],
       "augments_tip": "Position open in the center for Zoe to snipe the enemy carry unit. Mel / Vlad can flex in if you have emblems or extra team spot. Can also flex in other emblems like Beach Pop or Arcanist.",
       "tips": [
         {
@@ -4690,7 +4881,7 @@
           "tip": "Finish your 4th 3* and start leveling for more frontline. Level up for 6 Juggernauts, Beach Pop, or more Arcanists as needed."
         }
       ],
-      "updated": "2026-12-04 15:28:57.408Z",
+      "updated": "2026-12-05 22:13:24.196Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-jugg-karthus"
     },
     {
@@ -4800,6 +4991,11 @@
         "MissedConnections",
         "Augment19_Heartsteel_BigSolo"
       ],
+      "augment_types": [
+        "ITEMS",
+        "ECON",
+        "COMBAT"
+      ],
       "augments_tip": "Prioritize Kayn > Tank > Katarina items. Kayn gets a strong MAGIC damage buff with his Heartsteel Bias so Shred is not bad in this comp. Elise 3 is optional - if you can't hit easily / have items, replace with Shyvana later.",
       "tips": [
         {
@@ -4815,7 +5011,7 @@
           "tip": "Finish your 3* then push levels for more Slayers / frontline. You can add in Yone and look for 5 Heartsteel or add in value 5 costs."
         }
       ],
-      "updated": "2026-12-04 15:28:38.499Z",
+      "updated": "2026-12-05 22:15:10.742Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-kaynarina"
     },
     {
@@ -4929,6 +5125,11 @@
         "BoosterPack",
         "SpeedyDoubleKill"
       ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "COMBAT"
+      ],
       "augments_tip": "Early game you can use the Rock summon as a psuedo tank, but late game consider him a melee carry. Strongly consider taking an econ augment to unlock Pyke. Cut Varus > Camille if you have Rock Emblem(s). End game drop down to 3/5 Rock for 5 cost value.",
       "tips": [
         {
@@ -5028,6 +5229,11 @@
         "PrismaticTicket",
         "ChampDeliveryPlus"
       ],
+      "augment_types": [
+        "ITEMS",
+        "ECON",
+        "COMBAT"
+      ],
       "augments_tip": "Do NOT equip Bard's horn because he will do no damage with his ability. If very rich with resources, you can also go for other 3 cost 3* tanks. If you have extra flex spots, go for more Swiftstrikers or add in 5 costs.",
       "tips": [
         {
@@ -5043,8 +5249,118 @@
           "tip": "Aim to have Bard 2 and Amumu 2* by 4-1. Then econ up and slow roll for 3*. Once you finish, push levels for 5 costs."
         }
       ],
-      "updated": "2026-12-04 15:28:38.498Z",
+      "updated": "2026-12-05 22:15:05.368Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-sad-sax"
+    },
+    {
+      "id": "3342pzz9zflrwfb",
+      "slug": "",
+      "name": "Sad Senna",
+      "tier": "C",
+      "rank": null,
+      "style": "3-Cost Reroll",
+      "difficulty": "HARD",
+      "main_champion": "Senna",
+      "early_comp": [
+        "Kennen",
+        "Lillia",
+        "Qiyana",
+        "Senna"
+      ],
+      "final_comp": [
+        {
+          "unit": "Senna",
+          "stars": 3,
+          "items": [
+            "SpearOfShojin",
+            "InfinityEdge",
+            "Deathblade"
+          ],
+          "board_index": 27
+        },
+        {
+          "unit": "Xayah",
+          "stars": 2,
+          "items": [],
+          "board_index": 26
+        },
+        {
+          "unit": "Amumu",
+          "stars": 3,
+          "items": [
+            "GargoyleStoneplate",
+            "WarmogsArmor",
+            "SpiritVisage"
+          ],
+          "board_index": 4
+        },
+        {
+          "unit": "Yone",
+          "stars": 2,
+          "items": [],
+          "board_index": 21
+        },
+        {
+          "unit": "Ekko",
+          "stars": 2,
+          "items": [],
+          "board_index": 22
+        },
+        {
+          "unit": "Kennen",
+          "stars": 1,
+          "items": [],
+          "board_index": 23
+        },
+        {
+          "unit": "Akali_TrueDamage",
+          "stars": 1,
+          "items": [
+            "EdgeOfNight",
+            "Morellonomicon"
+          ],
+          "board_index": 25
+        },
+        {
+          "unit": "Yasuo",
+          "stars": 2,
+          "items": [],
+          "board_index": 24
+        }
+      ],
+      "alt_builds": [],
+      "augments": [
+        "TrueDamage19_PainIntoPassion",
+        "HeroicGrabBagPlusPlus",
+        "Swordsmith",
+        "LegionOfThrees",
+        "FocusedFire",
+        "GlassCannon_Gold",
+        "CarveAPath",
+        "TrueDamageCrown"
+      ],
+      "augment_types": [
+        "EMBLEM",
+        "ECON",
+        "ITEMS"
+      ],
+      "augments_tip": "Can also tank Ekko + Braum instead of Ksante + Kennen. If you can't get Akali, look for Yasuo + Yone instead.",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Get 3 True Damage online ASAP. It's better to A-side win streak but you can also play for B-side lose streak if you have no slams / upgrades."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "If A-Side, maintain win streak and play standard. If you are lose streaking heavily, level to 7 at 3-5 and roll for upgrades. Then cash out and flip to A-side."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Aim to have Senna 2 with upgraded tank 2* latest by 4-1. Cash out ASAP, everyone wants to be strong now. You can chase more 3* or level for 5 costs."
+        }
+      ],
+      "updated": "2026-12-05 22:51:17.237Z",
+      "url": "https://tftacademy.com/tierlist/comps"
     },
     {
       "id": "bv2l2xw1rw6u0ls",
@@ -5137,6 +5453,11 @@
         "CarveAPath",
         "TrueDamageCrown"
       ],
+      "augment_types": [
+        "EMBLEM",
+        "ECON",
+        "ITEMS"
+      ],
       "augments_tip": "Can also tank Ekko + Braum instead of Ksante + Kennen. If you can't get Akali, look for Yasuo + Yone instead.",
       "tips": [
         {
@@ -5152,7 +5473,7 @@
           "tip": "Aim to have Senna 2 with upgraded tank 2* latest by 4-1. Cash out ASAP, everyone wants to be strong now. You can chase more 3* or level for 5 costs."
         }
       ],
-      "updated": "2026-12-04 15:28:57.639Z",
+      "updated": "2026-12-05 22:15:06.034Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-senna-steel"
     },
     {
@@ -5247,6 +5568,11 @@
         "ZekesHeraldAugment",
         "FighterFlightII"
       ],
+      "augment_types": [
+        "EMBLEM",
+        "ECON",
+        "ITEMS"
+      ],
       "augments_tip": "Ideally aim for 500+ Cashout, but try to avoid being at true 1 life when doing so. True Damage emblem helps you get to 5 TD early without leveling for Yasuo. ",
       "tips": [
         {
@@ -5262,7 +5588,7 @@
           "tip": "Cash out a big True Damage reward (400+) and finish your 3*. Push levels for more frontline / Renegades. Akali caps your board."
         }
       ],
-      "updated": "2026-12-04 15:28:58.311Z",
+      "updated": "2026-12-05 22:15:05.378Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-gu-damage"
     },
     {
@@ -5343,6 +5669,11 @@
         "AllThatShimmers+",
         "PortableForge"
       ],
+      "augment_types": [
+        "HERO",
+        "ITEMS",
+        "ECON"
+      ],
       "augments_tip": "Annie provides free anti-heal but you can still build it if needed. Annie 3 and Karthus 3 are luxury chase units only if you're ahead / high rolling + can itemize them.",
       "tips": [
         {
@@ -5358,7 +5689,7 @@
           "tip": "Finish your 3* then push levels for 6 Juggernauts. Cap with Graves 2 + Renegade with items."
         }
       ],
-      "updated": "2026-12-04 15:28:57.558Z",
+      "updated": "2026-12-05 22:15:13.950Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-axe-crescendo-olaf"
     },
     {
@@ -5455,6 +5786,11 @@
         "GroupHugII",
         "SpiritOfRedemption"
       ],
+      "augment_types": [
+        "HERO",
+        "ITEMS",
+        "ECON"
+      ],
       "augments_tip": "Yunara 3 is often bait in this line even though you want 7 Ionic Spark. Gwen's Shroud gets max value if you clump, but greed it less if facing big AOE spells. Annie provides free anti-heal, but its not very reliable late game.",
       "tips": [
         {
@@ -5470,7 +5806,7 @@
           "tip": "Rush 7 Ionic Spark + Swain as your default level 8 board. Transfer items to Gwen when you unlock her. Give leftover AD on Jinx, AP on Aurora."
         }
       ],
-      "updated": "2026-12-04 15:28:58.290Z",
+      "updated": "2026-12-05 22:15:13.948Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-bite-marks-elise"
     },
     {
@@ -5564,6 +5900,11 @@
         "VerticalityIII",
         "SeraphimsStaff"
       ],
+      "augment_types": [
+        "HERO",
+        "ITEMS",
+        "ECON"
+      ],
       "augments_tip": "Seraphine is optional carry but she can accelerate your econ heavily. Can also chase Evelynn 3* or Kai'Sa 3* as an alternative duo carry. ",
       "tips": [
         {
@@ -5579,7 +5920,7 @@
           "tip": "Finish your 4th 3* and start leveling for more frontline. Rush for 15 K/DA and frontline units. Akali 2 with items cap your board."
         }
       ],
-      "updated": "2026-12-04 15:28:58.313Z",
+      "updated": "2026-12-05 22:15:07.457Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-dancin-n-prancin-lillia"
     },
     {
@@ -5679,6 +6020,11 @@
         "BoosterPackPlusPlus",
         "SwordOverflow"
       ],
+      "augment_types": [
+        "ITEMS",
+        "ECON",
+        "COMBAT"
+      ],
       "augments_tip": "Only play with early Xayah (before Stage 3 carousel) with reasonable AD items + can make interest gold to unlock Janna too. Only take Beast Scroll for Level 11 if very confident 1 or fewer people can out cap you on 9. Position Janna to tornado enemy carry on other side.",
       "tips": [
         {
@@ -5694,7 +6040,7 @@
           "tip": "Level to 8 and roll until you have Xayah 2 + Wukong 2 then push 9. If the lobby is very high cap, take Scroll of Prayer to be safe."
         }
       ],
-      "updated": "2026-12-04 15:28:58.280Z",
+      "updated": "2026-12-05 22:15:12.672Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-gu-feng"
     },
     {
@@ -5795,6 +6141,11 @@
         "PandorasItemsIIPlus",
         "MagicRoll"
       ],
+      "augment_types": [
+        "HERO",
+        "ITEMS",
+        "ECON"
+      ],
       "augments_tip": "Best with True Damage start so you can begin getting extra resources. Position Kennen on same side as enemy carry. If you can't get a big True Damage cash out, look for 60 cashouts for duplicators.",
       "tips": [
         {
@@ -5810,7 +6161,7 @@
           "tip": "Rush 6 Bodyguards as your default level 8 board. Akali ideally caps your board. If you get to 9, look for Vi / EDM."
         }
       ],
-      "updated": "2026-12-04 15:28:52.208Z",
+      "updated": "2026-12-05 22:15:10.742Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-hes-electric-kennen"
     },
     {
@@ -5911,6 +6262,11 @@
         "MarksmanApprentice",
         "RadiantRelic"
       ],
+      "augment_types": [
+        "HERO",
+        "ITEMS",
+        "ECON"
+      ],
       "augments_tip": "Renekton items > Tank items > Ashe items. Jax 3 is luxury so only chase if you have lots of resources / high rolling. Build true tank items (avoid Sunfire / Evenshroud if possible) because the longer your tank stalls, the more AD Renekton ramps.",
       "tips": [
         {
@@ -5926,7 +6282,7 @@
           "tip": "Finish your 3* then push levels for more Jazz value. Make sure to unlock Zac on 7 with Beach Pop + Juggernauts. Cap with Vi / 5 costs."
         }
       ],
-      "updated": "2026-12-04 15:28:52.209Z",
+      "updated": "2026-12-05 22:15:01.168Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-lifeguard-on-duty-renekton"
     },
     {
@@ -6027,6 +6383,11 @@
         "UrfsGrabBag",
         "ItsMeBaby"
       ],
+      "augment_types": [
+        "HERO",
+        "ITEMS",
+        "ECON"
+      ],
       "augments_tip": "Always bias Sett. On 5 Heartsteel, bias Ksante > Aphelios. If you need more frontline, keep 2nd Bias on Ksante. Heartsteel emblem is strong for the whole team.",
       "tips": [
         {
@@ -6042,7 +6403,7 @@
           "tip": "Rush 7 Heartsteel + Manager as your default level 8 board. Extra items go on Aphelios. Give leftover AP on Alune."
         }
       ],
-      "updated": "2026-12-04 15:28:58.279Z",
+      "updated": "2026-12-05 22:15:06.025Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-punch-line-sett"
     },
     {
@@ -6148,6 +6509,11 @@
         "IonicSpark19_OurHeartsAligned",
         "ArmedAndGenerous"
       ],
+      "augment_types": [
+        "HERO",
+        "ITEMS",
+        "ECON"
+      ],
       "augments_tip": "Annie loses her anti-heal properties when played as the carry. The longer Annie can ride Tibbers, the better. Gwen's Shroud gets max value if you clump, but greed it less if facing big AOE spells. ",
       "tips": [
         {
@@ -6163,7 +6529,7 @@
           "tip": "Finish your 3* then push levels for 7 Ionic Spark to start scaling stats. If you can't get Tibbers 3, prioritize Shyvana tank instead."
         }
       ],
-      "updated": "2026-12-04 15:28:58.311Z",
+      "updated": "2026-12-05 22:15:06.038Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-tibbers-i-cant-see-the-stage-annie"
     }
   ]

@@ -155,6 +155,7 @@ def scrape_tftacademy(timeout: int = 20) -> Dict[str, Any]:
             "final_comp": final_units,
             "alt_builds": alt_builds,
             "augments": augments,
+            "augment_types": g.get("augmentTypes") or [],
             "augments_tip": g.get("augmentsTip", ""),
             "tips": g.get("tips", []),
             "updated": g.get("updated", ""),

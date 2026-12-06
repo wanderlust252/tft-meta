@@ -60,6 +60,8 @@ struct RawComp {
     #[serde(default)]
     augments: Vec<String>,
     #[serde(default)]
+    augment_types: Vec<String>,
+    #[serde(default)]
     augments_tip: Option<String>,
     #[serde(default)]
     tips: serde_json::Value,
@@ -209,6 +211,7 @@ struct EnrichedComp {
     final_comp: Vec<EnrichedUnit>,
     alt_builds: Vec<EnrichedAltBuild>,
     augments: Vec<EnrichedAugment>,
+    augment_types: Vec<String>,
     augments_tip: String,
     tips: Vec<StageTip>,
     updated: String,
@@ -615,6 +618,7 @@ fn build_index(data_dir: &FsPath, assets_dir: &FsPath) -> Result<AppIndex, Strin
             final_comp,
             alt_builds,
             augments,
+            augment_types: raw.augment_types,
             augments_tip: raw.augments_tip.unwrap_or_default(),
             tips,
             updated: raw.updated,
