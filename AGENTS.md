@@ -15,6 +15,7 @@ Mọi câu trả lời tư vấn chiến thuật, cập nhật dữ liệu (`dat
   - `python3 assistant/tft19_cli.py scrape --source coachingtft` -> `data/scraped_coachingtft.json`
   - `python3 assistant/tft19_cli.py scrape --source datatft` -> `data/scraped_datatft.json`
   - Chỉ dùng `--source all` khi người dùng yêu cầu tổng hợp/đối chiếu tất cả các nguồn.
+- **Web Lite (`web/`):** Khi sửa `web/` hoặc cập nhật `scraped_tftacademy.json` cho bản web, đọc và tuân thủ quy trình build/check ảnh tại `web/AGENTS.md`.
 
 ---
 

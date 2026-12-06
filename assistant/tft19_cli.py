@@ -273,6 +273,19 @@ def cmd_audit(engine: TFTSet19Engine) -> None:
                         f"Trait '{tname}': schema breakpoints={entry.get('breakpoints')} vs live_catalog={live_bps[key]}"
                     )
 
+    # Check Web Lite exported assets (if web/dist/comps.json exists)
+    web_comps_path = BASE_DIR / "web" / "dist" / "comps.json"
+    check_script = BASE_DIR / "scrapers" / "check_web_assets.py"
+    if web_comps_path.exists() and check_script.exists():
+        import subprocess
+        proc = subprocess.run(
+            [sys.executable, str(check_script)],
+            capture_output=True,
+            text=True,
+        )
+        if proc.returncode != 0:
+            issues.append("Web Lite (`web/dist/comps.json`) bị thiếu hoặc hỏng ảnh tướng — chạy `python3 scrapers/check_web_assets.py` để xem chi tiết.")
+
     print("-" * 88)
     if issues:
         print("❌ PHÁT HIỆN SAI LỆCH:")
