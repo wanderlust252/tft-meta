@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TFTAcademy Lite — Set 19</title>
+<style>
+:root{
+  --bg:#070a10;--bg2:#0d121c;--card:rgba(17,23,36,.88);--card2:#172033;
+  --border:rgba(148,163,184,.14);--border-hi:rgba(148,163,184,.32);
+  --text:#f1f5f9;--muted:#94a3b8;--accent:#38bdf8;--accent2:#818cf8;
+  --c1:#64748b;--c2:#22c55e;--c3:#3b82f6;--c4:#a855f7;--c5:#eab308;--c7:#f472b6;
+  --ts:#f97316;--ta:#a855f7;--tb:#38bdf8;--tc:#64748b;--tx:#f472b6;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background:radial-gradient(ellipse 80% 50% at 50% -10%,rgba(56,189,248,.11),transparent 65%),
+             radial-gradient(ellipse 60% 40% at 90% 10%,rgba(168,85,247,.08),transparent 60%),
+             var(--bg);
+  color:var(--text);
+  font:14px/1.5 -apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  min-height:100vh;
+}
+header{
+  position:sticky;top:0;z-index:30;
+  background:rgba(7,10,16,.82);
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--border);
+  padding:12px 20px;
+}
+.bar{max-width:1360px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.brand{font-weight:800;font-size:17px;letter-spacing:-.3px;display:flex;align-items:center;gap:8px;margin-right:auto}
+.brand-badge{
+  font-size:11px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;
+  background:linear-gradient(135deg,rgba(56,189,248,.2),rgba(129,140,248,.2));
+  color:var(--accent);border:1px solid rgba(56,189,248,.35);
+  padding:2px 8px;border-radius:99px;
+}
+.search-wrap{position:relative;display:flex;align-items:center}
+input[type=search],select{
+  background:var(--bg2);color:var(--text);border:1px solid var(--border);
+  border-radius:8px;padding:7px 12px;font-size:13px;outline:none;
+  transition:border-color .18s,box-shadow .18s;
+}
+input[type=search]{width:260px;padding-right:32px}
+input[type=search]:focus,select:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(56,189,248,.15)}
+.kbd{
+  position:absolute;right:9px;font-size:11px;color:var(--muted);
+  border:1px solid var(--border);border-radius:4px;padding:0 5px;pointer-events:none;
+}
+.tiers{display:flex;gap:5px;flex-wrap:wrap}
+.pill{
+  background:var(--bg2);color:var(--muted);border:1px solid var(--border);
+  border-radius:8px;padding:6px 11px;font-size:12px;font-weight:700;cursor:pointer;
+  transition:all .18s cubic-bezier(.4,0,.2,1);
+}
+.pill:hover{color:var(--text);border-color:var(--border-hi);transform:translateY(-1px)}
+.pill.active{
+  background:linear-gradient(135deg,var(--accent),var(--accent2));
+  color:#070a10;border-color:transparent;box-shadow:0 4px 14px rgba(56,189,248,.25);
+}
+.btn{
+  background:var(--card2);color:var(--text);border:1px solid var(--border);
+  border-radius:8px;padding:6px 12px;font-size:12px;font-weight:600;cursor:pointer;
+  transition:all .18s cubic-bezier(.4,0,.2,1);display:inline-flex;align-items:center;gap:5px;
+  text-decoration:none;
+}
+.btn:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}
+.btn:active{transform:translateY(0)}
+.btn-primary{background:rgba(56,189,248,.14);border-color:rgba(56,189,248,.4);color:var(--accent)}
+.btn-primary:hover{background:rgba(56,189,248,.24)}
+.meta-strip{
+  max-width:1360px;margin:8px auto 0;display:flex;justify-content:space-between;
+  font-size:12px;color:var(--muted);
+}
+
+main{
+  max-width:1360px;margin:18px auto 56px;padding:0 20px;
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(580px,1fr));gap:14px;
+}
+@media(max-width:660px){main{grid-template-columns:1fr;padding:0 12px}input[type=search]{width:100%}}
+
+@keyframes cardIn{from{opacity:0;transform:translateY(10px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+.card{
+  background:var(--card);border:1px solid var(--border);border-radius:14px;
+  padding:14px 16px;display:flex;flex-direction:column;gap:12px;
+  transition:transform .2s cubic-bezier(.4,0,.2,1),border-color .2s,box-shadow .2s;
+  animation:cardIn .28s cubic-bezier(.2,0,0,1) both;
+}
+.card:hover{
+  transform:translateY(-2px);border-color:var(--border-hi);
+  box-shadow:0 12px 30px -10px rgba(0,0,0,.6);
+}
+.card-head{display:flex;align-items:center;gap:12px;cursor:pointer}
+.tier{
+  width:34px;height:34px;border-radius:9px;display:grid;place-items:center;
+  font-weight:900;font-size:15px;flex-shrink:0;
+}
+.tier-S,.tier-S\+{background:rgba(249,115,22,.16);color:var(--ts);border:1px solid rgba(249,115,22,.45);box-shadow:0 0 14px rgba(249,115,22,.15)}
+.tier-A{background:rgba(168,85,247,.16);color:var(--ta);border:1px solid rgba(168,85,247,.45)}
+.tier-B{background:rgba(56,189,248,.16);color:var(--tb);border:1px solid rgba(56,189,248,.45)}
+.tier-C,.tier-D{background:rgba(100,116,139,.16);color:var(--tc);border:1px solid rgba(100,116,139,.4)}
+.tier-X{background:rgba(244,114,182,.16);color:var(--tx);border:1px solid rgba(244,114,182,.45)}
+.title-wrap{flex:1;min-width:0}
+.title{font-weight:700;font-size:15.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sub{font-size:12px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;margin-top:1px}
+.actions{display:flex;gap:6px;flex-shrink:0}
+
+/* Champion Portrait Grid */
+.units{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start}
+.u-card{
+  display:flex;flex-direction:column;align-items:center;width:62px;position:relative;
+  transition:transform .16s ease;
+}
+.u-card:hover{transform:translateY(-2px)}
+.u-pic-wrap{
+  position:relative;width:52px;height:52px;border-radius:10px;padding:2px;
+  background:var(--bg2);border:2px solid var(--c1);overflow:visible;
+  box-shadow:0 4px 10px rgba(0,0,0,.35);
+}
+.u-pic-wrap.cost-1{border-color:var(--c1)}
+.u-pic-wrap.cost-2{border-color:var(--c2)}
+.u-pic-wrap.cost-3{border-color:var(--c3)}
+.u-pic-wrap.cost-4{border-color:var(--c4);box-shadow:0 0 12px rgba(168,85,247,.25)}
+.u-pic-wrap.cost-5{border-color:var(--c5);box-shadow:0 0 14px rgba(234,179,8,.28)}
+.u-pic-wrap.cost-7{border-color:var(--c7);box-shadow:0 0 16px rgba(244,114,182,.35)}
+.u-pic{width:100%;height:100%;object-fit:cover;border-radius:7px;display:block;background:#111827}
+.u-fallback{width:100%;height:100%;border-radius:7px;display:grid;place-items:center;font-weight:800;font-size:14px;color:var(--muted);background:#151d2e}
+.u-stars{
+  position:absolute;top:-8px;left:50%;transform:translateX(-50%);
+  background:#0b0f18;border:1px solid rgba(234,179,8,.6);color:#facc15;
+  font-size:9px;padding:0 4px;border-radius:99px;line-height:13px;white-space:nowrap;
+  box-shadow:0 2px 6px rgba(0,0,0,.5);
+}
+.u-lock{
+  position:absolute;top:-6px;right:-6px;font-size:10px;
+  background:#0b0f18;border:1px solid var(--border-hi);border-radius:99px;
+  width:16px;height:16px;display:grid;place-items:center;
+}
+.u-items{
+  position:absolute;bottom:-6px;left:50%;transform:translateX(-50%);
+  display:flex;gap:2px;z-index:2;
+}
+.it-ico{
+  width:18px;height:18px;border-radius:4px;border:1px solid rgba(255,255,255,.35);
+  background:#090d14;object-fit:cover;box-shadow:0 2px 5px rgba(0,0,0,.7);
+}
+.u-name{
+  margin-top:8px;font-size:11px;font-weight:600;color:#cbd5e1;
+  text-align:center;width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+
+/* Traits */
+.traits{display:flex;flex-wrap:wrap;gap:5px;padding-top:2px}
+.trait{
+  display:inline-flex;align-items:center;gap:4px;font-size:11.5px;font-weight:600;
+  padding:3px 8px;border-radius:6px;background:rgba(15,23,42,.8);
+  border:1px solid var(--border);color:var(--text);
+}
+.trait img{width:14px;height:14px;object-fit:contain;filter:brightness(1.2)}
+
+/* Modal */
+.modal-bg{
+  position:fixed;inset:0;background:rgba(3,6,12,.78);backdrop-filter:blur(6px);
+  z-index:50;display:flex;align-items:center;justify-content:center;padding:16px;
+  opacity:0;pointer-events:none;transition:opacity .2s ease;
+}
+.modal-bg.open{opacity:1;pointer-events:auto}
+.modal{
+  background:#0f1522;border:1px solid var(--border-hi);border-radius:16px;
+  max-width:900px;width:100%;max-height:90vh;overflow-y:auto;padding:20px 24px;
+  display:flex;flex-direction:column;gap:16px;
+  box-shadow:0 25px 60px rgba(0,0,0,.75);
+  transform:scale(.96) translateY(10px);transition:transform .22s cubic-bezier(.2,0,0,1);
+}
+.modal-bg.open .modal{transform:scale(1) translateY(0)}
+.modal-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.sec-h{font-size:11.5px;text-transform:uppercase;letter-spacing:.7px;color:var(--muted);margin-bottom:8px;font-weight:700}
+
+/* 4x7 Hex Board */
+.board{
+  display:flex;flex-direction:column;gap:6px;background:#080b12;
+  border:1px solid var(--border);border-radius:12px;padding:16px;overflow-x:auto;
+}
+.brow{display:flex;gap:6px}
+.brow.odd{margin-left:38px}
+.hex{
+  width:72px;height:78px;flex-shrink:0;
+  background:#111827;border:1px solid rgba(148,163,184,.12);border-radius:10px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:4px;position:relative;transition:transform .15s;
+}
+.hex.filled{background:#182235;border-width:2px}
+.hex.filled:hover{transform:scale(1.06);z-index:5}
+.hex.cost-1{border-color:var(--c1)}.hex.cost-2{border-color:var(--c2)}.hex.cost-3{border-color:var(--c3)}
+.hex.cost-4{border-color:var(--c4)}.hex.cost-5{border-color:var(--c5)}.hex.cost-7{border-color:var(--c7)}
+.hex img.h-pic{width:38px;height:38px;border-radius:7px;object-fit:cover}
+.hex-name{font-weight:700;font-size:10.5px;margin-top:3px;max-width:64px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hex-items{position:absolute;bottom:-5px;display:flex;gap:2px}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  background:var(--card2);border:1px solid var(--border);border-radius:8px;
+  padding:5px 10px;font-size:12.5px;display:inline-flex;align-items:center;gap:6px;
+}
+.chip img{width:22px;height:22px;border-radius:5px;object-fit:cover}
+.tip-box{
+  background:#0a0f19;border:1px solid var(--border);border-radius:10px;
+  padding:12px 14px;font-size:13px;color:#cbd5e1;line-height:1.55;
+}
+.toast{
+  position:fixed;bottom:22px;right:22px;z-index:90;
+  background:#0f172a;color:#38bdf8;border:1px solid rgba(56,189,248,.45);
+  padding:10px 16px;border-radius:10px;font-weight:600;font-size:13px;
+  box-shadow:0 10px 30px rgba(0,0,0,.6);
+  opacity:0;transform:translateY(12px);transition:all .2s ease;pointer-events:none;
+}
+.toast.show{opacity:1;transform:translateY(0)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:64px 0}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <div class="brand">⚡ TFTAcademy Lite <span class="brand-badge">Set 19 • Rust</span></div>
+    <div class="search-wrap">
+      <input id="q" type="search" placeholder="Search comp, unit, item, augment…">
+      <span class="kbd">/</span>
+    </div>
+    <div class="tiers" id="tiers">
+      <button class="pill active" data-tier="ALL">All</button>
+    </div>
+    <select id="style"><option value="ALL">All Styles</option></select>
+    <button class="btn" id="reload" title="Reload JSON from disk">↻ Reload</button>
+  </div>
+  <div class="meta-strip">
+    <span id="status">Loading…</span>
+    <span>Local Asset Cache • Zero Ads • Zero Trackers</span>
+  </div>
+</header>
+
+<main id="grid"></main>
+
+<div class="modal-bg" id="modalBg">
+  <div class="modal" id="modal"></div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+const $ = s => document.querySelector(s);
+let ALL_COMPS = [];
+let activeTier = "ALL";
+let activeStyle = "ALL";
+let query = "";
+let toastTimer;
+
+function esc(s){return String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]))}
+
+function showToast(msg){
+  const t = $("#toast");
+  t.textContent = msg;
+  t.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(()=>t.classList.remove("show"), 1800);
+}
+
+async function copyCode(code, btn){
+  try{
+    await navigator.clipboard.writeText(code);
+    showToast("✓ Copied Team Planner Code: " + code.slice(0,14) + "…");
+    if(btn){
+      const old = btn.textContent;
+      btn.textContent = "✓ Copied";
+      setTimeout(()=>btn.textContent = old, 1200);
+    }
+  }catch{
+    prompt("Copy Team Planner Code:", code);
+  }
+}
+
+function unitPortraitHtml(u){
+  const img = u.icon
+    ? `<img class="u-pic" src="${esc(u.icon)}" alt="${esc(u.display_name)}" loading="lazy">`
+    : `<div class="u-fallback">${esc(u.display_name.slice(0,2))}</div>`;
+  const stars = u.stars>=3 ? `<div class="u-stars">★★★</div>` : "";
+  const lock = u.is_unlock ? `<div class="u-lock" title="Unlockable Champion">🔒</div>` : "";
+  const items = u.items.length
+    ? `<div class="u-items">${u.items.map(it=>it.icon
+        ? `<img class="it-ico" src="${esc(it.icon)}" title="${esc(it.name)}" alt="${esc(it.name)}" loading="lazy">`
+        : `<span class="it-ico" title="${esc(it.name)}" style="font-size:9px;display:grid;place-items:center">${esc(it.name[0]||"?")}</span>`
+      ).join("")}</div>`
+    : "";
+  return `
+    <div class="u-card" title="${esc(u.display_name)}${u.items.length?" — "+u.items.map(i=>i.name).join(", "):""}">
+      <div class="u-pic-wrap cost-${u.cost}">${stars}${lock}${img}${items}</div>
+      <div class="u-name">${esc(u.display_name)}</div>
+    </div>`;
+}
+
+function render(){
+  const ql = query.trim().toLowerCase();
+  const list = ALL_COMPS.filter(c=>{
+    if(activeTier!=="ALL" && c.tier.toUpperCase()!==activeTier) return false;
+    if(activeStyle!=="ALL" && c.style!==activeStyle) return false;
+    if(!ql) return true;
+    if(c.name.toLowerCase().includes(ql) || c.style.toLowerCase().includes(ql) || c.main_champion.toLowerCase().includes(ql)) return true;
+    if(c.final_comp.some(u=>u.display_name.toLowerCase().includes(ql) || u.items.some(i=>i.name.toLowerCase().includes(ql)))) return true;
+    if(c.augments.some(a=>a.name.toLowerCase().includes(ql))) return true;
+    return false;
+  });
+
+  $("#status").textContent = `Showing ${list.length} / ${ALL_COMPS.length} comps`;
+  const grid = $("#grid");
+  if(!list.length){grid.innerHTML='<div class="empty">No matching comps found.</div>';return;}
+
+  grid.innerHTML = list.map((c, idx)=>`
+    <article class="card" style="animation-delay:${Math.min(idx*18,280)}ms">
+      <div class="card-head" onclick="openModal('${esc(c.slug)}')">
+        <div class="tier tier-${esc(c.tier)}">${esc(c.tier||"?")}</div>
+        <div class="title-wrap">
+          <div class="title">${esc(c.name)}</div>
+          <div class="sub">
+            <span>${esc(c.style||"—")}</span>
+            <span>• ${esc(c.difficulty||"—")}</span>
+            ${c.updated?`<span>• ${esc(c.updated.slice(0,10))}</span>`:""}
+          </div>
+        </div>
+        <div class="actions" onclick="event.stopPropagation()">
+          <button class="btn btn-primary" onclick="copyCode('${esc(c.team_code)}', this)">Copy Code</button>
+          <button class="btn" onclick="openModal('${esc(c.slug)}')">Guide</button>
+        </div>
+      </div>
+      <div class="units">${c.final_comp.map(unitPortraitHtml).join("")}</div>
+      ${c.traits.filter(t=>t.active_tier>0).length?`
+        <div class="traits">
+          ${c.traits.filter(t=>t.active_tier>0).slice(0,7).map(t=>`
+            <span class="trait">
+              ${t.icon?`<img src="${esc(t.icon)}" alt="" loading="lazy">`:""}
+              <span>${t.count} ${esc(t.name)}</span>
+            </span>`).join("")}
+        </div>`:""}
+    </article>
+  `).join("");
+}
+
+function openModal(slug){
+  const c = ALL_COMPS.find(x=>x.slug===slug);
+  if(!c) return;
+  const board = Array(28).fill(null);
+  for(const u of c.final_comp){
+    if(u.board_index!==null && u.board_index>=0 && u.board_index<28) board[u.board_index]=u;
+  }
+  let rowsHtml = "";
+  for(let r=0;r<4;r++){
+    rowsHtml += `<div class="brow ${r%2===1?"odd":""}">`;
+    for(let col=0;col<7;col++){
+      const u = board[r*7+col];
+      if(u){
+        rowsHtml += `<div class="hex filled cost-${u.cost}" title="${esc(u.display_name)}">
+          ${u.stars>=3?'<div class="u-stars">★★★</div>':""}
+          ${u.icon?`<img class="h-pic" src="${esc(u.icon)}" alt="${esc(u.display_name)}">`:""}
+          <div class="hex-name">${esc(u.display_name)}</div>
+          ${u.items.length?`<div class="hex-items">${u.items.map(it=>it.icon?`<img class="it-ico" src="${esc(it.icon)}" title="${esc(it.name)}">`:"").join("")}</div>`:""}
+        </div>`;
+      }else{
+        rowsHtml += `<div class="hex"></div>`;
+      }
+    }
+    rowsHtml += `</div>`;
+  }
+
+  $("#modal").innerHTML = `
+    <div class="modal-top">
+      <div>
+        <div style="display:flex;align-items:center;gap:10px">
+          <span class="tier tier-${esc(c.tier)}">${esc(c.tier)}</span>
+          <h2 style="font-size:19px;font-weight:800">${esc(c.name)}</h2>
+        </div>
+        <div class="sub" style="margin-top:5px">${esc(c.style)} • ${esc(c.difficulty)} • <code>${esc(c.team_code)}</code></div>
+      </div>
+      <div style="display:flex;gap:6px">
+        <button class="btn btn-primary" onclick="copyCode('${esc(c.team_code)}', this)">Copy Team Code</button>
+        ${c.url?`<a class="btn" href="${esc(c.url)}" target="_blank" rel="noopener">Source ↗</a>`:""}
+        <button class="btn" onclick="closeModal()">✕</button>
+      </div>
+    </div>
+
+    <div>
+      <div class="sec-h">Positioning (4×7 Hex Board)</div>
+      <div class="board">${rowsHtml}</div>
+    </div>
+
+    ${c.early_comp.length?`
+      <div>
+        <div class="sec-h">Early Opener (Stage 2–3)</div>
+        <div class="chips">${c.early_comp.map(u=>`
+          <span class="chip cost-${u.cost}" style="border-left:3px solid var(--c${u.cost})">
+            ${u.icon?`<img src="${esc(u.icon)}" alt="">`:""}
+            <span>${esc(u.name)}</span>
+          </span>`).join("")}
+        </div>
+      </div>`:""}
+
+    ${c.alt_builds.length?`
+      <div>
+        <div class="sec-h">Alt / Artifact Builds</div>
+        <div class="chips">${c.alt_builds.map(ab=>`
+          <span class="chip">
+            ${ab.icon?`<img src="${esc(ab.icon)}" alt="">`:""}
+            <b>${esc(ab.unit)}</b>:
+            ${ab.items.map(it=>it.icon?`<img src="${esc(it.icon)}" title="${esc(it.name)}" style="width:18px;height:18px">`:esc(it.name)).join(" ")}
+          </span>`).join("")}
+        </div>
+      </div>`:""}
+
+    ${c.augments.length?`
+      <div>
+        <div class="sec-h">Recommended Augments</div>
+        <div class="chips">${c.augments.map(a=>`
+          <span class="chip">
+            ${a.icon?`<img src="${esc(a.icon)}" alt="">`:""}
+            <span>${esc(a.name)}</span>
+          </span>`).join("")}
+        </div>
+      </div>`:""}
+
+    ${c.augments_tip?`<div><div class="sec-h">Augment & Flex Notes</div><div class="tip-box">${esc(c.augments_tip)}</div></div>`:""}
+    ${c.tips&&c.tips.length?`<div><div class="sec-h">Gameplan & Tips</div><div class="tip-box">${c.tips.map(t=>`<div><b>${esc(t.stage)}:</b> ${esc(t.tip)}</div>`).join('<div style="height:8px"></div>')}</div></div>`:""}
+  `;
+  $("#modalBg").classList.add("open");
+}
+
+function closeModal(){ $("#modalBg").classList.remove("open"); }
+$("#modalBg").addEventListener("click", e=>{ if(e.target.id==="modalBg") closeModal(); });
+document.addEventListener("keydown", e=>{
+  if(e.key==="Escape") closeModal();
+  if(e.key==="/" && document.activeElement.tagName!=="INPUT"){ e.preventDefault(); $("#q").focus(); }
+});
+
+async function loadData(){
+  const t0 = performance.now();
+  let res = await fetch("/api/comps").catch(()=>null);
+  if(!res || !res.ok) res = await fetch("/comps.json");
+  const data = await res.json();
+  ALL_COMPS = data.comps || [];
+  const tierOrder = ["S+","S","A","B","C","D","X"];
+  const tiersPresent = [...new Set(ALL_COMPS.map(c=>c.tier).filter(Boolean))].sort((a,b)=>(tierOrder.indexOf(a)+1||99)-(tierOrder.indexOf(b)+1||99));
+  $("#tiers").innerHTML = `<button class="pill ${activeTier==="ALL"?"active":""}" data-tier="ALL">All (${ALL_COMPS.length})</button>` +
+    tiersPresent.map(t=>{
+      const cnt = ALL_COMPS.filter(c=>c.tier===t).length;
+      return `<button class="pill ${activeTier===t?"active":""}" data-tier="${esc(t)}">${esc(t)} (${cnt})</button>`;
+    }).join("");
+  const styles = [...new Set(ALL_COMPS.map(c=>c.style).filter(Boolean))].sort();
+  $("#style").innerHTML = '<option value="ALL">All Styles</option>' + styles.map(s=>`<option value="${esc(s)}">${esc(s)}</option>`).join("");
+  render();
+  const dt = (performance.now()-t0).toFixed(1);
+  $("#status").textContent += ` • Loaded in ${dt}ms`;
+}
+
+$("#q").addEventListener("input", e=>{ query=e.target.value; render(); });
+$("#style").addEventListener("change", e=>{ activeStyle=e.target.value; render(); });
+$("#tiers").addEventListener("click", e=>{
+  const btn = e.target.closest(".pill");
+  if(!btn) return;
+  document.querySelectorAll("#tiers .pill").forEach(p=>p.classList.remove("active"));
+  btn.classList.add("active");
+  activeTier = btn.dataset.tier;
+  render();
+});
+$("#reload").addEventListener("click", async ()=>{
+  const btn = $("#reload");
+  btn.textContent = "Reloading…";
+  await fetch("/api/reload", {method:"POST"});
+  await loadData();
+  btn.textContent = "↻ Reload";
+  showToast("✓ Data & Asset Manifest Reloaded");
+});
+
+loadData();
+</script>
+</body>
+</html>
