@@ -12,6 +12,7 @@ import urllib.request
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 LIVE_CATALOG_PATH = BASE_DIR / "data" / "live_catalog.json"
+I18N_ENTITIES_VI_PATH = BASE_DIR / "data" / "i18n_entities_vi.json"
 SCHEMA_PATH = BASE_DIR / "data" / "set19_schema.json"
 
 BASE_URL = "https://www.tftraits.com"
@@ -178,14 +179,108 @@ def sync_schema_breakpoints(
     return changes
 
 
+def _norm_i18n_key(s: str) -> str:
+    s = s.lower()
+    s = s.replace("[artifact]", "").replace("item_", "").replace("radiant", "").replace("plus", "+")
+    return re.sub(r"[^a-z0-9+]", "", s)
+
+
+def _fetch_ddragon_vi_map(version: str, fname: str, timeout: int = 20) -> Dict[str, str]:
+    """Build normalized-EN -> VI name map from Riot Data Dragon."""
+    en_url = f"https://ddragon.leagueoflegends.com/cdn/{version}/data/en_US/{fname}"
+    vi_url = f"https://ddragon.leagueoflegends.com/cdn/{version}/data/vi_VN/{fname}"
+    en_data = json.loads(_http_get_bytes(en_url, timeout=timeout).decode("utf-8")).get("data", {})
+    vi_data = json.loads(_http_get_bytes(vi_url, timeout=timeout).decode("utf-8")).get("data", {})
+
+    out: Dict[str, str] = {}
+    for key, en_row in en_data.items():
+        vi_name = (vi_data.get(key) or {}).get("name")
+        if not vi_name:
+            continue
+        en_name = en_row.get("name") or ""
+        is_rad = "radiant" in key.lower()
+        for cand in (en_name, key, key.replace("DA_", ""), re.sub(r"^DA_(?:Artifact_)?", "", key)):
+            if not cand:
+                continue
+            nk = _norm_i18n_key(cand)
+            if is_rad and not nk.endswith("radiant"):
+                out.setdefault(f"{nk}__radiant", vi_name)
+            elif nk:
+                out.setdefault(nk, vi_name)
+        if en_name:
+            out.setdefault(en_name, vi_name)
+    return out
+
+
+def sync_ddragon_vi_entities(timeout: int = 20) -> Dict[str, Any]:
+    """Fetch official Riot vi_VN names from Data Dragon and write data/i18n_entities_vi.json."""
+    versions = json.loads(
+        _http_get_bytes("https://ddragon.leagueoflegends.com/api/versions.json", timeout=timeout).decode("utf-8")
+    )
+    version = versions[0]
+
+    champions = _fetch_ddragon_vi_map(version, "tft-champion.json", timeout=timeout)
+    items = _fetch_ddragon_vi_map(version, "tft-item.json", timeout=timeout)
+    traits = _fetch_ddragon_vi_map(version, "tft-trait.json", timeout=timeout)
+    augments = _fetch_ddragon_vi_map(version, "tft-augments.json", timeout=timeout)
+
+    # Explicit aliases for TFTAcademy / scraped variant names
+    champions.update({
+        "Akali KDA": "Akali K/DA",
+        "Akali_True Damage": "Akali True Damage",
+        "Nunu": champions.get("DA_Nunu19", "Nunu & Willump"),
+        "Seraphine19_Indie": "Seraphine (Indie)",
+        "Demonvision_Infernal Idol": "Thần Tượng Địa Ngục",
+        "Maracas": "Maracas",
+        "Ukelele": "Đàn Ukulele",
+    })
+    items.update({
+        "[Artifact] Navori Flickerblade": items.get(_norm_i18n_key("NavoriFlickerblade"), "Đao Chớp"),
+    })
+    augments.update({
+        "Bundle OShrooms Gold": "Bó Nấm II",
+        "Bundle OShrooms Silver": "Bó Nấm I",
+        "Demon Vision Crown": augments.get(_norm_i18n_key("DA_19_DemonVisionCrown"), "Vương Miện Rock"),
+        "Ocean Song Circlet": augments.get(_norm_i18n_key("DA_19_OceanSongCirclet"), "Vòng Tròn Beach Pop"),
+        "Ocean Song Crown": augments.get(_norm_i18n_key("DA_19_OceanSongCrown"), "Vương Miện Beach Pop"),
+        "Virtuosos Circlet": augments.get(_norm_i18n_key("DA_19_VirtuososCirclet"), "Vòng Tròn Cổ Điển"),
+    })
+
+    payload = {
+        "ddragon_version": version,
+        "synced_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+        "champions": champions,
+        "items": items,
+        "traits": traits,
+        "augments": augments,
+    }
+    I18N_ENTITIES_VI_PATH.parent.mkdir(parents=True, exist_ok=True)
+    with open(I18N_ENTITIES_VI_PATH, "w", encoding="utf-8") as f:
+        json.dump(payload, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+    return {
+        "i18n_path": str(I18N_ENTITIES_VI_PATH),
+        "ddragon_version": version,
+        "champions": len(champions),
+        "items": len(items),
+        "traits": len(traits),
+        "augments": len(augments),
+    }
+
+
 def run_sync(timeout: int = 20) -> Dict[str, Any]:
-    """Fetch live catalog, write data/live_catalog.json, and sync set19_schema.json breakpoints."""
+    """Fetch live catalog, write data/live_catalog.json, sync breakpoints, and sync DDragon vi_VN."""
     catalog = fetch_live_catalog(timeout=timeout)
     LIVE_CATALOG_PATH.parent.mkdir(parents=True, exist_ok=True)
     with open(LIVE_CATALOG_PATH, "w", encoding="utf-8") as f:
         json.dump(catalog, f, indent=2, ensure_ascii=False)
         f.write("\n")
     changes = sync_schema_breakpoints(catalog, SCHEMA_PATH)
+    i18n_summary = {}
+    try:
+        i18n_summary = sync_ddragon_vi_entities(timeout=timeout)
+    except Exception as e:
+        i18n_summary = {"error": str(e)}
     return {
         "catalog_path": str(LIVE_CATALOG_PATH),
         "champions": len(catalog["champions"]),
@@ -193,6 +288,7 @@ def run_sync(timeout: int = 20) -> Dict[str, Any]:
         "items": len(catalog["items"]),
         "augments": len(catalog["augments"]),
         "schema_changes": changes,
+        "i18n_vi": i18n_summary,
     }
 
 

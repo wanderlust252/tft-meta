@@ -252,6 +252,7 @@ struct AppIndex {
     set: String,
     comps: Vec<EnrichedComp>,
     by_slug: HashMap<String, usize>,
+    i18n_vi: serde_json::Value,
     load_ms: u128,
 }
 
@@ -641,6 +642,7 @@ fn build_index(data_dir: &FsPath, assets_dir: &FsPath) -> Result<AppIndex, Strin
         by_slug.insert(c.slug.clone(), idx);
     }
 
+    let i18n_vi = build_i18n_vi(data_dir, &comps);
     let load_ms = started.elapsed().as_millis();
 
     Ok(AppIndex {
@@ -649,7 +651,228 @@ fn build_index(data_dir: &FsPath, assets_dir: &FsPath) -> Result<AppIndex, Strin
         set: academy.set,
         comps,
         by_slug,
+        i18n_vi,
         load_ms,
+    })
+}
+
+// ---------------------------------------------------------------------------
+// Vietnamese i18n bundle builder
+// ---------------------------------------------------------------------------
+
+#[derive(Debug, Deserialize, Default)]
+struct RawI18nEntities {
+    #[serde(default)]
+    champions: HashMap<String, String>,
+    #[serde(default)]
+    items: HashMap<String, String>,
+    #[serde(default)]
+    traits: HashMap<String, String>,
+    #[serde(default)]
+    augments: HashMap<String, String>,
+}
+
+#[derive(Debug, Deserialize, Default)]
+struct RawTranslations {
+    #[serde(default)]
+    entries: HashMap<String, String>,
+}
+
+fn sha256_prefix16(input: &str) -> String {
+    const K: [u32; 64] = [
+        0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5, 0x3956c25b, 0x59f111f1, 0x923f82a4, 0xab1c5ed5,
+        0xd807aa98, 0x12835b01, 0x243185be, 0x550c7dc3, 0x72be5d74, 0x80deb1fe, 0x9bdc06a7, 0xc19bf174,
+        0xe49b69c1, 0xefbe4786, 0x0fc19dc6, 0x240ca1cc, 0x2de92c6f, 0x4a7484aa, 0x5cb0a9dc, 0x76f988da,
+        0x983e5152, 0xa831c66d, 0xb00327c8, 0xbf597fc7, 0xc6e00bf3, 0xd5a79147, 0x06ca6351, 0x14292967,
+        0x27b70a85, 0x2e1b2138, 0x4d2c6dfc, 0x53380d13, 0x650a7354, 0x766a0abb, 0x81c2c92e, 0x92722c85,
+        0xa2bfe8a1, 0xa81a664b, 0xc24b8b70, 0xc76c51a3, 0xd192e819, 0xd6990624, 0xf40e3585, 0x106aa070,
+        0x19a4c116, 0x1e376c08, 0x2748774c, 0x34b0bcb5, 0x391c0cb3, 0x4ed8aa4a, 0x5b9cca4f, 0x682e6ff3,
+        0x748f82ee, 0x78a5636f, 0x84c87814, 0x8cc70208, 0x90befffa, 0xa4506ceb, 0xbef9a3f7, 0xc67178f2,
+    ];
+    let mut h: [u32; 8] = [
+        0x6a09e667, 0xbb67ae85, 0x3c6ef372, 0xa54ff53a,
+        0x510e527f, 0x9b05688c, 0x1f83d9ab, 0x5be0cd19,
+    ];
+    let bytes = input.as_bytes();
+    let bit_len = (bytes.len() as u64) * 8;
+    let mut msg = bytes.to_vec();
+    msg.push(0x80);
+    while (msg.len() % 64) != 56 {
+        msg.push(0);
+    }
+    msg.extend_from_slice(&bit_len.to_be_bytes());
+
+    for chunk in msg.chunks_exact(64) {
+        let mut w = [0u32; 64];
+        for i in 0..16 {
+            w[i] = u32::from_be_bytes([chunk[i * 4], chunk[i * 4 + 1], chunk[i * 4 + 2], chunk[i * 4 + 3]]);
+        }
+        for i in 16..64 {
+            let s0 = w[i - 15].rotate_right(7) ^ w[i - 15].rotate_right(18) ^ (w[i - 15] >> 3);
+            let s1 = w[i - 2].rotate_right(17) ^ w[i - 2].rotate_right(19) ^ (w[i - 2] >> 10);
+            w[i] = w[i - 16].wrapping_add(s0).wrapping_add(w[i - 7]).wrapping_add(s1);
+        }
+        let [mut a, mut b, mut c, mut d, mut e, mut f, mut g, mut hh] = h;
+        for i in 0..64 {
+            let s1 = e.rotate_right(6) ^ e.rotate_right(11) ^ e.rotate_right(25);
+            let ch = (e & f) ^ ((!e) & g);
+            let temp1 = hh.wrapping_add(s1).wrapping_add(ch).wrapping_add(K[i]).wrapping_add(w[i]);
+            let s0 = a.rotate_right(2) ^ a.rotate_right(13) ^ a.rotate_right(22);
+            let maj = (a & b) ^ (a & c) ^ (b & c);
+            let temp2 = s0.wrapping_add(maj);
+            hh = g;
+            g = f;
+            f = e;
+            e = d.wrapping_add(temp1);
+            d = c;
+            c = b;
+            b = a;
+            a = temp1.wrapping_add(temp2);
+        }
+        for (idx, val) in [a, b, c, d, e, f, g, hh].iter().enumerate() {
+            h[idx] = h[idx].wrapping_add(*val);
+        }
+    }
+    format!("{:08x}{:08x}", h[0], h[1])
+}
+
+fn norm_i18n_key(raw: &str) -> String {
+    let lower = raw
+        .to_lowercase()
+        .replace("[artifact]", "")
+        .replace("item_", "")
+        .replace("radiant", "")
+        .replace("plus", "+");
+    lower
+        .chars()
+        .filter(|c| c.is_ascii_alphanumeric() || *c == '+')
+        .collect()
+}
+
+fn lookup_vi_entity(map: &HashMap<String, String>, raw: &str) -> Option<String> {
+    if let Some(v) = map.get(raw) {
+        return Some(v.clone());
+    }
+    let nk = norm_i18n_key(raw);
+    if raw.to_lowercase().contains("radiant") {
+        if let Some(v) = map.get(&format!("{}__radiant", nk)) {
+            return Some(v.clone());
+        }
+    }
+    map.get(&nk).cloned()
+}
+
+fn build_i18n_vi(data_dir: &FsPath, comps: &[EnrichedComp]) -> serde_json::Value {
+    let entities: RawI18nEntities = std::fs::read_to_string(data_dir.join("i18n_entities_vi.json"))
+        .ok()
+        .and_then(|s| serde_json::from_str(&s).ok())
+        .unwrap_or_default();
+    let translations: RawTranslations = std::fs::read_to_string(data_dir.join("translations_vi.json"))
+        .ok()
+        .and_then(|s| serde_json::from_str(&s).ok())
+        .unwrap_or_default();
+
+    let mut champ_out: HashMap<String, String> = HashMap::new();
+    let mut item_out: HashMap<String, String> = HashMap::new();
+    let mut trait_out: HashMap<String, String> = HashMap::new();
+    let mut aug_out: HashMap<String, String> = HashMap::new();
+    let mut comp_out: serde_json::Map<String, serde_json::Value> = serde_json::Map::new();
+
+    for c in comps {
+        for u in &c.final_comp {
+            if !champ_out.contains_key(&u.display_name) {
+                if let Some(vi) = lookup_vi_entity(&entities.champions, &u.display_name)
+                    .or_else(|| lookup_vi_entity(&entities.champions, &u.unit))
+                {
+                    champ_out.insert(u.display_name.clone(), vi);
+                }
+            }
+            for it in &u.items {
+                if !item_out.contains_key(&it.name) {
+                    if let Some(vi) = lookup_vi_entity(&entities.items, &it.name) {
+                        item_out.insert(it.name.clone(), vi);
+                    }
+                }
+            }
+        }
+        for eu in &c.early_comp {
+            if !champ_out.contains_key(&eu.name) {
+                if let Some(vi) = lookup_vi_entity(&entities.champions, &eu.name) {
+                    champ_out.insert(eu.name.clone(), vi);
+                }
+            }
+        }
+        for ab in &c.alt_builds {
+            if !champ_out.contains_key(&ab.unit) {
+                if let Some(vi) = lookup_vi_entity(&entities.champions, &ab.unit) {
+                    champ_out.insert(ab.unit.clone(), vi);
+                }
+            }
+            for it in &ab.items {
+                if !item_out.contains_key(&it.name) {
+                    if let Some(vi) = lookup_vi_entity(&entities.items, &it.name) {
+                        item_out.insert(it.name.clone(), vi);
+                    }
+                }
+            }
+        }
+        for tr in &c.traits {
+            if !trait_out.contains_key(&tr.name) {
+                if let Some(vi) = lookup_vi_entity(&entities.traits, &tr.name) {
+                    trait_out.insert(tr.name.clone(), vi);
+                }
+            }
+        }
+        for aug in &c.augments {
+            if !aug_out.contains_key(&aug.name) {
+                if let Some(vi) = lookup_vi_entity(&entities.augments, &aug.name) {
+                    aug_out.insert(aug.name.clone(), vi);
+                }
+            }
+        }
+
+        let mut c_obj = serde_json::Map::new();
+        let name_trimmed = c.name.trim();
+        if !name_trimmed.is_empty() {
+            if let Some(vi) = translations.entries.get(&sha256_prefix16(name_trimmed)) {
+                c_obj.insert("name".to_string(), serde_json::Value::String(vi.clone()));
+            }
+        }
+        let aug_tip_trimmed = c.augments_tip.trim();
+        if !aug_tip_trimmed.is_empty() {
+            if let Some(vi) = translations.entries.get(&sha256_prefix16(aug_tip_trimmed)) {
+                c_obj.insert("augments_tip".to_string(), serde_json::Value::String(vi.clone()));
+            }
+        }
+        let tips_vi: Vec<serde_json::Value> = c
+            .tips
+            .iter()
+            .map(|t| {
+                let s = t.tip.trim();
+                let vi = translations
+                    .entries
+                    .get(&sha256_prefix16(s))
+                    .cloned()
+                    .unwrap_or_else(|| t.tip.clone());
+                serde_json::Value::String(vi)
+            })
+            .collect();
+        if !tips_vi.is_empty() {
+            c_obj.insert("tips".to_string(), serde_json::Value::Array(tips_vi));
+        }
+        if !c_obj.is_empty() {
+            comp_out.insert(c.slug.clone(), serde_json::Value::Object(c_obj));
+        }
+    }
+
+    serde_json::json!({
+        "entities": {
+            "champions": champ_out,
+            "items": item_out,
+            "traits": trait_out,
+            "augments": aug_out,
+        },
+        "comps": comp_out,
     })
 }
 
@@ -659,6 +882,11 @@ fn build_index(data_dir: &FsPath, assets_dir: &FsPath) -> Result<AppIndex, Strin
 
 async fn serve_index() -> Html<&'static str> {
     Html(INDEX_HTML)
+}
+
+async fn get_i18n_vi(State(state): State<Arc<AppState>>) -> Json<serde_json::Value> {
+    let idx = state.index.read().unwrap().clone();
+    Json(idx.i18n_vi.clone())
 }
 
 async fn get_comps(
@@ -811,12 +1039,16 @@ fn export_static_dist(out_dir: &FsPath, data_dir: &FsPath, assets_dir: &FsPath) 
     let json_bytes = serde_json::to_vec(&payload).expect("Failed to serialize comps.json");
     std::fs::write(out_dir.join("comps.json"), &json_bytes).expect("Failed to write comps.json");
 
+    let i18n_bytes = serde_json::to_vec(&idx.i18n_vi).expect("Failed to serialize i18n_vi.json");
+    std::fs::write(out_dir.join("i18n_vi.json"), &i18n_bytes).expect("Failed to write i18n_vi.json");
+
     let copied = copy_referenced_assets(&idx.comps, assets_dir, &out_dir.join("assets"));
     println!(
-        "📦 Exported {} ({} comps, {} KB JSON, {} referenced icons) in {}ms",
+        "📦 Exported {} ({} comps, {} KB comps.json, {} KB i18n_vi.json, {} referenced icons) in {}ms",
         out_dir.display(),
         idx.comps.len(),
         json_bytes.len() / 1024,
+        i18n_bytes.len() / 1024,
         copied,
         idx.load_ms
     );
@@ -852,6 +1084,7 @@ async fn main() {
 
     let app = Router::new()
         .route("/", get(serve_index))
+        .route("/i18n_vi.json", get(get_i18n_vi))
         .route("/api/comps", get(get_comps))
         .route("/api/comps/:slug", get(get_comp_by_slug))
         .route("/api/reload", post(reload_data))

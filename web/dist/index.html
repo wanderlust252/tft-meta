@@ -73,6 +73,10 @@ input[type=search]:focus,select:focus{border-color:var(--accent);box-shadow:0 0 
 .btn:active{transform:translateY(0)}
 .btn-primary{background:rgba(56,189,248,.14);border-color:rgba(56,189,248,.4);color:var(--accent)}
 .btn-primary:hover{background:rgba(56,189,248,.24)}
+.lang-sw{display:inline-flex;background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:2px;gap:2px}
+.lang-sw button{background:transparent;border:0;color:var(--muted);font-size:11px;font-weight:700;padding:4px 8px;border-radius:6px;cursor:pointer;transition:all .15s}
+.lang-sw button:hover{color:var(--text)}
+.lang-sw button.active{background:var(--accent);color:#070a10}
 .meta-strip{max-width:1360px;margin:7px auto 0;font-size:12px;color:var(--muted)}
 
 main{
@@ -257,8 +261,12 @@ main{
     <select id="style"><option value="ALL">All Styles</option></select>
     <button class="btn" id="reload" title="Reload data">
       <svg class="ico" viewBox="0 0 24 24"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
-      <span>Reload</span>
+      <span id="reloadLbl">Reload</span>
     </button>
+    <div class="lang-sw" id="langSw" title="Language">
+      <button type="button" data-lang="en">EN</button>
+      <button type="button" data-lang="vi">VI</button>
+    </div>
   </div>
   <div class="meta-strip">
     <span id="status">Loading…</span>
@@ -279,6 +287,105 @@ let activeTier = "ALL";
 let activeStyle = "ALL";
 let query = "";
 let toastTimer;
+let lang = localStorage.getItem("tft_lang") === "vi" ? "vi" : "en";
+let VI_DATA = null;
+
+const I18N = {
+  en: {
+    searchPh: "Search comp, unit, item, augment…",
+    all: "All",
+    allStyles: "All Styles",
+    reload: "Reload",
+    reloading: "Reloading…",
+    reloaded: "Data reloaded",
+    loading: "Loading…",
+    compsCount: (n, t) => `${n} / ${t} comps`,
+    empty: "No matching comps found.",
+    copyCode: "Copy Code",
+    copied: "Copied",
+    copiedToast: c => `Copied Team Code: ${c.slice(0,14)}…`,
+    copyPrompt: "Copy Team Planner Code:",
+    guide: "Guide",
+    source: "Source",
+    unlockable: "Unlockable Champion",
+    positioning: "Positioning (4×7 Hex Board)",
+    earlyOpener: "Early Opener (Stage 2–3)",
+    altBuilds: "Alt / Artifact Builds",
+    augments: "Augments & Priority",
+    augNotes: "Augment & Flex Notes",
+    gameplan: "Gameplan & Tips",
+    priority: n => `Priority #${n}`,
+    styles: {},
+    diffs: {},
+    augTypes: { ECON: "Econ", ITEMS: "Items", COMBAT: "Combat", EMBLEM: "Emblem", HERO: "Hero" },
+    stages: {}
+  },
+  vi: {
+    searchPh: "Tìm đội hình, tướng, trang bị, lõi…",
+    all: "Tất cả",
+    allStyles: "Mọi lối chơi",
+    reload: "Tải lại",
+    reloading: "Đang tải…",
+    reloaded: "Đã tải lại dữ liệu",
+    loading: "Đang tải…",
+    compsCount: (n, t) => `${n} / ${t} đội hình`,
+    empty: "Không tìm thấy đội hình phù hợp.",
+    copyCode: "Chép Mã",
+    copied: "Đã chép",
+    copiedToast: c => `Đã chép mã đội hình: ${c.slice(0,14)}…`,
+    copyPrompt: "Sao chép mã Team Planner:",
+    guide: "Chi tiết",
+    source: "Nguồn",
+    unlockable: "Tướng mở khóa",
+    positioning: "Xếp bài (Bàn cờ 4×7)",
+    earlyOpener: "Khung đầu trận (Stage 2–3)",
+    altBuilds: "Trang bị thay thế / Tạo Tác",
+    augments: "Lõi nâng cấp & Thứ tự ưu tiên",
+    augNotes: "Ghi chú Lõi & Xoay bài",
+    gameplan: "Lối chơi & Mẹo theo Stage",
+    priority: n => `Ưu tiên #${n}`,
+    styles: {
+      "1-Cost Reroll": "Reroll 1 Vàng",
+      "2-Cost Reroll": "Reroll 2 Vàng",
+      "3-Cost Reroll": "Reroll 3 Vàng",
+      "4-Cost Fast 8": "Fast 8 (4 Vàng)",
+      "Fast 9": "Fast 9"
+    },
+    diffs: { EASY: "Dễ", MEDIUM: "Trung bình", HARD: "Khó" },
+    augTypes: { ECON: "Kinh tế", ITEMS: "Trang bị", COMBAT: "Giao tranh", EMBLEM: "Ấn", HERO: "Anh hùng" },
+    stages: { "Stage 2": "Giai đoạn 2", "Stage 3": "Giai đoạn 3", "Stage 4": "Giai đoạn 4" }
+  }
+};
+
+function tUI(k){ return (I18N[lang]||I18N.en)[k]; }
+function tMap(group, val){
+  if(lang !== "vi") return val;
+  return (I18N.vi[group] && I18N.vi[group][val]) || val;
+}
+function tEnt(kind, en){
+  if(lang !== "vi" || !VI_DATA || !VI_DATA.entities || !VI_DATA.entities[kind]) return en;
+  return VI_DATA.entities[kind][en] || en;
+}
+function tComp(c){
+  if(lang !== "vi" || !VI_DATA || !VI_DATA.comps || !VI_DATA.comps[c.slug]){
+    return { name: c.name, augments_tip: c.augments_tip, tips: c.tips };
+  }
+  const ov = VI_DATA.comps[c.slug];
+  return {
+    name: ov.name || c.name,
+    augments_tip: ov.augments_tip || c.augments_tip,
+    tips: (c.tips || []).map((t, i) => ({
+      stage: tMap("stages", t.stage),
+      tip: (ov.tips && ov.tips[i]) || t.tip
+    }))
+  };
+}
+
+async function ensureViData(){
+  if(VI_DATA) return;
+  const res = await fetch("/i18n_vi.json").catch(()=>null);
+  if(res && res.ok) VI_DATA = await res.json();
+}
 
 const ICO = {
   copy: '<svg class="ico" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>',
@@ -309,33 +416,36 @@ function showToast(msg){
 async function copyCode(code, btn){
   try{
     await navigator.clipboard.writeText(code);
-    showToast("Copied Team Code: " + code.slice(0,14) + "…");
+    showToast(tUI("copiedToast")(code));
     if(btn){
       const old = btn.innerHTML;
-      btn.innerHTML = `${ICO.check}<span>Copied</span>`;
+      btn.innerHTML = `${ICO.check}<span>${esc(tUI("copied"))}</span>`;
       setTimeout(()=>btn.innerHTML = old, 1200);
     }
   }catch{
-    prompt("Copy Team Planner Code:", code);
+    prompt(tUI("copyPrompt"), code);
   }
 }
 
 function unitPortraitHtml(u){
+  const uName = tEnt("champions", u.display_name);
   const img = u.icon
-    ? `<img class="u-pic" src="${esc(u.icon)}" alt="${esc(u.display_name)}" loading="lazy">`
-    : `<div class="u-fallback">${esc(u.display_name.slice(0,2))}</div>`;
+    ? `<img class="u-pic" src="${esc(u.icon)}" alt="${esc(uName)}" loading="lazy">`
+    : `<div class="u-fallback">${esc(uName.slice(0,2))}</div>`;
   const stars = u.stars>=3 ? `<div class="u-stars">${ICO.star3}</div>` : "";
-  const lock = u.is_unlock ? `<div class="u-lock" title="Unlockable Champion">${ICO.lock}</div>` : "";
+  const lock = u.is_unlock ? `<div class="u-lock" title="${esc(tUI("unlockable"))}">${ICO.lock}</div>` : "";
   const items = u.items.length
-    ? `<div class="u-items">${u.items.map(it=>it.icon
-        ? `<img class="it-ico" src="${esc(it.icon)}" title="${esc(it.name)}" alt="${esc(it.name)}" loading="lazy">`
-        : `<span class="it-ico" title="${esc(it.name)}" style="font-size:9px;display:grid;place-items:center">${esc(it.name[0]||"?")}</span>`
-      ).join("")}</div>`
+    ? `<div class="u-items">${u.items.map(it=>{
+        const itName = tEnt("items", it.name);
+        return it.icon
+          ? `<img class="it-ico" src="${esc(it.icon)}" title="${esc(itName)}" alt="${esc(itName)}" loading="lazy">`
+          : `<span class="it-ico" title="${esc(itName)}" style="font-size:9px;display:grid;place-items:center">${esc(itName[0]||"?")}</span>`;
+      }).join("")}</div>`
     : "";
   return `
-    <div class="u-card" title="${esc(u.display_name)}${u.items.length?" — "+u.items.map(i=>i.name).join(", "):""}">
+    <div class="u-card" title="${esc(uName)}${u.items.length?" — "+u.items.map(i=>tEnt("items",i.name)).join(", "):""}">
       <div class="u-pic-wrap cost-${u.cost}">${stars}${lock}${img}${items}</div>
-      <div class="u-name">${esc(u.display_name)}</div>
+      <div class="u-name">${esc(uName)}</div>
     </div>`;
 }
 
@@ -345,31 +455,34 @@ function render(){
     if(activeTier!=="ALL" && c.tier.toUpperCase()!==activeTier) return false;
     if(activeStyle!=="ALL" && c.style!==activeStyle) return false;
     if(!ql) return true;
-    if(c.name.toLowerCase().includes(ql) || c.style.toLowerCase().includes(ql) || c.main_champion.toLowerCase().includes(ql)) return true;
-    if(c.final_comp.some(u=>u.display_name.toLowerCase().includes(ql) || u.items.some(i=>i.name.toLowerCase().includes(ql)))) return true;
-    if(c.augments.some(a=>a.name.toLowerCase().includes(ql))) return true;
+    const tc = tComp(c);
+    if(c.name.toLowerCase().includes(ql) || tc.name.toLowerCase().includes(ql) || c.style.toLowerCase().includes(ql) || c.main_champion.toLowerCase().includes(ql)) return true;
+    if(c.final_comp.some(u=>u.display_name.toLowerCase().includes(ql) || tEnt("champions",u.display_name).toLowerCase().includes(ql) || u.items.some(i=>i.name.toLowerCase().includes(ql) || tEnt("items",i.name).toLowerCase().includes(ql)))) return true;
+    if(c.augments.some(a=>a.name.toLowerCase().includes(ql) || tEnt("augments",a.name).toLowerCase().includes(ql))) return true;
     return false;
   });
 
-  $("#status").textContent = `${list.length} / ${ALL_COMPS.length} comps`;
+  $("#status").textContent = tUI("compsCount")(list.length, ALL_COMPS.length);
   const grid = $("#grid");
-  if(!list.length){grid.innerHTML='<div class="empty">No matching comps found.</div>';return;}
+  if(!list.length){grid.innerHTML=`<div class="empty">${esc(tUI("empty"))}</div>`;return;}
 
-  grid.innerHTML = list.map((c, idx)=>`
+  grid.innerHTML = list.map((c, idx)=>{
+    const tc = tComp(c);
+    return `
     <article class="card" style="animation-delay:${Math.min(idx*18,280)}ms">
       <div class="card-head" onclick="openModal('${esc(c.slug)}')">
         <div class="tier tier-${esc(c.tier)}">${esc(c.tier||"?")}</div>
         <div class="title-wrap">
-          <div class="title">${esc(c.name)}</div>
+          <div class="title">${esc(tc.name)}</div>
           <div class="sub">
-            <span>${esc(c.style||"—")}</span>
-            <span>• ${esc(c.difficulty||"—")}</span>
+            <span>${esc(tMap("styles", c.style)||"—")}</span>
+            <span>• ${esc(tMap("diffs", c.difficulty)||"—")}</span>
             ${c.updated?`<span>• ${esc(c.updated.slice(0,10))}</span>`:""}
           </div>
         </div>
         <div class="actions" onclick="event.stopPropagation()">
-          <button class="btn btn-primary" onclick="copyCode('${esc(c.team_code)}', this)">${ICO.copy}<span>Copy Code</span></button>
-          <button class="btn" onclick="openModal('${esc(c.slug)}')">Guide</button>
+          <button class="btn btn-primary" onclick="copyCode('${esc(c.team_code)}', this)">${ICO.copy}<span>${esc(tUI("copyCode"))}</span></button>
+          <button class="btn" onclick="openModal('${esc(c.slug)}')">${esc(tUI("guide"))}</button>
         </div>
       </div>
       <div class="units">${c.final_comp.map(unitPortraitHtml).join("")}</div>
@@ -378,16 +491,17 @@ function render(){
           ${c.traits.filter(t=>t.active_tier>0).slice(0,7).map(t=>`
             <span class="trait">
               ${t.icon?`<img src="${esc(t.icon)}" alt="" loading="lazy">`:""}
-              <span>${t.count} ${esc(t.name)}</span>
+              <span>${t.count} ${esc(tEnt("traits", t.name))}</span>
             </span>`).join("")}
         </div>`:""}
-    </article>
-  `).join("");
+    </article>`;
+  }).join("");
 }
 
 function openModal(slug){
   const c = ALL_COMPS.find(x=>x.slug===slug);
   if(!c) return;
+  const tc = tComp(c);
   const board = Array(28).fill(null);
   for(const u of c.final_comp){
     if(u.board_index!==null && u.board_index>=0 && u.board_index<28) board[u.board_index]=u;
@@ -398,11 +512,12 @@ function openModal(slug){
     for(let col=0;col<7;col++){
       const u = board[r*7+col];
       if(u){
-        rowsHtml += `<div class="hex filled cost-${u.cost}" title="${esc(u.display_name)}">
+        const uName = tEnt("champions", u.display_name);
+        rowsHtml += `<div class="hex filled cost-${u.cost}" title="${esc(uName)}">
           ${u.stars>=3?`<div class="u-stars">${ICO.star3}</div>`:""}
-          ${u.icon?`<img class="h-pic" src="${esc(u.icon)}" alt="${esc(u.display_name)}">`:""}
-          <div class="hex-name">${esc(u.display_name)}</div>
-          ${u.items.length?`<div class="hex-items">${u.items.map(it=>it.icon?`<img class="it-ico" src="${esc(it.icon)}" title="${esc(it.name)}">`:"").join("")}</div>`:""}
+          ${u.icon?`<img class="h-pic" src="${esc(u.icon)}" alt="${esc(uName)}">`:""}
+          <div class="hex-name">${esc(uName)}</div>
+          ${u.items.length?`<div class="hex-items">${u.items.map(it=>it.icon?`<img class="it-ico" src="${esc(it.icon)}" title="${esc(tEnt("items",it.name))}">`:"").join("")}</div>`:""}
         </div>`;
       }else{
         rowsHtml += `<div class="hex"></div>`;
@@ -416,66 +531,69 @@ function openModal(slug){
       <div>
         <div style="display:flex;align-items:center;gap:10px">
           <span class="tier tier-${esc(c.tier)}">${esc(c.tier)}</span>
-          <h2 style="font-size:19px;font-weight:800">${esc(c.name)}</h2>
+          <h2 style="font-size:19px;font-weight:800">${esc(tc.name)}</h2>
         </div>
-        <div class="sub" style="margin-top:5px">${esc(c.style)} • ${esc(c.difficulty)} • <code>${esc(c.team_code)}</code></div>
+        <div class="sub" style="margin-top:5px">${esc(tMap("styles",c.style))} • ${esc(tMap("diffs",c.difficulty))} • <code>${esc(c.team_code)}</code></div>
       </div>
       <div style="display:flex;gap:6px">
-        <button class="btn btn-primary" onclick="copyCode('${esc(c.team_code)}', this)">${ICO.copy}<span>Copy Code</span></button>
-        ${c.url?`<a class="btn" href="${esc(c.url)}" target="_blank" rel="noopener"><span>Source</span>${ICO.ext}</a>`:""}
+        <button class="btn btn-primary" onclick="copyCode('${esc(c.team_code)}', this)">${ICO.copy}<span>${esc(tUI("copyCode"))}</span></button>
+        ${c.url?`<a class="btn" href="${esc(c.url)}" target="_blank" rel="noopener"><span>${esc(tUI("source"))}</span>${ICO.ext}</a>`:""}
         <button class="btn" onclick="closeModal()" aria-label="Close">${ICO.close}</button>
       </div>
     </div>
 
     <div>
-      <div class="sec-h">Positioning (4×7 Hex Board)</div>
+      <div class="sec-h">${esc(tUI("positioning"))}</div>
       <div class="board">${rowsHtml}</div>
     </div>
 
     ${c.early_comp.length?`
       <div>
-        <div class="sec-h">Early Opener (Stage 2–3)</div>
+        <div class="sec-h">${esc(tUI("earlyOpener"))}</div>
         <div class="chips">${c.early_comp.map(u=>`
           <span class="chip cost-${u.cost}" style="border-left:3px solid var(--c${u.cost})">
             ${u.icon?`<img src="${esc(u.icon)}" alt="">`:""}
-            <span>${esc(u.name)}</span>
+            <span>${esc(tEnt("champions", u.name))}</span>
           </span>`).join("")}
         </div>
       </div>`:""}
 
     ${c.alt_builds.length?`
       <div>
-        <div class="sec-h">Alt / Artifact Builds</div>
+        <div class="sec-h">${esc(tUI("altBuilds"))}</div>
         <div class="chips">${c.alt_builds.map(ab=>`
           <span class="chip">
             ${ab.icon?`<img src="${esc(ab.icon)}" alt="">`:""}
-            <b>${esc(ab.unit)}</b>:
-            ${ab.items.map(it=>it.icon?`<img src="${esc(it.icon)}" title="${esc(it.name)}" style="width:18px;height:18px">`:esc(it.name)).join(" ")}
+            <b>${esc(tEnt("champions", ab.unit))}</b>:
+            ${ab.items.map(it=>{
+              const itName = tEnt("items", it.name);
+              return it.icon?`<img src="${esc(it.icon)}" title="${esc(itName)}" style="width:18px;height:18px">`:esc(itName);
+            }).join(" ")}
           </span>`).join("")}
         </div>
       </div>`:""}
 
     ${c.augments.length || (c.augment_types&&c.augment_types.length)?`
       <div>
-        <div class="sec-h">Augments & Priority</div>
+        <div class="sec-h">${esc(tUI("augments"))}</div>
         ${c.augments.length?`
           <div class="chips">${c.augments.map((a, i)=>`
-            <span class="chip" title="Priority #${i+1}">
+            <span class="chip" title="${esc(tUI("priority")(i+1))}">
               <span class="aug-rank ${i<3?"top":""}">#${i+1}</span>
               ${a.icon?`<img src="${esc(a.icon)}" alt="">`:""}
-              <span>${esc(a.name)}</span>
+              <span>${esc(tEnt("augments", a.name))}</span>
             </span>`).join("")}
           </div>`:""}
         ${c.augment_types&&c.augment_types.length?`
           <div class="aug-flow">${c.augment_types.map((t, idx)=>{
-            const label = t.charAt(0) + t.slice(1).toLowerCase();
+            const label = tMap("augTypes", t) || (t.charAt(0) + t.slice(1).toLowerCase());
             const icon = ICO["at_"+t] || "";
             return `${idx>0?`<span class="aug-chev">${ICO.chev}</span>`:""}<span class="aug-type at-${esc(t)}">${icon}<span>${esc(label)}</span></span>`;
           }).join("")}</div>`:""}
       </div>`:""}
 
-    ${c.augments_tip?`<div><div class="sec-h">Augment & Flex Notes</div><div class="tip-box">${esc(c.augments_tip)}</div></div>`:""}
-    ${c.tips&&c.tips.length?`<div><div class="sec-h">Gameplan & Tips</div><div class="tip-box">${c.tips.map(t=>`<div><b>${esc(t.stage)}:</b> ${esc(t.tip)}</div>`).join('<div style="height:8px"></div>')}</div></div>`:""}
+    ${tc.augments_tip?`<div><div class="sec-h">${esc(tUI("augNotes"))}</div><div class="tip-box">${esc(tc.augments_tip)}</div></div>`:""}
+    ${tc.tips&&tc.tips.length?`<div><div class="sec-h">${esc(tUI("gameplan"))}</div><div class="tip-box">${tc.tips.map(t=>`<div><b>${esc(t.stage)}:</b> ${esc(t.tip)}</div>`).join('<div style="height:8px"></div>')}</div></div>`:""}
   `;
   $("#modalBg").classList.add("open");
 }
@@ -487,26 +605,53 @@ document.addEventListener("keydown", e=>{
   if(e.key==="/" && document.activeElement.tagName!=="INPUT"){ e.preventDefault(); $("#q").focus(); }
 });
 
-async function loadData(){
-  const t0 = performance.now();
-  let res = await fetch("/api/comps").catch(()=>null);
-  if(!res || !res.ok) res = await fetch("/comps.json");
-  const data = await res.json();
-  ALL_COMPS = data.comps || [];
+function buildFilters(){
   const tierOrder = ["S+","S","A","B","C","D","X"];
   const tiersPresent = [...new Set(ALL_COMPS.map(c=>c.tier).filter(Boolean))].sort((a,b)=>(tierOrder.indexOf(a)+1||99)-(tierOrder.indexOf(b)+1||99));
-  $("#tiers").innerHTML = `<button class="pill ${activeTier==="ALL"?"active":""}" data-tier="ALL">All (${ALL_COMPS.length})</button>` +
+  $("#tiers").innerHTML = `<button class="pill ${activeTier==="ALL"?"active":""}" data-tier="ALL">${esc(tUI("all"))} (${ALL_COMPS.length})</button>` +
     tiersPresent.map(t=>{
       const cnt = ALL_COMPS.filter(c=>c.tier===t).length;
       return `<button class="pill ${activeTier===t?"active":""}" data-tier="${esc(t)}">${esc(t)} (${cnt})</button>`;
     }).join("");
   const styles = [...new Set(ALL_COMPS.map(c=>c.style).filter(Boolean))].sort();
-  $("#style").innerHTML = '<option value="ALL">All Styles</option>' + styles.map(s=>`<option value="${esc(s)}">${esc(s)}</option>`).join("");
+  $("#style").innerHTML = `<option value="ALL">${esc(tUI("allStyles"))}</option>` + styles.map(s=>`<option value="${esc(s)}" ${activeStyle===s?"selected":""}>${esc(tMap("styles",s))}</option>`).join("");
+}
+
+function syncLangUI(){
+  document.documentElement.lang = lang;
+  $("#q").placeholder = tUI("searchPh");
+  const rl = $("#reloadLbl");
+  if(rl) rl.textContent = tUI("reload");
+  document.querySelectorAll("#langSw button").forEach(b=>b.classList.toggle("active", b.dataset.lang===lang));
+}
+
+async function setLang(next){
+  lang = next === "vi" ? "vi" : "en";
+  localStorage.setItem("tft_lang", lang);
+  if(lang === "vi") await ensureViData();
+  syncLangUI();
+  buildFilters();
+  render();
+}
+
+async function loadData(){
+  const t0 = performance.now();
+  syncLangUI();
+  if(lang === "vi") await ensureViData();
+  let res = await fetch("/api/comps").catch(()=>null);
+  if(!res || !res.ok) res = await fetch("/comps.json");
+  const data = await res.json();
+  ALL_COMPS = data.comps || [];
+  buildFilters();
   render();
   const dt = (performance.now()-t0).toFixed(1);
   $("#status").textContent += ` • ${dt}ms`;
 }
 
+$("#langSw").addEventListener("click", e=>{
+  const btn = e.target.closest("button[data-lang]");
+  if(btn && btn.dataset.lang !== lang) setLang(btn.dataset.lang);
+});
 $("#q").addEventListener("input", e=>{ query=e.target.value; render(); });
 $("#style").addEventListener("change", e=>{ activeStyle=e.target.value; render(); });
 $("#tiers").addEventListener("click", e=>{
@@ -519,11 +664,12 @@ $("#tiers").addEventListener("click", e=>{
 });
 $("#reload").addEventListener("click", async ()=>{
   const btn = $("#reload");
-  btn.innerHTML = `${ICO.reload}<span>Reloading…</span>`;
+  btn.innerHTML = `${ICO.reload}<span>${esc(tUI("reloading"))}</span>`;
   await fetch("/api/reload", {method:"POST"}).catch(()=>null);
+  VI_DATA = null;
   await loadData();
-  btn.innerHTML = `${ICO.reload}<span>Reload</span>`;
-  showToast("Data reloaded");
+  btn.innerHTML = `${ICO.reload}<span id="reloadLbl">${esc(tUI("reload"))}</span>`;
+  showToast(tUI("reloaded"));
 });
 
 loadData();

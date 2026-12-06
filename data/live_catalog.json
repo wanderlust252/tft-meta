@@ -2,12 +2,12 @@
   "set": 19,
   "channel": "Live",
   "source_build": "live",
-  "synced_at": "2026-12-05T15:11:59.036268+00:00",
+  "synced_at": "2026-12-06T04:16:12.087460+00:00",
   "source_landing": "https://www.tftraits.com/set19/",
   "sources": {
     "champions": {
       "url": "https://www.tftraits.com/api/display/champions?lang=en&set=19",
-      "sha256": "e2e9a4d80b5351ad54a99ba9e456feec9ec3753fe339ad9ca8cb4a02b3f59825"
+      "sha256": "9b7da7bff8b7fd6fbb562d6f204164c750c2a2c590fe1658d7149589cb2d700d"
     },
     "items": {
       "url": "https://www.tftraits.com/api/display/items?lang=en&set=19",
@@ -2657,7 +2657,7 @@
       ],
       "stats": {
         "hp": 1000,
-        "mana": 220,
+        "mana": 240,
         "initialMana": 0,
         "damage": 0,
         "armor": 50,
