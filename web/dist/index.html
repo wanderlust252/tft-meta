@@ -14,28 +14,31 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 body{
-  background:radial-gradient(ellipse 80% 50% at 50% -10%,rgba(56,189,248,.11),transparent 65%),
-             radial-gradient(ellipse 60% 40% at 90% 10%,rgba(168,85,247,.08),transparent 60%),
+  background:radial-gradient(ellipse 80% 50% at 50% -10%,rgba(56,189,248,.1),transparent 65%),
+             radial-gradient(ellipse 60% 40% at 90% 10%,rgba(168,85,247,.07),transparent 60%),
              var(--bg);
   color:var(--text);
   font:14px/1.5 -apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,sans-serif;
   -webkit-font-smoothing:antialiased;
   min-height:100vh;
 }
+svg.ico{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+svg.ico-sm{width:11px;height:11px}
+svg.ico-fill{fill:currentColor;stroke:none}
 header{
   position:sticky;top:0;z-index:30;
-  background:rgba(7,10,16,.82);
+  background:rgba(7,10,16,.84);
   backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
   border-bottom:1px solid var(--border);
   padding:12px 20px;
 }
 .bar{max-width:1360px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.brand{font-weight:800;font-size:17px;letter-spacing:-.3px;display:flex;align-items:center;gap:8px;margin-right:auto}
+.brand{font-weight:800;font-size:16.5px;letter-spacing:-.3px;display:flex;align-items:center;gap:8px;margin-right:auto}
+.brand svg{width:20px;height:20px;color:var(--accent)}
 .brand-badge{
-  font-size:11px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;
-  background:linear-gradient(135deg,rgba(56,189,248,.2),rgba(129,140,248,.2));
-  color:var(--accent);border:1px solid rgba(56,189,248,.35);
-  padding:2px 8px;border-radius:99px;
+  font-size:11px;font-weight:700;letter-spacing:.3px;
+  background:rgba(56,189,248,.14);color:var(--accent);
+  border:1px solid rgba(56,189,248,.32);padding:2px 8px;border-radius:99px;
 }
 .search-wrap{position:relative;display:flex;align-items:center}
 input[type=search],select{
@@ -43,7 +46,7 @@ input[type=search],select{
   border-radius:8px;padding:7px 12px;font-size:13px;outline:none;
   transition:border-color .18s,box-shadow .18s;
 }
-input[type=search]{width:260px;padding-right:32px}
+input[type=search]{width:250px;padding-right:32px}
 input[type=search]:focus,select:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(56,189,248,.15)}
 .kbd{
   position:absolute;right:9px;font-size:11px;color:var(--muted);
@@ -58,11 +61,11 @@ input[type=search]:focus,select:focus{border-color:var(--accent);box-shadow:0 0 
 .pill:hover{color:var(--text);border-color:var(--border-hi);transform:translateY(-1px)}
 .pill.active{
   background:linear-gradient(135deg,var(--accent),var(--accent2));
-  color:#070a10;border-color:transparent;box-shadow:0 4px 14px rgba(56,189,248,.25);
+  color:#070a10;border-color:transparent;box-shadow:0 4px 14px rgba(56,189,248,.22);
 }
 .btn{
   background:var(--card2);color:var(--text);border:1px solid var(--border);
-  border-radius:8px;padding:6px 12px;font-size:12px;font-weight:600;cursor:pointer;
+  border-radius:8px;padding:6px 11px;font-size:12px;font-weight:600;cursor:pointer;
   transition:all .18s cubic-bezier(.4,0,.2,1);display:inline-flex;align-items:center;gap:5px;
   text-decoration:none;
 }
@@ -70,13 +73,10 @@ input[type=search]:focus,select:focus{border-color:var(--accent);box-shadow:0 0 
 .btn:active{transform:translateY(0)}
 .btn-primary{background:rgba(56,189,248,.14);border-color:rgba(56,189,248,.4);color:var(--accent)}
 .btn-primary:hover{background:rgba(56,189,248,.24)}
-.meta-strip{
-  max-width:1360px;margin:8px auto 0;display:flex;justify-content:space-between;
-  font-size:12px;color:var(--muted);
-}
+.meta-strip{max-width:1360px;margin:7px auto 0;font-size:12px;color:var(--muted)}
 
 main{
-  max-width:1360px;margin:18px auto 56px;padding:0 20px;
+  max-width:1360px;margin:16px auto 56px;padding:0 20px;
   display:grid;grid-template-columns:repeat(auto-fill,minmax(580px,1fr));gap:14px;
 }
 @media(max-width:660px){main{grid-template-columns:1fr;padding:0 12px}input[type=search]{width:100%}}
@@ -86,7 +86,7 @@ main{
   background:var(--card);border:1px solid var(--border);border-radius:14px;
   padding:14px 16px;display:flex;flex-direction:column;gap:12px;
   transition:transform .2s cubic-bezier(.4,0,.2,1),border-color .2s,box-shadow .2s;
-  animation:cardIn .28s cubic-bezier(.2,0,0,1) both;
+  animation:cardIn .26s cubic-bezier(.2,0,0,1) both;
 }
 .card:hover{
   transform:translateY(-2px);border-color:var(--border-hi);
@@ -97,7 +97,7 @@ main{
   width:34px;height:34px;border-radius:9px;display:grid;place-items:center;
   font-weight:900;font-size:15px;flex-shrink:0;
 }
-.tier-S,.tier-S\+{background:rgba(249,115,22,.16);color:var(--ts);border:1px solid rgba(249,115,22,.45);box-shadow:0 0 14px rgba(249,115,22,.15)}
+.tier-S,.tier-S\+{background:rgba(249,115,22,.16);color:var(--ts);border:1px solid rgba(249,115,22,.45)}
 .tier-A{background:rgba(168,85,247,.16);color:var(--ta);border:1px solid rgba(168,85,247,.45)}
 .tier-B{background:rgba(56,189,248,.16);color:var(--tb);border:1px solid rgba(56,189,248,.45)}
 .tier-C,.tier-D{background:rgba(100,116,139,.16);color:var(--tc);border:1px solid rgba(100,116,139,.4)}
@@ -107,7 +107,7 @@ main{
 .sub{font-size:12px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;margin-top:1px}
 .actions{display:flex;gap:6px;flex-shrink:0}
 
-/* Champion Portrait Grid */
+/* Champion Portraits */
 .units{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start}
 .u-card{
   display:flex;flex-direction:column;align-items:center;width:62px;position:relative;
@@ -129,15 +129,17 @@ main{
 .u-fallback{width:100%;height:100%;border-radius:7px;display:grid;place-items:center;font-weight:800;font-size:14px;color:var(--muted);background:#151d2e}
 .u-stars{
   position:absolute;top:-8px;left:50%;transform:translateX(-50%);
-  background:#0b0f18;border:1px solid rgba(234,179,8,.6);color:#facc15;
-  font-size:9px;padding:0 4px;border-radius:99px;line-height:13px;white-space:nowrap;
+  background:#0b0f18;border:1px solid rgba(234,179,8,.65);color:#facc15;
+  padding:1px 4px;border-radius:99px;display:flex;align-items:center;gap:1px;
   box-shadow:0 2px 6px rgba(0,0,0,.5);
 }
+.u-stars svg{width:8px;height:8px}
 .u-lock{
-  position:absolute;top:-6px;right:-6px;font-size:10px;
+  position:absolute;top:-6px;right:-6px;color:#e2e8f0;
   background:#0b0f18;border:1px solid var(--border-hi);border-radius:99px;
-  width:16px;height:16px;display:grid;place-items:center;
+  width:17px;height:17px;display:grid;place-items:center;
 }
+.u-lock svg{width:10px;height:10px}
 .u-items{
   position:absolute;bottom:-6px;left:50%;transform:translateX(-50%);
   display:flex;gap:2px;z-index:2;
@@ -205,6 +207,11 @@ main{
   padding:5px 10px;font-size:12.5px;display:inline-flex;align-items:center;gap:6px;
 }
 .chip img{width:22px;height:22px;border-radius:5px;object-fit:cover}
+.aug-rank{
+  font-size:10.5px;font-weight:800;min-width:20px;height:20px;border-radius:5px;
+  display:grid;place-items:center;background:rgba(148,163,184,.12);color:var(--muted);
+}
+.aug-rank.top{background:rgba(56,189,248,.18);color:var(--accent);border:1px solid rgba(56,189,248,.35)}
 .tip-box{
   background:#0a0f19;border:1px solid var(--border);border-radius:10px;
   padding:12px 14px;font-size:13px;color:#cbd5e1;line-height:1.55;
@@ -213,6 +220,7 @@ main{
   position:fixed;bottom:22px;right:22px;z-index:90;
   background:#0f172a;color:#38bdf8;border:1px solid rgba(56,189,248,.45);
   padding:10px 16px;border-radius:10px;font-weight:600;font-size:13px;
+  display:inline-flex;align-items:center;gap:8px;
   box-shadow:0 10px 30px rgba(0,0,0,.6);
   opacity:0;transform:translateY(12px);transition:all .2s ease;pointer-events:none;
 }
@@ -223,7 +231,11 @@ main{
 <body>
 <header>
   <div class="bar">
-    <div class="brand">⚡ TFTAcademy Lite <span class="brand-badge">Set 19 • Rust</span></div>
+    <div class="brand">
+      <svg class="ico" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="7.5 4.21 12 6.81 16.5 4.21"/><polyline points="7.5 19.79 7.5 14.6 3 12"/><polyline points="21 12 16.5 14.6 16.5 19.79"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+      <span>TFTAcademy Lite</span>
+      <span class="brand-badge">Set 19</span>
+    </div>
     <div class="search-wrap">
       <input id="q" type="search" placeholder="Search comp, unit, item, augment…">
       <span class="kbd">/</span>
@@ -232,11 +244,13 @@ main{
       <button class="pill active" data-tier="ALL">All</button>
     </div>
     <select id="style"><option value="ALL">All Styles</option></select>
-    <button class="btn" id="reload" title="Reload JSON from disk">↻ Reload</button>
+    <button class="btn" id="reload" title="Reload data">
+      <svg class="ico" viewBox="0 0 24 24"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+      <span>Reload</span>
+    </button>
   </div>
   <div class="meta-strip">
     <span id="status">Loading…</span>
-    <span>Local Asset Cache • Zero Ads • Zero Trackers</span>
   </div>
 </header>
 
@@ -255,11 +269,21 @@ let activeStyle = "ALL";
 let query = "";
 let toastTimer;
 
+const ICO = {
+  copy: '<svg class="ico" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>',
+  check: '<svg class="ico" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>',
+  close: '<svg class="ico" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>',
+  ext: '<svg class="ico" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>',
+  lock: '<svg class="ico" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>',
+  star3: '<svg class="ico ico-fill" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>'.repeat(3),
+  reload: '<svg class="ico" viewBox="0 0 24 24"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>'
+};
+
 function esc(s){return String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]))}
 
 function showToast(msg){
   const t = $("#toast");
-  t.textContent = msg;
+  t.innerHTML = `${ICO.check}<span>${esc(msg)}</span>`;
   t.classList.add("show");
   clearTimeout(toastTimer);
   toastTimer = setTimeout(()=>t.classList.remove("show"), 1800);
@@ -268,11 +292,11 @@ function showToast(msg){
 async function copyCode(code, btn){
   try{
     await navigator.clipboard.writeText(code);
-    showToast("✓ Copied Team Planner Code: " + code.slice(0,14) + "…");
+    showToast("Copied Team Code: " + code.slice(0,14) + "…");
     if(btn){
-      const old = btn.textContent;
-      btn.textContent = "✓ Copied";
-      setTimeout(()=>btn.textContent = old, 1200);
+      const old = btn.innerHTML;
+      btn.innerHTML = `${ICO.check}<span>Copied</span>`;
+      setTimeout(()=>btn.innerHTML = old, 1200);
     }
   }catch{
     prompt("Copy Team Planner Code:", code);
@@ -283,8 +307,8 @@ function unitPortraitHtml(u){
   const img = u.icon
     ? `<img class="u-pic" src="${esc(u.icon)}" alt="${esc(u.display_name)}" loading="lazy">`
     : `<div class="u-fallback">${esc(u.display_name.slice(0,2))}</div>`;
-  const stars = u.stars>=3 ? `<div class="u-stars">★★★</div>` : "";
-  const lock = u.is_unlock ? `<div class="u-lock" title="Unlockable Champion">🔒</div>` : "";
+  const stars = u.stars>=3 ? `<div class="u-stars">${ICO.star3}</div>` : "";
+  const lock = u.is_unlock ? `<div class="u-lock" title="Unlockable Champion">${ICO.lock}</div>` : "";
   const items = u.items.length
     ? `<div class="u-items">${u.items.map(it=>it.icon
         ? `<img class="it-ico" src="${esc(it.icon)}" title="${esc(it.name)}" alt="${esc(it.name)}" loading="lazy">`
@@ -310,7 +334,7 @@ function render(){
     return false;
   });
 
-  $("#status").textContent = `Showing ${list.length} / ${ALL_COMPS.length} comps`;
+  $("#status").textContent = `${list.length} / ${ALL_COMPS.length} comps`;
   const grid = $("#grid");
   if(!list.length){grid.innerHTML='<div class="empty">No matching comps found.</div>';return;}
 
@@ -327,7 +351,7 @@ function render(){
           </div>
         </div>
         <div class="actions" onclick="event.stopPropagation()">
-          <button class="btn btn-primary" onclick="copyCode('${esc(c.team_code)}', this)">Copy Code</button>
+          <button class="btn btn-primary" onclick="copyCode('${esc(c.team_code)}', this)">${ICO.copy}<span>Copy Code</span></button>
           <button class="btn" onclick="openModal('${esc(c.slug)}')">Guide</button>
         </div>
       </div>
@@ -358,7 +382,7 @@ function openModal(slug){
       const u = board[r*7+col];
       if(u){
         rowsHtml += `<div class="hex filled cost-${u.cost}" title="${esc(u.display_name)}">
-          ${u.stars>=3?'<div class="u-stars">★★★</div>':""}
+          ${u.stars>=3?`<div class="u-stars">${ICO.star3}</div>`:""}
           ${u.icon?`<img class="h-pic" src="${esc(u.icon)}" alt="${esc(u.display_name)}">`:""}
           <div class="hex-name">${esc(u.display_name)}</div>
           ${u.items.length?`<div class="hex-items">${u.items.map(it=>it.icon?`<img class="it-ico" src="${esc(it.icon)}" title="${esc(it.name)}">`:"").join("")}</div>`:""}
@@ -380,9 +404,9 @@ function openModal(slug){
         <div class="sub" style="margin-top:5px">${esc(c.style)} • ${esc(c.difficulty)} • <code>${esc(c.team_code)}</code></div>
       </div>
       <div style="display:flex;gap:6px">
-        <button class="btn btn-primary" onclick="copyCode('${esc(c.team_code)}', this)">Copy Team Code</button>
-        ${c.url?`<a class="btn" href="${esc(c.url)}" target="_blank" rel="noopener">Source ↗</a>`:""}
-        <button class="btn" onclick="closeModal()">✕</button>
+        <button class="btn btn-primary" onclick="copyCode('${esc(c.team_code)}', this)">${ICO.copy}<span>Copy Code</span></button>
+        ${c.url?`<a class="btn" href="${esc(c.url)}" target="_blank" rel="noopener"><span>Source</span>${ICO.ext}</a>`:""}
+        <button class="btn" onclick="closeModal()" aria-label="Close">${ICO.close}</button>
       </div>
     </div>
 
@@ -416,9 +440,10 @@ function openModal(slug){
 
     ${c.augments.length?`
       <div>
-        <div class="sec-h">Recommended Augments</div>
-        <div class="chips">${c.augments.map(a=>`
-          <span class="chip">
+        <div class="sec-h">Augment Priority</div>
+        <div class="chips">${c.augments.map((a, i)=>`
+          <span class="chip" title="Priority #${i+1}">
+            <span class="aug-rank ${i<3?"top":""}">#${i+1}</span>
             ${a.icon?`<img src="${esc(a.icon)}" alt="">`:""}
             <span>${esc(a.name)}</span>
           </span>`).join("")}
@@ -455,7 +480,7 @@ async function loadData(){
   $("#style").innerHTML = '<option value="ALL">All Styles</option>' + styles.map(s=>`<option value="${esc(s)}">${esc(s)}</option>`).join("");
   render();
   const dt = (performance.now()-t0).toFixed(1);
-  $("#status").textContent += ` • Loaded in ${dt}ms`;
+  $("#status").textContent += ` • ${dt}ms`;
 }
 
 $("#q").addEventListener("input", e=>{ query=e.target.value; render(); });
@@ -470,11 +495,11 @@ $("#tiers").addEventListener("click", e=>{
 });
 $("#reload").addEventListener("click", async ()=>{
   const btn = $("#reload");
-  btn.textContent = "Reloading…";
-  await fetch("/api/reload", {method:"POST"});
+  btn.innerHTML = `${ICO.reload}<span>Reloading…</span>`;
+  await fetch("/api/reload", {method:"POST"}).catch(()=>null);
   await loadData();
-  btn.textContent = "↻ Reload";
-  showToast("✓ Data & Asset Manifest Reloaded");
+  btn.innerHTML = `${ICO.reload}<span>Reload</span>`;
+  showToast("Data reloaded");
 });
 
 loadData();
