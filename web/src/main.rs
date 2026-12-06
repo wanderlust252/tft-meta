@@ -323,8 +323,16 @@ fn lookup_asset(map: &HashMap<String, String>, candidates: &[&str]) -> Option<St
 fn normalize_unit_key(raw: &str) -> String {
     let lower = raw.trim().to_lowercase();
     match lower.as_str() {
-        "akali (k/da)" | "akali k/da" | "kda akali" => "k/da akali".to_string(),
-        "akali (true damage)" | "akali td" | "akali true damage" => "true damage akali".to_string(),
+        "akali (k/da)" | "akali k/da" | "kda akali" | "akalikda" | "akali kda" => {
+            "k/da akali".to_string()
+        }
+        "akali (true damage)"
+        | "akali td"
+        | "akali true damage"
+        | "akali_truedamage"
+        | "akalitruedamage" => "true damage akali".to_string(),
+        "nunu" => "nunu & willump".to_string(),
+        "seraphine19_indie" | "seraphineindie" => "seraphine".to_string(),
         "dr mundo" | "mundo" => "dr. mundo".to_string(),
         "ksante" => "k'sante".to_string(),
         "baron" => "baron nashor".to_string(),
