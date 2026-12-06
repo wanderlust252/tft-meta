@@ -3,7 +3,7 @@
 Hướng dẫn riêng cho `web/` (tách khỏi `AGENTS.md` gốc để tránh tốn context khi tư vấn chiến thuật).
 
 ## 1. Luồng dữ liệu & Build tĩnh (`web/dist`)
-- `web/src/main.rs` đọc `data/scraped_tftacademy.json`, `data/live_catalog.json`, `data/i18n_entities_vi.json`, `data/translations_vi.json` và `assets/manifest.json` để build `web/dist/` (`index.html`, `comps.json`, `i18n_vi.json`, `assets/`).
+- `web/src/main.rs` đọc `data/scraped_tftacademy.json`, `data/live_catalog.json`, `data/positioning_playbook.json`, `data/scraped_datatft.json`, `data/i18n_entities_vi.json`, `data/translations_vi.json` và `assets/manifest.json` để build `web/dist/` (`index.html`, `comps.json`, `positioning.json`, `i18n_vi.json`, `assets/`).
 - Deploy trên Cloudflare theo `wrangler.jsonc` (`"directory": "./web/dist"`), tự động cập nhật khi push `web/dist/` lên `main`.
 
 ## 2. Quy trình bắt buộc sau khi Sync / Scrape TFTAcademy hoặc sửa `web/`

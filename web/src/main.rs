@@ -197,6 +197,207 @@ struct StageTip {
     tip: String,
 }
 
+// ---------------------------------------------------------------------------
+// Positioning Playbook & Live Tricks models
+// ---------------------------------------------------------------------------
+
+#[derive(Debug, Deserialize, Default)]
+struct RawPositioningPlaybook {
+    #[serde(default)]
+    version: String,
+    #[serde(default)]
+    updated_at: String,
+    #[serde(default)]
+    patterns: Vec<RawPosPattern>,
+}
+
+#[derive(Debug, Deserialize)]
+struct RawPosPattern {
+    id: String,
+    #[serde(default)]
+    category: String,
+    #[serde(default)]
+    timing: String,
+    #[serde(default)]
+    badge: String,
+    #[serde(default)]
+    icon_unit: String,
+    #[serde(default)]
+    board_mode: String,
+    en: RawPosLocale,
+    vi: RawPosLocale,
+    #[serde(default)]
+    tokens: Vec<RawPosToken>,
+    #[serde(default)]
+    zones: Vec<PosZone>,
+    #[serde(default)]
+    arrows: Vec<PosArrow>,
+    #[serde(default)]
+    match_rules: RawPosRuleSet,
+    #[serde(default)]
+    counter_target_rules: RawPosRuleSet,
+}
+
+#[derive(Debug, Clone, Deserialize, Serialize, Default)]
+struct RawPosLocale {
+    #[serde(default)]
+    title: String,
+    #[serde(default)]
+    subtitle: String,
+    #[serde(default)]
+    when: String,
+    #[serde(default)]
+    do_list: Vec<String>,
+    #[serde(default)]
+    avoid: String,
+}
+
+#[derive(Debug, Deserialize)]
+struct RawPosToken {
+    side: String,
+    row: u8,
+    col: u8,
+    role: String,
+    #[serde(default)]
+    unit: String,
+    #[serde(default)]
+    label_en: String,
+    #[serde(default)]
+    label_vi: String,
+}
+
+#[derive(Debug, Clone, Deserialize, Serialize)]
+struct PosZone {
+    row: u8,
+    col: u8,
+    kind: String,
+}
+
+#[derive(Debug, Clone, Deserialize, Serialize)]
+struct PosArrow {
+    from: [u8; 2],
+    to: [u8; 2],
+    #[serde(default)]
+    via: Option<[u8; 2]>,
+    kind: String,
+}
+
+#[derive(Debug, Deserialize, Default)]
+struct RawPosRuleSet {
+    #[serde(default)]
+    any_units: Vec<String>,
+    #[serde(default)]
+    any_traits: Vec<String>,
+    #[serde(default)]
+    any_main_champions: Vec<String>,
+    #[serde(default)]
+    any_styles: Vec<String>,
+    #[serde(default)]
+    solo_frontline: bool,
+}
+
+#[derive(Debug, Deserialize, Default)]
+struct RawDataTftFile {
+    #[serde(default)]
+    tips: Vec<RawDataTftTip>,
+}
+
+#[derive(Debug, Deserialize)]
+struct RawDataTftTip {
+    id: u64,
+    #[serde(default)]
+    types: Vec<String>,
+    #[serde(default)]
+    labels: Vec<RawDataTftLabel>,
+    #[serde(default)]
+    description: String,
+    #[serde(default)]
+    update_time: String,
+}
+
+#[derive(Debug, Deserialize)]
+struct RawDataTftLabel {
+    #[serde(rename = "type", default)]
+    kind: String,
+    #[serde(default)]
+    name: String,
+}
+
+#[derive(Debug, Clone, Serialize)]
+struct CompRefChip {
+    slug: String,
+    name: String,
+    tier: String,
+    icon: Option<String>,
+}
+
+#[derive(Debug, Clone, Serialize)]
+struct CompPosRef {
+    id: String,
+    badge: String,
+    category: String,
+    relation: String, // "apply" | "watch_out"
+    title_en: String,
+    title_vi: String,
+}
+
+#[derive(Debug, Clone, Serialize)]
+struct EnrichedPosToken {
+    side: String,
+    row: u8,
+    col: u8,
+    role: String,
+    unit: String,
+    display_name: String,
+    icon: Option<String>,
+    cost: u8,
+    label_en: String,
+    label_vi: String,
+}
+
+#[derive(Debug, Clone, Serialize)]
+struct EnrichedPosPattern {
+    id: String,
+    category: String,
+    timing: String,
+    badge: String,
+    icon: Option<String>,
+    board_mode: String,
+    en: RawPosLocale,
+    vi: RawPosLocale,
+    tokens: Vec<EnrichedPosToken>,
+    zones: Vec<PosZone>,
+    arrows: Vec<PosArrow>,
+    matched_comps: Vec<CompRefChip>,
+    countered_comps: Vec<CompRefChip>,
+}
+
+#[derive(Debug, Clone, Serialize)]
+struct EnrichedTipLabel {
+    kind: String,
+    name: String,
+    icon: Option<String>,
+}
+
+#[derive(Debug, Clone, Serialize)]
+struct EnrichedLivePosTip {
+    id: u64,
+    labels: Vec<EnrichedTipLabel>,
+    description: String,
+    description_vi: String,
+    update_time: String,
+    matched_comps: Vec<CompRefChip>,
+}
+
+#[derive(Debug, Clone, Serialize, Default)]
+struct PositioningResponse {
+    version: String,
+    updated_at: String,
+    total_patterns: usize,
+    patterns: Vec<EnrichedPosPattern>,
+    live_tips: Vec<EnrichedLivePosTip>,
+}
+
 #[derive(Debug, Clone, Serialize)]
 struct EnrichedComp {
     id: String,
@@ -218,6 +419,7 @@ struct EnrichedComp {
     url: String,
     team_code: String,
     traits: Vec<TraitSummary>,
+    positioning_refs: Vec<CompPosRef>,
     #[serde(skip_serializing)]
     search_blob: String,
 }
@@ -252,6 +454,7 @@ struct AppIndex {
     set: String,
     comps: Vec<EnrichedComp>,
     by_slug: HashMap<String, usize>,
+    positioning: PositioningResponse,
     i18n_vi: serde_json::Value,
     load_ms: u128,
 }
@@ -634,6 +837,7 @@ fn build_index(data_dir: &FsPath, assets_dir: &FsPath) -> Result<AppIndex, Strin
             url: raw.url,
             team_code,
             traits,
+            positioning_refs: Vec::new(),
             search_blob,
         });
     }
@@ -645,12 +849,14 @@ fn build_index(data_dir: &FsPath, assets_dir: &FsPath) -> Result<AppIndex, Strin
             .then_with(|| a.name.cmp(&b.name))
     });
 
+    let positioning = build_positioning(data_dir, &manifest, &champ_map, &mut comps);
+
     let mut by_slug = HashMap::with_capacity(comps.len());
     for (idx, c) in comps.iter().enumerate() {
         by_slug.insert(c.slug.clone(), idx);
     }
 
-    let i18n_vi = build_i18n_vi(data_dir, &comps);
+    let i18n_vi = build_i18n_vi(data_dir, &comps, &positioning);
     let load_ms = started.elapsed().as_millis();
 
     Ok(AppIndex {
@@ -659,9 +865,306 @@ fn build_index(data_dir: &FsPath, assets_dir: &FsPath) -> Result<AppIndex, Strin
         set: academy.set,
         comps,
         by_slug,
+        positioning,
         i18n_vi,
         load_ms,
     })
+}
+
+// ---------------------------------------------------------------------------
+// Positioning Playbook & Cross-Reference Builder
+// ---------------------------------------------------------------------------
+
+fn comp_chip(c: &EnrichedComp) -> CompRefChip {
+    let mk = normalize_unit_key(&c.main_champion);
+    let icon = c
+        .final_comp
+        .iter()
+        .find(|u| normalize_unit_key(&u.unit) == mk || normalize_unit_key(&u.display_name) == mk)
+        .and_then(|u| u.icon.clone())
+        .or_else(|| c.final_comp.iter().find_map(|u| u.icon.clone()));
+    CompRefChip {
+        slug: c.slug.clone(),
+        name: c.name.clone(),
+        tier: c.tier.clone(),
+        icon,
+    }
+}
+
+fn matches_rule_set(c: &EnrichedComp, rules: &RawPosRuleSet) -> bool {
+    if rules.solo_frontline {
+        let mut r0 = 0usize;
+        let mut r1 = 0usize;
+        for u in &c.final_comp {
+            if u.cost == 0 {
+                continue;
+            }
+            if let Some(bi) = u.board_index {
+                if bi < 7 {
+                    r0 += 1;
+                } else if bi < 14 {
+                    r1 += 1;
+                }
+            }
+        }
+        if r0 == 1 && r1 == 0 {
+            return true;
+        }
+    }
+
+    if !rules.any_traits.is_empty()
+        && c.traits.iter().any(|tr| {
+            tr.active_tier > 0
+                && rules
+                    .any_traits
+                    .iter()
+                    .any(|rt| rt.eq_ignore_ascii_case(&tr.name))
+        })
+    {
+        return true;
+    }
+
+    if !rules.any_units.is_empty()
+        && c.final_comp.iter().any(|u| {
+            let uk = normalize_unit_key(&u.unit);
+            let dk = normalize_unit_key(&u.display_name);
+            rules.any_units.iter().any(|ru| {
+                let rk = normalize_unit_key(ru);
+                rk == uk || rk == dk
+            })
+        })
+    {
+        return true;
+    }
+
+    if !rules.any_main_champions.is_empty() {
+        let mk = normalize_unit_key(&c.main_champion);
+        if !mk.is_empty()
+            && rules
+                .any_main_champions
+                .iter()
+                .any(|rm| normalize_unit_key(rm) == mk)
+        {
+            return true;
+        }
+    }
+
+    if !rules.any_styles.is_empty()
+        && rules
+            .any_styles
+            .iter()
+            .any(|rs| rs.eq_ignore_ascii_case(&c.style))
+    {
+        return true;
+    }
+
+    false
+}
+
+fn build_positioning(
+    data_dir: &FsPath,
+    manifest: &AssetManifest,
+    champ_map: &HashMap<String, Arc<ChampMeta>>,
+    comps: &mut [EnrichedComp],
+) -> PositioningResponse {
+    let translations: RawTranslations =
+        std::fs::read_to_string(data_dir.join("translations_vi.json"))
+            .ok()
+            .and_then(|s| serde_json::from_str(&s).ok())
+            .unwrap_or_default();
+
+    let pb_path = data_dir.join("positioning_playbook.json");
+    let raw_pb: RawPositioningPlaybook = std::fs::read_to_string(&pb_path)
+        .ok()
+        .and_then(|s| serde_json::from_str(&s).ok())
+        .unwrap_or_default();
+
+    let mut patterns: Vec<EnrichedPosPattern> = Vec::with_capacity(raw_pb.patterns.len());
+
+    for pat in raw_pb.patterns {
+        let icon_key = normalize_unit_key(&pat.icon_unit);
+        let icon_disp = champ_map
+            .get(&icon_key)
+            .or_else(|| champ_map.get(&icon_key.replace([' ', '\'', '.'], "")))
+            .map(|m| m.name.clone())
+            .unwrap_or_else(|| pat.icon_unit.clone());
+        let icon = lookup_asset(&manifest.champions, &[&icon_disp, &pat.icon_unit]);
+
+        let tokens: Vec<EnrichedPosToken> = pat
+            .tokens
+            .into_iter()
+            .map(|tk| {
+                let uk = normalize_unit_key(&tk.unit);
+                let meta = champ_map
+                    .get(&uk)
+                    .or_else(|| champ_map.get(&uk.replace([' ', '\'', '.'], "")));
+                let (display_name, cost) = meta
+                    .map(|m| (m.name.clone(), m.cost))
+                    .unwrap_or_else(|| (prettify_token(&tk.unit), 0));
+                let t_icon = if tk.unit.is_empty() {
+                    None
+                } else {
+                    lookup_asset(&manifest.champions, &[&display_name, &tk.unit])
+                };
+                EnrichedPosToken {
+                    side: tk.side,
+                    row: tk.row,
+                    col: tk.col,
+                    role: tk.role,
+                    unit: tk.unit,
+                    display_name,
+                    icon: t_icon,
+                    cost,
+                    label_en: tk.label_en,
+                    label_vi: tk.label_vi,
+                }
+            })
+            .collect();
+
+        let mut matched_comps: Vec<CompRefChip> = Vec::new();
+        let mut countered_comps: Vec<CompRefChip> = Vec::new();
+
+        for c in comps.iter_mut() {
+            let is_apply = matches_rule_set(c, &pat.match_rules);
+            let is_countered = matches_rule_set(c, &pat.counter_target_rules);
+
+            if is_apply {
+                matched_comps.push(comp_chip(c));
+                c.positioning_refs.push(CompPosRef {
+                    id: pat.id.clone(),
+                    badge: pat.badge.clone(),
+                    category: pat.category.clone(),
+                    relation: "apply".to_string(),
+                    title_en: pat.en.title.clone(),
+                    title_vi: pat.vi.title.clone(),
+                });
+            } else if is_countered {
+                countered_comps.push(comp_chip(c));
+                c.positioning_refs.push(CompPosRef {
+                    id: pat.id.clone(),
+                    badge: pat.badge.clone(),
+                    category: pat.category.clone(),
+                    relation: "watch_out".to_string(),
+                    title_en: pat.en.title.clone(),
+                    title_vi: pat.vi.title.clone(),
+                });
+            } else {
+                // Still check countered even if is_apply was true so countered_comps list is complete
+            }
+            if is_apply && is_countered {
+                countered_comps.push(comp_chip(c));
+            }
+        }
+
+        patterns.push(EnrichedPosPattern {
+            id: pat.id,
+            category: pat.category,
+            timing: pat.timing,
+            badge: pat.badge,
+            icon,
+            board_mode: pat.board_mode,
+            en: pat.en,
+            vi: pat.vi,
+            tokens,
+            zones: pat.zones,
+            arrows: pat.arrows,
+            matched_comps,
+            countered_comps,
+        });
+    }
+
+    // Sort comp positioning_refs so set19_mechanic ("apply") comes first, then counter ("apply"), then "watch_out"
+    for c in comps.iter_mut() {
+        c.positioning_refs.sort_by_key(|r| match (r.relation.as_str(), r.category.as_str()) {
+            ("apply", "set19_mechanic") => 0u8,
+            ("apply", _) => 1u8,
+            _ => 2u8,
+        });
+    }
+
+    // Load DataTFT live "position" tricks
+    let dt_path = data_dir.join("scraped_datatft.json");
+    let raw_dt: RawDataTftFile = std::fs::read_to_string(&dt_path)
+        .ok()
+        .and_then(|s| serde_json::from_str(&s).ok())
+        .unwrap_or_default();
+
+    let mut live_tips: Vec<EnrichedLivePosTip> = Vec::new();
+    for tip in raw_dt.tips {
+        if !tip.types.iter().any(|t| t.eq_ignore_ascii_case("position")) {
+            continue;
+        }
+        let desc = tip.description.trim().to_string();
+        if desc.is_empty() {
+            continue;
+        }
+        let desc_vi = translations
+            .entries
+            .get(&sha256_prefix16(&desc))
+            .cloned()
+            .unwrap_or_else(|| desc.clone());
+
+        let mut labels: Vec<EnrichedTipLabel> = Vec::new();
+        let mut label_slugs: Vec<String> = Vec::new();
+        for lb in tip.labels {
+            let pretty = prettify_token(&lb.name);
+            let uk = normalize_unit_key(&lb.name);
+            let disp = champ_map
+                .get(&uk)
+                .or_else(|| champ_map.get(&uk.replace([' ', '\'', '.'], "")))
+                .map(|m| m.name.clone())
+                .unwrap_or(pretty);
+            let icon = lookup_asset(&manifest.champions, &[&disp, &lb.name])
+                .or_else(|| lookup_asset(&manifest.augments, &[&lb.name, &disp]))
+                .or_else(|| lookup_asset(&manifest.items, &[&lb.name, &disp]))
+                .or_else(|| lookup_asset(&manifest.traits, &[&lb.name, &disp]));
+            label_slugs.push(slug_key(&disp));
+            label_slugs.push(slug_key(&lb.name));
+            labels.push(EnrichedTipLabel {
+                kind: lb.kind,
+                name: disp,
+                icon,
+            });
+        }
+
+        let mut matched_comps: Vec<CompRefChip> = Vec::new();
+        if !label_slugs.is_empty() {
+            for c in comps.iter() {
+                let hit = c.final_comp.iter().any(|u| {
+                    let s1 = slug_key(&u.display_name);
+                    let s2 = slug_key(&u.unit);
+                    label_slugs.iter().any(|ls| !ls.is_empty() && (ls == &s1 || ls == &s2))
+                        || u.items.iter().any(|it| {
+                            let si = slug_key(&it.name);
+                            label_slugs.iter().any(|ls| !ls.is_empty() && ls == &si)
+                        })
+                }) || c.augments.iter().any(|a| {
+                    let sa = slug_key(&a.name);
+                    label_slugs.iter().any(|ls| !ls.is_empty() && sa.contains(ls))
+                });
+                if hit {
+                    matched_comps.push(comp_chip(c));
+                }
+            }
+        }
+
+        live_tips.push(EnrichedLivePosTip {
+            id: tip.id,
+            labels,
+            description: desc,
+            description_vi: desc_vi,
+            update_time: tip.update_time,
+            matched_comps,
+        });
+    }
+
+    PositioningResponse {
+        version: raw_pb.version,
+        updated_at: raw_pb.updated_at,
+        total_patterns: patterns.len(),
+        patterns,
+        live_tips,
+    }
 }
 
 // ---------------------------------------------------------------------------
@@ -770,7 +1273,11 @@ fn lookup_vi_entity(map: &HashMap<String, String>, raw: &str) -> Option<String> 
     map.get(&nk).cloned()
 }
 
-fn build_i18n_vi(data_dir: &FsPath, comps: &[EnrichedComp]) -> serde_json::Value {
+fn build_i18n_vi(
+    data_dir: &FsPath,
+    comps: &[EnrichedComp],
+    positioning: &PositioningResponse,
+) -> serde_json::Value {
     let entities: RawI18nEntities = std::fs::read_to_string(data_dir.join("i18n_entities_vi.json"))
         .ok()
         .and_then(|s| serde_json::from_str(&s).ok())
@@ -873,6 +1380,29 @@ fn build_i18n_vi(data_dir: &FsPath, comps: &[EnrichedComp]) -> serde_json::Value
         }
     }
 
+    for pat in &positioning.patterns {
+        for tk in &pat.tokens {
+            if !tk.display_name.is_empty() && !champ_out.contains_key(&tk.display_name) {
+                if let Some(vi) = lookup_vi_entity(&entities.champions, &tk.display_name)
+                    .or_else(|| lookup_vi_entity(&entities.champions, &tk.unit))
+                {
+                    champ_out.insert(tk.display_name.clone(), vi);
+                }
+            }
+        }
+    }
+    for lt in &positioning.live_tips {
+        for lb in &lt.labels {
+            if let Some(vi) = lookup_vi_entity(&entities.champions, &lb.name) {
+                champ_out.entry(lb.name.clone()).or_insert(vi);
+            } else if let Some(vi) = lookup_vi_entity(&entities.augments, &lb.name) {
+                aug_out.entry(lb.name.clone()).or_insert(vi);
+            } else if let Some(vi) = lookup_vi_entity(&entities.items, &lb.name) {
+                item_out.entry(lb.name.clone()).or_insert(vi);
+            }
+        }
+    }
+
     serde_json::json!({
         "entities": {
             "champions": champ_out,
@@ -895,6 +1425,11 @@ async fn serve_index() -> Html<&'static str> {
 async fn get_i18n_vi(State(state): State<Arc<AppState>>) -> Json<serde_json::Value> {
     let idx = state.index.read().unwrap().clone();
     Json(idx.i18n_vi.clone())
+}
+
+async fn get_positioning(State(state): State<Arc<AppState>>) -> Json<PositioningResponse> {
+    let idx = state.index.read().unwrap().clone();
+    Json(idx.positioning.clone())
 }
 
 async fn get_comps(
@@ -984,7 +1519,12 @@ async fn health(State(state): State<Arc<AppState>>) -> Json<serde_json::Value> {
     }))
 }
 
-fn copy_referenced_assets(comps: &[EnrichedComp], assets_dir: &FsPath, out_assets: &FsPath) -> usize {
+fn copy_referenced_assets(
+    comps: &[EnrichedComp],
+    positioning: &PositioningResponse,
+    assets_dir: &FsPath,
+    out_assets: &FsPath,
+) -> usize {
     let mut paths: std::collections::HashSet<String> = std::collections::HashSet::new();
     let mut collect = |opt: &Option<String>| {
         if let Some(p) = opt {
@@ -1014,6 +1554,17 @@ fn copy_referenced_assets(comps: &[EnrichedComp], assets_dir: &FsPath, out_asset
         }
         for aug in &c.augments {
             collect(&aug.icon);
+        }
+    }
+    for pat in &positioning.patterns {
+        collect(&pat.icon);
+        for tk in &pat.tokens {
+            collect(&tk.icon);
+        }
+    }
+    for lt in &positioning.live_tips {
+        for lb in &lt.labels {
+            collect(&lb.icon);
         }
     }
     let mut copied = 0;
@@ -1047,15 +1598,27 @@ fn export_static_dist(out_dir: &FsPath, data_dir: &FsPath, assets_dir: &FsPath) 
     let json_bytes = serde_json::to_vec(&payload).expect("Failed to serialize comps.json");
     std::fs::write(out_dir.join("comps.json"), &json_bytes).expect("Failed to write comps.json");
 
+    let pos_bytes =
+        serde_json::to_vec(&idx.positioning).expect("Failed to serialize positioning.json");
+    std::fs::write(out_dir.join("positioning.json"), &pos_bytes)
+        .expect("Failed to write positioning.json");
+
     let i18n_bytes = serde_json::to_vec(&idx.i18n_vi).expect("Failed to serialize i18n_vi.json");
     std::fs::write(out_dir.join("i18n_vi.json"), &i18n_bytes).expect("Failed to write i18n_vi.json");
 
-    let copied = copy_referenced_assets(&idx.comps, assets_dir, &out_dir.join("assets"));
+    let copied = copy_referenced_assets(
+        &idx.comps,
+        &idx.positioning,
+        assets_dir,
+        &out_dir.join("assets"),
+    );
     println!(
-        "📦 Exported {} ({} comps, {} KB comps.json, {} KB i18n_vi.json, {} referenced icons) in {}ms",
+        "📦 Exported {} ({} comps, {} pos patterns, {} KB comps.json, {} KB positioning.json, {} KB i18n_vi.json, {} referenced icons) in {}ms",
         out_dir.display(),
         idx.comps.len(),
+        idx.positioning.patterns.len(),
         json_bytes.len() / 1024,
+        pos_bytes.len() / 1024,
         i18n_bytes.len() / 1024,
         copied,
         idx.load_ms
@@ -1093,6 +1656,8 @@ async fn main() {
     let app = Router::new()
         .route("/", get(serve_index))
         .route("/i18n_vi.json", get(get_i18n_vi))
+        .route("/positioning.json", get(get_positioning))
+        .route("/api/positioning", get(get_positioning))
         .route("/api/comps", get(get_comps))
         .route("/api/comps/:slug", get(get_comp_by_slug))
         .route("/api/reload", post(reload_data))

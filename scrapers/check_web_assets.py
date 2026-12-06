@@ -12,6 +12,7 @@ from typing import Any, Dict, List, Set, Tuple
 BASE_DIR = Path(__file__).resolve().parent.parent
 WEB_DIST_DIR = BASE_DIR / "web" / "dist"
 COMPS_JSON = WEB_DIST_DIR / "comps.json"
+POS_JSON = WEB_DIST_DIR / "positioning.json"
 ASSETS_DIR = BASE_DIR / "assets"
 MANIFEST_JSON = ASSETS_DIR / "manifest.json"
 CATALOG_JSON = BASE_DIR / "data" / "live_catalog.json"
@@ -117,6 +118,27 @@ def check_web_assets(show_all: bool = False) -> int:
         if not rel or not (ASSETS_DIR / rel).exists():
             catalog_missing_manifest.append((cid, cname))
 
+    # Check positioning.json icons if present
+    pos_broken_files: List[Tuple[str, str]] = []
+    if POS_JSON.exists():
+        pos_data = _load_json(POS_JSON)
+        for pat in pos_data.get("patterns", []):
+            pid = pat.get("id") or "<pattern>"
+            p_icon = pat.get("icon")
+            if p_icon:
+                fpath = WEB_DIST_DIR / p_icon.lstrip("/")
+                if not fpath.exists() or fpath.stat().st_size == 0:
+                    pos_broken_files.append((pid, p_icon))
+            for tk in pat.get("tokens", []):
+                t_unit = tk.get("unit") or ""
+                t_icon = tk.get("icon")
+                if t_icon:
+                    fpath = WEB_DIST_DIR / t_icon.lstrip("/")
+                    if not fpath.exists() or fpath.stat().st_size == 0:
+                        pos_broken_files.append((f"{pid}:{t_unit}", t_icon))
+                elif t_unit and t_unit not in NON_CHAMPION_TOKENS:
+                    missing_champ_icons[(t_unit, tk.get("display_name") or t_unit)].append((pid, "positioning"))
+
     missing_champs = {
         k: v for k, v in missing_champ_icons.items() if k[0] not in NON_CHAMPION_TOKENS
     }
@@ -166,7 +188,12 @@ def check_web_assets(show_all: bool = False) -> int:
             f"{len(missing_traits)} traits, {len(missing_augments)} augments (use --all for details)"
         )
 
-    has_champ_issue = bool(missing_champs or broken_champ_files or catalog_missing_manifest)
+    if pos_broken_files:
+        print("\n[BROKEN POSITIONING FILES]")
+        for ref, icon in pos_broken_files:
+            print(f"  - {ref} -> {icon}")
+
+    has_champ_issue = bool(missing_champs or broken_champ_files or catalog_missing_manifest or pos_broken_files)
     return 1 if has_champ_issue else 0
 
 

@@ -73,6 +73,15 @@ input[type=search]:focus,select:focus{border-color:var(--accent);box-shadow:0 0 
 .btn:active{transform:translateY(0)}
 .btn-primary{background:rgba(56,189,248,.14);border-color:rgba(56,189,248,.4);color:var(--accent)}
 .btn-primary:hover{background:rgba(56,189,248,.24)}
+.btn-pos{
+  background:linear-gradient(135deg,rgba(56,189,248,.18),rgba(168,85,247,.18));
+  border-color:rgba(129,140,248,.48);color:#e0e7ff;font-weight:700;
+}
+.btn-pos:hover{border-color:var(--accent);color:#fff;box-shadow:0 4px 16px rgba(129,140,248,.28)}
+.pos-cnt{
+  background:rgba(56,189,248,.22);color:var(--accent);font-size:10.5px;font-weight:800;
+  padding:1px 6px;border-radius:99px;
+}
 .lang-sw{display:inline-flex;background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:2px;gap:2px}
 .lang-sw button{background:transparent;border:0;color:var(--muted);font-size:11px;font-weight:700;padding:4px 8px;border-radius:6px;cursor:pointer;transition:all .15s}
 .lang-sw button:hover{color:var(--text)}
@@ -175,7 +184,7 @@ main{
 .modal-bg.open{opacity:1;pointer-events:auto}
 .modal{
   background:#0f1522;border:1px solid var(--border-hi);border-radius:16px;
-  max-width:900px;width:100%;max-height:90vh;overflow-y:auto;padding:20px 24px;
+  max-width:980px;width:100%;max-height:90vh;overflow-y:auto;padding:20px 24px;
   display:flex;flex-direction:column;gap:16px;
   box-shadow:0 25px 60px rgba(0,0,0,.75);
   transform:scale(.96) translateY(10px);transition:transform .22s cubic-bezier(.2,0,0,1);
@@ -183,6 +192,8 @@ main{
 .modal-bg.open .modal{transform:scale(1) translateY(0)}
 .modal-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
 .sec-h{font-size:11.5px;text-transform:uppercase;letter-spacing:.7px;color:var(--muted);margin-bottom:8px;font-weight:700}
+.sec-row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.sec-row .sec-h{margin-bottom:0}
 
 /* 4x7 Hex Board */
 .board{
@@ -231,6 +242,96 @@ main{
   background:#0a0f19;border:1px solid var(--border);border-radius:10px;
   padding:12px 14px;font-size:13px;color:#cbd5e1;line-height:1.55;
 }
+/* Positioning Playbook & 8x7 Tactical Board */
+.pos-pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.pos-pill{
+  background:rgba(56,189,248,.1);border:1px solid rgba(56,189,248,.32);color:#bae6fd;
+  border-radius:8px;padding:4px 9px;font-size:11.5px;font-weight:600;cursor:pointer;
+  display:inline-flex;align-items:center;gap:5px;transition:all .16s;
+}
+.pos-pill:hover{background:rgba(56,189,248,.22);border-color:var(--accent);transform:translateY(-1px)}
+.pos-pill.mech{background:rgba(168,85,247,.12);border-color:rgba(168,85,247,.38);color:#e9d5ff}
+.pos-pill.mech:hover{background:rgba(168,85,247,.24);border-color:#c084fc}
+.pos-pill.warn{background:rgba(249,115,22,.12);border-color:rgba(249,115,22,.4);color:#fed7aa}
+.pos-pill.warn:hover{background:rgba(249,115,22,.24);border-color:#fb923c}
+.pos-badge{
+  font-size:9.5px;font-weight:800;letter-spacing:.4px;padding:1px 5px;border-radius:4px;
+  background:rgba(15,23,42,.75);border:1px solid rgba(255,255,255,.12);
+}
+.pos-mini{
+  display:inline-flex;align-items:center;gap:4px;font-size:10.5px;font-weight:700;
+  padding:3px 7px;border-radius:6px;cursor:pointer;
+  background:rgba(56,189,248,.1);border:1px solid rgba(56,189,248,.3);color:#7dd3fc;
+  transition:all .15s;
+}
+.pos-mini.mech{background:rgba(168,85,247,.12);border-color:rgba(168,85,247,.34);color:#d8b4fe}
+.pos-mini:hover{border-color:var(--accent);color:#fff;transform:translateY(-1px)}
+.pos-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:10px}
+.pos-card{
+  background:#0a0f1a;border:1px solid var(--border);border-radius:12px;padding:12px 14px;
+  cursor:pointer;display:flex;flex-direction:column;gap:8px;transition:all .18s;
+}
+.pos-card:hover{border-color:var(--accent);transform:translateY(-2px);background:#101829}
+.pos-card-top{display:flex;align-items:center;gap:10px}
+.pos-card-ico{width:38px;height:38px;border-radius:9px;object-fit:cover;border:1px solid var(--border-hi);background:#151e30;flex-shrink:0}
+.pos-cat-tag{font-size:10px;font-weight:800;padding:2px 6px;border-radius:5px;text-transform:uppercase;letter-spacing:.4px}
+.pos-cat-counter{background:rgba(249,115,22,.16);color:#fb923c;border:1px solid rgba(249,115,22,.38)}
+.pos-cat-mech{background:rgba(168,85,247,.16);color:#c084fc;border:1px solid rgba(168,85,247,.38)}
+.pos-detail-layout{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start}
+@media(max-width:860px){.pos-detail-layout{grid-template-columns:1fr}}
+.tboard-scroll{overflow-x:auto;background:#070a11;border:1px solid var(--border);border-radius:12px;padding:8px}
+.tboard-stage{position:relative;margin:0 auto;user-select:none}
+.tboard-svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:4}
+.tboard-river{
+  position:absolute;left:10px;right:10px;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(244,63,94,.45),rgba(56,189,248,.45),transparent);
+  z-index:1;
+}
+.tboard-side-lbl{
+  position:absolute;right:12px;font-size:9.5px;font-weight:800;letter-spacing:.6px;
+  text-transform:uppercase;pointer-events:none;opacity:.75;z-index:2;
+}
+.thex{
+  position:absolute;width:62px;height:60px;border-radius:9px;
+  background:#101726;border:1px solid rgba(148,163,184,.13);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:2px;z-index:2;transition:transform .14s;
+}
+.thex.enemy-empty{background:#16111a;border-color:rgba(244,63,94,.12)}
+.thex.zone-danger{background:rgba(244,63,94,.14);border:1.5px dashed rgba(251,113,133,.65)}
+.thex.zone-spotlight{background:rgba(250,204,21,.14);border:1.5px solid rgba(250,204,21,.7);box-shadow:0 0 12px rgba(250,204,21,.22)}
+.thex.zone-aura{background:rgba(56,189,248,.13);border:1.5px solid rgba(56,189,248,.6);box-shadow:0 0 10px rgba(56,189,248,.18)}
+.thex.zone-isolated{background:rgba(192,132,252,.15);border:1.5px solid rgba(192,132,252,.72);box-shadow:0 0 12px rgba(192,132,252,.22)}
+.thex.filled{z-index:3;border-width:2px}
+.thex.filled:hover{transform:scale(1.08);z-index:6}
+.thex.side-enemy{background:#25131d;border-color:#fb7185}
+.thex.role-ALLY_CARRY{background:#132338;border-color:#38bdf8;box-shadow:0 0 12px rgba(56,189,248,.26)}
+.thex.role-ALLY_TANK{background:#162032;border-color:#818cf8}
+.thex.role-ALLY_FLANK{background:#211736;border-color:#c084fc}
+.thex.role-ALLY_UTIL,.thex.role-ALLY_SUP{background:#122624;border-color:#34d399}
+.thex.role-ALLY_BAIT{background:#261e12;border:2px dashed #fbbf24}
+.thex img{width:32px;height:32px;border-radius:6px;object-fit:cover}
+.thex-fb{width:32px;height:32px;border-radius:6px;background:#1e293b;display:grid;place-items:center;font-size:10px;font-weight:800;color:#e2e8f0}
+.thex-lbl{
+  font-size:9px;font-weight:700;margin-top:2px;max-width:58px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#e2e8f0;
+}
+.pos-do-list{display:flex;flex-direction:column;gap:7px;padding-left:16px;margin-top:6px}
+.pos-do-list li{font-size:12.8px;color:#e2e8f0;line-height:1.5}
+.pos-avoid{
+  background:rgba(244,63,94,.08);border:1px solid rgba(244,63,94,.28);border-radius:9px;
+  padding:9px 12px;font-size:12.5px;color:#fecdd3;line-height:1.5;
+}
+.comp-ref-chip{
+  background:var(--card2);border:1px solid var(--border);border-radius:8px;
+  padding:4px 9px;font-size:12px;font-weight:600;display:inline-flex;align-items:center;gap:6px;
+  cursor:pointer;color:var(--text);transition:all .15s;
+}
+.comp-ref-chip:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}
+.comp-ref-chip img{width:20px;height:20px;border-radius:5px;object-fit:cover}
+.comp-ref-tier{font-size:10px;font-weight:900;padding:1px 5px;border-radius:4px}
+.legend-bar{display:flex;flex-wrap:wrap;gap:10px;font-size:11px;color:var(--muted);margin-top:6px}
+.legend-dot{width:10px;height:10px;border-radius:3px;display:inline-block;margin-right:4px;vertical-align:middle}
 .toast{
   position:fixed;bottom:22px;right:22px;z-index:90;
   background:#0f172a;color:#38bdf8;border:1px solid rgba(56,189,248,.45);
@@ -259,6 +360,11 @@ main{
       <button class="pill active" data-tier="ALL">All</button>
     </div>
     <select id="style"><option value="ALL">All Styles</option></select>
+    <button class="btn btn-pos" id="posBtn" title="Positioning Playbook">
+      <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/></svg>
+      <span id="posBtnLbl">Positioning</span>
+      <span class="pos-cnt" id="posCnt">12</span>
+    </button>
     <button class="btn" id="reload" title="Reload data">
       <svg class="ico" viewBox="0 0 24 24"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
       <span id="reloadLbl">Reload</span>
@@ -283,12 +389,18 @@ main{
 <script>
 const $ = s => document.querySelector(s);
 let ALL_COMPS = [];
+let POS_DATA = { patterns: [], live_tips: [] };
 let activeTier = "ALL";
 let activeStyle = "ALL";
 let query = "";
 let toastTimer;
 let lang = localStorage.getItem("tft_lang") === "vi" ? "vi" : "en";
 let VI_DATA = null;
+let navStack = [];
+let currentView = null;
+let compMirrored = false;
+let posMirrored = false;
+let activePosTab = "ALL";
 
 const I18N = {
   en: {
@@ -309,6 +421,38 @@ const I18N = {
     source: "Source",
     unlockable: "Unlockable Champion",
     positioning: "Positioning (4×7 Hex Board)",
+    posBtn: "Positioning",
+    posHubTitle: "Positioning Playbook & Counter Setups",
+    posHubSub: "Interactive Set 19 trait mechanics, 8×7 matchup counters & two-way comp references",
+    posTabAll: "All Patterns",
+    posTabCounter: "Matchup & Counters",
+    posTabMech: "Set 19 Mechanics",
+    posTabLive: "Live Tricks (DataTFT)",
+    posCatCounter: "Counter Setup",
+    posCatMech: "Set 19 Mechanic",
+    posMirror: "Mirror L/R",
+    posMirroredOn: "Mirrored (Flipped)",
+    posBack: "Back",
+    posAllTips: "All Positioning Tips",
+    posApplyLabel: "Positioning Tips & Variants for This Comp",
+    posWatchLabel: "Matchup Watch-Out (How Opponents Counter You)",
+    posWatchPrefix: "Watch out:",
+    posWhen: "When to Use",
+    posDo: "How to Position",
+    posAvoid: "Mistake to Avoid",
+    posMatchedComps: "Comps Using This Setup",
+    posCounteredComps: "Meta Comps Countered by This Setup",
+    posEnemySide: "Enemy Board (Scout Target)",
+    posAllySide: "Your Board (Counter Setup)",
+    posLegendFocus: "Focus Fire",
+    posLegendFlank: "Flank / Wrap Path",
+    posLegendDanger: "Danger / Target Hex",
+    posLegendBuff: "Spotlight / Buff Zone",
+    timings: {
+      all_stages: "All Stages",
+      early_unlock: "Stage 2–3 / Unlock",
+      stage4_plus: "Stage 4+ Scouting"
+    },
     earlyOpener: "Early Opener (Stage 2–3)",
     altBuilds: "Alt / Artifact Builds",
     augments: "Augments & Priority",
@@ -338,6 +482,38 @@ const I18N = {
     source: "Nguồn",
     unlockable: "Tướng mở khóa",
     positioning: "Xếp bài (Bàn cờ 4×7)",
+    posBtn: "Mẹo Xếp Bài",
+    posHubTitle: "Cẩm Nang Xếp Bài & Đối Vị Counter",
+    posHubSub: "Cơ chế ô đặc thù Mùa 19, sơ đồ đối kháng 8×7 (Counter Solo Tank, Sát thủ, AOE) & tham chiếu đội hình 2 chiều",
+    posTabAll: "Tất cả mẫu",
+    posTabCounter: "Đối vị & Counter",
+    posTabMech: "Cơ chế Mùa 19",
+    posTabLive: "Mẹo Live (DataTFT)",
+    posCatCounter: "Counter Thế Trận",
+    posCatMech: "Cơ Chế Mùa 19",
+    posMirror: "Lật Trái/Phải",
+    posMirroredOn: "Đang lật góc",
+    posBack: "Quay lại",
+    posAllTips: "Tất cả mẹo xếp bài",
+    posApplyLabel: "Mẹo Xếp Bài & Biến Thể Áp Dụng Cho Bài Này",
+    posWatchLabel: "Điểm Yếu Thế Đứng (Cách Địch Xếp Bài Khắc Chế Bạn)",
+    posWatchPrefix: "Coi chừng:",
+    posWhen: "Khi nào áp dụng",
+    posDo: "Cách xếp chi tiết",
+    posAvoid: "Lỗi chí mạng cần tránh",
+    posMatchedComps: "Đội hình áp dụng hiệu quả",
+    posCounteredComps: "Đội hình địch trong Meta bị cách xếp này khắc chế",
+    posEnemySide: "Sân Địch (Thế trận giả định)",
+    posAllySide: "Sân Mình (Cách xếp đáp trả)",
+    posLegendFocus: "Dồn sát thương",
+    posLegendFlank: "Đường lách hông",
+    posLegendDanger: "Ô nguy hiểm / Bị nhắm",
+    posLegendBuff: "Ô Spotlight / Hào quang",
+    timings: {
+      all_stages: "Mọi giai đoạn",
+      early_unlock: "Stage 2–3 / Mở khóa",
+      stage4_plus: "Stage 4+ & Cuối trận"
+    },
     earlyOpener: "Khung đầu trận (Stage 2–3)",
     altBuilds: "Trang bị thay thế / Tạo Tác",
     augments: "Lõi nâng cấp & Thứ tự ưu tiên",
@@ -396,6 +572,10 @@ const ICO = {
   star3: '<svg class="ico ico-fill" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>'.repeat(3),
   reload: '<svg class="ico" viewBox="0 0 24 24"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>',
   chev: '<svg class="ico" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>',
+  back: '<svg class="ico" viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>',
+  flip: '<svg class="ico" viewBox="0 0 24 24"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>',
+  target: '<svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/></svg>',
+  warn: '<svg class="ico" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>',
   at_ECON: '<svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v8"/><path d="M14.5 10a2.5 2.5 0 0 0-5 0c0 2 5 1.5 5 3.5a2.5 2.5 0 0 1-5 0"/></svg>',
   at_ITEMS: '<svg class="ico" viewBox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>',
   at_COMBAT: '<svg class="ico" viewBox="0 0 24 24"><polyline points="14.5 17.5 3 6 3 3 6 3 17.5 14.5"/><line x1="13" y1="19" x2="19" y2="13"/><line x1="16" y1="16" x2="20" y2="20"/><line x1="19" y1="21" x2="21" y2="19"/></svg>',
@@ -459,6 +639,7 @@ function render(){
     if(c.name.toLowerCase().includes(ql) || tc.name.toLowerCase().includes(ql) || c.style.toLowerCase().includes(ql) || c.main_champion.toLowerCase().includes(ql)) return true;
     if(c.final_comp.some(u=>u.display_name.toLowerCase().includes(ql) || tEnt("champions",u.display_name).toLowerCase().includes(ql) || u.items.some(i=>i.name.toLowerCase().includes(ql) || tEnt("items",i.name).toLowerCase().includes(ql)))) return true;
     if(c.augments.some(a=>a.name.toLowerCase().includes(ql) || tEnt("augments",a.name).toLowerCase().includes(ql))) return true;
+    if((c.positioning_refs||[]).some(r=>r.badge.toLowerCase().includes(ql) || r.title_en.toLowerCase().includes(ql) || r.title_vi.toLowerCase().includes(ql))) return true;
     return false;
   });
 
@@ -468,6 +649,8 @@ function render(){
 
   grid.innerHTML = list.map((c, idx)=>{
     const tc = tComp(c);
+    const cardPosRefs = (c.positioning_refs||[]).filter(r=>r.relation==="apply").slice(0,3);
+    const activeTraits = c.traits.filter(t=>t.active_tier>0).slice(0,6);
     return `
     <article class="card" style="animation-delay:${Math.min(idx*18,280)}ms">
       <div class="card-head" onclick="openModal('${esc(c.slug)}')">
@@ -486,25 +669,349 @@ function render(){
         </div>
       </div>
       <div class="units">${c.final_comp.map(unitPortraitHtml).join("")}</div>
-      ${c.traits.filter(t=>t.active_tier>0).length?`
+      ${(activeTraits.length || cardPosRefs.length)?`
         <div class="traits">
-          ${c.traits.filter(t=>t.active_tier>0).slice(0,7).map(t=>`
+          ${activeTraits.map(t=>`
             <span class="trait">
               ${t.icon?`<img src="${esc(t.icon)}" alt="" loading="lazy">`:""}
               <span>${t.count} ${esc(tEnt("traits", t.name))}</span>
             </span>`).join("")}
+          ${cardPosRefs.map(r=>`
+            <button type="button" class="pos-mini ${r.category==="set19_mechanic"?"mech":""}" title="${esc(lang==="vi"?r.title_vi:r.title_en)}" onclick="openPosPattern('${esc(r.id)}')">
+              ${ICO.target}<span>${esc(r.badge)}</span>
+            </button>`).join("")}
         </div>`:""}
     </article>`;
   }).join("");
 }
 
+function navigateTo(nextView){
+  const isOpen = $("#modalBg").classList.contains("open");
+  if(isOpen && currentView && JSON.stringify(currentView) !== JSON.stringify(nextView)){
+    navStack.push(currentView);
+  }
+  currentView = nextView;
+  renderCurrentModal();
+}
+
+function goBackModal(){
+  if(!navStack.length) return;
+  currentView = navStack.pop();
+  renderCurrentModal();
+}
+
+function renderCurrentModal(){
+  if(!currentView) return;
+  if(currentView.kind === "comp") renderCompModal(currentView.slug);
+  else if(currentView.kind === "pos_hub") renderPosHubModal();
+  else if(currentView.kind === "pos_detail") renderPosDetailModal(currentView.id);
+  $("#modalBg").classList.add("open");
+}
+
 function openModal(slug){
+  compMirrored = false;
+  navigateTo({ kind: "comp", slug });
+}
+
+function openPosHub(tab){
+  if(tab) activePosTab = tab;
+  navigateTo({ kind: "pos_hub" });
+}
+
+function openPosPattern(id){
+  posMirrored = false;
+  navigateTo({ kind: "pos_detail", id });
+}
+
+function toggleCompMirror(){
+  compMirrored = !compMirrored;
+  if(currentView && currentView.kind === "comp") renderCompModal(currentView.slug);
+}
+
+function togglePosMirror(){
+  posMirrored = !posMirrored;
+  if(currentView && currentView.kind === "pos_detail") renderPosDetailModal(currentView.id);
+}
+
+function compChipName(slug, fallback){
+  if(lang === "vi" && VI_DATA && VI_DATA.comps && VI_DATA.comps[slug] && VI_DATA.comps[slug].name){
+    return VI_DATA.comps[slug].name;
+  }
+  return fallback;
+}
+
+function renderCompRefChips(list){
+  return list.map(ch => `
+    <button type="button" class="comp-ref-chip" onclick="openModal('${esc(ch.slug)}')">
+      <span class="comp-ref-tier tier-${esc(ch.tier)}">${esc(ch.tier)}</span>
+      ${ch.icon ? `<img src="${esc(ch.icon)}" alt="" loading="lazy">` : ""}
+      <span>${esc(compChipName(ch.slug, ch.name))}</span>
+    </button>
+  `).join("");
+}
+
+function renderTacticalBoard(pat, mirrored){
+  const isDual = pat.board_mode === "dual_8x7";
+  const nrows = isDual ? 8 : 4;
+  const hw = 62, hh = 60, gx = 6, gy = 5, indent = 34, pad = 10, river = isDual ? 16 : 0;
+  const W = pad * 2 + indent + 7 * hw + 6 * gx;
+  const H = pad * 2 + nrows * hh + (nrows - 1) * gy + river;
+
+  const hexPos = (r, col) => {
+    const mc = mirrored ? (6 - col) : col;
+    const x = pad + (r % 2 === 1 ? indent : 0) + mc * (hw + gx);
+    const y = pad + r * (hh + gy) + (isDual && r >= 4 ? river : 0);
+    return { x, y, cx: x + hw / 2, cy: y + hh / 2 };
+  };
+
+  const zoneMap = new Map();
+  for(const z of (pat.zones || [])){
+    zoneMap.set(`${z.row},${z.col}`, z.kind);
+  }
+  const tokMap = new Map();
+  for(const tk of (pat.tokens || [])){
+    tokMap.set(`${tk.row},${tk.col}`, tk);
+  }
+
+  let hexesHtml = "";
+  for(let r = 0; r < nrows; r++){
+    for(let col = 0; col < 7; col++){
+      const { x, y } = hexPos(r, col);
+      const zKind = zoneMap.get(`${r},${col}`);
+      const tk = tokMap.get(`${r},${col}`);
+      const zCls = zKind ? `zone-${esc(zKind)}` : "";
+      const enemyEmpty = (isDual && r < 4 && !tk) ? "enemy-empty" : "";
+      if(tk){
+        const uName = tk.display_name ? tEnt("champions", tk.display_name) : "";
+        const roleLbl = lang === "vi" ? (tk.label_vi || tk.label_en) : (tk.label_en || tk.label_vi);
+        const sideCls = tk.side === "enemy" ? "side-enemy" : `role-${esc(tk.role)}`;
+        const pic = tk.icon
+          ? `<img src="${esc(tk.icon)}" alt="${esc(uName)}">`
+          : `<div class="thex-fb">${esc((uName || roleLbl || "?").slice(0,3))}</div>`;
+        hexesHtml += `<div class="thex filled ${sideCls} ${zCls}" style="left:${x}px;top:${y}px" title="${esc(uName ? uName + " — " + roleLbl : roleLbl)}">
+          ${pic}
+          <div class="thex-lbl">${esc(roleLbl || uName)}</div>
+        </div>`;
+      } else {
+        hexesHtml += `<div class="thex ${enemyEmpty} ${zCls}" style="left:${x}px;top:${y}px"></div>`;
+      }
+    }
+  }
+
+  const trimSeg = (x1, y1, x2, y2, s1, s2) => {
+    const dx = x2 - x1, dy = y2 - y1;
+    const len = Math.hypot(dx, dy) || 1;
+    if(len <= s1 + s2 + 8) return { ax1: x1, ay1: y1, ax2: x2, ay2: y2 };
+    return {
+      ax1: x1 + (dx / len) * s1,
+      ay1: y1 + (dy / len) * s1,
+      ax2: x2 - (dx / len) * s2,
+      ay2: y2 - (dy / len) * s2
+    };
+  };
+
+  let pathsSvg = "";
+  for(const ar of (pat.arrows || [])){
+    const p1 = hexPos(ar.from[0], ar.from[1]);
+    const p2 = hexPos(ar.to[0], ar.to[1]);
+    const strokeMap = { focus: "#fb923c", flank: "#38bdf8", shred: "#c084fc", aoe: "#fb7185", link: "#f472b6" };
+    const color = strokeMap[ar.kind] || "#38bdf8";
+    const marker = ar.kind === "link" ? "" : `marker-end="url(#arr-${esc(ar.kind)})"`;
+    const dash = ar.kind === "flank" ? 'stroke-dasharray="7 5"' : (ar.kind === "shred" ? 'stroke-dasharray="4 4"' : "");
+    if(ar.via && ar.via.length === 2){
+      const pv = hexPos(ar.via[0], ar.via[1]);
+      const sStart = trimSeg(p1.cx, p1.cy, pv.cx, pv.cy, 22, 0);
+      const sEnd = trimSeg(pv.cx, pv.cy, p2.cx, p2.cy, 0, 26);
+      pathsSvg += `<path d="M ${sStart.ax1.toFixed(1)} ${sStart.ay1.toFixed(1)} Q ${pv.cx.toFixed(1)} ${pv.cy.toFixed(1)} ${sEnd.ax2.toFixed(1)} ${sEnd.ay2.toFixed(1)}" fill="none" stroke="${color}" stroke-width="3" stroke-linecap="round" ${dash} ${marker}/>`;
+    } else {
+      const seg = trimSeg(p1.cx, p1.cy, p2.cx, p2.cy, 22, ar.kind === "link" ? 22 : 26);
+      if(ar.kind === "aoe"){
+        pathsSvg += `<line x1="${seg.ax1.toFixed(1)}" y1="${seg.ay1.toFixed(1)}" x2="${seg.ax2.toFixed(1)}" y2="${seg.ay2.toFixed(1)}" stroke="rgba(251,113,133,.22)" stroke-width="18" stroke-linecap="round"/>`;
+      }
+      pathsSvg += `<line x1="${seg.ax1.toFixed(1)}" y1="${seg.ay1.toFixed(1)}" x2="${seg.ax2.toFixed(1)}" y2="${seg.ay2.toFixed(1)}" stroke="${color}" stroke-width="3" stroke-linecap="round" ${dash} ${marker}/>`;
+    }
+  }
+
+  const riverY = pad + 4 * hh + 3 * gy + river / 2;
+  const sideExtras = isDual ? `
+    <div class="tboard-side-lbl" style="top:6px;color:#fda4af">${esc(tUI("posEnemySide"))}</div>
+    <div class="tboard-river" style="top:${riverY}px"></div>
+    <div class="tboard-side-lbl" style="bottom:6px;color:#7dd3fc">${esc(tUI("posAllySide"))}</div>
+  ` : "";
+
+  return `
+    <div class="tboard-scroll">
+      <div class="tboard-stage" style="width:${W}px;height:${H}px">
+        ${sideExtras}
+        ${hexesHtml}
+        <svg class="tboard-svg" viewBox="0 0 ${W} ${H}">
+          <defs>
+            <marker id="arr-focus" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#fb923c"/></marker>
+            <marker id="arr-flank" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/></marker>
+            <marker id="arr-shred" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#c084fc"/></marker>
+            <marker id="arr-aoe" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#fb7185"/></marker>
+          </defs>
+          ${pathsSvg}
+        </svg>
+      </div>
+    </div>
+    <div class="legend-bar">
+      <span><i class="legend-dot" style="background:#fb923c"></i>${esc(tUI("posLegendFocus"))}</span>
+      <span><i class="legend-dot" style="background:#38bdf8"></i>${esc(tUI("posLegendFlank"))}</span>
+      <span><i class="legend-dot" style="background:rgba(244,63,94,.55);border:1px dashed #fb7185"></i>${esc(tUI("posLegendDanger"))}</span>
+      <span><i class="legend-dot" style="background:rgba(250,204,21,.55)"></i>${esc(tUI("posLegendBuff"))}</span>
+    </div>
+  `;
+}
+
+function renderPosHubModal(){
+  const patterns = POS_DATA.patterns || [];
+  const liveTips = POS_DATA.live_tips || [];
+  const cntCounter = patterns.filter(p => p.category === "counter").length;
+  const cntMech = patterns.filter(p => p.category === "set19_mechanic").length;
+
+  let bodyHtml = "";
+  if(activePosTab === "LIVE"){
+    bodyHtml = `<div style="display:flex;flex-direction:column;gap:10px">` + liveTips.map(lt => {
+      const txt = lang === "vi" ? (lt.description_vi || lt.description) : lt.description;
+      return `
+        <div class="tip-box" style="display:flex;flex-direction:column;gap:8px">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+            <div class="chips">${(lt.labels||[]).map(lb => {
+              const nm = tEnt("champions", lb.name) !== lb.name ? tEnt("champions", lb.name)
+                : (tEnt("augments", lb.name) !== lb.name ? tEnt("augments", lb.name) : tEnt("items", lb.name));
+              return `<span class="chip">${lb.icon?`<img src="${esc(lb.icon)}" alt="">`:""}<b>${esc(nm)}</b></span>`;
+            }).join("")}</div>
+            <span style="font-size:11px;color:var(--muted)">DataTFT #${esc(lt.id)} • ${esc((lt.update_time||"").slice(0,10))}</span>
+          </div>
+          <div style="white-space:pre-line">${esc(txt)}</div>
+          ${lt.matched_comps && lt.matched_comps.length ? `<div class="chips" style="margin-top:2px">${renderCompRefChips(lt.matched_comps.slice(0,8))}</div>` : ""}
+        </div>`;
+    }).join("") + `</div>`;
+  } else {
+    const filtered = patterns.filter(p => activePosTab === "ALL" || p.category === activePosTab);
+    bodyHtml = `<div class="pos-grid">` + filtered.map(p => {
+      const loc = lang === "vi" ? p.vi : p.en;
+      const isCounter = p.category === "counter";
+      const timingLbl = (tUI("timings") || {})[p.timing] || p.timing;
+      return `
+        <div class="pos-card" onclick="openPosPattern('${esc(p.id)}')">
+          <div class="pos-card-top">
+            ${p.icon ? `<img class="pos-card-ico" src="${esc(p.icon)}" alt="">` : `<div class="pos-card-ico"></div>`}
+            <div style="min-width:0;flex:1">
+              <div style="display:flex;gap:5px;align-items:center;flex-wrap:wrap">
+                <span class="pos-cat-tag ${isCounter?"pos-cat-counter":"pos-cat-mech"}">${esc(p.badge)}</span>
+                <span style="font-size:10.5px;color:var(--muted)">• ${esc(timingLbl)}</span>
+              </div>
+              <div style="font-weight:700;font-size:14px;margin-top:3px;line-height:1.3">${esc(loc.title)}</div>
+            </div>
+          </div>
+          <div style="font-size:12px;color:var(--muted);line-height:1.45">${esc(loc.subtitle)}</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:4px;font-size:11px;color:#94a3b8">
+            ${p.matched_comps.length ? `<span>✓ ${p.matched_comps.length} ${lang==="vi"?"đội hình":"comps"}</span>` : ""}
+            ${p.countered_comps.length ? `<span style="color:#fb923c">⚔ Counter ${p.countered_comps.length} ${lang==="vi"?"bài meta":"meta comps"}</span>` : ""}
+          </div>
+        </div>`;
+    }).join("") + `</div>`;
+  }
+
+  $("#modal").innerHTML = `
+    <div class="modal-top">
+      <div>
+        <div style="display:flex;align-items:center;gap:8px">
+          ${navStack.length ? `<button class="btn" onclick="goBackModal()">${ICO.back}<span>${esc(tUI("posBack"))}</span></button>` : ""}
+          <h2 style="font-size:19px;font-weight:800">${esc(tUI("posHubTitle"))}</h2>
+        </div>
+        <div class="sub" style="margin-top:4px">${esc(tUI("posHubSub"))}</div>
+      </div>
+      <button class="btn" onclick="closeModal()" aria-label="Close">${ICO.close}</button>
+    </div>
+
+    <div class="tiers">
+      <button class="pill ${activePosTab==="ALL"?"active":""}" onclick="openPosHub('ALL')">${esc(tUI("posTabAll"))} (${patterns.length})</button>
+      <button class="pill ${activePosTab==="counter"?"active":""}" onclick="openPosHub('counter')">${esc(tUI("posTabCounter"))} (${cntCounter})</button>
+      <button class="pill ${activePosTab==="set19_mechanic"?"active":""}" onclick="openPosHub('set19_mechanic')">${esc(tUI("posTabMech"))} (${cntMech})</button>
+      ${liveTips.length ? `<button class="pill ${activePosTab==="LIVE"?"active":""}" onclick="openPosHub('LIVE')">${esc(tUI("posTabLive"))} (${liveTips.length})</button>` : ""}
+    </div>
+
+    ${bodyHtml}
+  `;
+}
+
+function renderPosDetailModal(id){
+  const pat = (POS_DATA.patterns || []).find(p => p.id === id);
+  if(!pat) return renderPosHubModal();
+  const loc = lang === "vi" ? pat.vi : pat.en;
+  const isCounter = pat.category === "counter";
+  const timingLbl = (tUI("timings") || {})[pat.timing] || pat.timing;
+
+  $("#modal").innerHTML = `
+    <div class="modal-top">
+      <div style="flex:1;min-width:240px">
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px">
+          ${navStack.length ? `<button class="btn" onclick="goBackModal()">${ICO.back}<span>${esc(tUI("posBack"))}</span></button>` : ""}
+          <button class="btn" onclick="openPosHub()">${ICO.target}<span>${esc(tUI("posAllTips"))}</span></button>
+          <span class="pos-cat-tag ${isCounter?"pos-cat-counter":"pos-cat-mech"}">${esc(isCounter ? tUI("posCatCounter") : tUI("posCatMech"))} • ${esc(pat.badge)}</span>
+          <span style="font-size:11.5px;color:var(--muted)">• ${esc(timingLbl)}</span>
+        </div>
+        <h2 style="font-size:18.5px;font-weight:800">${esc(loc.title)}</h2>
+        <div class="sub" style="margin-top:3px">${esc(loc.subtitle)}</div>
+      </div>
+      <div style="display:flex;gap:6px">
+        <button class="btn ${posMirrored?"btn-primary":""}" onclick="togglePosMirror()">${ICO.flip}<span>${esc(posMirrored ? tUI("posMirroredOn") : tUI("posMirror"))}</span></button>
+        <button class="btn" onclick="closeModal()" aria-label="Close">${ICO.close}</button>
+      </div>
+    </div>
+
+    <div class="pos-detail-layout">
+      <div>${renderTacticalBoard(pat, posMirrored)}</div>
+      <div style="display:flex;flex-direction:column;gap:12px;min-width:0">
+        <div>
+          <div class="sec-h">${esc(tUI("posWhen"))}</div>
+          <div class="tip-box">${esc(loc.when)}</div>
+        </div>
+        <div>
+          <div class="sec-h">${esc(tUI("posDo"))}</div>
+          <div class="tip-box">
+            <ul class="pos-do-list">
+              ${(loc.do_list || []).map(item => `<li>${esc(item)}</li>`).join("")}
+            </ul>
+          </div>
+        </div>
+        ${loc.avoid ? `
+          <div>
+            <div class="sec-h" style="color:#fda4af">${esc(tUI("posAvoid"))}</div>
+            <div class="pos-avoid">${esc(loc.avoid)}</div>
+          </div>` : ""}
+      </div>
+    </div>
+
+    ${pat.matched_comps && pat.matched_comps.length ? `
+      <div>
+        <div class="sec-h">${esc(tUI("posMatchedComps"))} (${pat.matched_comps.length})</div>
+        <div class="chips">${renderCompRefChips(pat.matched_comps)}</div>
+      </div>` : ""}
+
+    ${pat.countered_comps && pat.countered_comps.length ? `
+      <div>
+        <div class="sec-h" style="color:#fb923c">${esc(tUI("posCounteredComps"))} (${pat.countered_comps.length})</div>
+        <div class="chips">${renderCompRefChips(pat.countered_comps)}</div>
+      </div>` : ""}
+  `;
+}
+
+function renderCompModal(slug){
   const c = ALL_COMPS.find(x=>x.slug===slug);
   if(!c) return;
   const tc = tComp(c);
   const board = Array(28).fill(null);
   for(const u of c.final_comp){
-    if(u.board_index!==null && u.board_index>=0 && u.board_index<28) board[u.board_index]=u;
+    if(u.board_index!==null && u.board_index>=0 && u.board_index<28){
+      const r = Math.floor(u.board_index / 7);
+      const col = u.board_index % 7;
+      const mcol = compMirrored ? (6 - col) : col;
+      board[r * 7 + mcol] = u;
+    }
   }
   let rowsHtml = "";
   for(let r=0;r<4;r++){
@@ -526,16 +1033,20 @@ function openModal(slug){
     rowsHtml += `</div>`;
   }
 
+  const applyRefs = (c.positioning_refs || []).filter(r => r.relation === "apply");
+  const watchRefs = (c.positioning_refs || []).filter(r => r.relation === "watch_out");
+
   $("#modal").innerHTML = `
     <div class="modal-top">
       <div>
-        <div style="display:flex;align-items:center;gap:10px">
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+          ${navStack.length ? `<button class="btn" onclick="goBackModal()">${ICO.back}<span>${esc(tUI("posBack"))}</span></button>` : ""}
           <span class="tier tier-${esc(c.tier)}">${esc(c.tier)}</span>
           <h2 style="font-size:19px;font-weight:800">${esc(tc.name)}</h2>
         </div>
         <div class="sub" style="margin-top:5px">${esc(tMap("styles",c.style))} • ${esc(tMap("diffs",c.difficulty))} • <code>${esc(c.team_code)}</code></div>
       </div>
-      <div style="display:flex;gap:6px">
+      <div style="display:flex;gap:6px;flex-wrap:wrap">
         <button class="btn btn-primary" onclick="copyCode('${esc(c.team_code)}', this)">${ICO.copy}<span>${esc(tUI("copyCode"))}</span></button>
         ${c.url?`<a class="btn" href="${esc(c.url)}" target="_blank" rel="noopener"><span>${esc(tUI("source"))}</span>${ICO.ext}</a>`:""}
         <button class="btn" onclick="closeModal()" aria-label="Close">${ICO.close}</button>
@@ -543,8 +1054,33 @@ function openModal(slug){
     </div>
 
     <div>
-      <div class="sec-h">${esc(tUI("positioning"))}</div>
+      <div class="sec-row">
+        <div class="sec-h">${esc(tUI("positioning"))}</div>
+        <div style="display:flex;gap:6px">
+          <button class="btn ${compMirrored?"btn-primary":""}" onclick="toggleCompMirror()">${ICO.flip}<span>${esc(compMirrored ? tUI("posMirroredOn") : tUI("posMirror"))}</span></button>
+          <button class="btn" onclick="openPosHub()">${ICO.target}<span>${esc(tUI("posBtn"))}</span></button>
+        </div>
+      </div>
       <div class="board">${rowsHtml}</div>
+      ${applyRefs.length ? `
+        <div style="margin-top:10px">
+          <div class="sec-h" style="margin-bottom:5px">${esc(tUI("posApplyLabel"))}</div>
+          <div class="pos-pills">${applyRefs.map(r => `
+            <button type="button" class="pos-pill ${r.category==="set19_mechanic"?"mech":""}" onclick="openPosPattern('${esc(r.id)}')">
+              <span class="pos-badge">${esc(r.badge)}</span>
+              <span>${esc(lang==="vi" ? r.title_vi : r.title_en)}</span>
+            </button>`).join("")}
+          </div>
+        </div>` : ""}
+      ${watchRefs.length ? `
+        <div style="margin-top:8px">
+          <div class="pos-pills">${watchRefs.map(r => `
+            <button type="button" class="pos-pill warn" onclick="openPosPattern('${esc(r.id)}')">
+              ${ICO.warn}
+              <span><b>${esc(tUI("posWatchPrefix"))}</b> ${esc(lang==="vi" ? r.title_vi : r.title_en)}</span>
+            </button>`).join("")}
+          </div>
+        </div>` : ""}
     </div>
 
     ${c.early_comp.length?`
@@ -595,10 +1131,13 @@ function openModal(slug){
     ${tc.augments_tip?`<div><div class="sec-h">${esc(tUI("augNotes"))}</div><div class="tip-box">${esc(tc.augments_tip)}</div></div>`:""}
     ${tc.tips&&tc.tips.length?`<div><div class="sec-h">${esc(tUI("gameplan"))}</div><div class="tip-box">${tc.tips.map(t=>`<div><b>${esc(t.stage)}:</b> ${esc(t.tip)}</div>`).join('<div style="height:8px"></div>')}</div></div>`:""}
   `;
-  $("#modalBg").classList.add("open");
 }
 
-function closeModal(){ $("#modalBg").classList.remove("open"); }
+function closeModal(){
+  $("#modalBg").classList.remove("open");
+  navStack = [];
+  currentView = null;
+}
 $("#modalBg").addEventListener("click", e=>{ if(e.target.id==="modalBg") closeModal(); });
 document.addEventListener("keydown", e=>{
   if(e.key==="Escape") closeModal();
@@ -622,6 +1161,8 @@ function syncLangUI(){
   $("#q").placeholder = tUI("searchPh");
   const rl = $("#reloadLbl");
   if(rl) rl.textContent = tUI("reload");
+  const pl = $("#posBtnLbl");
+  if(pl) pl.textContent = tUI("posBtn");
   document.querySelectorAll("#langSw button").forEach(b=>b.classList.toggle("active", b.dataset.lang===lang));
 }
 
@@ -632,21 +1173,33 @@ async function setLang(next){
   syncLangUI();
   buildFilters();
   render();
+  if($("#modalBg").classList.contains("open") && currentView) renderCurrentModal();
 }
 
 async function loadData(){
   const t0 = performance.now();
   syncLangUI();
   if(lang === "vi") await ensureViData();
-  let res = await fetch("/api/comps").catch(()=>null);
+  let [res, pRes] = await Promise.all([
+    fetch("/api/comps").catch(()=>null),
+    fetch("/api/positioning").catch(()=>null)
+  ]);
   if(!res || !res.ok) res = await fetch("/comps.json");
+  if(!pRes || !pRes.ok) pRes = await fetch("/positioning.json").catch(()=>null);
   const data = await res.json();
   ALL_COMPS = data.comps || [];
+  if(pRes && pRes.ok){
+    POS_DATA = await pRes.json();
+    const pc = $("#posCnt");
+    if(pc) pc.textContent = (POS_DATA.patterns || []).length;
+  }
   buildFilters();
   render();
   const dt = (performance.now()-t0).toFixed(1);
   $("#status").textContent += ` • ${dt}ms`;
 }
+
+$("#posBtn").addEventListener("click", ()=>openPosHub());
 
 $("#langSw").addEventListener("click", e=>{
   const btn = e.target.closest("button[data-lang]");
