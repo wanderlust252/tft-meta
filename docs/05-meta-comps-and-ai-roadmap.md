@@ -26,7 +26,7 @@ Tài liệu này tổng hợp các **Đội hình Meta mạnh nhất (S-Tier & A
   - Tộc **K/DA đếm Tổng Cấp Sao (Total Star Levels)** chứ không đếm số tướng.
   - Khi bạn Slow-roll ở Cấp 5 để lên **Lillia 3-sao + Neeko 3-sao** (và Gragas 3-sao ở Cấp 6), chỉ riêng 3 vị tướng này đã đóng góp **9 cấp sao K/DA**!
   - Kẹp thêm Evelynn 2-sao + Kai'Sa 1-sao là bạn chạm ngay **12 cấp sao K/DA**, lập tức **mở khóa Akali (K/DA) 5 vàng** ngay ở Stage 3 hoặc đầu Stage 4 (nhờ cơ chế *Next-Shop Guarantee*, Akali 5 vàng sẽ xuất hiện trong shop ngay sau khi bạn chạm mốc 12 sao bất kể bạn đang ở cấp mấy!).
-- **Lưu ý sống còn:** Tuyệt đối không tích 350 Bling của True Damage trước khi đạt 12 sao K/DA, vì mở khóa Akali True Damage sẽ khóa vĩnh viễn Akali K/DA trong trận đó.
+- **Lưu ý sống còn:** Tuyệt đối không tích 320 Bling của True Damage trước khi đạt 12 sao K/DA, vì mở khóa Akali True Damage sẽ khóa vĩnh viễn Akali K/DA trong trận đó.
 
 ---
 
@@ -63,7 +63,7 @@ Tài liệu này tổng hợp các **Đội hình Meta mạnh nhất (S-Tier & A
 - **Cách vận hành & Cơ chế "In Ấn" (`Upswing` & `Beats`):**
   1. Khởi đầu bằng `2/4 Classical` (Katarina, Nasus, Renata Glasc, Samira cầm hộ đồ) để tích đủ 275–300 giây *Captivated* mở khóa **Thresh (4G)** làm Tank chính (Giữ khóa các tướng 4G ngoài bài để roll Jhin 2* + Thresh 2* ở Cấp 8 với xác suất tối đa).
   2. Ở Cấp 8, kéo toàn bộ tướng xuống 2 hàng sau, chỉ để duy nhất 1 mình Thresh đứng ở 2 hàng đầu trong đúng 1 round để mở khóa **Vladimir (5G)** ở shop kế tiếp.
-  3. Lên Cấp 9, kết hợp bộ 3 Jazz (`Lucian, Bard, Galio`) + 4 Classical (`Swain, Thresh, Jhin, Vladimir`) + `Camille` + `Locke` để kích hoạt đồng thời **>= 8 Tộc/Hệ không phải duy nhất** (`Jazz, Classical, Slayer, Frontman, Encore, Arcanist, Rock, Swiftstriker`) -> Mở khóa ngay **Smeech (7G)** ở shop kế tiếp!
+  3. Lên Cấp 9, kết hợp khung Jazz + Classical / Collab / Hitmaker để kích hoạt đồng thời **>= 9 Tộc/Hệ không phải duy nhất** -> Mở khóa ngay **Smeech (7G)** ở shop kế tiếp!
   4. **Vòng lặp Smeech + 4 Jazz:** Kỹ năng `Upswing` (Mana 0/4) của Smeech tích điểm **Beats** trên mỗi đòn đánh thường; khi xả đủ ngưỡng Beats (bắt đầu từ 15 Beats), Smeech **tặng vĩnh viễn 1 Ấn Tộc/Hệ chưa được kích hoạt trên bàn đấu**, giúp số lượng Tộc/Hệ của `4 Jazz` tăng tiến không giới hạn!
 - **Trang bị chuẩn (BiS):**
   - **Smeech 2*:** `Cuồng Đao Guinsoo` (tối ưu tốc đánh tích Beats in Ấn) + `Huyết Kiếm` + `Quyền Năng Khổng Lồ` / `Móng Vuốt Sterak` / `Ấn Renegade`.

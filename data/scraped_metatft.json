@@ -1,8 +1,8 @@
 {
   "source": "metatft",
   "source_url": "https://www.metatft.com/comps",
-  "api_updated_at": 1796440048143,
-  "scraped_at": "2026-12-05T03:09:05.344385+00:00",
+  "api_updated_at": 1796480562553,
+  "scraped_at": "2026-12-05T14:22:44.345147+00:00",
   "set": "TFTSet19",
   "cluster_id": 430,
   "total_comps": 63,
@@ -31,12 +31,12 @@
         "Mosher19_1",
         "Prodigy19_1"
       ],
-      "games_count": 367081,
+      "games_count": 515171,
       "avg_placement": 3.91,
-      "top4_rate_pct": 61.75,
-      "win_rate_pct": 17.44,
-      "pick_rate_pct": 28.52,
-      "difficulty": 0.028,
+      "top4_rate_pct": 61.62,
+      "win_rate_pct": 17.38,
+      "pick_rate_pct": 30.99,
+      "difficulty": 0.031,
       "levelling": "Fast 8",
       "top_builds": [
         {
@@ -46,9 +46,9 @@
             "RabadonsDeathcap",
             "SpearOfShojin"
           ],
-          "avg_placement": 3.68,
-          "place_change": -0.39,
-          "count": 9732
+          "avg_placement": 3.72,
+          "place_change": -0.38,
+          "count": 13369
         },
         {
           "unit": "Garen",
@@ -57,9 +57,9 @@
             "SteraksGage",
             "SteraksGage"
           ],
-          "avg_placement": 3.43,
-          "place_change": -0.64,
-          "count": 7125
+          "avg_placement": 3.49,
+          "place_change": -0.61,
+          "count": 10265
         },
         {
           "unit": "Alune",
@@ -68,9 +68,9 @@
             "SpearOfShojin",
             "VoidStaff"
           ],
-          "avg_placement": 3.39,
-          "place_change": -0.67,
-          "count": 2868
+          "avg_placement": 3.47,
+          "place_change": -0.63,
+          "count": 4499
         },
         {
           "unit": "Leona",
@@ -79,9 +79,9 @@
             "SpiritVisage",
             "WarmogsArmor"
           ],
-          "avg_placement": 3.71,
-          "place_change": -0.36,
-          "count": 783
+          "avg_placement": 3.76,
+          "place_change": -0.34,
+          "count": 1186
         }
       ]
     },
@@ -109,12 +109,12 @@
         "RnB19_1",
         "Virtuosos19_2"
       ],
-      "games_count": 742961,
+      "games_count": 999334,
       "avg_placement": 3.95,
-      "top4_rate_pct": 59.76,
-      "win_rate_pct": 19.52,
-      "pick_rate_pct": 57.71,
-      "difficulty": -0.038,
+      "top4_rate_pct": 59.75,
+      "win_rate_pct": 19.5,
+      "pick_rate_pct": 60.11,
+      "difficulty": -0.037,
       "levelling": "Fast 8",
       "top_builds": [
         {
@@ -124,9 +124,9 @@
             "LastWhisper",
             "Mosher19_Emblem"
           ],
-          "avg_placement": 2.96,
-          "place_change": -1.04,
-          "count": 2051
+          "avg_placement": 3.0,
+          "place_change": -1.05,
+          "count": 2971
         },
         {
           "unit": "Thresh",
@@ -135,9 +135,9 @@
             "GargoyleStoneplate",
             "SpiritVisage"
           ],
-          "avg_placement": 3.6,
-          "place_change": -0.39,
-          "count": 20652
+          "avg_placement": 3.72,
+          "place_change": -0.34,
+          "count": 25863
         },
         {
           "unit": "Vladimir",
@@ -146,9 +146,9 @@
             "Morellonomicon",
             "Mosher19_Emblem"
           ],
-          "avg_placement": 2.37,
-          "place_change": -1.62,
-          "count": 1005
+          "avg_placement": 2.42,
+          "place_change": -1.64,
+          "count": 1235
         },
         {
           "unit": "Mel",
@@ -157,9 +157,9 @@
             "SpearOfShojin",
             "VoidStaff"
           ],
-          "avg_placement": 3.45,
-          "place_change": -0.55,
-          "count": 862
+          "avg_placement": 3.49,
+          "place_change": -0.56,
+          "count": 1188
         }
       ]
     },
@@ -186,12 +186,12 @@
         "OceanSong19_1",
         "Swiftstriker19_2"
       ],
-      "games_count": 59964,
-      "avg_placement": 4.0,
-      "top4_rate_pct": 61.1,
-      "win_rate_pct": 9.87,
-      "pick_rate_pct": 4.66,
-      "difficulty": -0.047,
+      "games_count": 75662,
+      "avg_placement": 4.01,
+      "top4_rate_pct": 61.08,
+      "win_rate_pct": 9.84,
+      "pick_rate_pct": 4.55,
+      "difficulty": -0.059,
       "levelling": "lvl 6",
       "top_builds": [
         {
@@ -202,8 +202,8 @@
             "SteraksGage"
           ],
           "avg_placement": 3.85,
-          "place_change": -0.15,
-          "count": 3883
+          "place_change": -0.17,
+          "count": 4210
         },
         {
           "unit": "Ashe",
@@ -212,9 +212,9 @@
             "LastWhisper",
             "RedBuff"
           ],
-          "avg_placement": 3.53,
-          "place_change": -0.48,
-          "count": 930
+          "avg_placement": 3.47,
+          "place_change": -0.55,
+          "count": 897
         },
         {
           "unit": "Zac",
@@ -223,18 +223,93 @@
             "GargoyleStoneplate",
             "SpiritVisage"
           ],
-          "avg_placement": 3.01,
-          "place_change": -0.99,
-          "count": 347
+          "avg_placement": 3.02,
+          "place_change": -1.0,
+          "count": 390
         },
         {
           "unit": "Bard",
           "items": [
-            "Morellonomicon"
+            "RedBuff"
           ],
-          "avg_placement": 3.34,
-          "place_change": -0.67,
-          "count": 134
+          "avg_placement": 3.26,
+          "place_change": -0.75,
+          "count": 87
+        }
+      ]
+    },
+    {
+      "cluster_id": "430009",
+      "name": "OceanSong, Zac, Graves",
+      "units": [
+        "Graves",
+        "Illaoi",
+        "Renekton",
+        "Syndra",
+        "Taliyah",
+        "Taric",
+        "Yuumi",
+        "Zac",
+        "Zoe"
+      ],
+      "traits": [
+        "Encore19_1",
+        "Frontman19_1",
+        "Illbeats19_1",
+        "Juggernaut19_1",
+        "OceanSong19_3"
+      ],
+      "games_count": 370726,
+      "avg_placement": 4.05,
+      "top4_rate_pct": 59.54,
+      "win_rate_pct": 13.37,
+      "pick_rate_pct": 22.3,
+      "difficulty": -0.098,
+      "levelling": "Standard",
+      "top_builds": [
+        {
+          "unit": "Zac",
+          "items": [
+            "GargoyleStoneplate",
+            "SpiritVisage",
+            "WarmogsArmor"
+          ],
+          "avg_placement": 3.53,
+          "place_change": -0.58,
+          "count": 3436
+        },
+        {
+          "unit": "Graves",
+          "items": [
+            "EdgeOfNight",
+            "HandOfJustice",
+            "LastWhisper"
+          ],
+          "avg_placement": 3.62,
+          "place_change": -0.5,
+          "count": 1093
+        },
+        {
+          "unit": "Taliyah",
+          "items": [
+            "JeweledGauntlet",
+            "RabadonsDeathcap",
+            "SpearOfShojin"
+          ],
+          "avg_placement": 3.43,
+          "place_change": -0.69,
+          "count": 5009
+        },
+        {
+          "unit": "Yuumi",
+          "items": [
+            "Morellonomicon",
+            "Oceansong19_Emblem",
+            "VoidStaff"
+          ],
+          "avg_placement": 3.3,
+          "place_change": -0.82,
+          "count": 2436
         }
       ]
     },
@@ -260,12 +335,12 @@
         "Trickshot19_3",
         "TwistedFate19_UniqueTrait_1"
       ],
-      "games_count": 242952,
-      "avg_placement": 4.04,
-      "top4_rate_pct": 59.82,
-      "win_rate_pct": 13.78,
-      "pick_rate_pct": 18.87,
-      "difficulty": -0.063,
+      "games_count": 309223,
+      "avg_placement": 4.06,
+      "top4_rate_pct": 59.38,
+      "win_rate_pct": 13.55,
+      "pick_rate_pct": 18.6,
+      "difficulty": -0.064,
       "levelling": "Standard",
       "top_builds": [
         {
@@ -275,20 +350,20 @@
             "InfinityEdge",
             "KrakensFury"
           ],
-          "avg_placement": 3.81,
-          "place_change": -0.18,
-          "count": 13525
+          "avg_placement": 3.87,
+          "place_change": -0.19,
+          "count": 13546
         },
         {
           "unit": "Zac",
           "items": [
-            "Crownguard",
             "GargoyleStoneplate",
-            "ProtectorsVow"
+            "ProtectorsVow",
+            "SpiritVisage"
           ],
-          "avg_placement": 3.43,
-          "place_change": -0.56,
-          "count": 1402
+          "avg_placement": 3.55,
+          "place_change": -0.51,
+          "count": 1627
         },
         {
           "unit": "Yorick",
@@ -297,9 +372,9 @@
             "SpiritVisage",
             "WarmogsArmor"
           ],
-          "avg_placement": 3.48,
+          "avg_placement": 3.54,
           "place_change": -0.52,
-          "count": 1661
+          "count": 1740
         },
         {
           "unit": "TwistedFate",
@@ -308,84 +383,9 @@
             "HextechGunblade",
             "JeweledGauntlet"
           ],
-          "avg_placement": 2.78,
-          "place_change": -1.21,
-          "count": 1065
-        }
-      ]
-    },
-    {
-      "cluster_id": "430009",
-      "name": "OceanSong, Zac, Graves",
-      "units": [
-        "Graves",
-        "Illaoi",
-        "Renekton",
-        "Syndra",
-        "Taliyah",
-        "Taric",
-        "Yuumi",
-        "Zac",
-        "Zoe"
-      ],
-      "traits": [
-        "Encore19_1",
-        "Frontman19_1",
-        "Illbeats19_1",
-        "Juggernaut19_1",
-        "OceanSong19_3"
-      ],
-      "games_count": 298538,
-      "avg_placement": 4.04,
-      "top4_rate_pct": 59.63,
-      "win_rate_pct": 13.43,
-      "pick_rate_pct": 23.19,
-      "difficulty": -0.12,
-      "levelling": "Standard",
-      "top_builds": [
-        {
-          "unit": "Zac",
-          "items": [
-            "GargoyleStoneplate",
-            "SpiritVisage",
-            "WarmogsArmor"
-          ],
-          "avg_placement": 3.5,
-          "place_change": -0.53,
-          "count": 3641
-        },
-        {
-          "unit": "Graves",
-          "items": [
-            "EdgeOfNight",
-            "HandOfJustice",
-            "LastWhisper"
-          ],
-          "avg_placement": 3.6,
-          "place_change": -0.42,
-          "count": 1215
-        },
-        {
-          "unit": "Taliyah",
-          "items": [
-            "JeweledGauntlet",
-            "RabadonsDeathcap",
-            "SpearOfShojin"
-          ],
-          "avg_placement": 3.4,
-          "place_change": -0.63,
-          "count": 5552
-        },
-        {
-          "unit": "Yuumi",
-          "items": [
-            "Morellonomicon",
-            "Oceansong19_Emblem",
-            "VoidStaff"
-          ],
-          "avg_placement": 3.18,
-          "place_change": -0.84,
-          "count": 2325
+          "avg_placement": 2.83,
+          "place_change": -1.23,
+          "count": 1117
         }
       ]
     },
@@ -409,12 +409,12 @@
         "Heartsteel19_1",
         "Mosher19_3"
       ],
-      "games_count": 237586,
-      "avg_placement": 4.09,
-      "top4_rate_pct": 58.14,
-      "win_rate_pct": 13.62,
-      "pick_rate_pct": 18.46,
-      "difficulty": -0.121,
+      "games_count": 310408,
+      "avg_placement": 4.08,
+      "top4_rate_pct": 58.17,
+      "win_rate_pct": 13.61,
+      "pick_rate_pct": 18.67,
+      "difficulty": -0.128,
       "levelling": "lvl 7",
       "top_builds": [
         {
@@ -424,9 +424,9 @@
             "InfinityEdge",
             "StrikersFlail"
           ],
-          "avg_placement": 3.36,
-          "place_change": -0.69,
-          "count": 2392
+          "avg_placement": 3.42,
+          "place_change": -0.68,
+          "count": 2511
         },
         {
           "unit": "Amumu",
@@ -435,9 +435,9 @@
             "GargoyleStoneplate",
             "SunfireCape"
           ],
-          "avg_placement": 3.19,
+          "avg_placement": 3.24,
           "place_change": -0.86,
-          "count": 2125
+          "count": 2038
         },
         {
           "unit": "Briar",
@@ -446,9 +446,9 @@
             "SteraksGage",
             "TitansResolve"
           ],
-          "avg_placement": 3.58,
-          "place_change": -0.47,
-          "count": 4553
+          "avg_placement": 3.64,
+          "place_change": -0.45,
+          "count": 4777
         },
         {
           "unit": "Yone",
@@ -457,9 +457,9 @@
             "SteraksGage",
             "TitansResolve"
           ],
-          "avg_placement": 3.06,
-          "place_change": -0.99,
-          "count": 399
+          "avg_placement": 3.12,
+          "place_change": -0.98,
+          "count": 393
         }
       ]
     },
@@ -488,12 +488,12 @@
         "Juggernaut19_1",
         "RnB19_1"
       ],
-      "games_count": 573993,
+      "games_count": 706724,
       "avg_placement": 4.09,
-      "top4_rate_pct": 58.0,
-      "win_rate_pct": 14.26,
-      "pick_rate_pct": 44.59,
-      "difficulty": -0.035,
+      "top4_rate_pct": 57.92,
+      "win_rate_pct": 14.16,
+      "pick_rate_pct": 42.51,
+      "difficulty": -0.028,
       "levelling": "Fast 8",
       "top_builds": [
         {
@@ -503,9 +503,9 @@
             "InfinityEdge",
             "LastWhisper"
           ],
-          "avg_placement": 3.85,
-          "place_change": -0.25,
-          "count": 34955
+          "avg_placement": 3.94,
+          "place_change": -0.23,
+          "count": 34806
         },
         {
           "unit": "Shyvana",
@@ -514,9 +514,9 @@
             "SpiritVisage",
             "WarmogsArmor"
           ],
-          "avg_placement": 3.51,
-          "place_change": -0.58,
-          "count": 10788
+          "avg_placement": 3.56,
+          "place_change": -0.62,
+          "count": 10624
         },
         {
           "unit": "Mel",
@@ -525,9 +525,9 @@
             "Morellonomicon",
             "VoidStaff"
           ],
-          "avg_placement": 3.05,
-          "place_change": -1.04,
-          "count": 2997
+          "avg_placement": 3.07,
+          "place_change": -1.1,
+          "count": 2811
         },
         {
           "unit": "Yuumi",
@@ -536,9 +536,9 @@
             "JeweledGauntlet",
             "StrikersFlail"
           ],
-          "avg_placement": 3.55,
+          "avg_placement": 3.63,
           "place_change": -0.55,
-          "count": 1777
+          "count": 1691
         }
       ]
     },
@@ -565,12 +565,12 @@
         "Trickshot19_2",
         "TwistedFate19_UniqueTrait_1"
       ],
-      "games_count": 254372,
+      "games_count": 377177,
       "avg_placement": 4.11,
       "top4_rate_pct": 58.7,
-      "win_rate_pct": 12.92,
-      "pick_rate_pct": 19.76,
-      "difficulty": 0.072,
+      "win_rate_pct": 12.83,
+      "pick_rate_pct": 22.69,
+      "difficulty": 0.074,
       "levelling": "Standard",
       "top_builds": [
         {
@@ -580,9 +580,9 @@
             "KrakensFury",
             "LastWhisper"
           ],
-          "avg_placement": 3.95,
-          "place_change": -0.3,
-          "count": 8589
+          "avg_placement": 3.97,
+          "place_change": -0.29,
+          "count": 13380
         },
         {
           "unit": "Zac",
@@ -591,9 +591,9 @@
             "SpiritVisage",
             "WarmogsArmor"
           ],
-          "avg_placement": 3.82,
-          "place_change": -0.43,
-          "count": 1908
+          "avg_placement": 3.89,
+          "place_change": -0.37,
+          "count": 3061
         },
         {
           "unit": "Graves",
@@ -602,9 +602,9 @@
             "SteraksGage",
             "StrikersFlail"
           ],
-          "avg_placement": 3.66,
-          "place_change": -0.59,
-          "count": 2596
+          "avg_placement": 3.74,
+          "place_change": -0.53,
+          "count": 3979
         },
         {
           "unit": "Pyke",
@@ -613,9 +613,82 @@
             "HandOfJustice",
             "SteraksGage"
           ],
-          "avg_placement": 3.04,
-          "place_change": -1.21,
-          "count": 295
+          "avg_placement": 3.09,
+          "place_change": -1.17,
+          "count": 481
+        }
+      ]
+    },
+    {
+      "cluster_id": "430013",
+      "name": "Olaf19_HeroAugment, Taric",
+      "units": [
+        "Annie",
+        "Braum",
+        "Graves",
+        "Karthus",
+        "Olaf",
+        "Taric",
+        "Yorick",
+        "Zac"
+      ],
+      "traits": [
+        "Arcanist19_1",
+        "Juggernaut19_3",
+        "OceanSong19_1",
+        "Pentakill19_1"
+      ],
+      "games_count": 43371,
+      "avg_placement": 4.15,
+      "top4_rate_pct": 58.82,
+      "win_rate_pct": 8.48,
+      "pick_rate_pct": 2.61,
+      "difficulty": -0.151,
+      "levelling": "lvl 5",
+      "top_builds": [
+        {
+          "unit": "Olaf",
+          "items": [
+            "Deathblade",
+            "GuinsoosRageblade",
+            "KrakensFury"
+          ],
+          "avg_placement": 3.75,
+          "place_change": -0.49,
+          "count": 243
+        },
+        {
+          "unit": "Taric",
+          "items": [
+            "Crownguard",
+            "Evenshroud",
+            "ProtectorsVow"
+          ],
+          "avg_placement": 3.72,
+          "place_change": -0.52,
+          "count": 429
+        },
+        {
+          "unit": "Karthus",
+          "items": [
+            "BlueBuff",
+            "JeweledGauntlet",
+            "Morellonomicon"
+          ],
+          "avg_placement": 2.92,
+          "place_change": -1.31,
+          "count": 13
+        },
+        {
+          "unit": "Zac",
+          "items": [
+            "GargoyleStoneplate",
+            "SunfireCape",
+            "WarmogsArmor"
+          ],
+          "avg_placement": 2.94,
+          "place_change": -1.29,
+          "count": 17
         }
       ]
     },
@@ -639,12 +712,12 @@
         "Pentakill19_1",
         "Trickshot19_1"
       ],
-      "games_count": 201992,
+      "games_count": 243314,
       "avg_placement": 4.15,
-      "top4_rate_pct": 58.17,
-      "win_rate_pct": 9.17,
-      "pick_rate_pct": 15.69,
-      "difficulty": -0.251,
+      "top4_rate_pct": 58.25,
+      "win_rate_pct": 9.25,
+      "pick_rate_pct": 14.64,
+      "difficulty": -0.204,
       "levelling": "Fast 9",
       "top_builds": [
         {
@@ -655,8 +728,8 @@
             "LastWhisper"
           ],
           "avg_placement": 3.86,
-          "place_change": -0.2,
-          "count": 5638
+          "place_change": -0.24,
+          "count": 4282
         },
         {
           "unit": "Yorick",
@@ -665,9 +738,9 @@
             "SunfireCape",
             "WarmogsArmor"
           ],
-          "avg_placement": 2.92,
-          "place_change": -1.14,
-          "count": 65
+          "avg_placement": 2.98,
+          "place_change": -1.12,
+          "count": 60
         },
         {
           "unit": "Pyke",
@@ -676,93 +749,20 @@
             "HandOfJustice",
             "InfinityEdge"
           ],
-          "avg_placement": 3.37,
-          "place_change": -0.69,
-          "count": 1229
+          "avg_placement": 3.4,
+          "place_change": -0.7,
+          "count": 1056
         },
         {
           "unit": "Locke",
           "items": [
             "HandOfJustice",
-            "IonicSpark",
-            "JeweledGauntlet"
-          ],
-          "avg_placement": 3.49,
-          "place_change": -0.57,
-          "count": 285
-        }
-      ]
-    },
-    {
-      "cluster_id": "430013",
-      "name": "Olaf19_HeroAugment, Taric",
-      "units": [
-        "Annie",
-        "Braum",
-        "Graves",
-        "Karthus",
-        "Olaf",
-        "Taric",
-        "Yorick",
-        "Zac"
-      ],
-      "traits": [
-        "Arcanist19_1",
-        "Juggernaut19_3",
-        "OceanSong19_1",
-        "Pentakill19_1"
-      ],
-      "games_count": 34660,
-      "avg_placement": 4.16,
-      "top4_rate_pct": 58.72,
-      "win_rate_pct": 8.54,
-      "pick_rate_pct": 2.69,
-      "difficulty": -0.145,
-      "levelling": "lvl 5",
-      "top_builds": [
-        {
-          "unit": "Olaf",
-          "items": [
-            "Deathblade",
-            "GuinsoosRageblade",
-            "KrakensFury"
-          ],
-          "avg_placement": 3.78,
-          "place_change": -0.44,
-          "count": 243
-        },
-        {
-          "unit": "Taric",
-          "items": [
-            "Crownguard",
-            "Evenshroud",
-            "ProtectorsVow"
-          ],
-          "avg_placement": 3.65,
-          "place_change": -0.57,
-          "count": 462
-        },
-        {
-          "unit": "Karthus",
-          "items": [
             "JeweledGauntlet",
-            "SpearOfShojin",
-            "StrikersFlail"
+            "RabadonsDeathcap"
           ],
-          "avg_placement": 3.49,
-          "place_change": -0.73,
-          "count": 71
-        },
-        {
-          "unit": "Zac",
-          "items": [
-            "GargoyleStoneplate",
-            "ProtectorsVow",
-            "SpiritVisage"
-          ],
-          "avg_placement": 2.75,
-          "place_change": -1.47,
-          "count": 20
+          "avg_placement": 3.22,
+          "place_change": -0.89,
+          "count": 119
         }
       ]
     },
@@ -786,12 +786,12 @@
         "Heartsteel19_1",
         "IonicSpark19_3"
       ],
-      "games_count": 85402,
-      "avg_placement": 4.16,
-      "top4_rate_pct": 58.58,
-      "win_rate_pct": 7.71,
-      "pick_rate_pct": 6.63,
-      "difficulty": -0.221,
+      "games_count": 108909,
+      "avg_placement": 4.15,
+      "top4_rate_pct": 58.62,
+      "win_rate_pct": 7.67,
+      "pick_rate_pct": 6.55,
+      "difficulty": -0.184,
       "levelling": "lvl 6",
       "top_builds": [
         {
@@ -801,20 +801,20 @@
             "JeweledGauntlet",
             "SpearOfShojin"
           ],
-          "avg_placement": 3.61,
-          "place_change": -0.47,
-          "count": 717
+          "avg_placement": 3.66,
+          "place_change": -0.43,
+          "count": 710
         },
         {
           "unit": "Tibbers",
           "items": [
-            "Crownguard",
+            "DragonsClaw",
             "GargoyleStoneplate",
-            "WarmogsArmor"
+            "GargoyleStoneplate"
           ],
-          "avg_placement": 3.67,
-          "place_change": -0.41,
-          "count": 298
+          "avg_placement": 3.1,
+          "place_change": -0.99,
+          "count": 31
         },
         {
           "unit": "Gwen",
@@ -823,9 +823,9 @@
             "Morellonomicon",
             "VoidStaff"
           ],
-          "avg_placement": 3.07,
-          "place_change": -1.0,
-          "count": 167
+          "avg_placement": 3.14,
+          "place_change": -0.95,
+          "count": 156
         },
         {
           "unit": "Shyvana",
@@ -834,9 +834,9 @@
             "ProtectorsVow",
             "SpiritVisage"
           ],
-          "avg_placement": 3.1,
-          "place_change": -0.98,
-          "count": 224
+          "avg_placement": 3.08,
+          "place_change": -1.0,
+          "count": 202
         }
       ]
     },
@@ -862,12 +862,12 @@
         "Seraphine19_SuperstarTrait_1",
         "Teemo19_UniqueTrait_1"
       ],
-      "games_count": 680166,
+      "games_count": 870002,
       "avg_placement": 4.17,
-      "top4_rate_pct": 55.59,
-      "win_rate_pct": 18.71,
-      "pick_rate_pct": 52.84,
-      "difficulty": -0.162,
+      "top4_rate_pct": 55.67,
+      "win_rate_pct": 18.69,
+      "pick_rate_pct": 52.33,
+      "difficulty": -0.197,
       "levelling": "lvl 5",
       "top_builds": [
         {
@@ -877,9 +877,9 @@
             "GargoyleStoneplate",
             "SpiritVisage"
           ],
-          "avg_placement": 3.47,
-          "place_change": -0.66,
-          "count": 12569
+          "avg_placement": 3.52,
+          "place_change": -0.61,
+          "count": 13526
         },
         {
           "unit": "Ziggs",
@@ -888,9 +888,9 @@
             "JeweledGauntlet",
             "StrikersFlail"
           ],
-          "avg_placement": 3.69,
-          "place_change": -0.45,
-          "count": 22750
+          "avg_placement": 3.72,
+          "place_change": -0.42,
+          "count": 22191
         },
         {
           "unit": "Seraphine19_Indie",
@@ -899,9 +899,9 @@
             "SpearOfShojin",
             "VoidStaff"
           ],
-          "avg_placement": 2.94,
-          "place_change": -1.19,
-          "count": 9959
+          "avg_placement": 3.01,
+          "place_change": -1.12,
+          "count": 10238
         },
         {
           "unit": "Teemo",
@@ -910,9 +910,9 @@
             "SpearOfShojin",
             "StrikersFlail"
           ],
-          "avg_placement": 2.26,
+          "avg_placement": 2.27,
           "place_change": -1.87,
-          "count": 2554
+          "count": 2665
         }
       ]
     },
@@ -921,26 +921,26 @@
       "name": "Renekton19_HeroAugment, Frontman",
       "units": [
         "Ashe",
-        "Graves",
+        "Galio",
+        "Illaoi",
         "Renekton",
         "Swain",
-        "Syndra",
         "Taric",
         "Zac",
         "Zoe"
       ],
       "traits": [
         "Arcanist19_1",
-        "Frontman19_1",
+        "Frontman19_2",
         "Juggernaut19_1",
-        "OceanSong19_3"
+        "OceanSong19_2"
       ],
-      "games_count": 82204,
-      "avg_placement": 4.19,
-      "top4_rate_pct": 58.2,
-      "win_rate_pct": 7.76,
-      "pick_rate_pct": 6.39,
-      "difficulty": -0.275,
+      "games_count": 104996,
+      "avg_placement": 4.2,
+      "top4_rate_pct": 57.99,
+      "win_rate_pct": 7.7,
+      "pick_rate_pct": 6.32,
+      "difficulty": -0.277,
       "levelling": "lvl 6",
       "top_builds": [
         {
@@ -951,41 +951,41 @@
             "InfinityEdge"
           ],
           "avg_placement": 3.64,
-          "place_change": -0.4,
-          "count": 882
+          "place_change": -0.41,
+          "count": 836
         },
         {
           "unit": "Zac",
           "items": [
             "GargoyleStoneplate",
-            "ProtectorsVow",
+            "SpiritVisage",
             "SunfireCape"
           ],
-          "avg_placement": 2.59,
-          "place_change": -1.45,
-          "count": 39
+          "avg_placement": 3.06,
+          "place_change": -0.99,
+          "count": 127
         },
         {
           "unit": "Ashe",
           "items": [
-            "GiantSlayer",
+            "Deathblade",
             "GuinsoosRageblade",
-            "RedBuff"
+            "InfinityEdge"
           ],
-          "avg_placement": 2.98,
-          "place_change": -1.06,
-          "count": 42
+          "avg_placement": 3.02,
+          "place_change": -1.03,
+          "count": 55
         },
         {
           "unit": "Graves",
           "items": [
             "Bloodthirster",
-            "EdgeOfNight",
+            "HandOfJustice",
             "TitansResolve"
           ],
-          "avg_placement": 2.77,
-          "place_change": -1.26,
-          "count": 35
+          "avg_placement": 2.7,
+          "place_change": -1.35,
+          "count": 30
         }
       ]
     },
@@ -1008,12 +1008,12 @@
         "Malzahar19_UniqueTrait_1",
         "Prodigy19_4"
       ],
-      "games_count": 293624,
-      "avg_placement": 4.21,
-      "top4_rate_pct": 55.47,
-      "win_rate_pct": 13.11,
-      "pick_rate_pct": 22.81,
-      "difficulty": -0.17,
+      "games_count": 369839,
+      "avg_placement": 4.22,
+      "top4_rate_pct": 55.31,
+      "win_rate_pct": 13.07,
+      "pick_rate_pct": 22.25,
+      "difficulty": -0.168,
       "levelling": "lvl 7",
       "top_builds": [
         {
@@ -1023,9 +1023,9 @@
             "JeweledGauntlet",
             "StrikersFlail"
           ],
-          "avg_placement": 3.73,
+          "avg_placement": 3.77,
           "place_change": -0.42,
-          "count": 8527
+          "count": 7147
         },
         {
           "unit": "Ekko",
@@ -1034,9 +1034,9 @@
             "GargoyleStoneplate",
             "SpiritVisage"
           ],
-          "avg_placement": 3.55,
-          "place_change": -0.6,
-          "count": 2928
+          "avg_placement": 3.58,
+          "place_change": -0.61,
+          "count": 2341
         },
         {
           "unit": "Alune",
@@ -1045,9 +1045,9 @@
             "SpearOfShojin",
             "VoidStaff"
           ],
-          "avg_placement": 3.38,
+          "avg_placement": 3.42,
           "place_change": -0.77,
-          "count": 2565
+          "count": 1987
         },
         {
           "unit": "Amumu",
@@ -1056,84 +1056,9 @@
             "SpiritVisage",
             "TFT_Emblem_CHANGEME"
           ],
-          "avg_placement": 3.03,
+          "avg_placement": 3.08,
           "place_change": -1.11,
-          "count": 684
-        }
-      ]
-    },
-    {
-      "cluster_id": "430010",
-      "name": "Bodyguard, RenataGlasc",
-      "units": [
-        "Garen",
-        "Jax",
-        "KSante",
-        "Leona",
-        "Lillia",
-        "Nasus",
-        "RenataGlasc",
-        "Tibbers"
-      ],
-      "traits": [
-        "Bodyguard19_3",
-        "Choreographer19_1",
-        "Garen19_UniqueTrait_1",
-        "Heartsteel19_1",
-        "KDA19_1",
-        "Virtuosos19_1"
-      ],
-      "games_count": 147699,
-      "avg_placement": 4.22,
-      "top4_rate_pct": 56.4,
-      "win_rate_pct": 13.03,
-      "pick_rate_pct": 11.47,
-      "difficulty": -0.185,
-      "levelling": "lvl 6",
-      "top_builds": [
-        {
-          "unit": "RenataGlasc",
-          "items": [
-            "ArchangelsStaff",
-            "BlueBuff",
-            "HextechGunblade"
-          ],
-          "avg_placement": 3.52,
-          "place_change": -0.59,
-          "count": 4472
-        },
-        {
-          "unit": "Jax",
-          "items": [
-            "Bloodthirster",
-            "SpearOfShojin",
-            "TitansResolve"
-          ],
-          "avg_placement": 3.4,
-          "place_change": -0.71,
-          "count": 4294
-        },
-        {
-          "unit": "Nasus",
-          "items": [
-            "IonicSpark",
-            "SpiritVisage",
-            "SunfireCape"
-          ],
-          "avg_placement": 3.06,
-          "place_change": -1.05,
-          "count": 1077
-        },
-        {
-          "unit": "KSante",
-          "items": [
-            "IonicSpark",
-            "SunfireCape",
-            "WarmogsArmor"
-          ],
-          "avg_placement": 3.57,
-          "place_change": -0.54,
-          "count": 61
+          "count": 836
         }
       ]
     },
@@ -1158,12 +1083,12 @@
         "OceanSong19_1",
         "Swiftstriker19_1"
       ],
-      "games_count": 39665,
-      "avg_placement": 4.23,
-      "top4_rate_pct": 57.1,
-      "win_rate_pct": 9.71,
-      "pick_rate_pct": 3.08,
-      "difficulty": -0.072,
+      "games_count": 62003,
+      "avg_placement": 4.22,
+      "top4_rate_pct": 57.36,
+      "win_rate_pct": 9.84,
+      "pick_rate_pct": 3.73,
+      "difficulty": -0.064,
       "levelling": "lvl 6",
       "top_builds": [
         {
@@ -1173,9 +1098,9 @@
             "InfinityEdge",
             "LastWhisper"
           ],
-          "avg_placement": 3.52,
-          "place_change": -0.82,
-          "count": 428
+          "avg_placement": 3.61,
+          "place_change": -0.72,
+          "count": 722
         },
         {
           "unit": "Annie",
@@ -1184,20 +1109,20 @@
             "GargoyleStoneplate",
             "GargoyleStoneplate"
           ],
-          "avg_placement": 3.31,
-          "place_change": -1.03,
-          "count": 396
+          "avg_placement": 3.47,
+          "place_change": -0.85,
+          "count": 617
         },
         {
           "unit": "Lulu",
           "items": [
             "ArchangelsStaff",
-            "Oceansong19_Emblem",
+            "BlueBuff",
             "SpearOfShojin"
           ],
-          "avg_placement": 2.91,
-          "place_change": -1.43,
-          "count": 57
+          "avg_placement": 3.66,
+          "place_change": -0.67,
+          "count": 957
         },
         {
           "unit": "Taric",
@@ -1206,9 +1131,84 @@
             "SunfireCape",
             "WarmogsArmor"
           ],
-          "avg_placement": 2.81,
-          "place_change": -1.54,
-          "count": 21
+          "avg_placement": 2.75,
+          "place_change": -1.57,
+          "count": 28
+        }
+      ]
+    },
+    {
+      "cluster_id": "430010",
+      "name": "Bodyguard, RenataGlasc",
+      "units": [
+        "Garen",
+        "Jax",
+        "KSante",
+        "Leona",
+        "Lillia",
+        "Nasus",
+        "RenataGlasc",
+        "Tibbers"
+      ],
+      "traits": [
+        "Bodyguard19_3",
+        "Choreographer19_1",
+        "Garen19_UniqueTrait_1",
+        "Heartsteel19_1",
+        "KDA19_1",
+        "Virtuosos19_1"
+      ],
+      "games_count": 197806,
+      "avg_placement": 4.24,
+      "top4_rate_pct": 55.82,
+      "win_rate_pct": 13.14,
+      "pick_rate_pct": 11.9,
+      "difficulty": -0.172,
+      "levelling": "lvl 6",
+      "top_builds": [
+        {
+          "unit": "RenataGlasc",
+          "items": [
+            "ArchangelsStaff",
+            "BlueBuff",
+            "HextechGunblade"
+          ],
+          "avg_placement": 3.66,
+          "place_change": -0.58,
+          "count": 4250
+        },
+        {
+          "unit": "Jax",
+          "items": [
+            "Bloodthirster",
+            "SpearOfShojin",
+            "TitansResolve"
+          ],
+          "avg_placement": 3.64,
+          "place_change": -0.6,
+          "count": 4979
+        },
+        {
+          "unit": "Nasus",
+          "items": [
+            "IonicSpark",
+            "SpiritVisage",
+            "SunfireCape"
+          ],
+          "avg_placement": 3.22,
+          "place_change": -1.03,
+          "count": 1022
+        },
+        {
+          "unit": "KSante",
+          "items": [
+            "IonicSpark",
+            "SunfireCape",
+            "WarmogsArmor"
+          ],
+          "avg_placement": 3.79,
+          "place_change": -0.46,
+          "count": 53
         }
       ]
     },
@@ -1233,12 +1233,12 @@
         "Pentakill19_3",
         "Swiftstriker19_1"
       ],
-      "games_count": 453444,
-      "avg_placement": 4.24,
+      "games_count": 571768,
+      "avg_placement": 4.25,
       "top4_rate_pct": 55.76,
-      "win_rate_pct": 10.23,
-      "pick_rate_pct": 35.22,
-      "difficulty": -0.301,
+      "win_rate_pct": 10.15,
+      "pick_rate_pct": 34.39,
+      "difficulty": -0.308,
       "levelling": "Standard",
       "top_builds": [
         {
@@ -1248,9 +1248,9 @@
             "JeweledGauntlet",
             "VoidStaff"
           ],
-          "avg_placement": 3.86,
-          "place_change": -0.26,
-          "count": 8011
+          "avg_placement": 3.9,
+          "place_change": -0.25,
+          "count": 7656
         },
         {
           "unit": "Mordekaiser",
@@ -1259,9 +1259,9 @@
             "EdgeOfNight",
             "GuinsoosRageblade"
           ],
-          "avg_placement": 3.31,
-          "place_change": -0.81,
-          "count": 4705
+          "avg_placement": 3.37,
+          "place_change": -0.77,
+          "count": 4352
         },
         {
           "unit": "Yorick",
@@ -1270,9 +1270,9 @@
             "SpiritVisage",
             "WarmogsArmor"
           ],
-          "avg_placement": 3.56,
-          "place_change": -0.56,
-          "count": 3842
+          "avg_placement": 3.63,
+          "place_change": -0.51,
+          "count": 3671
         },
         {
           "unit": "Viego",
@@ -1282,8 +1282,8 @@
             "TitansResolve"
           ],
           "avg_placement": 3.79,
-          "place_change": -0.34,
-          "count": 738
+          "place_change": -0.35,
+          "count": 670
         }
       ]
     },
@@ -1304,12 +1304,12 @@
         "Bodyguard19_1",
         "KDA19_6"
       ],
-      "games_count": 30940,
-      "avg_placement": 4.29,
-      "top4_rate_pct": 54.87,
-      "win_rate_pct": 11.74,
-      "pick_rate_pct": 2.4,
-      "difficulty": -0.097,
+      "games_count": 39623,
+      "avg_placement": 4.27,
+      "top4_rate_pct": 55.14,
+      "win_rate_pct": 11.96,
+      "pick_rate_pct": 2.38,
+      "difficulty": -0.1,
       "levelling": "lvl 5",
       "top_builds": [
         {
@@ -1321,40 +1321,40 @@
           ],
           "avg_placement": 4.03,
           "place_change": -0.18,
-          "count": 1713
+          "count": 1707
         },
         {
           "unit": "Gragas",
           "items": [
             "Crownguard",
             "GargoyleStoneplate",
-            "IonicSpark"
+            "SpiritVisage"
           ],
-          "avg_placement": 2.71,
-          "place_change": -1.51,
-          "count": 17
+          "avg_placement": 3.46,
+          "place_change": -0.74,
+          "count": 121
         },
         {
           "unit": "Neeko",
           "items": [
-            "HextechGunblade",
+            "BlueBuff",
             "JeweledGauntlet",
             "SpearOfShojin"
           ],
-          "avg_placement": 3.36,
-          "place_change": -0.85,
-          "count": 25
+          "avg_placement": 3.21,
+          "place_change": -0.99,
+          "count": 14
         },
         {
-          "unit": "Leona",
+          "unit": "Seraphine19_Indie",
           "items": [
-            "GargoyleStoneplate",
-            "SteadfastHeart",
-            "WarmogsArmor"
+            "Morellonomicon",
+            "SpearOfShojin",
+            "VoidStaff"
           ],
-          "avg_placement": 2.07,
-          "place_change": -2.15,
-          "count": 15
+          "avg_placement": 2.53,
+          "place_change": -1.67,
+          "count": 53
         }
       ]
     },
@@ -1377,12 +1377,12 @@
         "Gwen19_UniqueTrait_1",
         "IonicSpark19_3"
       ],
-      "games_count": 26923,
+      "games_count": 34362,
       "avg_placement": 4.31,
-      "top4_rate_pct": 55.63,
+      "top4_rate_pct": 55.69,
       "win_rate_pct": 6.38,
-      "pick_rate_pct": 2.09,
-      "difficulty": -0.136,
+      "pick_rate_pct": 2.07,
+      "difficulty": -0.142,
       "levelling": "lvl 5",
       "top_builds": [
         {
@@ -1392,31 +1392,31 @@
             "JeweledGauntlet",
             "StrikersFlail"
           ],
-          "avg_placement": 3.95,
-          "place_change": -0.2,
-          "count": 815
+          "avg_placement": 3.97,
+          "place_change": -0.17,
+          "count": 766
         },
         {
           "unit": "Shyvana",
           "items": [
-            "BrambleVest",
             "GargoyleStoneplate",
+            "WarmogsArmor",
             "WarmogsArmor"
           ],
-          "avg_placement": 2.28,
-          "place_change": -1.88,
-          "count": 18
+          "avg_placement": 2.38,
+          "place_change": -1.76,
+          "count": 13
         },
         {
           "unit": "Gwen",
           "items": [
-            "GiantSlayer",
-            "HandOfJustice",
-            "JeweledGauntlet"
+            "JeweledGauntlet",
+            "StrikersFlail",
+            "VoidStaff"
           ],
-          "avg_placement": 2.33,
-          "place_change": -1.82,
-          "count": 9
+          "avg_placement": 2.3,
+          "place_change": -1.84,
+          "count": 10
         },
         {
           "unit": "Jinx",
@@ -1425,9 +1425,9 @@
             "KrakensFury",
             "LastWhisper"
           ],
-          "avg_placement": 2.11,
-          "place_change": -2.04,
-          "count": 9
+          "avg_placement": 1.75,
+          "place_change": -2.39,
+          "count": 12
         }
       ]
     },
@@ -1457,12 +1457,12 @@
         "Mosher19_1",
         "RnB19_1"
       ],
-      "games_count": 445375,
-      "avg_placement": 4.31,
-      "top4_rate_pct": 52.74,
-      "win_rate_pct": 16.42,
-      "pick_rate_pct": 34.6,
-      "difficulty": 0.046,
+      "games_count": 536384,
+      "avg_placement": 4.32,
+      "top4_rate_pct": 52.46,
+      "win_rate_pct": 16.36,
+      "pick_rate_pct": 32.27,
+      "difficulty": 0.06,
       "levelling": "Fast 8",
       "top_builds": [
         {
@@ -1472,9 +1472,9 @@
             "RabadonsDeathcap",
             "SpearOfShojin"
           ],
-          "avg_placement": 4.0,
-          "place_change": -0.34,
-          "count": 12156
+          "avg_placement": 4.02,
+          "place_change": -0.35,
+          "count": 9909
         },
         {
           "unit": "Mel",
@@ -1483,20 +1483,9 @@
             "SpearOfShojin",
             "VoidStaff"
           ],
-          "avg_placement": 3.49,
-          "place_change": -0.85,
-          "count": 4937
-        },
-        {
-          "unit": "Leona",
-          "items": [
-            "Crownguard",
-            "GargoyleStoneplate",
-            "SpiritVisage"
-          ],
-          "avg_placement": 3.78,
-          "place_change": -0.55,
-          "count": 1464
+          "avg_placement": 3.53,
+          "place_change": -0.84,
+          "count": 4720
         },
         {
           "unit": "Garen",
@@ -1505,9 +1494,20 @@
             "SunfireCape",
             "WarmogsArmor"
           ],
-          "avg_placement": 3.62,
-          "place_change": -0.71,
-          "count": 782
+          "avg_placement": 3.64,
+          "place_change": -0.72,
+          "count": 797
+        },
+        {
+          "unit": "Leona",
+          "items": [
+            "GargoyleStoneplate",
+            "ProtectorsVow",
+            "WarmogsArmor"
+          ],
+          "avg_placement": 3.9,
+          "place_change": -0.47,
+          "count": 1387
         }
       ]
     },
@@ -1532,12 +1532,12 @@
         "KDA19_1",
         "Trickshot19_2"
       ],
-      "games_count": 109656,
-      "avg_placement": 4.31,
-      "top4_rate_pct": 53.34,
-      "win_rate_pct": 14.59,
-      "pick_rate_pct": 8.52,
-      "difficulty": -0.209,
+      "games_count": 143908,
+      "avg_placement": 4.32,
+      "top4_rate_pct": 53.26,
+      "win_rate_pct": 14.5,
+      "pick_rate_pct": 8.66,
+      "difficulty": -0.192,
       "levelling": "lvl 7",
       "top_builds": [
         {
@@ -1547,9 +1547,9 @@
             "InfinityEdge",
             "StrikersFlail"
           ],
-          "avg_placement": 3.1,
-          "place_change": -0.97,
-          "count": 2423
+          "avg_placement": 3.12,
+          "place_change": -0.96,
+          "count": 2641
         },
         {
           "unit": "Braum",
@@ -1558,9 +1558,9 @@
             "SteadfastHeart",
             "WarmogsArmor"
           ],
-          "avg_placement": 3.02,
-          "place_change": -1.06,
-          "count": 1116
+          "avg_placement": 2.97,
+          "place_change": -1.1,
+          "count": 1159
         },
         {
           "unit": "Kaisa",
@@ -1569,9 +1569,9 @@
             "LastWhisper",
             "RedBuff"
           ],
-          "avg_placement": 2.48,
-          "place_change": -1.6,
-          "count": 1310
+          "avg_placement": 2.53,
+          "place_change": -1.55,
+          "count": 1399
         },
         {
           "unit": "Vayne",
@@ -1580,388 +1580,9 @@
             "GuinsoosRageblade",
             "RedBuff"
           ],
-          "avg_placement": 2.42,
-          "place_change": -1.66,
-          "count": 31
-        }
-      ]
-    },
-    {
-      "cluster_id": "430026",
-      "name": "KDA, Draven",
-      "units": [
-        "Braum",
-        "Draven",
-        "Gnar",
-        "Gragas",
-        "Kaisa",
-        "Olaf",
-        "Yorick"
-      ],
-      "traits": [
-        "Illbeats19_1",
-        "Juggernaut19_2",
-        "KDA19_2",
-        "Pentakill19_1",
-        "Trickshot19_2"
-      ],
-      "games_count": 57625,
-      "avg_placement": 4.34,
-      "top4_rate_pct": 52.73,
-      "win_rate_pct": 14.15,
-      "pick_rate_pct": 4.48,
-      "difficulty": -0.101,
-      "levelling": "lvl 7",
-      "top_builds": [
-        {
-          "unit": "Draven",
-          "items": [
-            "InfinityEdge",
-            "SpearOfShojin",
-            "StrikersFlail"
-          ],
-          "avg_placement": 3.69,
-          "place_change": -0.59,
-          "count": 461
-        },
-        {
-          "unit": "Kaisa",
-          "items": [
-            "GiantSlayer",
-            "GuinsoosRageblade",
-            "IllBeats19_Emblem"
-          ],
-          "avg_placement": 2.89,
-          "place_change": -1.39,
-          "count": 46
-        },
-        {
-          "unit": "Braum",
-          "items": [
-            "GargoyleStoneplate",
-            "SpiritVisage",
-            "WarmogsArmor"
-          ],
-          "avg_placement": 3.55,
-          "place_change": -0.74,
-          "count": 390
-        },
-        {
-          "unit": "Amumu",
-          "items": [
-            "Crownguard",
-            "GargoyleStoneplate",
-            "WarmogsArmor"
-          ],
-          "avg_placement": 3.24,
-          "place_change": -1.04,
-          "count": 79
-        }
-      ]
-    },
-    {
-      "cluster_id": "430028",
-      "name": "IonicSpark, Jinx, Frontman",
-      "units": [
-        "Annie",
-        "Aurora",
-        "Elise",
-        "Gwen",
-        "Jinx",
-        "Leona",
-        "MissFortune",
-        "Shyvana",
-        "Tibbers"
-      ],
-      "traits": [
-        "Bodyguard19_1",
-        "Frontman19_1",
-        "Gwen19_UniqueTrait_1",
-        "Hitmaker19_1",
-        "IonicSpark19_3",
-        "MissFortune19_UniqueTrait_1"
-      ],
-      "games_count": 471731,
-      "avg_placement": 4.34,
-      "top4_rate_pct": 52.72,
-      "win_rate_pct": 11.83,
-      "pick_rate_pct": 36.64,
-      "difficulty": -0.244,
-      "levelling": "Standard",
-      "top_builds": [
-        {
-          "unit": "Jinx",
-          "items": [
-            "GuinsoosRageblade",
-            "InfinityEdge",
-            "LastWhisper"
-          ],
-          "avg_placement": 4.02,
-          "place_change": -0.24,
-          "count": 12391
-        },
-        {
-          "unit": "Shyvana",
-          "items": [
-            "GargoyleStoneplate",
-            "SpiritVisage",
-            "WarmogsArmor"
-          ],
-          "avg_placement": 3.69,
-          "place_change": -0.57,
-          "count": 5569
-        },
-        {
-          "unit": "Gwen",
-          "items": [
-            "HandOfJustice",
-            "JeweledGauntlet",
-            "RabadonsDeathcap"
-          ],
-          "avg_placement": 3.41,
-          "place_change": -0.84,
-          "count": 1155
-        },
-        {
-          "unit": "Aurora",
-          "items": [
-            "Morellonomicon",
-            "SpearOfShojin",
-            "VoidStaff"
-          ],
-          "avg_placement": 3.51,
-          "place_change": -0.74,
-          "count": 458
-        }
-      ]
-    },
-    {
-      "cluster_id": "430023",
-      "name": "Sett19_HeroAugment",
-      "units": [
-        "Alune",
-        "Aphelios",
-        "Ezreal",
-        "KSante",
-        "Kayn",
-        "Leona",
-        "Sett",
-        "Yone"
-      ],
-      "traits": [
-        "Bodyguard19_1",
-        "Heartsteel19_4",
-        "Manager19_1",
-        "Mosher19_1"
-      ],
-      "games_count": 44495,
-      "avg_placement": 4.35,
-      "top4_rate_pct": 54.09,
-      "win_rate_pct": 8.68,
-      "pick_rate_pct": 3.46,
-      "difficulty": -0.02,
-      "levelling": "lvl 5",
-      "top_builds": [
-        {
-          "unit": "Sett",
-          "items": [
-            "HandOfJustice",
-            "InfinityEdge",
-            "StrikersFlail"
-          ],
-          "avg_placement": 4.19,
-          "place_change": -0.18,
-          "count": 1637
-        },
-        {
-          "unit": "Aphelios",
-          "items": [
-            "GuinsoosRageblade",
-            "LastWhisper",
-            "RedBuff"
-          ],
-          "avg_placement": 2.8,
-          "place_change": -1.57,
-          "count": 163
-        },
-        {
-          "unit": "KSante",
-          "items": [
-            "BrambleVest",
-            "GargoyleStoneplate",
-            "WarmogsArmor"
-          ],
-          "avg_placement": 3.6,
-          "place_change": -0.77,
-          "count": 20
-        },
-        {
-          "unit": "Leona",
-          "items": [
-            "Evenshroud",
-            "ProtectorsVow",
-            "SunfireCape"
-          ],
-          "avg_placement": 3.18,
-          "place_change": -1.19,
-          "count": 94
-        }
-      ]
-    },
-    {
-      "cluster_id": "430020",
-      "name": "Trickshot, Draven",
-      "units": [
-        "Braum",
-        "Draven",
-        "Garen",
-        "Gnar",
-        "TwistedFate",
-        "Viego",
-        "Yone",
-        "Yorick"
-      ],
-      "traits": [
-        "Choreographer19_1",
-        "Garen19_UniqueTrait_1",
-        "Heartsteel19_1",
-        "Illbeats19_1",
-        "Juggernaut19_1",
-        "Mosher19_1",
-        "Pentakill19_1",
-        "Trickshot19_2",
-        "TwistedFate19_UniqueTrait_1"
-      ],
-      "games_count": 129814,
-      "avg_placement": 4.38,
-      "top4_rate_pct": 51.66,
-      "win_rate_pct": 14.23,
-      "pick_rate_pct": 10.08,
-      "difficulty": -0.168,
-      "levelling": "lvl 7",
-      "top_builds": [
-        {
-          "unit": "Draven",
-          "items": [
-            "BlueBuff",
-            "InfinityEdge",
-            "LastWhisper"
-          ],
-          "avg_placement": 3.68,
-          "place_change": -0.58,
-          "count": 4806
-        },
-        {
-          "unit": "Braum",
-          "items": [
-            "Crownguard",
-            "GargoyleStoneplate",
-            "WarmogsArmor"
-          ],
-          "avg_placement": 3.56,
-          "place_change": -0.7,
-          "count": 2452
-        },
-        {
-          "unit": "Viego",
-          "items": [
-            "EdgeOfNight",
-            "HandOfJustice",
-            "InfinityEdge"
-          ],
-          "avg_placement": 3.67,
-          "place_change": -0.59,
-          "count": 3185
-        },
-        {
-          "unit": "Yorick",
-          "items": [
-            "GargoyleStoneplate",
-            "SpiritVisage",
-            "WarmogsArmor"
-          ],
-          "avg_placement": 3.41,
-          "place_change": -0.85,
-          "count": 311
-        }
-      ]
-    },
-    {
-      "cluster_id": "430022",
-      "name": "Heavenscale, Xayah, Leona",
-      "units": [
-        "Alune",
-        "DrMundo",
-        "Janna",
-        "KSante",
-        "LeeSin",
-        "Leona",
-        "MissFortune",
-        "Wukong",
-        "Xayah"
-      ],
-      "traits": [
-        "Bodyguard19_1",
-        "DrMundo19_UniqueTrait_1",
-        "Heartsteel19_1",
-        "Heavenscale19_3",
-        "Hitmaker19_1",
-        "Janna19_UniqueTrait_1",
-        "Manager19_2",
-        "MissFortune19_UniqueTrait_1",
-        "Prodigy19_1"
-      ],
-      "games_count": 198868,
-      "avg_placement": 4.41,
-      "top4_rate_pct": 49.68,
-      "win_rate_pct": 17.4,
-      "pick_rate_pct": 15.45,
-      "difficulty": -0.112,
-      "levelling": "Fast 9",
-      "top_builds": [
-        {
-          "unit": "Xayah",
-          "items": [
-            "Heavenscale19_HeavenlyPrayer",
-            "InfinityEdge",
-            "SpearOfShojin"
-          ],
-          "avg_placement": 3.2,
-          "place_change": -1.1,
-          "count": 369
-        },
-        {
-          "unit": "Wukong",
-          "items": [
-            "GargoyleStoneplate",
-            "SpiritVisage",
-            "WarmogsArmor"
-          ],
-          "avg_placement": 3.83,
-          "place_change": -0.47,
-          "count": 1129
-        },
-        {
-          "unit": "Janna",
-          "items": [
-            "AdaptiveHelm",
-            "Morellonomicon",
-            "SpearOfShojin"
-          ],
-          "avg_placement": 3.03,
-          "place_change": -1.27,
-          "count": 102
-        },
-        {
-          "unit": "LeeSin",
-          "items": [
-            "EdgeOfNight",
-            "Heavenscale19_DangerousItem",
-            "SteraksGage"
-          ],
-          "avg_placement": 2.83,
-          "place_change": -1.47,
-          "count": 373
+          "avg_placement": 2.46,
+          "place_change": -1.62,
+          "count": 37
         }
       ]
     },
@@ -1990,12 +1611,12 @@
         "RnB19_1",
         "Swiftstriker19_1"
       ],
-      "games_count": 56778,
-      "avg_placement": 4.42,
-      "top4_rate_pct": 51.84,
-      "win_rate_pct": 11.62,
-      "pick_rate_pct": 4.41,
-      "difficulty": 0.005,
+      "games_count": 98886,
+      "avg_placement": 4.33,
+      "top4_rate_pct": 53.53,
+      "win_rate_pct": 11.86,
+      "pick_rate_pct": 5.95,
+      "difficulty": -0.017,
       "levelling": "Fast 8",
       "top_builds": [
         {
@@ -2005,9 +1626,9 @@
             "JeweledGauntlet",
             "StrikersFlail"
           ],
-          "avg_placement": 3.85,
-          "place_change": -0.48,
-          "count": 1879
+          "avg_placement": 3.91,
+          "place_change": -0.36,
+          "count": 3319
         },
         {
           "unit": "Yorick",
@@ -2016,9 +1637,9 @@
             "SunfireCape",
             "WarmogsArmor"
           ],
-          "avg_placement": 3.47,
-          "place_change": -0.86,
-          "count": 393
+          "avg_placement": 3.58,
+          "place_change": -0.69,
+          "count": 548
         },
         {
           "unit": "Mel",
@@ -2027,20 +1648,399 @@
             "SpearOfShojin",
             "VoidStaff"
           ],
-          "avg_placement": 3.11,
-          "place_change": -1.22,
-          "count": 140
+          "avg_placement": 3.22,
+          "place_change": -1.06,
+          "count": 250
         },
         {
-          "unit": "Bard",
+          "unit": "Swain",
+          "items": [
+            "GargoyleStoneplate",
+            "SunfireCape",
+            "WarmogsArmor"
+          ],
+          "avg_placement": 4.0,
+          "place_change": -0.28,
+          "count": 37
+        }
+      ]
+    },
+    {
+      "cluster_id": "430023",
+      "name": "Sett19_HeroAugment",
+      "units": [
+        "Alune",
+        "Aphelios",
+        "Ezreal",
+        "KSante",
+        "Kayn",
+        "Leona",
+        "Sett",
+        "Yone"
+      ],
+      "traits": [
+        "Bodyguard19_1",
+        "Heartsteel19_4",
+        "Manager19_1",
+        "Mosher19_1"
+      ],
+      "games_count": 56531,
+      "avg_placement": 4.33,
+      "top4_rate_pct": 54.54,
+      "win_rate_pct": 8.74,
+      "pick_rate_pct": 3.4,
+      "difficulty": -0.024,
+      "levelling": "lvl 5",
+      "top_builds": [
+        {
+          "unit": "Sett",
+          "items": [
+            "HandOfJustice",
+            "InfinityEdge",
+            "StrikersFlail"
+          ],
+          "avg_placement": 4.18,
+          "place_change": -0.22,
+          "count": 1715
+        },
+        {
+          "unit": "Aphelios",
+          "items": [
+            "GuinsoosRageblade",
+            "LastWhisper",
+            "RedBuff"
+          ],
+          "avg_placement": 2.9,
+          "place_change": -1.5,
+          "count": 186
+        },
+        {
+          "unit": "KSante",
+          "items": [
+            "DragonsClaw",
+            "GargoyleStoneplate",
+            "WarmogsArmor"
+          ],
+          "avg_placement": 3.72,
+          "place_change": -0.68,
+          "count": 29
+        },
+        {
+          "unit": "Leona",
+          "items": [
+            "Crownguard",
+            "GargoyleStoneplate",
+            "ProtectorsVow"
+          ],
+          "avg_placement": 3.42,
+          "place_change": -0.98,
+          "count": 137
+        }
+      ]
+    },
+    {
+      "cluster_id": "430026",
+      "name": "KDA, Draven",
+      "units": [
+        "Braum",
+        "Draven",
+        "Gnar",
+        "Gragas",
+        "Kaisa",
+        "Olaf",
+        "Yorick"
+      ],
+      "traits": [
+        "Illbeats19_1",
+        "Juggernaut19_2",
+        "KDA19_2",
+        "Pentakill19_1",
+        "Trickshot19_2"
+      ],
+      "games_count": 76923,
+      "avg_placement": 4.34,
+      "top4_rate_pct": 52.67,
+      "win_rate_pct": 14.09,
+      "pick_rate_pct": 4.63,
+      "difficulty": -0.1,
+      "levelling": "lvl 7",
+      "top_builds": [
+        {
+          "unit": "Draven",
+          "items": [
+            "BlueBuff",
+            "InfinityEdge",
+            "StrikersFlail"
+          ],
+          "avg_placement": 3.76,
+          "place_change": -0.6,
+          "count": 445
+        },
+        {
+          "unit": "Kaisa",
+          "items": [
+            "GuinsoosRageblade",
+            "LastWhisper",
+            "RedBuff"
+          ],
+          "avg_placement": 3.4,
+          "place_change": -0.96,
+          "count": 225
+        },
+        {
+          "unit": "Braum",
+          "items": [
+            "GargoyleStoneplate",
+            "SpiritVisage",
+            "WarmogsArmor"
+          ],
+          "avg_placement": 3.59,
+          "place_change": -0.77,
+          "count": 462
+        },
+        {
+          "unit": "Amumu",
+          "items": [
+            "Crownguard",
+            "GargoyleStoneplate",
+            "SpiritVisage"
+          ],
+          "avg_placement": 3.36,
+          "place_change": -1.01,
+          "count": 121
+        }
+      ]
+    },
+    {
+      "cluster_id": "430028",
+      "name": "IonicSpark, Jinx, Frontman",
+      "units": [
+        "Annie",
+        "Aurora",
+        "Elise",
+        "Gwen",
+        "Jinx",
+        "Leona",
+        "MissFortune",
+        "Shyvana",
+        "Tibbers"
+      ],
+      "traits": [
+        "Bodyguard19_1",
+        "Frontman19_1",
+        "Gwen19_UniqueTrait_1",
+        "Hitmaker19_1",
+        "IonicSpark19_3",
+        "MissFortune19_UniqueTrait_1"
+      ],
+      "games_count": 600945,
+      "avg_placement": 4.34,
+      "top4_rate_pct": 52.75,
+      "win_rate_pct": 11.8,
+      "pick_rate_pct": 36.15,
+      "difficulty": -0.267,
+      "levelling": "Standard",
+      "top_builds": [
+        {
+          "unit": "Jinx",
+          "items": [
+            "GuinsoosRageblade",
+            "InfinityEdge",
+            "LastWhisper"
+          ],
+          "avg_placement": 4.11,
+          "place_change": -0.17,
+          "count": 11914
+        },
+        {
+          "unit": "Shyvana",
+          "items": [
+            "GargoyleStoneplate",
+            "SpiritVisage",
+            "WarmogsArmor"
+          ],
+          "avg_placement": 3.75,
+          "place_change": -0.53,
+          "count": 4914
+        },
+        {
+          "unit": "Gwen",
+          "items": [
+            "HandOfJustice",
+            "JeweledGauntlet",
+            "RabadonsDeathcap"
+          ],
+          "avg_placement": 3.47,
+          "place_change": -0.82,
+          "count": 1028
+        },
+        {
+          "unit": "Aurora",
           "items": [
             "Morellonomicon",
             "SpearOfShojin",
             "VoidStaff"
           ],
-          "avg_placement": 3.61,
-          "place_change": -0.72,
-          "count": 28
+          "avg_placement": 3.51,
+          "place_change": -0.77,
+          "count": 461
+        }
+      ]
+    },
+    {
+      "cluster_id": "430020",
+      "name": "Trickshot, Draven",
+      "units": [
+        "Braum",
+        "Draven",
+        "Garen",
+        "Gnar",
+        "TwistedFate",
+        "Viego",
+        "Yone",
+        "Yorick"
+      ],
+      "traits": [
+        "Choreographer19_1",
+        "Garen19_UniqueTrait_1",
+        "Heartsteel19_1",
+        "Illbeats19_1",
+        "Juggernaut19_1",
+        "Mosher19_1",
+        "Pentakill19_1",
+        "Trickshot19_2",
+        "TwistedFate19_UniqueTrait_1"
+      ],
+      "games_count": 152211,
+      "avg_placement": 4.4,
+      "top4_rate_pct": 51.35,
+      "win_rate_pct": 13.96,
+      "pick_rate_pct": 9.16,
+      "difficulty": -0.173,
+      "levelling": "lvl 7",
+      "top_builds": [
+        {
+          "unit": "Draven",
+          "items": [
+            "BlueBuff",
+            "InfinityEdge",
+            "LastWhisper"
+          ],
+          "avg_placement": 3.7,
+          "place_change": -0.59,
+          "count": 4302
+        },
+        {
+          "unit": "Braum",
+          "items": [
+            "Crownguard",
+            "GargoyleStoneplate",
+            "WarmogsArmor"
+          ],
+          "avg_placement": 3.56,
+          "place_change": -0.73,
+          "count": 2237
+        },
+        {
+          "unit": "Viego",
+          "items": [
+            "EdgeOfNight",
+            "HandOfJustice",
+            "InfinityEdge"
+          ],
+          "avg_placement": 3.69,
+          "place_change": -0.6,
+          "count": 2850
+        },
+        {
+          "unit": "Yorick",
+          "items": [
+            "GargoyleStoneplate",
+            "SpiritVisage",
+            "WarmogsArmor"
+          ],
+          "avg_placement": 3.48,
+          "place_change": -0.81,
+          "count": 284
+        }
+      ]
+    },
+    {
+      "cluster_id": "430022",
+      "name": "Heavenscale, Xayah, Leona",
+      "units": [
+        "Alune",
+        "DrMundo",
+        "Janna",
+        "KSante",
+        "LeeSin",
+        "Leona",
+        "MissFortune",
+        "Wukong",
+        "Xayah"
+      ],
+      "traits": [
+        "Bodyguard19_1",
+        "DrMundo19_UniqueTrait_1",
+        "Heartsteel19_1",
+        "Heavenscale19_3",
+        "Hitmaker19_1",
+        "Janna19_UniqueTrait_1",
+        "Manager19_2",
+        "MissFortune19_UniqueTrait_1",
+        "Prodigy19_1"
+      ],
+      "games_count": 261239,
+      "avg_placement": 4.42,
+      "top4_rate_pct": 49.56,
+      "win_rate_pct": 17.27,
+      "pick_rate_pct": 15.71,
+      "difficulty": -0.116,
+      "levelling": "Fast 9",
+      "top_builds": [
+        {
+          "unit": "Xayah",
+          "items": [
+            "Heavenscale19_HeavenlyPrayer",
+            "InfinityEdge",
+            "SpearOfShojin"
+          ],
+          "avg_placement": 3.32,
+          "place_change": -1.07,
+          "count": 407
+        },
+        {
+          "unit": "Wukong",
+          "items": [
+            "GargoyleStoneplate",
+            "SpiritVisage",
+            "WarmogsArmor"
+          ],
+          "avg_placement": 3.93,
+          "place_change": -0.46,
+          "count": 1166
+        },
+        {
+          "unit": "Janna",
+          "items": [
+            "BlueBuff",
+            "JeweledGauntlet",
+            "VoidStaff"
+          ],
+          "avg_placement": 2.97,
+          "place_change": -1.43,
+          "count": 65
+        },
+        {
+          "unit": "LeeSin",
+          "items": [
+            "EdgeOfNight",
+            "Heavenscale19_DangerousItem",
+            "SteraksGage"
+          ],
+          "avg_placement": 2.99,
+          "place_change": -1.41,
+          "count": 386
         }
       ]
     },
@@ -2061,12 +2061,12 @@
         "Bodyguard19_1",
         "KDA19_6"
       ],
-      "games_count": 505877,
-      "avg_placement": 4.46,
-      "top4_rate_pct": 50.22,
-      "win_rate_pct": 15.53,
-      "pick_rate_pct": 39.3,
-      "difficulty": 0.095,
+      "games_count": 650495,
+      "avg_placement": 4.45,
+      "top4_rate_pct": 50.45,
+      "win_rate_pct": 15.72,
+      "pick_rate_pct": 39.13,
+      "difficulty": 0.068,
       "levelling": "lvl 5",
       "top_builds": [
         {
@@ -2077,8 +2077,8 @@
             "StrikersFlail"
           ],
           "avg_placement": 4.08,
-          "place_change": -0.36,
-          "count": 22135
+          "place_change": -0.34,
+          "count": 22459
         },
         {
           "unit": "Gragas",
@@ -2088,8 +2088,8 @@
             "WarmogsArmor"
           ],
           "avg_placement": 3.72,
-          "place_change": -0.73,
-          "count": 6271
+          "place_change": -0.7,
+          "count": 6571
         },
         {
           "unit": "Seraphine19_Indie",
@@ -2098,9 +2098,9 @@
             "SpearOfShojin",
             "VoidStaff"
           ],
-          "avg_placement": 2.88,
-          "place_change": -1.56,
-          "count": 4416
+          "avg_placement": 3.01,
+          "place_change": -1.41,
+          "count": 4990
         },
         {
           "unit": "AkaliKDA",
@@ -2109,9 +2109,9 @@
             "HandOfJustice",
             "RedBuff"
           ],
-          "avg_placement": 3.6,
-          "place_change": -0.85,
-          "count": 2173
+          "avg_placement": 3.61,
+          "place_change": -0.81,
+          "count": 2287
         }
       ]
     },
@@ -2134,35 +2134,35 @@
         "KDA19_1",
         "TrueDamage19_1"
       ],
-      "games_count": 29784,
+      "games_count": 37778,
       "avg_placement": 4.5,
-      "top4_rate_pct": 50.51,
-      "win_rate_pct": 9.99,
-      "pick_rate_pct": 2.31,
-      "difficulty": -0.092,
+      "top4_rate_pct": 50.67,
+      "win_rate_pct": 9.9,
+      "pick_rate_pct": 2.27,
+      "difficulty": -0.143,
       "levelling": "lvl 5",
       "top_builds": [
         {
           "unit": "Kennen",
           "items": [
             "Bloodthirster",
-            "HandOfJustice",
-            "TitansResolve"
+            "IonicSpark",
+            "JeweledGauntlet"
           ],
-          "avg_placement": 2.7,
-          "place_change": -1.71,
-          "count": 10
+          "avg_placement": 2.44,
+          "place_change": -1.95,
+          "count": 9
         },
         {
           "unit": "Leona",
           "items": [
-            "DragonsClaw",
-            "SunfireCape",
+            "GargoyleStoneplate",
+            "SpiritVisage",
             "WarmogsArmor"
           ],
-          "avg_placement": 2.6,
-          "place_change": -1.81,
-          "count": 10
+          "avg_placement": 3.22,
+          "place_change": -1.18,
+          "count": 45
         },
         {
           "unit": "Senna",
@@ -2171,20 +2171,20 @@
             "RedBuff",
             "SpearOfShojin"
           ],
-          "avg_placement": 2.6,
-          "place_change": -1.81,
-          "count": 10
+          "avg_placement": 2.91,
+          "place_change": -1.49,
+          "count": 11
         },
         {
           "unit": "Akali_TrueDamage",
           "items": [
             "EdgeOfNight",
-            "IonicSpark",
-            "Morellonomicon"
+            "HandOfJustice",
+            "JeweledGauntlet"
           ],
-          "avg_placement": 2.43,
-          "place_change": -1.98,
-          "count": 23
+          "avg_placement": 1.87,
+          "place_change": -2.53,
+          "count": 15
         }
       ]
     },
@@ -2208,12 +2208,12 @@
         "Trickshot19_1",
         "TwistedFate19_UniqueTrait_1"
       ],
-      "games_count": 221390,
-      "avg_placement": 4.56,
-      "top4_rate_pct": 50.1,
-      "win_rate_pct": 7.61,
-      "pick_rate_pct": 17.2,
-      "difficulty": -0.321,
+      "games_count": 282972,
+      "avg_placement": 4.55,
+      "top4_rate_pct": 50.28,
+      "win_rate_pct": 7.65,
+      "pick_rate_pct": 17.02,
+      "difficulty": -0.336,
       "levelling": "Standard",
       "top_builds": [
         {
@@ -2223,9 +2223,9 @@
             "GuinsoosRageblade",
             "KrakensFury"
           ],
-          "avg_placement": 3.85,
+          "avg_placement": 3.84,
           "place_change": -0.55,
-          "count": 1171
+          "count": 1082
         },
         {
           "unit": "Swain",
@@ -2234,9 +2234,9 @@
             "SpiritVisage",
             "SunfireCape"
           ],
-          "avg_placement": 3.37,
-          "place_change": -1.04,
-          "count": 112
+          "avg_placement": 3.41,
+          "place_change": -0.98,
+          "count": 113
         },
         {
           "unit": "Pyke",
@@ -2245,9 +2245,9 @@
             "HandOfJustice",
             "TitansResolve"
           ],
-          "avg_placement": 3.09,
-          "place_change": -1.32,
-          "count": 284
+          "avg_placement": 2.98,
+          "place_change": -1.41,
+          "count": 253
         },
         {
           "unit": "Locke",
@@ -2256,9 +2256,83 @@
             "IonicSpark",
             "JeweledGauntlet"
           ],
-          "avg_placement": 3.61,
-          "place_change": -0.79,
-          "count": 161
+          "avg_placement": 3.54,
+          "place_change": -0.85,
+          "count": 156
+        }
+      ]
+    },
+    {
+      "cluster_id": "430037",
+      "name": "Renegade, Qiyana",
+      "units": [
+        "Ekko",
+        "Evelynn",
+        "Gragas",
+        "Graves",
+        "KSante",
+        "Kennen",
+        "Qiyana"
+      ],
+      "traits": [
+        "Bodyguard19_1",
+        "Heartsteel19_1",
+        "Juggernaut19_1",
+        "KDA19_2",
+        "Renegade19_2",
+        "TrueDamage19_1"
+      ],
+      "games_count": 75527,
+      "avg_placement": 4.57,
+      "top4_rate_pct": 49.96,
+      "win_rate_pct": 10.51,
+      "pick_rate_pct": 4.54,
+      "difficulty": 0.12,
+      "levelling": "lvl 6",
+      "top_builds": [
+        {
+          "unit": "Qiyana",
+          "items": [
+            "EdgeOfNight",
+            "HandOfJustice",
+            "HandOfJustice"
+          ],
+          "avg_placement": 3.96,
+          "place_change": -0.56,
+          "count": 727
+        },
+        {
+          "unit": "Evelynn",
+          "items": [
+            "NashorsTooth",
+            "RabadonsDeathcap",
+            "StrikersFlail"
+          ],
+          "avg_placement": 3.15,
+          "place_change": -1.37,
+          "count": 156
+        },
+        {
+          "unit": "Gragas",
+          "items": [
+            "Crownguard",
+            "Evenshroud",
+            "SunfireCape"
+          ],
+          "avg_placement": 3.33,
+          "place_change": -1.19,
+          "count": 52
+        },
+        {
+          "unit": "Ekko",
+          "items": [
+            "Crownguard",
+            "Evenshroud",
+            "SunfireCape"
+          ],
+          "avg_placement": 2.68,
+          "place_change": -1.84,
+          "count": 135
         }
       ]
     },
@@ -2280,12 +2354,12 @@
         "Juggernaut19_1",
         "Pentakill19_3"
       ],
-      "games_count": 23414,
+      "games_count": 29779,
       "avg_placement": 4.59,
       "top4_rate_pct": 49.91,
-      "win_rate_pct": 5.36,
-      "pick_rate_pct": 1.82,
-      "difficulty": -0.219,
+      "win_rate_pct": 5.35,
+      "pick_rate_pct": 1.79,
+      "difficulty": -0.23,
       "levelling": "lvl 5",
       "top_builds": [
         {
@@ -2295,9 +2369,9 @@
             "GuinsoosRageblade",
             "LastWhisper"
           ],
-          "avg_placement": 3.6,
-          "place_change": -0.83,
-          "count": 48
+          "avg_placement": 3.34,
+          "place_change": -1.06,
+          "count": 41
         },
         {
           "unit": "Yorick",
@@ -2306,20 +2380,20 @@
             "SunfireCape",
             "WarmogsArmor"
           ],
-          "avg_placement": 3.02,
-          "place_change": -1.41,
-          "count": 47
+          "avg_placement": 2.86,
+          "place_change": -1.54,
+          "count": 36
         },
         {
           "unit": "Mordekaiser",
           "items": [
             "Bloodthirster",
-            "JeweledGauntlet",
+            "HandOfJustice",
             "TitansResolve"
           ],
-          "avg_placement": 2.86,
-          "place_change": -1.57,
-          "count": 14
+          "avg_placement": 2.64,
+          "place_change": -1.76,
+          "count": 11
         },
         {
           "unit": "Swain",
@@ -2328,9 +2402,9 @@
             "SpiritVisage",
             "WarmogsArmor"
           ],
-          "avg_placement": 4.0,
-          "place_change": -0.43,
-          "count": 10
+          "avg_placement": 3.62,
+          "place_change": -0.77,
+          "count": 8
         }
       ]
     },
@@ -2361,24 +2435,24 @@
         "Trickshot19_1",
         "Virtuosos19_1"
       ],
-      "games_count": 75582,
-      "avg_placement": 4.61,
-      "top4_rate_pct": 46.64,
-      "win_rate_pct": 13.31,
-      "pick_rate_pct": 5.87,
-      "difficulty": 0.023,
+      "games_count": 105119,
+      "avg_placement": 4.62,
+      "top4_rate_pct": 46.5,
+      "win_rate_pct": 13.34,
+      "pick_rate_pct": 6.32,
+      "difficulty": 0.058,
       "levelling": "Fast 9",
       "top_builds": [
         {
           "unit": "Vayne",
           "items": [
             "GuinsoosRageblade",
-            "KrakensFury",
-            "LastWhisper"
+            "InfinityEdge",
+            "Swiftstriker19_Emblem"
           ],
-          "avg_placement": 4.27,
-          "place_change": -0.34,
-          "count": 649
+          "avg_placement": 3.74,
+          "place_change": -0.93,
+          "count": 50
         },
         {
           "unit": "Rell",
@@ -2387,107 +2461,31 @@
             "GargoyleStoneplate",
             "GargoyleStoneplate"
           ],
-          "avg_placement": 2.91,
-          "place_change": -1.71,
-          "count": 32
+          "avg_placement": 2.69,
+          "place_change": -1.98,
+          "count": 51
         },
         {
           "unit": "Vladimir",
           "items": [
+            "BlueBuff",
             "Morellonomicon",
-            "SpearOfShojin",
             "VoidStaff"
           ],
-          "avg_placement": 3.18,
-          "place_change": -1.44,
-          "count": 39
+          "avg_placement": 3.63,
+          "place_change": -1.03,
+          "count": 161
         },
         {
           "unit": "Pyke",
           "items": [
-            "Bloodthirster",
+            "Deathblade",
             "EdgeOfNight",
-            "SteraksGage"
+            "HandOfJustice"
           ],
-          "avg_placement": 3.23,
-          "place_change": -1.38,
-          "count": 47
-        }
-      ]
-    },
-    {
-      "cluster_id": "430043",
-      "name": "Mosher, Yone",
-      "units": [
-        "Briar",
-        "KSante",
-        "Katarina",
-        "Kayn",
-        "Nasus",
-        "Nidalee",
-        "Viego",
-        "Yasuo",
-        "Yone"
-      ],
-      "traits": [
-        "Bodyguard19_1",
-        "Choreographer19_1",
-        "Heartsteel19_2",
-        "Mosher19_3",
-        "Nidalee19_UniqueTrait_1",
-        "Virtuosos19_1"
-      ],
-      "games_count": 39545,
-      "avg_placement": 4.63,
-      "top4_rate_pct": 49.27,
-      "win_rate_pct": 6.41,
-      "pick_rate_pct": 3.07,
-      "difficulty": -0.124,
-      "levelling": "Standard",
-      "top_builds": [
-        {
-          "unit": "Yone",
-          "items": [
-            "Bloodthirster",
-            "GiantSlayer",
-            "SteraksGage"
-          ],
-          "avg_placement": 3.61,
-          "place_change": -0.92,
-          "count": 116
-        },
-        {
-          "unit": "Yasuo",
-          "items": [
-            "Bloodthirster",
-            "GiantSlayer",
-            "TitansResolve"
-          ],
-          "avg_placement": 3.71,
-          "place_change": -0.81,
-          "count": 287
-        },
-        {
-          "unit": "KSante",
-          "items": [
-            "DragonsClaw",
-            "Evenshroud",
-            "SunfireCape"
-          ],
-          "avg_placement": 2.08,
-          "place_change": -2.45,
-          "count": 12
-        },
-        {
-          "unit": "Viego",
-          "items": [
-            "EdgeOfNight",
-            "HandOfJustice",
-            "InfinityEdge"
-          ],
-          "avg_placement": 3.56,
-          "place_change": -0.97,
-          "count": 45
+          "avg_placement": 3.4,
+          "place_change": -1.27,
+          "count": 58
         }
       ]
     },
@@ -2515,35 +2513,35 @@
         "OceanSong19_2",
         "Renegade19_1"
       ],
-      "games_count": 22882,
+      "games_count": 29047,
       "avg_placement": 4.65,
-      "top4_rate_pct": 47.72,
-      "win_rate_pct": 7.87,
-      "pick_rate_pct": 1.78,
-      "difficulty": -0.159,
+      "top4_rate_pct": 47.91,
+      "win_rate_pct": 7.92,
+      "pick_rate_pct": 1.75,
+      "difficulty": -0.149,
       "levelling": "Fast 8",
       "top_builds": [
         {
           "unit": "Graves",
           "items": [
-            "HandOfJustice",
             "LastWhisper",
+            "SteraksGage",
             "TitansResolve"
           ],
-          "avg_placement": 3.41,
-          "place_change": -1.26,
-          "count": 29
+          "avg_placement": 3.29,
+          "place_change": -1.43,
+          "count": 14
         },
         {
           "unit": "Aurora",
           "items": [
-            "AdaptiveHelm",
-            "Morellonomicon",
-            "VoidStaff"
+            "JeweledGauntlet",
+            "Oceansong19_Emblem",
+            "RabadonsDeathcap"
           ],
-          "avg_placement": 3.31,
-          "place_change": -1.37,
-          "count": 13
+          "avg_placement": 3.1,
+          "place_change": -1.62,
+          "count": 10
         },
         {
           "unit": "Zac",
@@ -2552,20 +2550,20 @@
             "ProtectorsVow",
             "WarmogsArmor"
           ],
-          "avg_placement": 3.08,
-          "place_change": -1.59,
-          "count": 37
+          "avg_placement": 3.46,
+          "place_change": -1.25,
+          "count": 41
         },
         {
           "unit": "Taliyah",
           "items": [
-            "ArchangelsStaff",
+            "BlueBuff",
             "JeweledGauntlet",
-            "SpearOfShojin"
+            "RabadonsDeathcap"
           ],
-          "avg_placement": 3.35,
-          "place_change": -1.32,
-          "count": 37
+          "avg_placement": 2.73,
+          "place_change": -1.98,
+          "count": 15
         }
       ]
     },
@@ -2588,12 +2586,12 @@
         "KDA19_3",
         "Trickshot19_2"
       ],
-      "games_count": 54301,
-      "avg_placement": 4.66,
-      "top4_rate_pct": 47.0,
-      "win_rate_pct": 10.25,
-      "pick_rate_pct": 4.22,
-      "difficulty": -0.129,
+      "games_count": 69578,
+      "avg_placement": 4.65,
+      "top4_rate_pct": 47.16,
+      "win_rate_pct": 10.47,
+      "pick_rate_pct": 4.19,
+      "difficulty": -0.148,
       "levelling": "lvl 7",
       "top_builds": [
         {
@@ -2603,9 +2601,9 @@
             "GiantSlayer",
             "SpearOfShojin"
           ],
-          "avg_placement": 3.47,
-          "place_change": -1.14,
-          "count": 49
+          "avg_placement": 3.45,
+          "place_change": -1.18,
+          "count": 40
         },
         {
           "unit": "Kaisa",
@@ -2614,9 +2612,9 @@
             "GuinsoosRageblade",
             "KrakensFury"
           ],
-          "avg_placement": 3.73,
-          "place_change": -0.87,
-          "count": 196
+          "avg_placement": 3.71,
+          "place_change": -0.93,
+          "count": 175
         },
         {
           "unit": "Braum",
@@ -2625,20 +2623,93 @@
             "GargoyleStoneplate",
             "WarmogsArmor"
           ],
-          "avg_placement": 3.81,
-          "place_change": -0.8,
-          "count": 592
+          "avg_placement": 3.82,
+          "place_change": -0.81,
+          "count": 505
         },
         {
           "unit": "Leona",
           "items": [
             "BrambleVest",
-            "GargoyleStoneplate",
+            "DragonsClaw",
             "WarmogsArmor"
           ],
-          "avg_placement": 3.54,
+          "avg_placement": 2.83,
+          "place_change": -1.8,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "cluster_id": "430043",
+      "name": "Mosher, Yone",
+      "units": [
+        "Briar",
+        "KSante",
+        "Katarina",
+        "Kayn",
+        "Nasus",
+        "Viego",
+        "Yasuo",
+        "Yone"
+      ],
+      "traits": [
+        "Bodyguard19_1",
+        "Heartsteel19_2",
+        "Mosher19_3",
+        "Virtuosos19_1"
+      ],
+      "games_count": 48769,
+      "avg_placement": 4.65,
+      "top4_rate_pct": 49.02,
+      "win_rate_pct": 6.35,
+      "pick_rate_pct": 2.93,
+      "difficulty": -0.155,
+      "levelling": "Standard",
+      "top_builds": [
+        {
+          "unit": "Yone",
+          "items": [
+            "GiantSlayer",
+            "SteraksGage",
+            "TitansResolve"
+          ],
+          "avg_placement": 3.48,
           "place_change": -1.07,
-          "count": 28
+          "count": 48
+        },
+        {
+          "unit": "Yasuo",
+          "items": [
+            "Bloodthirster",
+            "GiantSlayer",
+            "TitansResolve"
+          ],
+          "avg_placement": 3.69,
+          "place_change": -0.86,
+          "count": 206
+        },
+        {
+          "unit": "KSante",
+          "items": [
+            "DragonsClaw",
+            "Evenshroud",
+            "SunfireCape"
+          ],
+          "avg_placement": 2.08,
+          "place_change": -2.47,
+          "count": 12
+        },
+        {
+          "unit": "Viego",
+          "items": [
+            "EdgeOfNight",
+            "HandOfJustice",
+            "InfinityEdge"
+          ],
+          "avg_placement": 3.64,
+          "place_change": -0.92,
+          "count": 47
         }
       ]
     },
@@ -2659,24 +2730,24 @@
         "Bodyguard19_1",
         "KDA19_6"
       ],
-      "games_count": 314373,
+      "games_count": 394716,
       "avg_placement": 4.66,
-      "top4_rate_pct": 47.13,
-      "win_rate_pct": 9.36,
-      "pick_rate_pct": 24.42,
-      "difficulty": -0.262,
+      "top4_rate_pct": 47.19,
+      "win_rate_pct": 9.35,
+      "pick_rate_pct": 23.74,
+      "difficulty": -0.258,
       "levelling": "Standard",
       "top_builds": [
         {
           "unit": "Ahri",
           "items": [
             "BlueBuff",
-            "JeweledGauntlet",
-            "RabadonsDeathcap"
+            "RabadonsDeathcap",
+            "VoidStaff"
           ],
-          "avg_placement": 4.01,
-          "place_change": -0.51,
-          "count": 946
+          "avg_placement": 3.46,
+          "place_change": -1.04,
+          "count": 143
         },
         {
           "unit": "Leona",
@@ -2685,31 +2756,31 @@
             "SunfireCape",
             "WarmogsArmor"
           ],
-          "avg_placement": 3.71,
-          "place_change": -0.8,
-          "count": 981
+          "avg_placement": 3.72,
+          "place_change": -0.78,
+          "count": 868
         },
         {
           "unit": "Kaisa",
           "items": [
+            "Deathblade",
             "GuinsoosRageblade",
-            "KrakensFury",
-            "RedBuff"
+            "KrakensFury"
           ],
-          "avg_placement": 3.68,
-          "place_change": -0.83,
-          "count": 258
+          "avg_placement": 4.01,
+          "place_change": -0.49,
+          "count": 1156
         },
         {
           "unit": "AkaliKDA",
           "items": [
-            "Bloodthirster",
-            "EdgeOfNight",
-            "RedBuff"
+            "HandOfJustice",
+            "InfinityEdge",
+            "SteraksGage"
           ],
-          "avg_placement": 3.31,
-          "place_change": -1.2,
-          "count": 327
+          "avg_placement": 2.73,
+          "place_change": -1.77,
+          "count": 116
         }
       ]
     },
@@ -2734,46 +2805,46 @@
         "Renegade19_1",
         "Swiftstriker19_1"
       ],
-      "games_count": 46452,
+      "games_count": 56378,
       "avg_placement": 4.69,
       "top4_rate_pct": 47.39,
-      "win_rate_pct": 8.06,
-      "pick_rate_pct": 3.61,
-      "difficulty": -0.034,
+      "win_rate_pct": 8.09,
+      "pick_rate_pct": 3.39,
+      "difficulty": -0.022,
       "levelling": "Standard",
       "top_builds": [
         {
-          "unit": "Zac",
-          "items": [
-            "SpiritVisage",
-            "SunfireCape",
-            "WarmogsArmor"
-          ],
-          "avg_placement": 3.21,
-          "place_change": -1.46,
-          "count": 19
-        },
-        {
           "unit": "Graves",
           "items": [
-            "Bloodthirster",
-            "EdgeOfNight",
+            "HandOfJustice",
+            "StrikersFlail",
             "Swiftstriker19_Emblem"
           ],
-          "avg_placement": 3.59,
-          "place_change": -1.08,
-          "count": 75
+          "avg_placement": 3.47,
+          "place_change": -1.21,
+          "count": 34
+        },
+        {
+          "unit": "Zac",
+          "items": [
+            "Evenshroud",
+            "GargoyleStoneplate",
+            "WarmogsArmor"
+          ],
+          "avg_placement": 3.42,
+          "place_change": -1.25,
+          "count": 64
         },
         {
           "unit": "Kayle",
           "items": [
+            "ArchangelsStaff",
             "GuinsoosRageblade",
-            "RabadonsDeathcap",
-            "RedBuff"
+            "HextechGunblade"
           ],
-          "avg_placement": 3.76,
-          "place_change": -0.91,
-          "count": 92
+          "avg_placement": 3.57,
+          "place_change": -1.11,
+          "count": 46
         },
         {
           "unit": "Yorick",
@@ -2782,84 +2853,82 @@
             "SpiritVisage",
             "WarmogsArmor"
           ],
-          "avg_placement": 4.19,
-          "place_change": -0.48,
-          "count": 68
+          "avg_placement": 4.08,
+          "place_change": -0.59,
+          "count": 73
         }
       ]
     },
     {
-      "cluster_id": "430037",
-      "name": "Renegade, Qiyana",
+      "cluster_id": "430033",
+      "name": "Renegade, Graves",
       "units": [
         "Aurora",
-        "Ekko",
         "Evelynn",
-        "Gragas",
         "Graves",
-        "KSante",
-        "Kennen",
-        "Qiyana"
+        "Pyke",
+        "Samira",
+        "Taric",
+        "Vi",
+        "Yorick",
+        "Zac"
       ],
       "traits": [
-        "Bodyguard19_1",
-        "Heartsteel19_1",
-        "Juggernaut19_1",
-        "KDA19_2",
-        "Renegade19_3",
-        "TrueDamage19_1"
+        "Juggernaut19_2",
+        "OceanSong19_1",
+        "Renegade19_4"
       ],
-      "games_count": 39564,
-      "avg_placement": 4.7,
-      "top4_rate_pct": 47.57,
-      "win_rate_pct": 9.37,
-      "pick_rate_pct": 3.07,
-      "difficulty": 0.066,
-      "levelling": "lvl 6",
+      "games_count": 78357,
+      "avg_placement": 4.73,
+      "top4_rate_pct": 45.78,
+      "win_rate_pct": 12.59,
+      "pick_rate_pct": 4.71,
+      "difficulty": -0.019,
+      "levelling": "Fast 8",
       "top_builds": [
         {
-          "unit": "Qiyana",
-          "items": [
-            "EdgeOfNight",
-            "HandOfJustice",
-            "HandOfJustice"
-          ],
-          "avg_placement": 3.99,
-          "place_change": -0.64,
-          "count": 434
-        },
-        {
-          "unit": "Samira",
-          "items": [
-            "Deathblade",
-            "InfinityEdge",
-            "LastWhisper"
-          ],
-          "avg_placement": 3.54,
-          "place_change": -1.1,
-          "count": 168
-        },
-        {
-          "unit": "Evelynn",
+          "unit": "Graves",
           "items": [
             "HandOfJustice",
-            "RabadonsDeathcap",
-            "StrikersFlail"
+            "StrikersFlail",
+            "TitansResolve"
           ],
-          "avg_placement": 3.02,
-          "place_change": -1.62,
-          "count": 56
+          "avg_placement": 3.48,
+          "place_change": -1.21,
+          "count": 33
         },
         {
-          "unit": "Gragas",
+          "unit": "Aurora",
           "items": [
-            "Evenshroud",
+            "ArchangelsStaff",
+            "Morellonomicon",
+            "SpearOfShojin"
+          ],
+          "avg_placement": 3.35,
+          "place_change": -1.34,
+          "count": 43
+        },
+        {
+          "unit": "Zac",
+          "items": [
             "GargoyleStoneplate",
-            "SunfireCape"
+            "SpiritVisage",
+            "WarmogsArmor"
           ],
-          "avg_placement": 3.0,
-          "place_change": -1.64,
-          "count": 17
+          "avg_placement": 3.74,
+          "place_change": -0.95,
+          "count": 118
+        },
+        {
+          "unit": "Pyke",
+          "items": [
+            "Bloodthirster",
+            "EdgeOfNight",
+            "InfinityEdge"
+          ],
+          "avg_placement": 3.06,
+          "place_change": -1.63,
+          "count": 68
         }
       ]
     },
@@ -2885,130 +2954,128 @@
         "Prodigy19_1",
         "TrueDamage19_2"
       ],
-      "games_count": 118933,
-      "avg_placement": 4.72,
-      "top4_rate_pct": 44.55,
-      "win_rate_pct": 11.6,
-      "pick_rate_pct": 9.24,
-      "difficulty": -0.13,
+      "games_count": 155362,
+      "avg_placement": 4.73,
+      "top4_rate_pct": 44.44,
+      "win_rate_pct": 11.47,
+      "pick_rate_pct": 9.35,
+      "difficulty": -0.14,
       "levelling": "Fast 9",
       "top_builds": [
         {
           "unit": "Xayah",
           "items": [
-            "BlueBuff",
+            "GuinsoosRageblade",
             "Heavenscale19_DangerousItem",
             "InfinityEdge"
           ],
-          "avg_placement": 3.31,
-          "place_change": -1.29,
-          "count": 32
+          "avg_placement": 3.53,
+          "place_change": -1.08,
+          "count": 62
         },
         {
           "unit": "Wukong",
           "items": [
-            "Evenshroud",
+            "Frontman19_Emblem",
             "GargoyleStoneplate",
-            "WarmogsArmor"
+            "SpiritVisage"
           ],
-          "avg_placement": 3.56,
-          "place_change": -1.04,
-          "count": 94
+          "avg_placement": 3.35,
+          "place_change": -1.26,
+          "count": 40
         },
         {
           "unit": "LeeSin",
           "items": [
             "Bloodthirster",
-            "SteraksGage",
+            "Heavenscale19_HeavenlyPrayer",
             "TitansResolve"
           ],
-          "avg_placement": 2.76,
-          "place_change": -1.84,
-          "count": 59
+          "avg_placement": 2.69,
+          "place_change": -1.92,
+          "count": 55
         },
         {
           "unit": "Janna",
           "items": [
-            "BlueBuff",
             "Heavenscale19_DangerousItem",
-            "JeweledGauntlet"
+            "JeweledGauntlet",
+            "SpearOfShojin"
           ],
-          "avg_placement": 3.26,
-          "place_change": -1.34,
-          "count": 43
+          "avg_placement": 3.19,
+          "place_change": -1.43,
+          "count": 27
         }
       ]
     },
     {
-      "cluster_id": "430033",
-      "name": "Renegade, Graves",
+      "cluster_id": "430045",
+      "name": "OceanSong, Zac, Syndra",
       "units": [
-        "Aurora",
-        "Evelynn",
+        "Ashe",
         "Graves",
-        "Pyke",
-        "Qiyana",
+        "Renekton",
+        "Syndra",
+        "Taliyah",
         "Taric",
-        "Vi",
-        "Yorick",
-        "Zac"
+        "Zac",
+        "Zoe"
       ],
       "traits": [
-        "Juggernaut19_2",
-        "OceanSong19_1",
-        "Renegade19_4"
+        "Juggernaut19_1",
+        "OceanSong19_3"
       ],
-      "games_count": 60628,
-      "avg_placement": 4.74,
-      "top4_rate_pct": 45.64,
-      "win_rate_pct": 12.64,
-      "pick_rate_pct": 4.71,
-      "difficulty": 0.012,
-      "levelling": "Fast 9",
+      "games_count": 156930,
+      "avg_placement": 4.77,
+      "top4_rate_pct": 46.68,
+      "win_rate_pct": 5.7,
+      "pick_rate_pct": 9.44,
+      "difficulty": -0.346,
+      "levelling": "Standard",
       "top_builds": [
-        {
-          "unit": "Graves",
-          "items": [
-            "GiantSlayer",
-            "HandOfJustice",
-            "StrikersFlail"
-          ],
-          "avg_placement": 3.53,
-          "place_change": -1.12,
-          "count": 32
-        },
-        {
-          "unit": "Aurora",
-          "items": [
-            "Morellonomicon",
-            "RabadonsDeathcap",
-            "SpearOfShojin"
-          ],
-          "avg_placement": 3.58,
-          "place_change": -1.07,
-          "count": 98
-        },
-        {
-          "unit": "Pyke",
-          "items": [
-            "Bloodthirster",
-            "EdgeOfNight",
-            "InfinityEdge"
-          ],
-          "avg_placement": 2.96,
-          "place_change": -1.7,
-          "count": 68
-        },
         {
           "unit": "Zac",
           "items": [
-            "Evenshroud",
-            "SpiritVisage",
+            "GargoyleStoneplate",
+            "SteadfastHeart",
             "WarmogsArmor"
           ],
-          "avg_placement": 2.64,
-          "place_change": -2.02,
-          "count": 22
+          "avg_placement": 3.54,
+          "place_change": -1.01,
+          "count": 107
+        },
+        {
+          "unit": "Ashe",
+          "items": [
+            "Deathblade",
+            "GuinsoosRageblade",
+            "KrakensFury"
+          ],
+          "avg_placement": 3.58,
+          "place_change": -0.97,
+          "count": 359
+        },
+        {
+          "unit": "Syndra",
+          "items": [
+            "BlueBuff",
+            "HextechGunblade",
+            "JeweledGauntlet"
+          ],
+          "avg_placement": 3.66,
+          "place_change": -0.89,
+          "count": 130
+        },
+        {
+          "unit": "Taliyah",
+          "items": [
+            "ArchangelsStaff",
+            "BlueBuff",
+            "JeweledGauntlet"
+          ],
+          "avg_placement": 3.59,
+          "place_change": -0.96,
+          "count": 102
         }
       ]
     },
@@ -3031,12 +3098,12 @@
         "OceanSong19_1",
         "Pentakill19_1"
       ],
-      "games_count": 14985,
-      "avg_placement": 4.77,
-      "top4_rate_pct": 45.59,
-      "win_rate_pct": 8.12,
-      "pick_rate_pct": 1.16,
-      "difficulty": -0.014,
+      "games_count": 19117,
+      "avg_placement": 4.79,
+      "top4_rate_pct": 45.25,
+      "win_rate_pct": 7.87,
+      "pick_rate_pct": 1.15,
+      "difficulty": -0.001,
       "levelling": "lvl 6",
       "top_builds": [
         {
@@ -3046,9 +3113,9 @@
             "SpearOfShojin",
             "StrikersFlail"
           ],
-          "avg_placement": 3.98,
-          "place_change": -0.73,
-          "count": 312
+          "avg_placement": 4.09,
+          "place_change": -0.64,
+          "count": 359
         },
         {
           "unit": "Annie",
@@ -3057,9 +3124,9 @@
             "ProtectorsVow",
             "WarmogsArmor"
           ],
-          "avg_placement": 3.67,
-          "place_change": -1.03,
-          "count": 126
+          "avg_placement": 3.59,
+          "place_change": -1.14,
+          "count": 123
         },
         {
           "unit": "Seraphine19_Indie",
@@ -3068,9 +3135,9 @@
             "SpearOfShojin",
             "VoidStaff"
           ],
-          "avg_placement": 3.17,
-          "place_change": -1.54,
-          "count": 132
+          "avg_placement": 3.29,
+          "place_change": -1.44,
+          "count": 160
         },
         {
           "unit": "Olaf",
@@ -3079,80 +3146,86 @@
             "SpiritVisage",
             "WarmogsArmor"
           ],
-          "avg_placement": 4.64,
-          "place_change": -0.07,
-          "count": 11
+          "avg_placement": 4.6,
+          "place_change": -0.13,
+          "count": 10
         }
       ]
     },
     {
-      "cluster_id": "430045",
-      "name": "OceanSong, Zac, Syndra",
+      "cluster_id": "430044",
+      "name": "DemonVision, Aurora",
       "units": [
-        "Ashe",
-        "Graves",
-        "Renekton",
-        "Syndra",
-        "Taliyah",
-        "Taric",
-        "Zac",
-        "Zoe"
+        "Alistar",
+        "Aurora",
+        "Bard",
+        "Galio",
+        "Locke",
+        "Mel",
+        "Pyke",
+        "Swain"
       ],
       "traits": [
-        "Juggernaut19_1",
-        "OceanSong19_3"
+        "Alistar19_UniqueTrait_1",
+        "Arcanist19_1",
+        "DemonVision19_1",
+        "Frontman19_1",
+        "Jazz19_1",
+        "Renegade19_1",
+        "RnB19_1",
+        "Swiftstriker19_1"
       ],
-      "games_count": 122810,
-      "avg_placement": 4.77,
-      "top4_rate_pct": 46.68,
-      "win_rate_pct": 5.75,
-      "pick_rate_pct": 9.54,
-      "difficulty": -0.339,
-      "levelling": "Standard",
+      "games_count": 157659,
+      "avg_placement": 4.81,
+      "top4_rate_pct": 45.35,
+      "win_rate_pct": 9.04,
+      "pick_rate_pct": 9.48,
+      "difficulty": 0.17,
+      "levelling": "Fast 8",
       "top_builds": [
         {
-          "unit": "Zac",
+          "unit": "Aurora",
           "items": [
-            "DragonsClaw",
-            "GargoyleStoneplate",
-            "SpiritVisage"
+            "JeweledGauntlet",
+            "RabadonsDeathcap",
+            "SpearOfShojin"
           ],
-          "avg_placement": 3.53,
-          "place_change": -1.03,
-          "count": 98
+          "avg_placement": 3.99,
+          "place_change": -0.65,
+          "count": 916
         },
         {
-          "unit": "Ashe",
+          "unit": "Alistar",
           "items": [
-            "Deathblade",
-            "GuinsoosRageblade",
-            "KrakensFury"
+            "ProtectorsVow",
+            "ProtectorsVow",
+            "ProtectorsVow"
           ],
           "avg_placement": 3.6,
-          "place_change": -0.96,
-          "count": 401
+          "place_change": -1.04,
+          "count": 1755
         },
         {
-          "unit": "Syndra",
+          "unit": "Locke",
           "items": [
-            "BlueBuff",
-            "HextechGunblade",
+            "EdgeOfNight",
+            "IonicSpark",
             "JeweledGauntlet"
           ],
-          "avg_placement": 3.68,
-          "place_change": -0.88,
-          "count": 133
+          "avg_placement": 3.44,
+          "place_change": -1.2,
+          "count": 78
         },
         {
-          "unit": "Taliyah",
+          "unit": "Bard",
           "items": [
-            "BlueBuff",
             "JeweledGauntlet",
-            "RabadonsDeathcap"
+            "NashorsTooth",
+            "StrikersFlail"
           ],
-          "avg_placement": 3.62,
-          "place_change": -0.94,
-          "count": 167
+          "avg_placement": 4.29,
+          "place_change": -0.35,
+          "count": 185
         }
       ]
     },
@@ -3183,12 +3256,12 @@
         "Swiftstriker19_2",
         "Zeri19_UniqueTrait_1"
       ],
-      "games_count": 776772,
-      "avg_placement": 4.82,
-      "top4_rate_pct": 43.89,
-      "win_rate_pct": 16.7,
-      "pick_rate_pct": 60.34,
-      "difficulty": 0.213,
+      "games_count": 1007459,
+      "avg_placement": 4.83,
+      "top4_rate_pct": 43.71,
+      "win_rate_pct": 16.58,
+      "pick_rate_pct": 60.6,
+      "difficulty": 0.216,
       "levelling": "Fast 9",
       "top_builds": [
         {
@@ -3198,9 +3271,9 @@
             "LastWhisper",
             "SpearOfShojin"
           ],
-          "avg_placement": 4.02,
-          "place_change": -0.76,
-          "count": 21143
+          "avg_placement": 4.09,
+          "place_change": -0.68,
+          "count": 23811
         },
         {
           "unit": "DrMundo",
@@ -3209,18 +3282,18 @@
             "SpiritVisage",
             "WarmogsArmor"
           ],
-          "avg_placement": 3.36,
-          "place_change": -1.42,
-          "count": 3677
+          "avg_placement": 3.43,
+          "place_change": -1.34,
+          "count": 4074
         },
         {
           "unit": "Bard",
           "items": [
-            "TacticiansCrown"
+            "Component_RecurveBow"
           ],
-          "avg_placement": 3.47,
-          "place_change": -1.3,
-          "count": 465
+          "avg_placement": 3.64,
+          "place_change": -1.13,
+          "count": 725
         },
         {
           "unit": "Vi",
@@ -3229,86 +3302,9 @@
             "SteraksGage",
             "TitansResolve"
           ],
-          "avg_placement": 3.38,
-          "place_change": -1.4,
-          "count": 1644
-        }
-      ]
-    },
-    {
-      "cluster_id": "430044",
-      "name": "DemonVision, Aurora",
-      "units": [
-        "Alistar",
-        "Aurora",
-        "Bard",
-        "Galio",
-        "Locke",
-        "Mel",
-        "Pyke",
-        "Swain"
-      ],
-      "traits": [
-        "Alistar19_UniqueTrait_1",
-        "Arcanist19_1",
-        "DemonVision19_1",
-        "Frontman19_1",
-        "Jazz19_1",
-        "Renegade19_1",
-        "RnB19_1",
-        "Swiftstriker19_1"
-      ],
-      "games_count": 128477,
-      "avg_placement": 4.83,
-      "top4_rate_pct": 44.92,
-      "win_rate_pct": 8.97,
-      "pick_rate_pct": 9.98,
-      "difficulty": 0.156,
-      "levelling": "Fast 8",
-      "top_builds": [
-        {
-          "unit": "Aurora",
-          "items": [
-            "Morellonomicon",
-            "SpearOfShojin",
-            "VoidStaff"
-          ],
-          "avg_placement": 4.22,
-          "place_change": -0.49,
-          "count": 1454
-        },
-        {
-          "unit": "Alistar",
-          "items": [
-            "ProtectorsVow",
-            "ProtectorsVow",
-            "ProtectorsVow"
-          ],
-          "avg_placement": 3.68,
-          "place_change": -1.03,
-          "count": 1371
-        },
-        {
-          "unit": "Locke",
-          "items": [
-            "EdgeOfNight",
-            "HandOfJustice",
-            "JeweledGauntlet"
-          ],
-          "avg_placement": 4.31,
-          "place_change": -0.41,
-          "count": 1631
-        },
-        {
-          "unit": "Bard",
-          "items": [
-            "JeweledGauntlet",
-            "NashorsTooth",
-            "StrikersFlail"
-          ],
-          "avg_placement": 4.31,
-          "place_change": -0.41,
-          "count": 176
+          "avg_placement": 3.44,
+          "place_change": -1.33,
+          "count": 1745
         }
       ]
     },
@@ -3337,56 +3333,56 @@
         "Mosher19_1",
         "TrueDamage19_2"
       ],
-      "games_count": 84009,
+      "games_count": 108591,
       "avg_placement": 4.85,
-      "top4_rate_pct": 43.25,
-      "win_rate_pct": 10.32,
+      "top4_rate_pct": 43.08,
+      "win_rate_pct": 10.31,
       "pick_rate_pct": 6.53,
-      "difficulty": -0.093,
+      "difficulty": -0.106,
       "levelling": "Fast 9",
       "top_builds": [
         {
           "unit": "Yasuo",
           "items": [
             "Bloodthirster",
-            "SteraksGage",
+            "EdgeOfNight",
             "TitansResolve"
           ],
-          "avg_placement": 4.47,
-          "place_change": -0.23,
-          "count": 582
+          "avg_placement": 4.27,
+          "place_change": -0.47,
+          "count": 138
         },
         {
           "unit": "Akali_TrueDamage",
           "items": [
             "HandOfJustice",
-            "HandOfJustice",
+            "IonicSpark",
             "JeweledGauntlet"
           ],
-          "avg_placement": 3.4,
-          "place_change": -1.3,
-          "count": 40
+          "avg_placement": 3.56,
+          "place_change": -1.17,
+          "count": 50
         },
         {
           "unit": "Yone",
           "items": [
-            "Bloodthirster",
+            "HandOfJustice",
             "SteraksGage",
-            "TrueDamage19_Emblem"
+            "TitansResolve"
           ],
-          "avg_placement": 3.76,
-          "place_change": -0.94,
-          "count": 29
+          "avg_placement": 3.57,
+          "place_change": -1.16,
+          "count": 21
         },
         {
           "unit": "Ekko",
           "items": [
-            "DragonsClaw",
+            "GargoyleStoneplate",
             "GargoyleStoneplate",
             "SpiritVisage"
           ],
           "avg_placement": 3.85,
-          "place_change": -0.85,
+          "place_change": -0.89,
           "count": 26
         }
       ]
@@ -3410,12 +3406,12 @@
         "Manager19_1",
         "Mosher19_1"
       ],
-      "games_count": 335459,
+      "games_count": 422043,
       "avg_placement": 4.88,
-      "top4_rate_pct": 43.1,
-      "win_rate_pct": 6.7,
-      "pick_rate_pct": 26.06,
-      "difficulty": -0.272,
+      "top4_rate_pct": 43.13,
+      "win_rate_pct": 6.72,
+      "pick_rate_pct": 25.39,
+      "difficulty": -0.277,
       "levelling": "Standard",
       "top_builds": [
         {
@@ -3426,8 +3422,8 @@
             "JeweledGauntlet"
           ],
           "avg_placement": 4.09,
-          "place_change": -0.67,
-          "count": 412
+          "place_change": -0.69,
+          "count": 375
         },
         {
           "unit": "Aphelios",
@@ -3436,9 +3432,9 @@
             "InfinityEdge",
             "LastWhisper"
           ],
-          "avg_placement": 3.72,
-          "place_change": -1.04,
-          "count": 2259
+          "avg_placement": 3.85,
+          "place_change": -0.92,
+          "count": 2083
         },
         {
           "unit": "Yone",
@@ -3447,20 +3443,20 @@
             "SteraksGage",
             "TitansResolve"
           ],
-          "avg_placement": 4.14,
+          "avg_placement": 4.16,
           "place_change": -0.62,
-          "count": 1770
+          "count": 1552
         },
         {
           "unit": "KSante",
           "items": [
             "GargoyleStoneplate",
-            "ProtectorsVow",
+            "SpiritVisage",
             "WarmogsArmor"
           ],
-          "avg_placement": 4.12,
-          "place_change": -0.65,
-          "count": 521
+          "avg_placement": 4.32,
+          "place_change": -0.46,
+          "count": 1202
         }
       ]
     },
@@ -3491,57 +3487,57 @@
         "Swiftstriker19_1",
         "Zeri19_UniqueTrait_1"
       ],
-      "games_count": 58812,
-      "avg_placement": 4.98,
-      "top4_rate_pct": 39.84,
-      "win_rate_pct": 12.54,
-      "pick_rate_pct": 4.57,
-      "difficulty": -0.049,
+      "games_count": 76731,
+      "avg_placement": 4.99,
+      "top4_rate_pct": 39.78,
+      "win_rate_pct": 12.49,
+      "pick_rate_pct": 4.62,
+      "difficulty": -0.096,
       "levelling": "Fast 9",
       "top_builds": [
         {
           "unit": "Mel",
           "items": [
             "JeweledGauntlet",
-            "NashorsTooth",
-            "RedBuff"
+            "Morellonomicon",
+            "NashorsTooth"
           ],
-          "avg_placement": 2.54,
-          "place_change": -2.37,
-          "count": 13
+          "avg_placement": 3.38,
+          "place_change": -1.58,
+          "count": 21
         },
         {
           "unit": "Rell",
           "items": [
             "GargoyleStoneplate",
-            "ProtectorsVow",
+            "SunfireCape",
             "WarmogsArmor"
           ],
-          "avg_placement": 3.45,
-          "place_change": -1.46,
-          "count": 38
+          "avg_placement": 3.68,
+          "place_change": -1.28,
+          "count": 60
         },
         {
           "unit": "DrMundo",
           "items": [
-            "BrambleVest",
-            "DragonsClaw",
+            "GargoyleStoneplate",
+            "SunfireCape",
             "WarmogsArmor"
           ],
-          "avg_placement": 2.5,
-          "place_change": -2.41,
-          "count": 12
+          "avg_placement": 2.84,
+          "place_change": -2.12,
+          "count": 25
         },
         {
-          "unit": "Zeri",
+          "unit": "Sona",
           "items": [
-            "Deathblade",
-            "GuinsoosRageblade",
-            "InfinityEdge"
+            "AdaptiveHelm",
+            "BlueBuff",
+            "JeweledGauntlet"
           ],
-          "avg_placement": 3.28,
-          "place_change": -1.63,
-          "count": 18
+          "avg_placement": 3.0,
+          "place_change": -1.97,
+          "count": 119
         }
       ]
     },
@@ -3567,12 +3563,12 @@
         "Manager19_2",
         "Prodigy19_4"
       ],
-      "games_count": 43581,
-      "avg_placement": 5.07,
-      "top4_rate_pct": 39.23,
-      "win_rate_pct": 9.98,
-      "pick_rate_pct": 3.39,
-      "difficulty": -0.028,
+      "games_count": 57336,
+      "avg_placement": 5.08,
+      "top4_rate_pct": 39.21,
+      "win_rate_pct": 9.89,
+      "pick_rate_pct": 3.45,
+      "difficulty": -0.047,
       "levelling": "Standard",
       "top_builds": [
         {
@@ -3580,44 +3576,44 @@
           "items": [
             "GiantSlayer",
             "JeweledGauntlet",
-            "Morellonomicon"
+            "RabadonsDeathcap"
           ],
-          "avg_placement": 3.25,
-          "place_change": -1.79,
-          "count": 12
+          "avg_placement": 3.56,
+          "place_change": -1.56,
+          "count": 16
         },
         {
           "unit": "Malzahar",
           "items": [
-            "ArchangelsStaff",
             "GiantSlayer",
-            "HextechGunblade"
+            "HextechGunblade",
+            "JeweledGauntlet"
           ],
-          "avg_placement": 2.91,
-          "place_change": -2.13,
-          "count": 11
+          "avg_placement": 3.0,
+          "place_change": -2.12,
+          "count": 19
         },
         {
           "unit": "Leona",
           "items": [
             "GargoyleStoneplate",
-            "IonicSpark",
+            "SunfireCape",
             "WarmogsArmor"
           ],
-          "avg_placement": 3.38,
-          "place_change": -1.67,
-          "count": 16
+          "avg_placement": 3.89,
+          "place_change": -1.23,
+          "count": 36
         },
         {
           "unit": "DrMundo",
           "items": [
-            "BrambleVest",
             "GargoyleStoneplate",
+            "SunfireCape",
             "WarmogsArmor"
           ],
-          "avg_placement": 2.76,
-          "place_change": -2.28,
-          "count": 17
+          "avg_placement": 3.08,
+          "place_change": -2.04,
+          "count": 24
         }
       ]
     },
@@ -3642,12 +3638,12 @@
         "MissFortune19_UniqueTrait_1",
         "TrueDamage19_2"
       ],
-      "games_count": 115223,
-      "avg_placement": 5.13,
-      "top4_rate_pct": 37.96,
+      "games_count": 151836,
+      "avg_placement": 5.14,
+      "top4_rate_pct": 37.84,
       "win_rate_pct": 7.01,
-      "pick_rate_pct": 8.95,
-      "difficulty": -0.157,
+      "pick_rate_pct": 9.13,
+      "difficulty": -0.156,
       "levelling": "lvl 7",
       "top_builds": [
         {
@@ -3657,9 +3653,9 @@
             "GuinsoosRageblade",
             "LastWhisper"
           ],
-          "avg_placement": 3.35,
-          "place_change": -1.59,
-          "count": 31
+          "avg_placement": 3.57,
+          "place_change": -1.37,
+          "count": 30
         },
         {
           "unit": "Ekko",
@@ -3668,20 +3664,20 @@
             "SunfireCape",
             "WarmogsArmor"
           ],
-          "avg_placement": 4.34,
-          "place_change": -0.6,
-          "count": 260
+          "avg_placement": 4.26,
+          "place_change": -0.68,
+          "count": 243
         },
         {
           "unit": "Akali_TrueDamage",
           "items": [
-            "EdgeOfNight",
             "HandOfJustice",
+            "HextechGunblade",
             "JeweledGauntlet"
           ],
-          "avg_placement": 3.72,
-          "place_change": -1.22,
-          "count": 229
+          "avg_placement": 2.92,
+          "place_change": -2.02,
+          "count": 36
         },
         {
           "unit": "Yasuo",
@@ -3690,9 +3686,9 @@
             "SteraksGage",
             "TitansResolve"
           ],
-          "avg_placement": 4.17,
-          "place_change": -0.77,
-          "count": 263
+          "avg_placement": 4.19,
+          "place_change": -0.75,
+          "count": 231
         }
       ]
     },
@@ -3715,35 +3711,35 @@
         "Illbeats19_3",
         "Nunu19_UniqueTrait_1"
       ],
-      "games_count": 31436,
+      "games_count": 40162,
       "avg_placement": 5.15,
-      "top4_rate_pct": 37.15,
-      "win_rate_pct": 8.46,
-      "pick_rate_pct": 2.44,
-      "difficulty": -0.128,
-      "levelling": "Fast 9",
+      "top4_rate_pct": 37.06,
+      "win_rate_pct": 8.33,
+      "pick_rate_pct": 2.42,
+      "difficulty": -0.109,
+      "levelling": "Fast 8",
       "top_builds": [
         {
           "unit": "Yuumi",
           "items": [
             "JeweledGauntlet",
-            "Morellonomicon",
-            "VoidStaff"
+            "NashorsTooth",
+            "RabadonsDeathcap"
           ],
-          "avg_placement": 3.18,
-          "place_change": -1.84,
-          "count": 17
+          "avg_placement": 3.65,
+          "place_change": -1.39,
+          "count": 20
         },
         {
           "unit": "Jhin",
           "items": [
-            "InfinityEdge",
-            "LastWhisper",
-            "StrikersFlail"
+            "GiantSlayer",
+            "GuinsoosRageblade",
+            "InfinityEdge"
           ],
-          "avg_placement": 3.44,
-          "place_change": -1.58,
-          "count": 16
+          "avg_placement": 3.78,
+          "place_change": -1.26,
+          "count": 32
         },
         {
           "unit": "Braum",
@@ -3753,7 +3749,7 @@
             "WarmogsArmor"
           ],
           "avg_placement": 4.1,
-          "place_change": -0.92,
+          "place_change": -0.94,
           "count": 10
         },
         {
@@ -3763,9 +3759,9 @@
             "SpiritVisage",
             "WarmogsArmor"
           ],
-          "avg_placement": 4.2,
-          "place_change": -0.82,
-          "count": 30
+          "avg_placement": 3.81,
+          "place_change": -1.23,
+          "count": 27
         }
       ]
     },
@@ -3790,12 +3786,12 @@
         "Jazz19_1",
         "Virtuosos19_1"
       ],
-      "games_count": 73391,
-      "avg_placement": 5.18,
-      "top4_rate_pct": 38.58,
-      "win_rate_pct": 4.89,
-      "pick_rate_pct": 5.7,
-      "difficulty": 0.002,
+      "games_count": 92099,
+      "avg_placement": 5.2,
+      "top4_rate_pct": 38.18,
+      "win_rate_pct": 4.83,
+      "pick_rate_pct": 5.54,
+      "difficulty": 0.006,
       "levelling": "lvl 6",
       "top_builds": [
         {
@@ -3805,9 +3801,9 @@
             "InfinityEdge",
             "StrikersFlail"
           ],
-          "avg_placement": 4.05,
-          "place_change": -0.99,
-          "count": 1814
+          "avg_placement": 4.11,
+          "place_change": -0.98,
+          "count": 1649
         },
         {
           "unit": "Lucian",
@@ -3816,9 +3812,9 @@
             "RedBuff",
             "SpearOfShojin"
           ],
-          "avg_placement": 3.63,
+          "avg_placement": 3.68,
           "place_change": -1.41,
-          "count": 812
+          "count": 722
         },
         {
           "unit": "Nasus",
@@ -3827,9 +3823,9 @@
             "GargoyleStoneplate",
             "WarmogsArmor"
           ],
-          "avg_placement": 3.95,
-          "place_change": -1.08,
-          "count": 981
+          "avg_placement": 4.07,
+          "place_change": -1.02,
+          "count": 931
         },
         {
           "unit": "KSante",
@@ -3838,9 +3834,9 @@
             "GargoyleStoneplate",
             "WarmogsArmor"
           ],
-          "avg_placement": 4.21,
-          "place_change": -0.83,
-          "count": 29
+          "avg_placement": 3.88,
+          "place_change": -1.22,
+          "count": 24
         }
       ]
     },
@@ -3868,57 +3864,57 @@
         "RnB19_2",
         "TwistedFate19_UniqueTrait_1"
       ],
-      "games_count": 21093,
+      "games_count": 27494,
       "avg_placement": 5.24,
-      "top4_rate_pct": 36.77,
-      "win_rate_pct": 8.43,
-      "pick_rate_pct": 1.64,
-      "difficulty": -0.13,
+      "top4_rate_pct": 36.69,
+      "win_rate_pct": 8.31,
+      "pick_rate_pct": 1.65,
+      "difficulty": -0.132,
       "levelling": "Fast 9",
       "top_builds": [
         {
           "unit": "Yorick",
           "items": [
-            "DragonsClaw",
-            "SpiritVisage",
-            "SunfireCape"
+            "GargoyleStoneplate",
+            "ProtectorsVow",
+            "SpiritVisage"
           ],
-          "avg_placement": 3.6,
-          "place_change": -1.56,
-          "count": 10
+          "avg_placement": 4.1,
+          "place_change": -1.06,
+          "count": 29
         },
         {
           "unit": "Zeri",
           "items": [
-            "GuinsoosRageblade",
+            "BlueBuff",
             "InfinityEdge",
             "SpearOfShojin"
           ],
-          "avg_placement": 4.56,
-          "place_change": -0.61,
-          "count": 27
+          "avg_placement": 3.88,
+          "place_change": -1.29,
+          "count": 8
         },
         {
           "unit": "Vi",
           "items": [
             "Bloodthirster",
-            "SteraksGage",
+            "HandOfJustice",
             "TitansResolve"
           ],
-          "avg_placement": 4.14,
-          "place_change": -1.02,
-          "count": 28
+          "avg_placement": 3.9,
+          "place_change": -1.26,
+          "count": 10
         },
         {
           "unit": "MissFortune",
           "items": [
-            "Deathblade",
+            "GuinsoosRageblade",
             "InfinityEdge",
-            "SpearOfShojin"
+            "LastWhisper"
           ],
-          "avg_placement": 3.44,
-          "place_change": -1.72,
-          "count": 9
+          "avg_placement": 4.0,
+          "place_change": -1.17,
+          "count": 16
         }
       ]
     },
@@ -3941,12 +3937,12 @@
         "Swiftstriker19_4",
         "Zeri19_UniqueTrait_1"
       ],
-      "games_count": 44845,
+      "games_count": 58758,
       "avg_placement": 5.24,
-      "top4_rate_pct": 36.62,
-      "win_rate_pct": 6.52,
-      "pick_rate_pct": 3.48,
-      "difficulty": -0.145,
+      "top4_rate_pct": 36.78,
+      "win_rate_pct": 6.6,
+      "pick_rate_pct": 3.53,
+      "difficulty": -0.13,
       "levelling": "lvl 6",
       "top_builds": [
         {
@@ -3956,113 +3952,42 @@
             "SpearOfShojin",
             "TitansResolve"
           ],
-          "avg_placement": 3.54,
-          "place_change": -1.51,
-          "count": 162
+          "avg_placement": 3.58,
+          "place_change": -1.46,
+          "count": 205
         },
         {
           "unit": "Zeri",
           "items": [
+            "BlueBuff",
             "InfinityEdge",
-            "RedBuff",
-            "SpearOfShojin"
+            "StrikersFlail"
           ],
           "avg_placement": 3.0,
-          "place_change": -2.06,
-          "count": 25
+          "place_change": -2.03,
+          "count": 13
         },
         {
           "unit": "Kayle",
           "items": [
+            "ArchangelsStaff",
             "GuinsoosRageblade",
-            "RabadonsDeathcap",
             "VoidStaff"
           ],
-          "avg_placement": 3.69,
-          "place_change": -1.37,
-          "count": 16
+          "avg_placement": 3.47,
+          "place_change": -1.57,
+          "count": 15
         },
         {
           "unit": "Leona",
           "items": [
-            "DragonsClaw",
             "GargoyleStoneplate",
-            "SpiritVisage"
+            "SunfireCape",
+            "WarmogsArmor"
           ],
-          "avg_placement": 3.55,
-          "place_change": -1.5,
-          "count": 20
-        }
-      ]
-    },
-    {
-      "cluster_id": "430051",
-      "name": "IonicSpark, Lux",
-      "units": [
-        "Annie",
-        "Briar",
-        "Elise",
-        "Gwen",
-        "Jinx",
-        "Lux",
-        "Tibbers",
-        "Yunara"
-      ],
-      "traits": [
-        "Gwen19_UniqueTrait_1",
-        "IonicSpark19_3"
-      ],
-      "games_count": 34369,
-      "avg_placement": 5.26,
-      "top4_rate_pct": 36.36,
-      "win_rate_pct": 3.86,
-      "pick_rate_pct": 2.67,
-      "difficulty": -0.113,
-      "levelling": "lvl 6",
-      "top_builds": [
-        {
-          "unit": "Lux",
-          "items": [
-            "JeweledGauntlet",
-            "RabadonsDeathcap",
-            "StrikersFlail"
-          ],
-          "avg_placement": 3.63,
-          "place_change": -1.51,
-          "count": 70
-        },
-        {
-          "unit": "Annie",
-          "items": [
-            "Crownguard",
-            "GargoyleStoneplate",
-            "SpiritVisage"
-          ],
-          "avg_placement": 3.97,
-          "place_change": -1.17,
-          "count": 102
-        },
-        {
-          "unit": "Gwen",
-          "items": [
-            "GiantSlayer",
-            "HandOfJustice",
-            "JeweledGauntlet"
-          ],
-          "avg_placement": 3.5,
-          "place_change": -1.64,
-          "count": 12
-        },
-        {
-          "unit": "Jinx",
-          "items": [
-            "GuinsoosRageblade",
-            "GuinsoosRageblade",
-            "InfinityEdge"
-          ],
-          "avg_placement": 4.14,
-          "place_change": -0.99,
-          "count": 14
+          "avg_placement": 3.68,
+          "place_change": -1.35,
+          "count": 41
         }
       ]
     },
@@ -4085,12 +4010,12 @@
         "Rell19_UniqueTrait_1",
         "RnB19_2"
       ],
-      "games_count": 61718,
+      "games_count": 78903,
       "avg_placement": 5.26,
-      "top4_rate_pct": 35.55,
-      "win_rate_pct": 4.25,
-      "pick_rate_pct": 4.79,
-      "difficulty": -0.165,
+      "top4_rate_pct": 35.5,
+      "win_rate_pct": 4.24,
+      "pick_rate_pct": 4.75,
+      "difficulty": -0.149,
       "levelling": "Standard",
       "top_builds": [
         {
@@ -4100,9 +4025,9 @@
             "Morellonomicon",
             "VoidStaff"
           ],
-          "avg_placement": 3.64,
-          "place_change": -1.48,
-          "count": 22
+          "avg_placement": 3.57,
+          "place_change": -1.56,
+          "count": 23
         },
         {
           "unit": "Swain",
@@ -4111,20 +4036,20 @@
             "GargoyleStoneplate",
             "SpiritVisage"
           ],
-          "avg_placement": 4.26,
-          "place_change": -0.85,
-          "count": 50
+          "avg_placement": 4.16,
+          "place_change": -0.96,
+          "count": 44
         },
         {
           "unit": "Vladimir",
           "items": [
-            "HextechGunblade",
+            "ArchangelsStaff",
             "JeweledGauntlet",
             "SpearOfShojin"
           ],
-          "avg_placement": 3.83,
-          "place_change": -1.28,
-          "count": 24
+          "avg_placement": 3.9,
+          "place_change": -1.23,
+          "count": 39
         },
         {
           "unit": "Rell",
@@ -4133,9 +4058,9 @@
             "GargoyleStoneplate",
             "SpiritVisage"
           ],
-          "avg_placement": 3.33,
-          "place_change": -1.78,
-          "count": 21
+          "avg_placement": 3.25,
+          "place_change": -1.87,
+          "count": 20
         }
       ]
     },
@@ -4162,12 +4087,12 @@
         "OceanSong19_1",
         "Swiftstriker19_2"
       ],
-      "games_count": 18756,
+      "games_count": 23909,
       "avg_placement": 5.28,
-      "top4_rate_pct": 35.79,
-      "win_rate_pct": 4.64,
-      "pick_rate_pct": 1.46,
-      "difficulty": -0.009,
+      "top4_rate_pct": 35.78,
+      "win_rate_pct": 4.61,
+      "pick_rate_pct": 1.44,
+      "difficulty": 0.011,
       "levelling": "lvl 6",
       "top_builds": [
         {
@@ -4177,9 +4102,9 @@
             "InfinityEdge",
             "LastWhisper"
           ],
-          "avg_placement": 3.83,
-          "place_change": -1.38,
-          "count": 65
+          "avg_placement": 3.78,
+          "place_change": -1.39,
+          "count": 69
         },
         {
           "unit": "Renekton",
@@ -4188,9 +4113,9 @@
             "SunfireCape",
             "WarmogsArmor"
           ],
-          "avg_placement": 3.41,
-          "place_change": -1.8,
-          "count": 32
+          "avg_placement": 3.55,
+          "place_change": -1.62,
+          "count": 29
         },
         {
           "unit": "Jax",
@@ -4199,9 +4124,9 @@
             "SpearOfShojin",
             "TitansResolve"
           ],
-          "avg_placement": 4.09,
-          "place_change": -1.12,
-          "count": 151
+          "avg_placement": 4.1,
+          "place_change": -1.07,
+          "count": 146
         },
         {
           "unit": "Bard",
@@ -4210,9 +4135,9 @@
             "GuinsoosRageblade",
             "VoidStaff"
           ],
-          "avg_placement": 4.36,
-          "place_change": -0.85,
-          "count": 11
+          "avg_placement": 4.2,
+          "place_change": -0.97,
+          "count": 10
         }
       ]
     },
@@ -4235,12 +4160,12 @@
         "Frontman19_1",
         "Virtuosos19_3"
       ],
-      "games_count": 130645,
+      "games_count": 170807,
       "avg_placement": 5.28,
-      "top4_rate_pct": 35.25,
-      "win_rate_pct": 6.23,
-      "pick_rate_pct": 10.15,
-      "difficulty": -0.213,
+      "top4_rate_pct": 35.38,
+      "win_rate_pct": 6.21,
+      "pick_rate_pct": 10.27,
+      "difficulty": -0.162,
       "levelling": "Standard",
       "top_builds": [
         {
@@ -4248,11 +4173,11 @@
           "items": [
             "GargoyleStoneplate",
             "SpiritVisage",
-            "SunfireCape"
+            "WarmogsArmor"
           ],
-          "avg_placement": 4.41,
-          "place_change": -0.72,
-          "count": 275
+          "avg_placement": 4.61,
+          "place_change": -0.52,
+          "count": 565
         },
         {
           "unit": "Jhin",
@@ -4261,20 +4186,20 @@
             "GiantSlayer",
             "GuinsoosRageblade"
           ],
-          "avg_placement": 4.08,
-          "place_change": -1.05,
-          "count": 133
+          "avg_placement": 4.0,
+          "place_change": -1.14,
+          "count": 142
         },
         {
           "unit": "Vladimir",
           "items": [
+            "BlueBuff",
             "JeweledGauntlet",
-            "RabadonsDeathcap",
             "SpearOfShojin"
           ],
-          "avg_placement": 3.69,
-          "place_change": -1.44,
-          "count": 80
+          "avg_placement": 3.61,
+          "place_change": -1.52,
+          "count": 44
         },
         {
           "unit": "RenataGlasc",
@@ -4283,9 +4208,80 @@
             "HextechGunblade",
             "JeweledGauntlet"
           ],
-          "avg_placement": 4.24,
-          "place_change": -0.89,
-          "count": 58
+          "avg_placement": 3.96,
+          "place_change": -1.18,
+          "count": 50
+        }
+      ]
+    },
+    {
+      "cluster_id": "430051",
+      "name": "IonicSpark, Lux",
+      "units": [
+        "Annie",
+        "Briar",
+        "Elise",
+        "Gwen",
+        "Jinx",
+        "Lux",
+        "Tibbers",
+        "Yunara"
+      ],
+      "traits": [
+        "Gwen19_UniqueTrait_1",
+        "IonicSpark19_3"
+      ],
+      "games_count": 43262,
+      "avg_placement": 5.29,
+      "top4_rate_pct": 35.8,
+      "win_rate_pct": 3.83,
+      "pick_rate_pct": 2.6,
+      "difficulty": -0.116,
+      "levelling": "lvl 6",
+      "top_builds": [
+        {
+          "unit": "Lux",
+          "items": [
+            "ArchangelsStaff",
+            "GiantSlayer",
+            "JeweledGauntlet"
+          ],
+          "avg_placement": 3.25,
+          "place_change": -1.87,
+          "count": 12
+        },
+        {
+          "unit": "Annie",
+          "items": [
+            "Crownguard",
+            "GargoyleStoneplate",
+            "GargoyleStoneplate"
+          ],
+          "avg_placement": 3.18,
+          "place_change": -1.94,
+          "count": 11
+        },
+        {
+          "unit": "Gwen",
+          "items": [
+            "GiantSlayer",
+            "HandOfJustice",
+            "JeweledGauntlet"
+          ],
+          "avg_placement": 3.08,
+          "place_change": -2.04,
+          "count": 13
+        },
+        {
+          "unit": "Jinx",
+          "items": [
+            "GuinsoosRageblade",
+            "InfinityEdge",
+            "StrikersFlail"
+          ],
+          "avg_placement": 4.0,
+          "place_change": -1.12,
+          "count": 12
         }
       ]
     },
@@ -4295,10 +4291,10 @@
       "units": [
         "Annie",
         "Braum",
-        "Ekko",
         "Mel",
         "Taliyah",
         "Taric",
+        "Vi",
         "Yorick",
         "Yuumi",
         "Zac"
@@ -4311,46 +4307,46 @@
         "OceanSong19_1",
         "RnB19_1"
       ],
-      "games_count": 34534,
+      "games_count": 45121,
       "avg_placement": 5.31,
-      "top4_rate_pct": 37.12,
-      "win_rate_pct": 6.65,
-      "pick_rate_pct": 2.68,
-      "difficulty": 0.01,
+      "top4_rate_pct": 37.18,
+      "win_rate_pct": 6.74,
+      "pick_rate_pct": 2.71,
+      "difficulty": 0.028,
       "levelling": "Fast 9",
       "top_builds": [
         {
           "unit": "Zac",
           "items": [
-            "Crownguard",
-            "SpiritVisage",
-            "WarmogsArmor"
+            "BrambleVest",
+            "GargoyleStoneplate",
+            "SpiritVisage"
           ],
-          "avg_placement": 3.41,
-          "place_change": -1.78,
-          "count": 17
+          "avg_placement": 3.46,
+          "place_change": -1.74,
+          "count": 24
         },
         {
           "unit": "Taliyah",
           "items": [
-            "BlueBuff",
-            "HextechGunblade",
-            "JeweledGauntlet"
+            "Morellonomicon",
+            "SpearOfShojin",
+            "VoidStaff"
           ],
-          "avg_placement": 2.87,
-          "place_change": -2.33,
-          "count": 15
+          "avg_placement": 3.56,
+          "place_change": -1.64,
+          "count": 36
         },
         {
           "unit": "Vi",
           "items": [
             "Bloodthirster",
-            "EdgeOfNight",
+            "Oceansong19_Emblem",
             "TitansResolve"
           ],
-          "avg_placement": 4.0,
-          "place_change": -1.19,
-          "count": 10
+          "avg_placement": 2.25,
+          "place_change": -2.94,
+          "count": 8
         },
         {
           "unit": "Mel",
@@ -4359,9 +4355,9 @@
             "SpearOfShojin",
             "VoidStaff"
           ],
-          "avg_placement": 3.79,
-          "place_change": -1.41,
-          "count": 14
+          "avg_placement": 4.12,
+          "place_change": -1.07,
+          "count": 16
         }
       ]
     },
@@ -4385,12 +4381,12 @@
         "Mosher19_2",
         "Virtuosos19_1"
       ],
-      "games_count": 32594,
-      "avg_placement": 5.33,
-      "top4_rate_pct": 36.35,
-      "win_rate_pct": 2.28,
-      "pick_rate_pct": 2.53,
-      "difficulty": -0.052,
+      "games_count": 40208,
+      "avg_placement": 5.35,
+      "top4_rate_pct": 35.94,
+      "win_rate_pct": 2.25,
+      "pick_rate_pct": 2.42,
+      "difficulty": -0.058,
       "levelling": "lvl 5",
       "top_builds": [
         {
@@ -4400,9 +4396,9 @@
             "InfinityEdge",
             "SteraksGage"
           ],
-          "avg_placement": 4.27,
-          "place_change": -0.94,
-          "count": 490
+          "avg_placement": 4.29,
+          "place_change": -0.91,
+          "count": 494
         },
         {
           "unit": "Sett",
@@ -4411,9 +4407,9 @@
             "GargoyleStoneplate",
             "SunfireCape"
           ],
-          "avg_placement": 3.97,
-          "place_change": -1.24,
-          "count": 201
+          "avg_placement": 4.01,
+          "place_change": -1.18,
+          "count": 196
         },
         {
           "unit": "Katarina",
@@ -4423,8 +4419,8 @@
             "JeweledGauntlet"
           ],
           "avg_placement": 4.47,
-          "place_change": -0.75,
-          "count": 371
+          "place_change": -0.73,
+          "count": 364
         },
         {
           "unit": "Ezreal",
@@ -4433,9 +4429,9 @@
             "InfinityEdge",
             "SpearOfShojin"
           ],
-          "avg_placement": 4.67,
-          "place_change": -0.55,
-          "count": 15
+          "avg_placement": 4.62,
+          "place_change": -0.58,
+          "count": 13
         }
       ]
     },
@@ -4463,12 +4459,12 @@
         "RnB19_1",
         "Swiftstriker19_1"
       ],
-      "games_count": 87479,
-      "avg_placement": 5.36,
-      "top4_rate_pct": 34.53,
-      "win_rate_pct": 8.19,
-      "pick_rate_pct": 6.8,
-      "difficulty": 0.095,
+      "games_count": 108796,
+      "avg_placement": 5.38,
+      "top4_rate_pct": 34.22,
+      "win_rate_pct": 7.97,
+      "pick_rate_pct": 6.54,
+      "difficulty": 0.085,
       "levelling": "lvl 7",
       "top_builds": [
         {
@@ -4478,9 +4474,9 @@
             "JeweledGauntlet",
             "StrikersFlail"
           ],
-          "avg_placement": 3.83,
-          "place_change": -1.38,
-          "count": 1162
+          "avg_placement": 3.88,
+          "place_change": -1.37,
+          "count": 881
         },
         {
           "unit": "Amumu",
@@ -4489,9 +4485,9 @@
             "GargoyleStoneplate",
             "SpiritVisage"
           ],
-          "avg_placement": 3.67,
-          "place_change": -1.54,
-          "count": 863
+          "avg_placement": 3.65,
+          "place_change": -1.59,
+          "count": 690
         },
         {
           "unit": "Mel",
@@ -4500,9 +4496,9 @@
             "SpearOfShojin",
             "VoidStaff"
           ],
-          "avg_placement": 3.24,
-          "place_change": -1.97,
-          "count": 456
+          "avg_placement": 3.22,
+          "place_change": -2.03,
+          "count": 331
         },
         {
           "unit": "Galio",
@@ -4511,9 +4507,9 @@
             "GargoyleStoneplate",
             "WarmogsArmor"
           ],
-          "avg_placement": 4.52,
-          "place_change": -0.69,
-          "count": 29
+          "avg_placement": 4.41,
+          "place_change": -0.83,
+          "count": 34
         }
       ]
     },
@@ -4534,12 +4530,12 @@
         "Gwen19_UniqueTrait_1",
         "IonicSpark19_3"
       ],
-      "games_count": 66772,
-      "avg_placement": 5.42,
-      "top4_rate_pct": 34.86,
+      "games_count": 85169,
+      "avg_placement": 5.43,
+      "top4_rate_pct": 34.62,
       "win_rate_pct": 3.41,
-      "pick_rate_pct": 5.19,
-      "difficulty": -0.2,
+      "pick_rate_pct": 5.12,
+      "difficulty": -0.218,
       "levelling": "lvl 5",
       "top_builds": [
         {
@@ -4549,9 +4545,9 @@
             "GuinsoosRageblade",
             "KrakensFury"
           ],
-          "avg_placement": 3.86,
-          "place_change": -1.33,
-          "count": 286
+          "avg_placement": 3.99,
+          "place_change": -1.17,
+          "count": 274
         },
         {
           "unit": "Gwen",
@@ -4560,9 +4556,9 @@
             "IonicSpark",
             "JeweledGauntlet"
           ],
-          "avg_placement": 3.49,
-          "place_change": -1.7,
-          "count": 53
+          "avg_placement": 3.7,
+          "place_change": -1.46,
+          "count": 47
         },
         {
           "unit": "Annie",
@@ -4571,9 +4567,9 @@
             "SpiritVisage",
             "WarmogsArmor"
           ],
-          "avg_placement": 4.36,
-          "place_change": -0.82,
-          "count": 163
+          "avg_placement": 4.25,
+          "place_change": -0.91,
+          "count": 159
         },
         {
           "unit": "Elise",
@@ -4582,9 +4578,9 @@
             "SpiritVisage",
             "SunfireCape"
           ],
-          "avg_placement": 3.9,
-          "place_change": -1.28,
-          "count": 52
+          "avg_placement": 3.92,
+          "place_change": -1.24,
+          "count": 49
         }
       ]
     },
@@ -4611,12 +4607,12 @@
         "Jazz19_1",
         "TrueDamage19_1"
       ],
-      "games_count": 21038,
-      "avg_placement": 5.5,
-      "top4_rate_pct": 31.43,
-      "win_rate_pct": 5.36,
-      "pick_rate_pct": 1.63,
-      "difficulty": -0.037,
+      "games_count": 26361,
+      "avg_placement": 5.51,
+      "top4_rate_pct": 31.38,
+      "win_rate_pct": 5.29,
+      "pick_rate_pct": 1.59,
+      "difficulty": -0.013,
       "levelling": "lvl 7",
       "top_builds": [
         {
@@ -4626,9 +4622,20 @@
             "InfinityEdge",
             "SpearOfShojin"
           ],
-          "avg_placement": 4.14,
-          "place_change": -1.22,
-          "count": 268
+          "avg_placement": 4.27,
+          "place_change": -1.13,
+          "count": 273
+        },
+        {
+          "unit": "KSante",
+          "items": [
+            "Crownguard",
+            "GargoyleStoneplate",
+            "WarmogsArmor"
+          ],
+          "avg_placement": 4.65,
+          "place_change": -0.75,
+          "count": 151
         },
         {
           "unit": "Lucian",
@@ -4637,20 +4644,9 @@
             "RedBuff",
             "SpearOfShojin"
           ],
-          "avg_placement": 3.34,
-          "place_change": -2.02,
-          "count": 47
-        },
-        {
-          "unit": "KSante",
-          "items": [
-            "GargoyleStoneplate",
-            "ProtectorsVow",
-            "WarmogsArmor"
-          ],
-          "avg_placement": 3.18,
-          "place_change": -2.17,
-          "count": 11
+          "avg_placement": 3.73,
+          "place_change": -1.67,
+          "count": 45
         },
         {
           "unit": "Galio",
@@ -4659,8 +4655,8 @@
             "GargoyleStoneplate",
             "SpiritVisage"
           ],
-          "avg_placement": 3.73,
-          "place_change": -1.63,
+          "avg_placement": 4.27,
+          "place_change": -1.13,
           "count": 11
         }
       ]
@@ -4684,12 +4680,12 @@
         "Pentakill19_1",
         "RnB19_1"
       ],
-      "games_count": 33777,
-      "avg_placement": 5.52,
-      "top4_rate_pct": 31.37,
-      "win_rate_pct": 2.87,
-      "pick_rate_pct": 2.62,
-      "difficulty": -0.101,
+      "games_count": 43148,
+      "avg_placement": 5.55,
+      "top4_rate_pct": 31.04,
+      "win_rate_pct": 2.83,
+      "pick_rate_pct": 2.6,
+      "difficulty": -0.098,
       "levelling": "lvl 6",
       "top_builds": [
         {
@@ -4699,20 +4695,20 @@
             "NashorsTooth",
             "NashorsTooth"
           ],
-          "avg_placement": 4.0,
-          "place_change": -1.38,
-          "count": 14
+          "avg_placement": 3.69,
+          "place_change": -1.71,
+          "count": 13
         },
         {
           "unit": "Annie",
           "items": [
             "GargoyleStoneplate",
-            "ProtectorsVow",
+            "IonicSpark",
             "WarmogsArmor"
           ],
-          "avg_placement": 4.41,
-          "place_change": -0.98,
-          "count": 106
+          "avg_placement": 4.15,
+          "place_change": -1.25,
+          "count": 26
         },
         {
           "unit": "Swain",
@@ -4721,20 +4717,20 @@
             "GargoyleStoneplate",
             "WarmogsArmor"
           ],
-          "avg_placement": 4.42,
-          "place_change": -0.96,
-          "count": 19
+          "avg_placement": 4.31,
+          "place_change": -1.09,
+          "count": 16
         },
         {
           "unit": "Mel",
           "items": [
-            "BlueBuff",
             "JeweledGauntlet",
+            "SpearOfShojin",
             "VoidStaff"
           ],
-          "avg_placement": 2.83,
-          "place_change": -2.55,
-          "count": 12
+          "avg_placement": 3.0,
+          "place_change": -2.4,
+          "count": 10
         }
       ]
     }

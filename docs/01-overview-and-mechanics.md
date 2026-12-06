@@ -46,10 +46,10 @@ Mùa 19 loại bỏ hoàn toàn các tướng 6 vàng từng xuất hiện ở c
    - **Cách mở khóa:** Đạt chuỗi thắng **4 trận liên tiếp** (hoặc chuỗi thua 3 trận theo biến thể điều kiện) khi đã ở **Cấp 8 trở lên**.
 3. **Smeech (7 Vàng — *Jazz / Slayer*):**
    - Thủ lĩnh dòng nhạc Jazz kiêm sát thủ hạng nặng với kỹ năng **`Upswing` (Mana 0/4)**: mỗi đòn đánh thường tích lũy điểm **Beats**; định kỳ tạo Lá Chắn, gây sát thương vật lý diện rộng 2 ô và chém liên hoàn vào mục tiêu (+sát thương theo số Beats). Đặc biệt, khi xả đủ ngưỡng Beats tích lũy (bắt đầu từ **15 Beats**), Smeech **in ra 1 Ấn Tộc/Hệ mà bạn chưa kích hoạt trên sân**, tạo vòng lặp tăng tiến vô hạn cho tộc `Jazz`!
-   - **Cách mở khóa:** Đạt **Cấp 9** và kích hoạt đồng thời **tối thiểu 8 Tộc/Hệ không phải duy nhất (non-unique traits)** trên bàn đấu.
+   - **Cách mở khóa:** Đạt **Cấp 9** và kích hoạt đồng thời **tối thiểu 9 Tộc/Hệ không phải duy nhất (non-unique traits)** trên bàn đấu.
 4. **Sona (7 Vàng — *Producer / Collab*):**
    - Nhà sản xuất âm nhạc tối thượng: có thể **chọn và nhận lấy Tộc (Band) của một nhóm nhạc bất kỳ**, chuyển hóa toàn bộ SMCK (AD) và Tốc độ đánh (AS) cộng thêm thành SMPT (AP), đồng thời tạo lá chắn và buff diện rộng cực lớn.
-   - **Cách mở khóa:** Đạt **Cấp 10** khi đang kích hoạt hệ **Collab** (hoặc kích hoạt hiệu ứng truyền cảm hứng *Inspired* của tướng Collab đủ 15 lần ở Cấp 10).
+   - **Cách mở khóa:** Đạt **Cấp 10** khi đang kích hoạt hệ **Collab** và có tướng Collab truyền cảm hứng (*Inspired*) đủ **20 lần**.
 
 ---
 

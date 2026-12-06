@@ -320,7 +320,7 @@
       "unlock_sequence": [
         "Bước 1 (Stage 2-3): Kích 2/4 Classical với Nasus + Renata Glasc để tích hiệu ứng Captivated lên địch.",
         "Bước 2 (Stage 3-2): Slow-roll ở Cấp 6 tìm Renata Glasc 3* và Nasus 3* (có thể kẹp Jax 3*).",
-        "Bước 3 (Stage 4): Đủ 275-300 giây Captivated -> Mở khóa Thresh (4G).",
+        "Bước 3 (Stage 4): Đủ 275 giây Captivated -> Mở khóa Thresh (4G).",
         "Bước 4 (Stage 4-5, Cấp 8): Kéo toàn bộ đội hình xuống 2 hàng dưới, chỉ để duy nhất Nasus 3* đứng hàng đầu trong 1 round -> Mở khóa ngay Vladimir (5G)!"
       ],
       "bis_items": {
@@ -369,8 +369,8 @@
       ],
       "unlock_sequence": [
         "Bước 1 (Stage 2-3): Tích điểm True Damage Bling (chọn A-Side nếu chuỗi thắng, B-Side nếu chuỗi thua).",
-        "Bước 2 (Stage 4-1, Cấp 7): Đạt tổng 7 cấp sao tướng True Damage/Slayer trên sân (ví dụ Kayn 2* + Qiyana 2* + Viego 2* + Ekko 1*) -> Mở khóa Yasuo (4G).",
-        "Bước 3 (Stage 4): Khi Yone lên 2-sao -> Mở khóa luôn Aphelios (5G) nếu muốn xoay flex, hoặc tích đủ 350 Bling -> Mở khóa Akali True Damage (5G)."
+        "Bước 2 (Stage 4-1, Cấp 7): Đạt tổng 6 cấp sao duy nhất của các tướng True Damage/Slayer trên sân (ví dụ Kayn 2* + Qiyana 2* + Viego 2*) -> Mở khóa Yasuo (4G).",
+        "Bước 3 (Stage 4): Khi Yone lên 2-sao -> Mở khóa luôn Aphelios (5G) nếu muốn xoay flex, hoặc tích đủ 320 Bling -> Mở khóa Akali True Damage (5G)."
       ],
       "bis_items": {
         "Yasuo / Yone": [
@@ -418,7 +418,7 @@
       "unlock_sequence": [
         "Bước 1 (Stage 2-3): Ra sân Malzahar càng sớm càng tốt để các Nhạc cụ Thần bí (Mystical Instruments) bắt đầu xuất hiện trong shop và tích lũy 60.000 sát thương cho Malzahar.",
         "Bước 2 (Stage 4-1, Cấp 7): Đặt 4 tướng Heartsteel/Prodigy (Neeko, Ekko, K'Sante, Sett/Kayn) -> Mở khóa Alune (4G) để kích 4/5 Prodigy (Tránh mở khóa các tướng 3G/4G ngoài bài như Tibbers, Kayle, Vayne để không làm loãng bể roll Malzahar/Alune).",
-        "Bước 3 (Stage 4): Kẹp Xayah giữ 50 vàng trong 4-5 round (kiếm 20-25 vàng lãi) -> Mở khóa Janna (5G - Prodigy/Gu Feng).",
+        "Bước 3 (Stage 4): Kẹp Xayah giữ 50 vàng trong 5 round (kiếm 25 vàng lãi) -> Mở khóa Janna (5G - Prodigy/Gu Feng).",
         "Bước 4 (Stage 5): Mua đủ 5 Nhạc cụ Thần bí ở cả 5 bậc giá + Malzahar đạt 60.000 sát thương -> Mở khóa Baron Nashor (7G) ở shop kế tiếp!"
       ],
       "bis_items": {
@@ -523,9 +523,9 @@
         "2 Rock"
       ],
       "unlock_sequence": [
-        "Bước 1 (Stage 2-3): Khởi đầu bằng 2/4 Classical (Katarina, Nasus, Renata Glasc, lắp 2 đồ mở Samira) để tích đủ 275-300 giây Captivated -> Mở khóa Thresh (4G) làm Tank chính (Giữ khóa các tướng 4G khác để roll Jhin 2* + Thresh 2* cực dễ ở Cấp 8).",
+        "Bước 1 (Stage 2-3): Khởi đầu bằng 2/4 Classical (Katarina, Nasus, Renata Glasc, lắp 2 đồ mở Samira) để tích đủ 275 giây Captivated -> Mở khóa Thresh (4G) làm Tank chính (Giữ khóa các tướng 4G khác để roll Jhin 2* + Thresh 2* cực dễ ở Cấp 8).",
         "Bước 2 (Stage 4, Cấp 8): Thu thập bộ 3 Jazz (Lucian, Bard, Galio) + Swain + Jhin. Kéo toàn bộ đội hình xuống 2 hàng dưới, chỉ để duy nhất 1 mình Thresh đứng ở 2 hàng đầu trong đúng 1 round -> Mở khóa ngay Vladimir (5G) ở shop kế tiếp!",
-        "Bước 3 (Stage 5, Cấp 9): Lên Cấp 9, kẹp tạm Locke (4G - Rock/Swiftstriker) hoặc tướng Collab cùng khung 3 Jazz + 4 Classical (Swain, Thresh, Jhin, Vladimir) + Camille để chạm mốc >= 8 Tộc/Hệ không phải duy nhất -> Mở khóa ngay Smeech (7G) ở shop kế tiếp!",
+        "Bước 3 (Stage 5, Cấp 9): Lên Cấp 9, kẹp tạm Locke (4G - Rock/Swiftstriker) hoặc tướng Collab cùng khung 3 Jazz + 4 Classical (Swain, Thresh, Jhin, Vladimir) + Camille để chạm mốc >= 9 Tộc/Hệ không phải duy nhất -> Mở khóa ngay Smeech (7G) ở shop kế tiếp!",
         "Bước 4 (Snowball Cuối Trận): Thay Smeech vào kích 4 Jazz. Nhờ kỹ năng Upswing (Mana 0/4) tích Beats trên mỗi đòn đánh, mỗi khi xả đủ ngưỡng Beats (bắt đầu từ 15 Beats), Smeech sẽ IN RA 1 ẤN TỘC/HỆ chưa kích hoạt, đẩy số lượng hệ của 4 Jazz tăng tiến vô hạn!"
       ],
       "bis_items": {
@@ -583,7 +583,7 @@
         "Bước 1 (Stage 2-3): Def bằng Annie 2* cầm 1 đồ Tank để mở khóa Tibbers (3G). Lắp đồ AD lên tướng Ionic Spark (Varus/Briar) và kẹp Lucian + Galio + Ấn Jazz.",
         "Bước 2 (Stage 4-1, Cấp 7): Có sẵn tướng Ionic Spark cầm 3 đồ -> Mở khóa Jinx (4G) ở shop kế tiếp, chuyển đồ AD cho Jinx.",
         "Bước 3 (Stage 4-5, Cấp 8-9): Khi tìm được Shyvana (4G), BỎ Annie ra để nâng cap tuyến đầu (vẫn giữ Tibbers trên sân). Kẹp Leona (4G) + Dr. Mundo (5G) kích 2 Bodyguard + 2 Manager (Ô Spotlight).",
-        "Bước 4 (Stage 5, Cấp 9): Kẹp tạm Viego vào slot thứ 9 (cùng Yone + Tibbers + Jinx + Shyvana + Lucian + Galio + Leona + Dr. Mundo) để chạm đúng 8 Tộc/Hệ không phải duy nhất -> Mở khóa Smeech (7G), rồi bán Viego thay Smeech vào kích 2 Mosher + 4 Jazz."
+        "Bước 4 (Stage 5, Cấp 9): Kẹp tạm Viego vào slot thứ 9 (cùng Yone + Tibbers + Jinx + Shyvana + Lucian + Galio + Leona + Dr. Mundo) để chạm >= 9 Tộc/Hệ không phải duy nhất -> Mở khóa Smeech (7G), rồi bán Viego thay Smeech vào kích 2 Mosher + 4 Jazz."
       ],
       "bis_items": {
         "Smeech 2* (Carry Chính 7G - Đứng Ô Spotlight)": [
@@ -640,7 +640,7 @@
       "unlock_sequence": [
         "Bước 1 (Stage 2-3): Giữ máu bằng khung Swiftstriker (Varus + Yunara + Jax) hoặc lắp 2 đồ lên Taric/Zoe để mở khóa Ashe (2G - Beach Pop/Swiftstriker) cầm hộ đồ tốc đánh/STVL.",
         "Bước 2 (Stage 4-1, Cấp 7): Triển khai 4 tướng Swiftstriker/Pentakill trên sân (Varus, Jax, Bard, Locke/Olaf) -> Mở khóa ngay Kayle (4G - Pentakill/Swiftstriker) ở shop kế tiếp làm phụ đam/giảm kháng.",
-        "Bước 3 (Stage 4-2 / Stage 5, Cấp 8-9): Kỷ luật Bể Tướng 5 Vàng (Shop Pool Hygiene) — Vì Zeri (5G - Goth/Swiftstriker) và Dr. Mundo (5G - Record Mogul/Manager) là TƯỚNG 5 VÀNG MỞ SẴN (Base 5-Cost), hãy TUYỆT ĐỐI TRÁNH mở khóa các tướng 5G ngoài bài (không tích 350 Bling, không tích 12 sao K/DA, không để 1 tướng hàng đầu mở Vladimir) để giữ bể 5 vàng chỉ có đúng 8 tướng gốc, giúp roll Zeri 2* ở Cấp 8/9 dễ hơn +137.5%!",
+        "Bước 3 (Stage 4-2 / Stage 5, Cấp 8-9): Kỷ luật Bể Tướng 5 Vàng (Shop Pool Hygiene) — Vì Zeri (5G - Goth/Swiftstriker) và Dr. Mundo (5G - Record Mogul/Manager) là TƯỚNG 5 VÀNG MỞ SẴN (Base 5-Cost), hãy TUYỆT ĐỐI TRÁNH mở khóa các tướng 5G ngoài bài (không tích 320 Bling, không tích 12 sao K/DA, không để 1 tướng hàng đầu mở Vladimir) để giữ bể 5 vàng chỉ có đúng 8 tướng gốc, giúp roll Zeri 2* ở Cấp 8/9 dễ hơn +137.5%!",
         "Bước 4 (Chốt bài): Đặt Zeri vào Ô Spotlight của Manager (Dr. Mundo / Alune) để Zeri nhận thêm chỉ số khuếch đại và bắn tia laser xuyên giáp toàn bản đồ."
       ],
       "bis_items": {
@@ -694,7 +694,7 @@
       ],
       "unlock_sequence": [
         "Bước 1 (Stage 2-1): Lắp 2 đồ lên Taric hoặc Zoe -> Mở khóa ngay Ashe (2G) ở shop 2-2 để kích 3 Beach Pop lấy chuỗi thắng sớm.",
-        "Bước 2 (Stage 4-1, Cấp 7): Kẹp 5 tướng Beach Pop / Juggernaut (Taric, Zoe, Ashe, Renekton, Syndra/Olaf) -> Mở khóa ngay Zac (4G - Beach Pop/Juggernaut) làm Tank chính. Trong khi đó Graves (4G - Beach Pop/Renegade) mở sẵn trong shop nên có thể roll bắt luôn mà không cần mở khóa các tướng 4G khác!",
+        "Bước 2 (Stage 4-1, Cấp 7): Đạt tổng 5 cấp sao duy nhất của các tướng Beach Pop / Juggernaut -> Mở khóa ngay Zac (4G - Beach Pop/Juggernaut) làm Tank chính. Trong khi đó Graves (4G - Beach Pop/Renegade) mở sẵn trong shop nên có thể roll bắt luôn mà không cần mở khóa các tướng 4G khác!",
         "Bước 3 (Stage 4-2+): Đặt đủ 4 tướng thuộc 4 bậc giá 1G (Taric/Zoe) + 2G (Ashe/Renekton) + 3G (Syndra) + 4G (Graves/Zac) bắt đầu giao tranh trên các Ô Nhạc Cụ Beach Pop -> Mở khóa ngay Taliyah (5G - Beach Pop/Encore) ở shop kế tiếp!",
         "Bước 4 (Nếu giàu / có lõi kinh tế): Giữ >= 85 vàng qua 1 round ở Cấp 7+ để mở khóa thêm Pyke (5G - Rock/Renegade) kẹp cặp song sát Renegade cùng Graves."
       ],
@@ -767,7 +767,7 @@
         "granted_bundle": "Olaf, Gnar, Karthus/Viego + Mảnh trang bị + Vàng",
         "quest_goal": "Kích hoạt 7 Pentakill và hoàn thành chuỗi Hành quyết (Execute) + tổng cấp sao Pentakill",
         "recommended_comp": "7 Pentakill Kayle & Mordekaiser",
-        "tactical_execution": "Lên Cấp 7 mở khóa Kayle; nâng 2-sao toàn bộ dàn Pentakill rẻ tiền để chạm 10 cấp sao Pentakill -> Mở khóa Mordekaiser (5G) hoàn tất bộ 7 Pentakill."
+        "tactical_execution": "Lên Cấp 7 mở khóa Kayle; nâng 2-sao toàn bộ dàn Pentakill rẻ tiền để chạm 9 cấp sao duy nhất của Pentakill -> Mở khóa Mordekaiser (5G) hoàn tất bộ 7 Pentakill."
       },
       {
         "augment": "True Damage Prismatic Tour",
@@ -777,7 +777,7 @@
         "granted_bundle": "Kennen, Qiyana, Ekko/Senna + Vàng",
         "quest_goal": "Lật đĩa A-Side / B-Side tối ưu để tích lũy Bling chạm ngưỡng Prismatic Cashout",
         "recommended_comp": "Slayin' Alive (True Damage + Slayer Yasuo & Akali TD)",
-        "tactical_execution": "Tuyệt đối không chơi chung với K/DA. Tập trung tối đa chuỗi thắng (A-Side) hoặc chuỗi thua (B-Side) ở Stage 2-3 để vượt mốc 350 Bling mở khóa sớm Akali True Damage."
+        "tactical_execution": "Tuyệt đối không chơi chung với K/DA. Tập trung tối đa chuỗi thắng (A-Side) hoặc chuỗi thua (B-Side) ở Stage 2-3 để vượt mốc 320 Bling mở khóa sớm Akali True Damage."
       }
     ],
     "hero_augments": [
@@ -914,7 +914,7 @@
       {
         "augment": "Stand United / Bronze for Life (Đoàn Kết / Không Phải Chuyện Đùa)",
         "synergy_unlock": "Smeech (7G - Jazz / Slayer) & Thresh (4G) & Vladimir (5G)",
-        "tactical_exploit": "Đánh đội hình 'Classical Jazz' (Lucian, Bard, Galio + Swain, Thresh, Jhin, Vladimir, Camille/Locke) hoặc kết hợp tướng Collab để chạm mốc >= 8 Tộc/Hệ không phải duy nhất ở Cấp 9 -> Mở khóa Smeech 7 vàng ở shop kế tiếp. Lắp Cuồng Đao + Huyết Kiếm + Quyền Năng cho Smeech để Smeech tích 15+ Beats mỗi trận và liên tục 'in' thêm Ấn Tộc/Hệ chưa kích hoạt, khuếch đại sát thương của 4 Jazz và lõi Đoàn Kết lên mức tối đa!"
+        "tactical_exploit": "Đánh đội hình 'Classical Jazz' (Lucian, Bard, Galio + Swain, Thresh, Jhin, Vladimir, Camille/Locke) hoặc kết hợp tướng Collab để chạm mốc >= 9 Tộc/Hệ không phải duy nhất ở Cấp 9 -> Mở khóa Smeech 7 vàng ở shop kế tiếp. Lắp Cuồng Đao + Huyết Kiếm + Quyền Năng cho Smeech để Smeech tích 15+ Beats mỗi trận và liên tục 'in' thêm Ấn Tộc/Hệ chưa kích hoạt, khuếch đại sát thương của 4 Jazz và lõi Đoàn Kết lên mức tối đa!"
       },
       {
         "augment": "Cheat Code / Cheat Code II / Cheat Code III (Mã Gian Lận I / II / III)",

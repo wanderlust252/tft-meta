@@ -1,9 +1,9 @@
 {
   "source": "coachingtft",
   "source_url": "https://coachingtft.vn",
-  "scraped_at": "2026-12-05T03:09:06.521939+00:00",
+  "scraped_at": "2026-12-05T14:22:45.611735+00:00",
   "set": "TFTSet19",
-  "total_comps": 41,
+  "total_comps": 43,
   "comps": [
     {
       "id": "613",
@@ -694,17 +694,25 @@
             "Găng Bảo Thạch",
             "Chùy Phá Vệ"
           ],
-          "alt_items": []
+          "alt_items": [
+            "Mũ Phù Thủy Rabadon",
+            "Quyền Trượng Thiên Thần",
+            "Diệt Khổng Lồ"
+          ]
         },
         {
           "champion": "Yorick",
           "role": "Chống chịu",
           "items": [
             "Thú Tượng Thạch Giáp",
-            "Thú Tượng Thạch Giáp",
+            "Giáp Máu Warmog",
             "Lời Thề Hộ Vệ"
           ],
-          "alt_items": []
+          "alt_items": [
+            "Giáp Tâm Linh",
+            "Vương Miện Hộ Vệ",
+            "Trái Tim Kiên Định"
+          ]
         },
         {
           "champion": "Mel",
@@ -713,6 +721,40 @@
             "Bùa Xanh",
             "Trượng Hư Vô",
             "Quỷ Thư Morello"
+          ],
+          "alt_items": [
+            "Bùa Đỏ",
+            "Găng Bảo Thạch",
+            "Mũ Phù Thủy Rabadon"
+          ]
+        },
+        {
+          "champion": "Kayle",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Dao Điện Statikk|Cuồng Đao Guinsoo|Găng Bảo Thạch",
+            "Mũ Phù Thủy Rabadon Ánh Sáng|Cuồng Đao Guinsoo|Găng Bảo Thạch"
+          ],
+          "alt_items": [
+            "Kiếm Của Tay Bạc|Cuồng Đao Guinsoo|Găng Bảo Thạch",
+            "Đao Chớp|Cuồng Đao Guinsoo|Găng Bảo Thạch",
+            "Cuồng Đao Guinsoo Ánh Sáng|Găng Bảo Thạch|Chùy Phá Vệ"
+          ]
+        },
+        {
+          "champion": "Mel",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Đá Hắc Hóa|Trượng Hư Vô|Quỷ Thư Morello",
+            "Ấn Swiftstriker|Trượng Hư Vô|Quỷ Thư Morello"
+          ],
+          "alt_items": []
+        },
+        {
+          "champion": "Yorick",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Giáp Đại Hãn|Thú Tượng Thạch Giáp|Giáp Máu Warmog"
           ],
           "alt_items": []
         }
@@ -822,7 +864,21 @@
           "items": [
             "Ấn K/DA|Áo Choàng Bóng Tối|Bàn Tay Công Lý"
           ],
-          "alt_items": []
+          "alt_items": [
+            "Vũ Khúc Tử Thần|Áo Choàng Bóng Tối|Bàn Tay Công Lý",
+            "Chùy Bạch Ngân|Bùa Xanh|Bàn Tay Công Lý"
+          ]
+        },
+        {
+          "champion": "Evelynn",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Kiếm Tai Ương|Mũ Phù Thủy Rabadon|Bàn Tay Công Lý",
+            "Lõi Bình Minh|Mũ Phù Thủy Rabadon|Bàn Tay Công Lý"
+          ],
+          "alt_items": [
+            "Bão Tố Luden|Mũ Phù Thủy Rabadon|Bàn Tay Công Lý"
+          ]
         }
       ],
       "augments": [
@@ -931,7 +987,8 @@
           "champion": "Renekton",
           "role": "Tướng cầm Tạo Tác",
           "items": [
-            "Đại Bác Hải Tặc|Vô Cực Kiếm|Bàn Tay Công Lý"
+            "Đại Bác Hải Tặc|Vô Cực Kiếm|Bàn Tay Công Lý",
+            "Vô Cực Kiếm Ánh Sáng|Bàn Tay Công Lý|Gươm Tử Thần"
           ],
           "alt_items": [
             "Vũ Khúc Tử Thần|Vô Cực Kiếm|Bàn Tay Công Lý"
@@ -1052,10 +1109,12 @@
         {
           "champion": "Sett",
           "role": "Tướng cầm Tạo Tác",
-          "items": [],
-          "alt_items": [
-            "Chùy Bạch Ngân|Vô Cực Kiếm|Bùa Xanh"
-          ]
+          "items": [
+            "Chùy Bạch Ngân|Bùa Xanh|Vô Cực Kiếm",
+            "Đại Bác Liên Thanh|Vô Cực Kiếm|Bàn Tay Công Lý",
+            "Chùy Đoản Côn Ánh Sáng|Vô Cực Kiếm|Bàn Tay Công Lý"
+          ],
+          "alt_items": []
         }
       ],
       "augments": [
@@ -1080,6 +1139,98 @@
       ],
       "conditions": [],
       "guide": "Yêu cầu: Bắt buộc có lõi anh hùng của Sett \"Punch Line\" và ưu tiên lấy khi trong sàn đã có sẵn 2 bản sao và mảnh trang bị liên quan. Roll ở 5 đến khi Sett lên 3 sao thì up cấp vào kẹp thêm các tướng Heartsteel để kích mốc cao. Biến Sett và K'sante thành Bias.",
+      "rank_avg": 0.0,
+      "pick_rate": 0.0,
+      "win_rate": 0.0,
+      "top4_rate": 0.0
+    },
+    {
+      "id": "617",
+      "name": "Sona Collab",
+      "patch": "19.1",
+      "tier": "A",
+      "category": "fast-9",
+      "level_plan": "Cấp 10",
+      "difficulty": "Trung bình",
+      "damage_type": "HYBRID",
+      "style": "Chỉ nên chơi khi map Cua hoặc Lõi Kim Cương, nhiều tài nguyên. Đội hình chơi xoay quanh các bộ tướng Collab, ưu tiên đánh chuỗi thắng dài ở giai đoạn đầu game. Chọn các lõi kinh tế mạnh mẽ để hướng thẳng lên cấp 10 mở khóa Sona làm chủ lực chính. Chọn Sona K/DA để mở khóa Smeech rồi chuyển sang Heartsteel.",
+      "champions": [
+        "KSante",
+        "Garen",
+        "Galio",
+        "Dr Mundo",
+        "Smeech",
+        "Swain",
+        "Leona",
+        "Rakan",
+        "Mel",
+        "Sona"
+      ],
+      "traits": [
+        "Vanguard 2",
+        "Arbiter 1",
+        "Commander 1",
+        "Fae 1",
+        "Juggernaut 1",
+        "Mecha 1",
+        "Psionic 1",
+        "Shepherd 1",
+        "Voyager 1"
+      ],
+      "item_priorities": [
+        {
+          "champion": "Dr Mundo",
+          "role": "Chống chịu",
+          "items": [
+            "Thú Tượng Thạch Giáp",
+            "Giáp Máu Warmog",
+            "Giáp Tâm Linh"
+          ],
+          "alt_items": []
+        },
+        {
+          "champion": "Smeech",
+          "role": "Phụ sát thương",
+          "items": [
+            "Huyết Kiếm",
+            "Móng Vuốt Sterak",
+            "Quyền Năng Khổng Lồ"
+          ],
+          "alt_items": []
+        },
+        {
+          "champion": "Sona",
+          "role": "Chủ lực",
+          "items": [
+            "Bùa Xanh",
+            "Mũ Thích Nghi",
+            "Găng Bảo Thạch"
+          ],
+          "alt_items": []
+        }
+      ],
+      "augments": [
+        {
+          "name": "Thăng Cấp!",
+          "tier": "prismatic",
+          "round": "2.1",
+          "rank": "S"
+        },
+        {
+          "name": "Đẩy Nhanh Tiến Độ",
+          "tier": "prismatic",
+          "round": "3.2",
+          "rank": "S"
+        },
+        {
+          "name": "Mô Hình Đa Cấp",
+          "tier": "prismatic",
+          "round": "4.2",
+          "rank": "S"
+        }
+      ],
+      "conditions": [],
+      "guide": "Chỉ nên chơi khi map Cua hoặc Lõi Kim Cương, nhiều tài nguyên. Đội hình chơi xoay quanh các bộ tướng Collab, ưu tiên đánh chuỗi thắng dài ở giai đoạn đầu game. Chọn các lõi kinh tế mạnh mẽ để hướng thẳng lên cấp 10 mở khóa Sona làm chủ lực chính. Chọn Sona K/DA để mở khóa Smeech rồi chuyển sang Heartsteel.",
       "rank_avg": 0.0,
       "pick_rate": 0.0,
       "win_rate": 0.0,
@@ -2418,6 +2569,127 @@
       "top4_rate": 0.0
     },
     {
+      "id": "621",
+      "name": "Jax Vệ Sĩ",
+      "patch": "19.1",
+      "tier": "B",
+      "category": "reroll",
+      "level_plan": "Cấp 6",
+      "difficulty": "Trung bình",
+      "damage_type": "HYBRID",
+      "style": "Đội hình reroll cấp 6, sử dụng Jax làm chủ lực và Seraphine phụ sát thương. Mở khóa Seraphine trước vòng đi chợ giai đoạn 2 và roll 4 tướng lên 3 sao để nhận phần thưởng.",
+      "champions": [
+        "Nasus",
+        "KSante",
+        "Vi",
+        "Lillia",
+        "Tibbers",
+        "Jax",
+        "Leona",
+        "Seraphine"
+      ],
+      "traits": [
+        "Vanguard 2",
+        "Arbiter 1",
+        "Bastion 1",
+        "Defender 1",
+        "Fae 1",
+        "Juggernaut 1",
+        "Primal 1",
+        "Space Groove 1",
+        "Stargazer 1"
+      ],
+      "item_priorities": [
+        {
+          "champion": "Nasus",
+          "role": "Chống chịu",
+          "items": [
+            "Thú Tượng Thạch Giáp",
+            "Giáp Tâm Linh",
+            "Vương Miện Hộ Vệ"
+          ],
+          "alt_items": [
+            "Giáp Máu Warmog",
+            "Nỏ Sét Ionic",
+            "Giáp Lửa"
+          ]
+        },
+        {
+          "champion": "Jax",
+          "role": "Chủ lực",
+          "items": [
+            "Ngọn Giáo Shojin",
+            "Huyết Kiếm",
+            "Quyền Năng Khổng Lồ"
+          ],
+          "alt_items": [
+            "Găng Bảo Thạch",
+            "Áo Choàng Bóng Tối",
+            "Bàn Tay Công Lý"
+          ]
+        },
+        {
+          "champion": "Seraphine",
+          "role": "Phụ sát thương",
+          "items": [
+            "Ngọn Giáo Shojin",
+            "Trượng Hư Vô",
+            "Quỷ Thư Morello"
+          ],
+          "alt_items": [
+            "Bùa Đỏ",
+            "Găng Bảo Thạch",
+            "Chùy Phá Vệ"
+          ]
+        },
+        {
+          "champion": "Jax",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Lõi Bình Minh|Huyết Kiếm|Quyền Năng Khổng Lồ",
+            "Kiếm Tai Ương|Ngọn Giáo Shojin|Quyền Năng Khổng Lồ"
+          ],
+          "alt_items": [
+            "Đao Tím|Ngọn Giáo Shojin|Quyền Năng Khổng Lồ"
+          ]
+        },
+        {
+          "champion": "Seraphine",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Đá Hắc Hóa|Trượng Hư Vô|Quỷ Thư Morello"
+          ],
+          "alt_items": []
+        }
+      ],
+      "augments": [
+        {
+          "name": "Khu Giao Dịch",
+          "tier": "gold",
+          "round": "2.1",
+          "rank": "S"
+        },
+        {
+          "name": "Túi Đồ Siêu Hùng++",
+          "tier": "gold",
+          "round": "3.2",
+          "rank": "S"
+        },
+        {
+          "name": "Túi Đồ Cỡ Đại",
+          "tier": "gold",
+          "round": "4.2",
+          "rank": "S"
+        }
+      ],
+      "conditions": [],
+      "guide": "Đội hình reroll cấp 6, sử dụng Jax làm chủ lực và Seraphine phụ sát thương. Mở khóa Seraphine trước vòng đi chợ giai đoạn 2 và roll 4 tướng lên 3 sao để nhận phần thưởng.",
+      "rank_avg": 0.0,
+      "pick_rate": 0.0,
+      "win_rate": 0.0,
+      "top4_rate": 0.0
+    },
+    {
       "id": "609",
       "name": "Jinx Jazz",
       "patch": "19.1",
@@ -2619,9 +2891,11 @@
         {
           "champion": "Lillia",
           "role": "Tướng cầm Tạo Tác",
-          "items": [],
+          "items": [
+            "Đá Hắc Hóa|Huyết Kiếm|Quyền Năng Khổng Lồ"
+          ],
           "alt_items": [
-            "Giáp Tay Seeker|Huyết Kiếm|Quyền Trượng Thiên Thần"
+            "Giáp Tay Seeker|Huyết Kiếm|Quyền Năng Khổng Lồ"
           ]
         }
       ],
@@ -2858,7 +3132,10 @@
           "role": "Tướng cầm Tạo Tác",
           "items": [
             "Pháo Xương Cá|Cuồng Đao Guinsoo|Vô Cực Kiếm",
-            "Cuồng Đao Guinsoo Ánh Sáng|Thịnh Nộ Thủy Quái|Vô Cực Kiếm"
+            "Cuồng Đao Guinsoo Ánh Sáng|Thịnh Nộ Thủy Quái|Vô Cực Kiếm",
+            "Đại Bác Hải Tặc|Cuồng Đao Guinsoo|Vô Cực Kiếm",
+            "Kiếm Của Tay Bạc|Cuồng Đao Guinsoo|Vô Cực Kiếm",
+            "Đao Chớp|Cuồng Đao Guinsoo|Vô Cực Kiếm"
           ],
           "alt_items": []
         }
@@ -3876,9 +4153,13 @@
           "champion": "Elise",
           "role": "Tướng cầm Tạo Tác",
           "items": [
-            "Bàn Tay Công Lý Ánh Sáng|Găng Bảo Thạch|Chùy Phá Vệ"
+            "Bàn Tay Công Lý Ánh Sáng|Găng Bảo Thạch|Chùy Phá Vệ",
+            "Lõi Bình Minh|Găng Bảo Thạch|Bàn Tay Công Lý",
+            "Bão Tố Luden|Găng Bảo Thạch|Bàn Tay Công Lý"
           ],
-          "alt_items": []
+          "alt_items": [
+            "Giáp Tay Seeker|Găng Bảo Thạch|Bàn Tay Công Lý"
+          ]
         }
       ],
       "augments": [
@@ -4666,7 +4947,8 @@
           "role": "Tướng cầm Tạo Tác",
           "items": [
             "Giáp Tay Seeker|Găng Bảo Thạch|Bàn Tay Công Lý",
-            "Bàn Tay Công Lý Ánh Sáng|Găng Bảo Thạch|Chùy Phá Vệ"
+            "Bàn Tay Công Lý Ánh Sáng|Găng Bảo Thạch|Chùy Phá Vệ",
+            "Lõi Bình Minh|Găng Bảo Thạch|Bàn Tay Công Lý"
           ],
           "alt_items": []
         }
@@ -4874,6 +5156,7 @@
         "tier": "A",
         "label": "A",
         "augments": [
+          "Cú Đấm Chốt Hạ",
           "Quay Trúng Thưởng",
           "Xây Dựng Đội Hình",
           "Nâng Tầm Uy Lực",
@@ -4922,6 +5205,10 @@
           "Nhất Thống"
         ],
         "augmentEntries": [
+          {
+            "id": "Cú Đấm Chốt Hạ",
+            "compIds": []
+          },
           {
             "id": "Quay Trúng Thưởng",
             "compIds": []
@@ -5112,17 +5399,20 @@
         "tier": "B",
         "label": "B",
         "augments": [
-          "Vết Cắn",
           "Rìu Cao Trào",
-          "Cú Đấm Chốt Hạ",
-          "Anh Chàng Sấm Sét",
+          "Nhảy Múa Tung Tăng",
           "Đêm Diễn Tái Hợp",
           "Chế Tạo Bằng Hữu",
           "Được Cái Này Mất Cái Kia I",
           "Cảm Thấy May Mắn",
           "Cảm Thấy May Mắn+",
+          "Ngọc Chí Mạng",
+          "Ngọc Chí Mạng+",
+          "Gian Lận",
           "Cuộc Viễn Chinh",
-          "Hộp Mù",
+          "Đòn Quyết Định",
+          "Nhịp 3/4",
+          "Nhịp 4/4",
           "Khởi Động Nhanh",
           "Khéo Tay Hay Làm",
           "Tiếp Tế Trang Bị I",
@@ -5135,23 +5425,17 @@
           "Song Ca Kỳ Lạ",
           "Tụ Điện I",
           "Hình Nhân Hóa",
-          "Tòa Tháp"
+          "Tòa Tháp",
+          "Tiền Vệ Trung Tâm",
+          "Ăn Mòn"
         ],
         "augmentEntries": [
-          {
-            "id": "Vết Cắn",
-            "compIds": []
-          },
           {
             "id": "Rìu Cao Trào",
             "compIds": []
           },
           {
-            "id": "Cú Đấm Chốt Hạ",
-            "compIds": []
-          },
-          {
-            "id": "Anh Chàng Sấm Sét",
+            "id": "Nhảy Múa Tung Tăng",
             "compIds": []
           },
           {
@@ -5175,11 +5459,31 @@
             "compIds": []
           },
           {
+            "id": "Ngọc Chí Mạng",
+            "compIds": []
+          },
+          {
+            "id": "Ngọc Chí Mạng+",
+            "compIds": []
+          },
+          {
+            "id": "Gian Lận",
+            "compIds": []
+          },
+          {
             "id": "Cuộc Viễn Chinh",
             "compIds": []
           },
           {
-            "id": "Hộp Mù",
+            "id": "Đòn Quyết Định",
+            "compIds": []
+          },
+          {
+            "id": "Nhịp 3/4",
+            "compIds": []
+          },
+          {
+            "id": "Nhịp 4/4",
             "compIds": []
           },
           {
@@ -5233,6 +5537,14 @@
           {
             "id": "Tòa Tháp",
             "compIds": []
+          },
+          {
+            "id": "Tiền Vệ Trung Tâm",
+            "compIds": []
+          },
+          {
+            "id": "Ăn Mòn",
+            "compIds": []
           }
         ]
       },
@@ -5240,50 +5552,20 @@
         "tier": "C",
         "label": "C",
         "augments": [
-          "Nhảy Múa Tung Tăng",
-          "Ngọc Chí Mạng",
-          "Ngọc Chí Mạng+",
-          "Xoay Bài Tự Động",
-          "Đòn Quyết Định",
-          "Gian Lận",
-          "Nhịp 3/4",
-          "Nhịp 4/4",
+          "Vết Cắn",
+          "Anh Chàng Sấm Sét",
           "Thuế Nhận Thức",
           "Thuế Nhận Thức+",
-          "Ăn Mòn",
-          "Tiền Vệ Trung Tâm"
+          "Hộp Mù",
+          "Xoay Bài Tự Động"
         ],
         "augmentEntries": [
           {
-            "id": "Nhảy Múa Tung Tăng",
+            "id": "Vết Cắn",
             "compIds": []
           },
           {
-            "id": "Ngọc Chí Mạng",
-            "compIds": []
-          },
-          {
-            "id": "Ngọc Chí Mạng+",
-            "compIds": []
-          },
-          {
-            "id": "Xoay Bài Tự Động",
-            "compIds": []
-          },
-          {
-            "id": "Đòn Quyết Định",
-            "compIds": []
-          },
-          {
-            "id": "Gian Lận",
-            "compIds": []
-          },
-          {
-            "id": "Nhịp 3/4",
-            "compIds": []
-          },
-          {
-            "id": "Nhịp 4/4",
+            "id": "Anh Chàng Sấm Sét",
             "compIds": []
           },
           {
@@ -5295,11 +5577,11 @@
             "compIds": []
           },
           {
-            "id": "Ăn Mòn",
+            "id": "Hộp Mù",
             "compIds": []
           },
           {
-            "id": "Tiền Vệ Trung Tâm",
+            "id": "Xoay Bài Tự Động",
             "compIds": []
           }
         ]
@@ -5317,7 +5599,13 @@
           "Cắm Rễ Phân Tán+",
           "Thợ Rèn Đai II",
           "Thợ Rèn Gậy",
-          "Thợ Rèn Kiếm"
+          "Thợ Rèn Kiếm",
+          "Sức Mạnh Siêu Sao",
+          "Thua Có Tính Toán",
+          "Quà Tặng Thêm+",
+          "U.R.F.",
+          "Vay Tạm Ứng",
+          "Vay Tạm Ứng+"
         ],
         "augmentEntries": [
           {
@@ -5351,6 +5639,30 @@
           {
             "id": "Thợ Rèn Kiếm",
             "compIds": []
+          },
+          {
+            "id": "Sức Mạnh Siêu Sao",
+            "compIds": []
+          },
+          {
+            "id": "Thua Có Tính Toán",
+            "compIds": []
+          },
+          {
+            "id": "Quà Tặng Thêm+",
+            "compIds": []
+          },
+          {
+            "id": "U.R.F.",
+            "compIds": []
+          },
+          {
+            "id": "Vay Tạm Ứng",
+            "compIds": []
+          },
+          {
+            "id": "Vay Tạm Ứng+",
+            "compIds": []
           }
         ]
       },
@@ -5362,7 +5674,7 @@
           "Tự Do Bứt Phá",
           "reroll.exe",
           "Chơi Lớn",
-          "Sức Mạnh Siêu Sao",
+          "Chúc Phúc Của Bụt",
           "Tiệc Nhảy",
           "Đội Hình Nhỏ Gọn",
           "Xúc Xắc Hoành Tráng",
@@ -5372,9 +5684,10 @@
           "Tăng Vốn II",
           "Vượt Thời Gian",
           "Tải Xuống Tri Thức II",
-          "Hộp Mù II",
+          "Tôi Thăng Cấp Một Mình",
+          "Quà Tặng Thêm",
+          "Kỷ Nguyên",
           "Kiên Nhẫn Học Tập",
-          "Thua Có Tính Toán",
           "May Mắn Nhân Bốn",
           "Ép Bốn",
           "Thả Dù Tướng",
@@ -5382,11 +5695,10 @@
           "Thép Mạ Vàng",
           "Hàng Chờ Đấu Đôi",
           "Bừa Bộn",
+          "Thông Thoáng",
           "Bó Nấm II",
           "Nhận 21 Vàng",
           "Nhận 21 Vàng+",
-          "Vay Tạm Ứng",
-          "Vay Tạm Ứng+",
           "Cơn Khát Vàng",
           "Cơn Khát Vàng+",
           "Đội Hình Tối Ưu",
@@ -5394,12 +5706,14 @@
           "Gói Tăng Cường+",
           "Gói Tăng Cường++",
           "Khu Giao Dịch",
+          "Xúc Xắc Ma Pháp",
           "Hạ Đo Ván",
           "Hạ Đo Ván+",
           "Túi Đồ Siêu Hùng+",
           "Túi Đồ Siêu Hùng++",
           "Kim Long Lấp Lánh",
           "Hộp Pandora II+",
+          "Túi Đồ Cỡ Đại",
           "Nhân Bản",
           "Nhà Máy Tái Chế",
           "Nhà Máy Tái Chế+",
@@ -5408,13 +5722,10 @@
           "Cà Phê Espresso",
           "Trượng Đại Thiên Sứ",
           "Song Sát Tốc Hành",
-          "Vũ Trang & Hào Phóng",
-          "U.R.F.",
           "Nồi Nấu Ăn",
           "Giọt Lệ Bi Ai",
           "Cốc Sức Mạnh",
           "Tụ Bão Zeke",
-          "Thông Đạo Zz'Rot",
           "Khiên Băng Randuin",
           "Linh Hồn Chuộc Tội",
           "Thệ Ước Bảo Hộ",
@@ -5433,12 +5744,19 @@
           "Đại Chiến Ban Nhạc",
           "Nắm Rõ Đối Thủ",
           "Khảm Bảo Thạch I",
-          "Chiến Hoặc Chạy II",
           "NHẮM MẮT CHƠI BỪA",
-          "Là Ta Đây",
           "Trí Tuệ Siêu Công Nghệ",
           "Cấy Ghép Siêu Công Nghệ",
-          "Lấy Công Bù Thủ II"
+          "Lấy Công Bù Thủ II",
+          "Quy Phục Đấu Trường",
+          "Khu Giao Dịch+",
+          "Người Bạn Vàng",
+          "Kim Long",
+          "Kim Long Lấp Lánh+",
+          "Ôm Tập Thể II",
+          "Khiên Đơn Đấu",
+          "Hộp Mù II",
+          "Vũ Trang & Hào Phóng"
         ],
         "augmentEntries": [
           {
@@ -5458,7 +5776,7 @@
             "compIds": []
           },
           {
-            "id": "Sức Mạnh Siêu Sao",
+            "id": "Chúc Phúc Của Bụt",
             "compIds": []
           },
           {
@@ -5498,15 +5816,19 @@
             "compIds": []
           },
           {
-            "id": "Hộp Mù II",
+            "id": "Tôi Thăng Cấp Một Mình",
+            "compIds": []
+          },
+          {
+            "id": "Quà Tặng Thêm",
+            "compIds": []
+          },
+          {
+            "id": "Kỷ Nguyên",
             "compIds": []
           },
           {
             "id": "Kiên Nhẫn Học Tập",
-            "compIds": []
-          },
-          {
-            "id": "Thua Có Tính Toán",
             "compIds": []
           },
           {
@@ -5538,6 +5860,10 @@
             "compIds": []
           },
           {
+            "id": "Thông Thoáng",
+            "compIds": []
+          },
+          {
             "id": "Bó Nấm II",
             "compIds": []
           },
@@ -5547,14 +5873,6 @@
           },
           {
             "id": "Nhận 21 Vàng+",
-            "compIds": []
-          },
-          {
-            "id": "Vay Tạm Ứng",
-            "compIds": []
-          },
-          {
-            "id": "Vay Tạm Ứng+",
             "compIds": []
           },
           {
@@ -5586,6 +5904,10 @@
             "compIds": []
           },
           {
+            "id": "Xúc Xắc Ma Pháp",
+            "compIds": []
+          },
+          {
             "id": "Hạ Đo Ván",
             "compIds": []
           },
@@ -5607,6 +5929,10 @@
           },
           {
             "id": "Hộp Pandora II+",
+            "compIds": []
+          },
+          {
+            "id": "Túi Đồ Cỡ Đại",
             "compIds": []
           },
           {
@@ -5642,14 +5968,6 @@
             "compIds": []
           },
           {
-            "id": "Vũ Trang & Hào Phóng",
-            "compIds": []
-          },
-          {
-            "id": "U.R.F.",
-            "compIds": []
-          },
-          {
             "id": "Nồi Nấu Ăn",
             "compIds": []
           },
@@ -5663,10 +5981,6 @@
           },
           {
             "id": "Tụ Bão Zeke",
-            "compIds": []
-          },
-          {
-            "id": "Thông Đạo Zz'Rot",
             "compIds": []
           },
           {
@@ -5742,15 +6056,7 @@
             "compIds": []
           },
           {
-            "id": "Chiến Hoặc Chạy II",
-            "compIds": []
-          },
-          {
             "id": "NHẮM MẮT CHƠI BỪA",
-            "compIds": []
-          },
-          {
-            "id": "Là Ta Đây",
             "compIds": []
           },
           {
@@ -5763,6 +6069,42 @@
           },
           {
             "id": "Lấy Công Bù Thủ II",
+            "compIds": []
+          },
+          {
+            "id": "Quy Phục Đấu Trường",
+            "compIds": []
+          },
+          {
+            "id": "Khu Giao Dịch+",
+            "compIds": []
+          },
+          {
+            "id": "Người Bạn Vàng",
+            "compIds": []
+          },
+          {
+            "id": "Kim Long",
+            "compIds": []
+          },
+          {
+            "id": "Kim Long Lấp Lánh+",
+            "compIds": []
+          },
+          {
+            "id": "Ôm Tập Thể II",
+            "compIds": []
+          },
+          {
+            "id": "Khiên Đơn Đấu",
+            "compIds": []
+          },
+          {
+            "id": "Hộp Mù II",
+            "compIds": []
+          },
+          {
+            "id": "Vũ Trang & Hào Phóng",
             "compIds": []
           }
         ]
@@ -5783,25 +6125,14 @@
           "Sứ Giả Tử Thần",
           "Hướng Tới Đỉnh Cao",
           "Thương Vụ Khó Xơi",
-          "Quà Tặng Thêm",
-          "Quà Tặng Thêm+",
-          "Kỷ Nguyên",
           "Kỷ Nguyên+",
-          "Thông Thoáng",
-          "Xúc Xắc Ma Pháp",
           "Xứng Đáng Chờ Đợi",
           "Đêm Diễn Tái Hợp II",
-          "Tôi Thăng Cấp Một Mình",
-          "Chúc Phúc Của Bụt",
           "Đường Ra Trận",
           "Hình Nhân Piñata",
-          "Khu Giao Dịch+",
           "Chờ Đợi Xứng Đáng",
           "Túi Đồ Siêu Hùng",
-          "Khiên Đơn Đấu",
           "Trái Tim Sắt Đá",
-          "Kim Long",
-          "Kim Long Lấp Lánh+",
           "Ma Thuật Đan Kết",
           "Giá Treo Giáp",
           "Chiến Thuật Đầu Tư I",
@@ -5811,14 +6142,15 @@
           "Cầu Hồi Phục II",
           "Giáp Tự Chế II",
           "Hình Nhân Thế Mạng",
-          "Ôm Tập Thể II",
           "Phước Lành Vũ Trụ II",
           "Chỉ Một Con Đường II",
           "Quản Lý Cổ Đông",
           "Quản Lý Cổ Đông+",
-          "Bội Thu Chỉ Số II",
           "Tụ Điện II",
-          "Quy Phục Đấu Trường"
+          "Bội Thu Chỉ Số II",
+          "Thông Đạo Zz'Rot",
+          "Là Ta Đây",
+          "Chiến Hoặc Chạy II"
         ],
         "augmentEntries": [
           {
@@ -5870,27 +6202,7 @@
             "compIds": []
           },
           {
-            "id": "Quà Tặng Thêm",
-            "compIds": []
-          },
-          {
-            "id": "Quà Tặng Thêm+",
-            "compIds": []
-          },
-          {
-            "id": "Kỷ Nguyên",
-            "compIds": []
-          },
-          {
             "id": "Kỷ Nguyên+",
-            "compIds": []
-          },
-          {
-            "id": "Thông Thoáng",
-            "compIds": []
-          },
-          {
-            "id": "Xúc Xắc Ma Pháp",
             "compIds": []
           },
           {
@@ -5902,23 +6214,11 @@
             "compIds": []
           },
           {
-            "id": "Tôi Thăng Cấp Một Mình",
-            "compIds": []
-          },
-          {
-            "id": "Chúc Phúc Của Bụt",
-            "compIds": []
-          },
-          {
             "id": "Đường Ra Trận",
             "compIds": []
           },
           {
             "id": "Hình Nhân Piñata",
-            "compIds": []
-          },
-          {
-            "id": "Khu Giao Dịch+",
             "compIds": []
           },
           {
@@ -5930,19 +6230,7 @@
             "compIds": []
           },
           {
-            "id": "Khiên Đơn Đấu",
-            "compIds": []
-          },
-          {
             "id": "Trái Tim Sắt Đá",
-            "compIds": []
-          },
-          {
-            "id": "Kim Long",
-            "compIds": []
-          },
-          {
-            "id": "Kim Long Lấp Lánh+",
             "compIds": []
           },
           {
@@ -5982,10 +6270,6 @@
             "compIds": []
           },
           {
-            "id": "Ôm Tập Thể II",
-            "compIds": []
-          },
-          {
             "id": "Phước Lành Vũ Trụ II",
             "compIds": []
           },
@@ -6002,15 +6286,23 @@
             "compIds": []
           },
           {
-            "id": "Bội Thu Chỉ Số II",
-            "compIds": []
-          },
-          {
             "id": "Tụ Điện II",
             "compIds": []
           },
           {
-            "id": "Quy Phục Đấu Trường",
+            "id": "Bội Thu Chỉ Số II",
+            "compIds": []
+          },
+          {
+            "id": "Thông Đạo Zz'Rot",
+            "compIds": []
+          },
+          {
+            "id": "Là Ta Đây",
+            "compIds": []
+          },
+          {
+            "id": "Chiến Hoặc Chạy II",
             "compIds": []
           }
         ]
@@ -6022,7 +6314,6 @@
           "Tibbers! Tớ Không Thấy Sân Khấu",
           "Ăn Trộm",
           "Dòng Tiền Mờ Ám",
-          "Người Bạn Vàng",
           "Quá Tải Tư Duy",
           "Sống Vội",
           "Bài Học Sơ Khai"
@@ -6038,10 +6329,6 @@
           },
           {
             "id": "Dòng Tiền Mờ Ám",
-            "compIds": []
-          },
-          {
-            "id": "Người Bạn Vàng",
             "compIds": []
           },
           {
@@ -6065,24 +6352,22 @@
         "label": "S",
         "augments": [
           "Mã Gian Lận III",
-          "Mô Hình Đa Cấp",
-          "Vận Mệnh Kim Cương",
           "Vận Mệnh Kim Cương+",
           "Cây Tộc/Hệ",
           "Cây Tộc/Hệ+",
-          "Linh Hoạt"
+          "Linh Hoạt",
+          "Băng Trộm II",
+          "Băng Trộm II+",
+          "Kho Báu Chôn Giấu III",
+          "Linh Thú Vào Bếp",
+          "Đẩy Nhanh Tiến Độ",
+          "Bão Vàng",
+          "Vé Kim Cương",
+          "Nhân Bản Vô Tính"
         ],
         "augmentEntries": [
           {
             "id": "Mã Gian Lận III",
-            "compIds": []
-          },
-          {
-            "id": "Mô Hình Đa Cấp",
-            "compIds": []
-          },
-          {
-            "id": "Vận Mệnh Kim Cương",
             "compIds": []
           },
           {
@@ -6100,6 +6385,38 @@
           {
             "id": "Linh Hoạt",
             "compIds": []
+          },
+          {
+            "id": "Băng Trộm II",
+            "compIds": []
+          },
+          {
+            "id": "Băng Trộm II+",
+            "compIds": []
+          },
+          {
+            "id": "Kho Báu Chôn Giấu III",
+            "compIds": []
+          },
+          {
+            "id": "Linh Thú Vào Bếp",
+            "compIds": []
+          },
+          {
+            "id": "Đẩy Nhanh Tiến Độ",
+            "compIds": []
+          },
+          {
+            "id": "Bão Vàng",
+            "compIds": []
+          },
+          {
+            "id": "Vé Kim Cương",
+            "compIds": []
+          },
+          {
+            "id": "Nhân Bản Vô Tính",
+            "compIds": []
           }
         ]
       },
@@ -6107,11 +6424,10 @@
         "tier": "A",
         "label": "A",
         "augments": [
+          "Mô Hình Đa Cấp",
           "Kỳ Vọng Bất Ngờ",
           "Hộp Tăng Cường",
           "Thăng Cấp!",
-          "Đẩy Nhanh Tiến Độ",
-          "Vé Kim Cương",
           "Trung Tâm Thương Mại",
           "Thứ Hạng Tộc Hệ",
           "Báo Oán",
@@ -6124,11 +6440,9 @@
           "Đam Mê Đai Lưng",
           "Đam Mê Gậy",
           "Đam Mê Kiếm",
-          "Linh Thú Vào Bếp",
           "Túi Đồ Urf",
           "Kho Thần Tích",
           "Hộp Pandora III",
-          "Kho Báu Chôn Giấu III",
           "Ván Cược Hoàng Kim",
           "Ván Cược Hoàng Kim+",
           "Ván Cược Hoàng Kim++",
@@ -6148,19 +6462,30 @@
           "To Lớn & Mạnh Mẽ",
           "Thức Tỉnh Linh Hồn",
           "Khảm Bảo Thạch II",
+          "Ưu Đãi Nhân Bản",
+          "Khoa Học Điên Rồ",
+          "Song Ca Kỳ Lạ III",
           "Vương Miện Beach Pop",
           "Vương Miện Pentakill",
           "Vương Miện Rock",
           "Vương Miện K/DA",
           "Vương Miện True Damage",
-          "Vương Miện Jazz",
           "Vương Miện Illbeats",
           "Vương Miện Swiftstriker",
           "Vòng Tròn Renegade",
-          "Vương Miện Classical",
-          "Vương Miện Choreographer"
+          "Vương Miện Choreographer",
+          "Vận Mệnh Kim Cương",
+          "Đi Trước Ba Bước",
+          "Quang Lân Tiểu Yêu",
+          "Đo Ni Đóng Giày",
+          "Đo Ni Đóng Giày+",
+          "Tiền Bản Quyền"
         ],
         "augmentEntries": [
+          {
+            "id": "Mô Hình Đa Cấp",
+            "compIds": []
+          },
           {
             "id": "Kỳ Vọng Bất Ngờ",
             "compIds": []
@@ -6171,14 +6496,6 @@
           },
           {
             "id": "Thăng Cấp!",
-            "compIds": []
-          },
-          {
-            "id": "Đẩy Nhanh Tiến Độ",
-            "compIds": []
-          },
-          {
-            "id": "Vé Kim Cương",
             "compIds": []
           },
           {
@@ -6230,10 +6547,6 @@
             "compIds": []
           },
           {
-            "id": "Linh Thú Vào Bếp",
-            "compIds": []
-          },
-          {
             "id": "Túi Đồ Urf",
             "compIds": []
           },
@@ -6243,10 +6556,6 @@
           },
           {
             "id": "Hộp Pandora III",
-            "compIds": []
-          },
-          {
-            "id": "Kho Báu Chôn Giấu III",
             "compIds": []
           },
           {
@@ -6326,6 +6635,18 @@
             "compIds": []
           },
           {
+            "id": "Ưu Đãi Nhân Bản",
+            "compIds": []
+          },
+          {
+            "id": "Khoa Học Điên Rồ",
+            "compIds": []
+          },
+          {
+            "id": "Song Ca Kỳ Lạ III",
+            "compIds": []
+          },
+          {
             "id": "Vương Miện Beach Pop",
             "compIds": []
           },
@@ -6346,10 +6667,6 @@
             "compIds": []
           },
           {
-            "id": "Vương Miện Jazz",
-            "compIds": []
-          },
-          {
             "id": "Vương Miện Illbeats",
             "compIds": []
           },
@@ -6362,11 +6679,31 @@
             "compIds": []
           },
           {
-            "id": "Vương Miện Classical",
+            "id": "Vương Miện Choreographer",
             "compIds": []
           },
           {
-            "id": "Vương Miện Choreographer",
+            "id": "Vận Mệnh Kim Cương",
+            "compIds": []
+          },
+          {
+            "id": "Đi Trước Ba Bước",
+            "compIds": []
+          },
+          {
+            "id": "Quang Lân Tiểu Yêu",
+            "compIds": []
+          },
+          {
+            "id": "Đo Ni Đóng Giày",
+            "compIds": []
+          },
+          {
+            "id": "Đo Ni Đóng Giày+",
+            "compIds": []
+          },
+          {
+            "id": "Tiền Bản Quyền",
             "compIds": []
           }
         ]
@@ -6379,12 +6716,8 @@
           "Kho Báu Khai Quật",
           "Biến Nỗi Đau Thành Đam Mê",
           "Hành Trình Bất Tử",
-          "Đi Trước Ba Bước",
           "Chiếc Hộp Pandora",
           "Ngôi Sao Của Đêm Diễn",
-          "Nhân Bản Vô Tính",
-          "Tiền Bản Quyền",
-          "Ưu Đãi Nhân Bản",
           "Quỹ Phòng Hộ",
           "Thích Mở Rộng",
           "Quà Sinh Nhật",
@@ -6393,19 +6726,11 @@
           "Triệu Gọi Hỗn Mang",
           "Tự Lập Đội",
           "Chiến Thuật Đầu Tư II",
-          "Bão Vàng",
           "Chế Tạo Tại Chỗ",
           "Chỉ Một Con Đường",
-          "Băng Trộm II",
-          "Băng Trộm II+",
           "Tôi Luyện Sức Mạnh",
-          "Đo Ni Đóng Giày",
-          "Đo Ni Đóng Giày+",
           "Vương Miện Hắc Hóa",
-          "Quang Lân Tiểu Yêu",
           "Phước Lành Vũ Trụ III",
-          "Khoa Học Điên Rồ",
-          "Song Ca Kỳ Lạ III",
           "Vòng Tròn Jazz",
           "Vòng Tròn Illbeats",
           "Vòng Tròn Arcanist",
@@ -6426,7 +6751,9 @@
           "Vòng Tròn Pentakill",
           "Vòng Tròn Rock",
           "Vòng Tròn K/DA",
-          "Vòng Tròn True Damage"
+          "Vòng Tròn True Damage",
+          "Vương Miện Jazz",
+          "Vương Miện Classical"
         ],
         "augmentEntries": [
           {
@@ -6446,27 +6773,11 @@
             "compIds": []
           },
           {
-            "id": "Đi Trước Ba Bước",
-            "compIds": []
-          },
-          {
             "id": "Chiếc Hộp Pandora",
             "compIds": []
           },
           {
             "id": "Ngôi Sao Của Đêm Diễn",
-            "compIds": []
-          },
-          {
-            "id": "Nhân Bản Vô Tính",
-            "compIds": []
-          },
-          {
-            "id": "Tiền Bản Quyền",
-            "compIds": []
-          },
-          {
-            "id": "Ưu Đãi Nhân Bản",
             "compIds": []
           },
           {
@@ -6502,10 +6813,6 @@
             "compIds": []
           },
           {
-            "id": "Bão Vàng",
-            "compIds": []
-          },
-          {
             "id": "Chế Tạo Tại Chỗ",
             "compIds": []
           },
@@ -6514,23 +6821,7 @@
             "compIds": []
           },
           {
-            "id": "Băng Trộm II",
-            "compIds": []
-          },
-          {
-            "id": "Băng Trộm II+",
-            "compIds": []
-          },
-          {
             "id": "Tôi Luyện Sức Mạnh",
-            "compIds": []
-          },
-          {
-            "id": "Đo Ni Đóng Giày",
-            "compIds": []
-          },
-          {
-            "id": "Đo Ni Đóng Giày+",
             "compIds": []
           },
           {
@@ -6538,19 +6829,7 @@
             "compIds": []
           },
           {
-            "id": "Quang Lân Tiểu Yêu",
-            "compIds": []
-          },
-          {
             "id": "Phước Lành Vũ Trụ III",
-            "compIds": []
-          },
-          {
-            "id": "Khoa Học Điên Rồ",
-            "compIds": []
-          },
-          {
-            "id": "Song Ca Kỳ Lạ III",
             "compIds": []
           },
           {
@@ -6635,6 +6914,14 @@
           },
           {
             "id": "Vòng Tròn True Damage",
+            "compIds": []
+          },
+          {
+            "id": "Vương Miện Jazz",
+            "compIds": []
+          },
+          {
+            "id": "Vương Miện Classical",
             "compIds": []
           }
         ]

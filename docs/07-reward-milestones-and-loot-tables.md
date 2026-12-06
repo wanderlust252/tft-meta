@@ -15,7 +15,7 @@ Tài liệu này tổng hợp **100% các cơ chế có Mốc Quà / Nổ Hũ / 
   - **A-Side (Chuỗi Thắng):** Tướng True Damage gây thêm sát thương chuẩn (`18%` ở mốc 3; `30%–67%` ở mốc 5). Nhận **2 Bling mỗi mạng hạ gục** và **+10 Bling khi thắng giao tranh người chơi**.
   - **B-Side (Chuỗi Thua):** Nhận Bling sau mỗi trận thua người chơi, tăng mạnh theo độ dài chuỗi thua. Ở mốc **(5) True Damage B-Side**, bạn được **hồi 2 Máu Linh Thú và nhận +2 XP** mỗi round.
   - ⚠️ **Hình phạt B-Side:** Nếu đang để đĩa ở **B-Side mà vô tình THẮNG** giao tranh, bạn sẽ bị **MẤT 50% tổng số Bling đang tích lũy**!
-  - **Mốc Mở Khóa Tướng:** Khi tổng Bling kiếm được đạt **350 Bling** (và chưa mở Akali K/DA), bạn tự động **mở khóa Akali (True Damage - 5G)** ở cửa hàng kế tiếp.
+  - **Mốc Mở Khóa Tướng:** Khi tổng Bling kiếm được đạt **320 Bling** (và chưa mở Akali K/DA), bạn tự động **mở khóa Akali (True Damage - 5G)** ở cửa hàng kế tiếp.
   - **Chu kỳ Nổ Hũ:** Cứ **mỗi 4 vòng đấu**, bạn được chọn **Đổi Bling lấy Quà (Cashout)** hoặc **Tiếp Tục Tích (Keep Rising)** để lên bậc cao hơn:
 
 | Bậc Hũ | Mốc Bling Yêu Cầu | Giá Trị TB | Chi Tiết Bảng Phần Thưởng & Tỉ Lệ Rơi (Loot Table) |
@@ -235,8 +235,8 @@ Ngoài các hũ quà vật phẩm/vàng ở trên, bản thân **32 Tướng Kh�
 - **Mốc `900 Hype`:** Mở khóa **Teemo (5G)**.
 - **Mốc `275–300 giây Captivated` (Classical):** Mở khóa **Thresh (4G)**.
 - **Mốc `250 lượt Fan Cheer` (Ionic Spark):** Mở khóa **Gwen (5G)**.
-- **Mốc `350 Bling` (True Damage):** Mở khóa **Akali True Damage (5G)**.
-- **Mốc `12 Cấp Sao K/DA` / `10 Cấp Sao Pentakill`:** Mở khóa **Akali K/DA (5G)** / **Mordekaiser (5G)**.
+- **Mốc `320 Bling` (True Damage):** Mở khóa **Akali True Damage (5G)**.
+- **Mốc `12 Cấp Sao K/DA` / `9 Cấp Sao Duy Nhất Pentakill`:** Mở khóa **Akali K/DA (5G)** / **Mordekaiser (5G)**.
 - **Mốc với `Xayah (Gu Feng)` trên sân:**
   - Đồng minh gây **25,000 sát thương** -> Mở khóa **Wukong (4G)**.
   - Kiếm **20–25 vàng tiền lãi (interest)** -> Mở khóa **Janna (5G)**.

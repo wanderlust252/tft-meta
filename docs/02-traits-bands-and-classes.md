@@ -30,7 +30,7 @@ Trong **TFT Mùa 19: Prismatic Tour**, hệ thống Tộc/Hệ được chia th�
   - 2 Vàng: Qiyana
   - 3 Vàng: Ekko, Senna
   - 4 Vàng: Yasuo *(Unlock)*
-  - 5 Vàng: Akali (True Damage) *(Unlock - yêu cầu kiếm 350 Bling)*
+  - 5 Vàng: Akali (True Damage) *(Unlock - yêu cầu kiếm 320 Bling)*
 
 ### 3. Pentakill *(Hành quyết & Triệu hồi Ghoul)*
 - **Các mốc kích hoạt:** `3 / 5 / 7` (kèm Prismatic Quest)
@@ -40,7 +40,7 @@ Trong **TFT Mùa 19: Prismatic Tour**, hệ thống Tộc/Hệ được chia th�
   - 2 Vàng: Karthus
   - 3 Vàng: Viego
   - 4 Vàng: Kayle *(Unlock)*, Yorick
-  - 5 Vàng: Mordekaiser *(Unlock - yêu cầu 10 cấp sao Pentakill)*
+  - 5 Vàng: Mordekaiser *(Unlock - yêu cầu 9 cấp sao duy nhất của Pentakill)*
 
 ### 4. Heartsteel *(Cơ chế chọn "Bias" — Thần tượng chủ lực)*
 - **Các mốc kích hoạt:** `3 / 5 / 7` (kèm Prismatic Quest)
@@ -79,7 +79,7 @@ Trong **TFT Mùa 19: Prismatic Tour**, hệ thống Tộc/Hệ được chia th�
   - 1 Vàng: Taric, Zoe
   - 2 Vàng: Ashe *(Unlock: Tướng Beach Pop cầm 2 đồ)*, Renekton
   - 3 Vàng: Syndra
-  - 4 Vàng: Graves, Zac *(Unlock: 5 tướng Beach Pop hoặc Juggernaut)*
+  - 4 Vàng: Graves, Zac *(Unlock: Đạt tổng 5 cấp sao duy nhất của Beach Pop hoặc Juggernaut ở Cấp 7+)*
   - 5 Vàng: Taliyah *(Unlock: Có đủ tướng 1, 2, 3, 4 vàng bắt đầu giao tranh trên ô Beach Pop)*
 - **Ấn chế tạo:** `Xẻng Vàng (Spatula) + Nước Mắt Nữ Thần (Tear of the Goddess)`
 
@@ -89,7 +89,7 @@ Trong **TFT Mùa 19: Prismatic Tour**, hệ thống Tộc/Hệ được chia th�
 - **Danh sách tướng:**
   - 1 Vàng: Katarina
   - 2 Vàng: Nasus, Renata Glasc, Samira *(Unlock)*
-  - 4 Vàng: Jhin, Thresh *(Unlock: Kẻ địch bị Captivated tổng cộng ~275-300 giây)*
+  - 4 Vàng: Jhin, Thresh *(Unlock: Kẻ địch bị Captivated tổng cộng 275 giây)*
   - 5 Vàng: Vladimir *(Unlock: Cấp 8+ và bắt đầu giao tranh với duy nhất 1 tướng ở 2 hàng đầu)*
 - **Ấn chế tạo:** `Xẻng Vàng (Spatula) + Cung Gỗ (Recurve Bow)`
 
@@ -107,7 +107,7 @@ Trong **TFT Mùa 19: Prismatic Tour**, hệ thống Tộc/Hệ được chia th�
 - **Cơ chế:** Một Tộc đặc biệt nơi **chỉ có Xayah (4 vàng) mở sẵn**. Khi có Xayah trên sân, bạn có thể hoàn thành 3 nhánh nhiệm vụ khác nhau (gây sát thương giao tranh, tích lợi tức vàng, gây sát thương lên Linh thú địch) để mở khóa 3 vị tướng Gu Feng 4-5 vàng còn lại!
 - **Danh sách tướng:**
   - 4 Vàng: Xayah (Mở sẵn), Wukong *(Unlock: Đồng minh gây 25.000 sát thương khi có Xayah trên sân)*
-  - 5 Vàng: Janna *(Unlock: Kiếm 20-25 vàng lợi tức khi có Xayah trên sân)*, Lee Sin *(Unlock: Gây 40 sát thương người chơi khi có Xayah trên sân)*
+  - 5 Vàng: Janna *(Unlock: Kiếm 25 vàng lợi tức khi có Xayah trên sân)*, Lee Sin *(Unlock: Gây 40 sát thương người chơi khi có Xayah trên sân)*
 
 ### 11. Rock *(Sức bền & Khuếch đại sát thương thuần)*
 - **Các mốc kích hoạt:** `2 / 4 / 6`
@@ -116,7 +116,7 @@ Trong **TFT Mùa 19: Prismatic Tour**, hệ thống Tộc/Hệ được chia th�
   - 1 Vàng: Gnar, Olaf
   - 2 Vàng: Camille
   - 3 Vàng: Swain
-  - 4 Vàng: Locke, Vayne *(Unlock: Cấp 7 + Kích hoạt Rock trong 3 giao tranh)*
+  - 4 Vàng: Locke, Vayne *(Unlock: Cấp 7+ & Đạt tổng 5 cấp sao duy nhất của Rock hoặc Trickshot)*
   - 5 Vàng: Pyke *(Unlock: Cấp 7 + Kết thúc vòng giao tranh với >= 85 vàng)*
 
 ### 12. Jazz *(Biến tấu Đa Tộc/Hệ)*
@@ -125,7 +125,7 @@ Trong **TFT Mùa 19: Prismatic Tour**, hệ thống Tộc/Hệ được chia th�
 - **Danh sách tướng:**
   - 2 Vàng: Lucian
   - 3 Vàng: Bard, Galio
-  - 7 Vàng: Smeech *(Unlock: Cấp 9 + Kích hoạt 8 Tộc/Hệ không phải duy nhất)*
+  - 7 Vàng: Smeech *(Unlock: Cấp 9 + Kích hoạt 9 Tộc/Hệ không phải duy nhất)*
 
 ### 13. EDM *(Tần số Xung nhịp & Sao chép kỹ năng)*
 - **Các mốc kích hoạt:** `2+`

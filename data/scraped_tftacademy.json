@@ -1,7 +1,7 @@
 {
   "source": "tftacademy",
   "source_url": "https://tftacademy.com/tierlist/comps",
-  "scraped_at": "2026-12-05T03:09:02.951309+00:00",
+  "scraped_at": "2026-12-05T15:37:51.087913+00:00",
   "set": "TFTSet19",
   "total_comps": 52,
   "comps": [
@@ -839,6 +839,123 @@
       "url": "https://tftacademy.com/tierlist/comps/set-19-hyperpop-reroll"
     },
     {
+      "id": "lli0lax4cx3j2wl",
+      "slug": "set-19-jaxdd",
+      "name": "JAXDD",
+      "tier": "A",
+      "rank": null,
+      "style": "2-Cost Reroll",
+      "difficulty": "EASY",
+      "main_champion": "Jax",
+      "early_comp": [
+        "Kennen",
+        "Yunara",
+        "Annie",
+        "Jax"
+      ],
+      "final_comp": [
+        {
+          "unit": "KSante",
+          "stars": 1,
+          "items": [],
+          "board_index": 3
+        },
+        {
+          "unit": "Nasus",
+          "stars": 3,
+          "items": [
+            "WarmogsArmor",
+            "SpiritVisage",
+            "Crownguard"
+          ],
+          "board_index": 1
+        },
+        {
+          "unit": "Seraphine19_Indie",
+          "stars": 3,
+          "items": [
+            "Morellonomicon",
+            "VoidStaff",
+            "SpearOfShojin"
+          ],
+          "board_index": 21
+        },
+        {
+          "unit": "Vi",
+          "stars": 1,
+          "items": [
+            "ThiefsGloves"
+          ],
+          "board_index": 4
+        },
+        {
+          "unit": "Lillia",
+          "stars": 3,
+          "items": [],
+          "board_index": 5
+        },
+        {
+          "unit": "Tibbers",
+          "stars": 1,
+          "items": [],
+          "board_index": 6
+        },
+        {
+          "unit": "Jax",
+          "stars": 3,
+          "items": [
+            "TitansResolve",
+            "Bloodthirster",
+            "SpearOfShojin"
+          ],
+          "board_index": 7
+        },
+        {
+          "unit": "Leona",
+          "stars": 1,
+          "items": [],
+          "board_index": 15
+        }
+      ],
+      "alt_builds": [
+        {
+          "unit": "Jax",
+          "stars": 2,
+          "items": [
+            "Artifact_Dawncore",
+            "Artifact_LichBane"
+          ]
+        }
+      ],
+      "augments": [
+        "PortableForge",
+        "LivingForge",
+        "ForgedInStrength",
+        "HeroicGrabBag",
+        "SubmitToThePit",
+        "StatsOnStats",
+        "StatsOnStatsII",
+        "BoxingLessons"
+      ],
+      "augments_tip": "Play when you have good items for Jax or good econ augment. Also good with Star Attraction Vi guarantee on 4-6 for 2 EDM spike. Swiftstriker is not important so only play when you have open flex slot / Zeri.",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Roll 4 times before carousel to unlock Seraphine. Prioritize BIS on Jax items. You can also play around early Annie to unlock Tibbers."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Level to 6 and roll for your 2* upgrades to stabilize and win streak Stage 3. Econ up and slow roll above 50g for 3*."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "If Lillia or Kennen 3 is too hard to get, abandon Seraphine's 4th 3* and get to 6 Bodyguard ASAP. Look for Vi for 2 EDM. Cap with Zeri."
+        }
+      ],
+      "updated": "2026-12-05 03:56:32.517Z",
+      "url": "https://tftacademy.com/tierlist/comps/set-19-jaxdd"
+    },
+    {
       "id": "odnhpzjbr01yftw",
       "slug": "set-19-jhin-flex",
       "name": "Jazz Jhin",
@@ -952,6 +1069,124 @@
       ],
       "updated": "2026-12-04 15:28:52.132Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-jhin-flex"
+    },
+    {
+      "id": "t6p98j6nxikdpsx",
+      "slug": "set-19-ionic-spazz",
+      "name": "Jazz Jinx Yuumi",
+      "tier": "A",
+      "rank": null,
+      "style": "4-Cost Fast 8",
+      "difficulty": "MEDIUM",
+      "main_champion": "Jinx",
+      "early_comp": [
+        "Annie",
+        "Zoe",
+        "Taric",
+        "Renekton"
+      ],
+      "final_comp": [
+        {
+          "unit": "Annie",
+          "stars": 2,
+          "items": [],
+          "board_index": 2
+        },
+        {
+          "unit": "Mel",
+          "stars": 1,
+          "items": [
+            "VoidStaff",
+            "Morellonomicon"
+          ],
+          "board_index": 23
+        },
+        {
+          "unit": "Braum",
+          "stars": 2,
+          "items": [],
+          "board_index": 3
+        },
+        {
+          "unit": "Galio",
+          "stars": 2,
+          "items": [],
+          "board_index": 1
+        },
+        {
+          "unit": "Yuumi",
+          "stars": 2,
+          "items": [
+            "BlueBuff",
+            "JeweledGauntlet",
+            "StrikersFlail"
+          ],
+          "board_index": 21
+        },
+        {
+          "unit": "Jinx",
+          "stars": 2,
+          "items": [
+            "LastWhisper",
+            "InfinityEdge",
+            "GuinsoosRageblade"
+          ],
+          "board_index": 27
+        },
+        {
+          "unit": "Lucian",
+          "stars": 2,
+          "items": [],
+          "board_index": 25
+        },
+        {
+          "unit": "Shyvana",
+          "stars": 2,
+          "items": [
+            "Crownguard",
+            "ProtectorsVow",
+            "GargoyleStoneplate"
+          ],
+          "board_index": 4
+        },
+        {
+          "unit": "Smeech",
+          "stars": 2,
+          "items": [
+            "SteraksGage",
+            "Bloodthirster"
+          ],
+          "board_index": 26
+        }
+      ],
+      "alt_builds": [],
+      "augments": [
+        "ClutteredMind",
+        "PatientStudy",
+        "AllThatShimmers",
+        "DuoQueue",
+        "BuriedTreasuresIII",
+        "SmallGrabBag",
+        "EpicRolldown",
+        "CommerceCore"
+      ],
+      "augments_tip": "Jazz emblem not necessary, but it is quite strong. ILLBEATS should be even split of AP / HP. Main carries are Mel / Yuumi (AP) + Jinx (AD) > Leftover items on Smeech (AD). ",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Look for any upgraded AP opener and play for win streak. Example shown: Zoe can hold items. Outside of Blue Buff don't overgreed for BIS."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Flex in more Arcanists and frontline. Focus heavily on econ and items. Finish your Mel and tank items."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Level and roll for Jinx 2 and upgraded frontline. Play around whoever you upgrade first between Yuumi / Mel. Once stable, go 9 for 5 costs. "
+        }
+      ],
+      "updated": "2026-12-05 04:27:11.850Z",
+      "url": "https://tftacademy.com/tierlist/comps/set-19-ionic-spazz"
     },
     {
       "id": "o2c7qruskjcvynh",
@@ -3011,124 +3246,6 @@
       "url": "https://tftacademy.com/tierlist/comps/set-19-ionic-spark"
     },
     {
-      "id": "t6p98j6nxikdpsx",
-      "slug": "set-19-ionic-spazz",
-      "name": "Jazz Jinx Yuumi",
-      "tier": "B",
-      "rank": null,
-      "style": "4-Cost Fast 8",
-      "difficulty": "MEDIUM",
-      "main_champion": "Jinx",
-      "early_comp": [
-        "Annie",
-        "Zoe",
-        "Taric",
-        "Renekton"
-      ],
-      "final_comp": [
-        {
-          "unit": "Annie",
-          "stars": 2,
-          "items": [],
-          "board_index": 2
-        },
-        {
-          "unit": "Mel",
-          "stars": 1,
-          "items": [
-            "VoidStaff",
-            "Morellonomicon"
-          ],
-          "board_index": 23
-        },
-        {
-          "unit": "Braum",
-          "stars": 2,
-          "items": [],
-          "board_index": 3
-        },
-        {
-          "unit": "Galio",
-          "stars": 2,
-          "items": [],
-          "board_index": 1
-        },
-        {
-          "unit": "Yuumi",
-          "stars": 2,
-          "items": [
-            "BlueBuff",
-            "JeweledGauntlet",
-            "StrikersFlail"
-          ],
-          "board_index": 21
-        },
-        {
-          "unit": "Jinx",
-          "stars": 2,
-          "items": [
-            "LastWhisper",
-            "InfinityEdge",
-            "GuinsoosRageblade"
-          ],
-          "board_index": 27
-        },
-        {
-          "unit": "Lucian",
-          "stars": 2,
-          "items": [],
-          "board_index": 25
-        },
-        {
-          "unit": "Shyvana",
-          "stars": 2,
-          "items": [
-            "Crownguard",
-            "ProtectorsVow",
-            "GargoyleStoneplate"
-          ],
-          "board_index": 4
-        },
-        {
-          "unit": "Smeech",
-          "stars": 2,
-          "items": [
-            "SteraksGage",
-            "Bloodthirster"
-          ],
-          "board_index": 26
-        }
-      ],
-      "alt_builds": [],
-      "augments": [
-        "ClutteredMind",
-        "PatientStudy",
-        "AllThatShimmers",
-        "DuoQueue",
-        "BuriedTreasuresIII",
-        "SmallGrabBag",
-        "EpicRolldown",
-        "CommerceCore"
-      ],
-      "augments_tip": "Jazz emblem not necessary, but it is quite strong. ILLBEATS should be even split of AP / HP. Main carries are Mel / Yuumi (AP) + Jinx (AD) > Leftover items on Smeech (AD). ",
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": "Look for any upgraded AP opener and play for win streak. Example shown: Zoe can hold items. Outside of Blue Buff don't overgreed for BIS."
-        },
-        {
-          "stage": "Stage 3",
-          "tip": "Flex in more Arcanists and frontline. Focus heavily on econ and items. Finish your Mel and tank items."
-        },
-        {
-          "stage": "Stage 4",
-          "tip": "Level and roll for Jinx 2 and upgraded frontline. Play around whoever you upgrade first between Yuumi / Mel. Once stable, go 9 for 5 costs. "
-        }
-      ],
-      "updated": "2026-12-05 01:32:39.477Z",
-      "url": "https://tftacademy.com/tierlist/comps/set-19-ionic-spazz"
-    },
-    {
       "id": "gfzrb3emfm4ow5h",
       "slug": "set-19-kda-eve-kaisa",
       "name": "K/DA Kai'Sa",
@@ -4459,98 +4576,6 @@
       ],
       "updated": "2026-12-04 15:28:57.411Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-heartsteel"
-    },
-    {
-      "id": "lli0lax4cx3j2wl",
-      "slug": "set-19-jaxdd",
-      "name": "JAXDD",
-      "tier": "C",
-      "rank": null,
-      "style": "2-Cost Reroll",
-      "difficulty": "EASY",
-      "main_champion": "Jax",
-      "early_comp": [],
-      "final_comp": [
-        {
-          "unit": "Lillia",
-          "stars": 1,
-          "items": [],
-          "board_index": 3
-        },
-        {
-          "unit": "Jax",
-          "stars": 3,
-          "items": [
-            "TitansResolve",
-            "Bloodthirster",
-            "SpearOfShojin"
-          ],
-          "board_index": 14
-        },
-        {
-          "unit": "Nasus",
-          "stars": 3,
-          "items": [
-            "SunfireCape",
-            "IonicSpark",
-            "WarmogsArmor"
-          ],
-          "board_index": 1
-        },
-        {
-          "unit": "KSante",
-          "stars": 1,
-          "items": [],
-          "board_index": 4
-        },
-        {
-          "unit": "Tibbers",
-          "stars": 1,
-          "items": [],
-          "board_index": 5
-        },
-        {
-          "unit": "Leona",
-          "stars": 1,
-          "items": [],
-          "board_index": 6
-        },
-        {
-          "unit": "Vi",
-          "stars": 1,
-          "items": [],
-          "board_index": 2
-        },
-        {
-          "unit": "Zeri",
-          "stars": 1,
-          "items": [
-            "InfinityEdge",
-            "LastWhisper",
-            "SpearOfShojin"
-          ],
-          "board_index": 21
-        }
-      ],
-      "alt_builds": [],
-      "augments": [],
-      "augments_tip": "",
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": ""
-        },
-        {
-          "stage": "Stage 3",
-          "tip": ""
-        },
-        {
-          "stage": "Stage 4",
-          "tip": ""
-        }
-      ],
-      "updated": "2026-12-04 15:28:57.635Z",
-      "url": "https://tftacademy.com/tierlist/comps/set-19-jaxdd"
     },
     {
       "id": "6fyw9a3z3cygvit",

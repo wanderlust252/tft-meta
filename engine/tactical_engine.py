@@ -16,6 +16,7 @@ from typing import Any, Dict, List, Optional
 BASE_DIR = Path(__file__).resolve().parent.parent
 SCHEMA_PATH = BASE_DIR / "data" / "set19_schema.json"
 PLAYBOOK_PATH = BASE_DIR / "data" / "meta_playbooks.json"
+LIVE_CATALOG_PATH = BASE_DIR / "data" / "live_catalog.json"
 CATALOG_PATH = BASE_DIR / "data" / "pbe_19.1.0.json"
 ENCOUNTERS_PATH = BASE_DIR / "data" / "encounters.json"
 
@@ -53,6 +54,13 @@ class TFTSet19Engine:
         else:
             self.encounters = []
         self.scraped_comps: List[Dict[str, Any]] = self._load_scraped_comps()
+
+    def _get_unlock_condition(self, champion: str) -> str:
+        """Return the live unlock condition string for a champion from set19_schema.json."""
+        for q in self.schema.get("unlock_quests", []):
+            if q.get("champion", "").lower() == champion.lower():
+                return q.get("condition", "")
+        return ""
 
     def _load_scraped_comps(self) -> List[Dict[str, Any]]:
         """Load normalized comp entries from scraped live sources if present."""
@@ -342,10 +350,12 @@ class TFTSet19Engine:
         # 4. Giải bài toán Collab / Jazz động nếu có nhập tướng Collab của trận
         collab_advice = None
         if collab_units:
+            sona_cond = self._get_unlock_condition("Sona")
+            smeech_cond = self._get_unlock_condition("Smeech")
             collab_advice = {
                 "active_collab_units": collab_units,
-                "sona_7g_path": "Khi lên Cấp 10 với 3/5 Collab kích hoạt (tướng Collab truyền cảm hứng 15 lần), Sona (7G - Producer) sẽ mở khóa ở shop kế tiếp và có thể chọn mang bất kỳ Tộc (Band) nào bạn muốn!",
-                "smeech_7g_jazz_bridge": "Kẹp khung Classical Jazz (Lucian, Bard, Galio + Swain, Thresh, Jhin, Vladimir) hoặc các tướng Collab đa hệ để chạm mốc 8 Tộc/Hệ ở Cấp 9 -> Mở khóa Smeech (7G - Jazz/Slayer). Lắp Cuồng Đao + Huyết Kiếm để Smeech tích 15+ Beats in thêm Ấn Tộc/Hệ mới!",
+                "sona_7g_path": f"Điều kiện mở Sona (7G - Producer): {sona_cond} Sau khi mở khóa, Sona có thể chọn mang bất kỳ Tộc (Band) nào bạn muốn!",
+                "smeech_7g_jazz_bridge": f"Kẹp khung đa hệ (Classical Jazz / Collab / Hitmaker) — {smeech_cond} Lắp Cuồng Đao + Huyết Kiếm để Smeech tích 15+ Beats in thêm Ấn Tộc/Hệ mới!",
             }
 
         # 5. Đối soát Kỳ Ngộ / Map đầu trận & Chế độ Fast-8 Flex
@@ -417,8 +427,9 @@ class TFTSet19Engine:
         if hasattr(self, "_planner_lookup"):
             return self._planner_lookup
         lookup: Dict[str, Dict[str, Any]] = {}
-        if CATALOG_PATH.exists():
-            with open(CATALOG_PATH, "r", encoding="utf-8") as f:
+        catalog_file = LIVE_CATALOG_PATH if LIVE_CATALOG_PATH.exists() else CATALOG_PATH
+        if catalog_file.exists():
+            with open(catalog_file, "r", encoding="utf-8") as f:
                 catalog = json.load(f)
             for champ in catalog.get("champions", []):
                 code = champ.get("team_planner_code")

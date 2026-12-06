@@ -56,8 +56,8 @@ Trong Mùa 19, một **Form Def đầu trận chuẩn** không chỉ giúp bạn
   - **Khi bài mạnh (có 2-sao + đồ Đấu sĩ như Huyết Kiếm/Quyền Năng trên Qiyana/Kayn):** Chọn **A-Side** để nhận Sát thương chuẩn cộng thêm, đánh chuỗi thắng 5 trận và tích *Bling*.
   - **Khi bài yếu / đồ xấu ở 2-1:** Lật ngay sang **B-Side** để đánh chuỗi thua chủ động trong Stage 2, nhận lượng lớn *Bling* + XP/Kinh tế bù đắp.
 - **Lộ trình xoay bài:**
-  - Lên Cấp 7 khi tổng sao True Damage/Slayer đạt **7 sao** -> Mở khóa **Yasuo (4G)**.
-  - Tích đủ **350 Bling** -> Mở khóa **Akali (True Damage) 5G** chốt đội hình **Slayin' Alive**.
+  - Lên Cấp 7 khi tổng sao duy nhất True Damage/Slayer đạt **6 sao** -> Mở khóa **Yasuo (4G)**.
+  - Tích đủ **320 Bling** -> Mở khóa **Akali (True Damage) 5G** chốt đội hình **Slayin' Alive**.
 
 ---
 
@@ -87,7 +87,7 @@ Trong Mùa 19, một **Form Def đầu trận chuẩn** không chỉ giúp bạn
 | **K/DA Prismatic Tour** | Lillia, Neeko, Gragas + Máy Nhân Bản Tướng Nhỏ | Đạt tổng cộng **21 Cấp Sao K/DA** trên bàn đấu | **Nine at the Disco (K/DA Reroll)** — Bắt buộc phải Slow-roll 3-sao các tướng K/DA 1-2-3 vàng (Lillia 3*, Neeko 3*, Gragas 3*, Evelynn 3*/Kai'Sa 3*) kết hợp Ấn K/DA để chạm 21 sao. |
 | **Heartsteel Prismatic Tour** | Kayn, Sett, Ezreal + Rương Đồ May Mắn + Vàng | Kích hoạt **7 Heartsteel** và hoàn thành mốc sát thương/chống chịu/hồi máu với Bias | **Heartsteel Aphelios** — Giữ máu lên Cấp 7 mở Alune, đập Alune/Yone lên 2-sao để mở khóa ngay Aphelios (5G), hoàn thiện đủ 7 tướng Heartsteel trên sân. |
 | **Ionic Spark Prismatic Tour** | Yunara, Elise, Annie + Rương Đồ + Vàng | Tích lũy tối đa lượt **Fan Cheer** để kích hoạt Mốc 10 Fan Rush | **Ionic Icons (Jinx & Gwen)** — Lên Annie 2* cầm đồ ngay lập tức để mở Tibbers, kích 5/7 Ionic Spark sớm nhất có thể để cày lượt Cheer. |
-| **Pentakill Prismatic Tour** | Olaf, Gnar, Karthus/Viego + Mảnh đồ + Vàng | Kích hoạt **7 Pentakill** và hoàn thành chuỗi Hành quyết + cấp sao | **7 Pentakill Kayle & Mordekaiser** — Lên Cấp 7 mở Kayle, nâng dàn Pentakill lên 2-sao chạm mốc 10 sao Pentakill để gọi Mordekaiser (5G). |
+| **Pentakill Prismatic Tour** | Olaf, Gnar, Karthus/Viego + Mảnh đồ + Vàng | Kích hoạt **7 Pentakill** và hoàn thành chuỗi Hành quyết + cấp sao | **7 Pentakill Kayle & Mordekaiser** — Lên Cấp 7 mở Kayle, nâng dàn Pentakill lên 2-sao chạm mốc 9 sao duy nhất Pentakill để gọi Mordekaiser (5G). |
 | **True Damage Prismatic Tour** | Kennen, Qiyana, Ekko/Senna + Vàng | Tối ưu chuỗi Thắng (A-Side) / Thua (B-Side) để tích Bling chạm mốc Kim Cương | **True Damage Yasuo & Akali TD** — Đánh thuần chuỗi, tuyệt đối không kẹp K/DA để tránh mở nhầm Akali K/DA. |
 
 ---
@@ -120,7 +120,7 @@ Mùa 19 có đúng **7 Lõi Anh Hùng**, tất cả đều **chỉ xuất hiện
 - **Lõi `Duplicator Deal` (Nhận 3 Máy Nhân Bản Tướng lớn nhưng khóa khả năng lên 3-sao):**
   - **Combo Khai Thác:** Cấm chọn khi đánh Reroll/K/DA. Hãy đánh **Fast 8/9 Heartsteel Aphelios**: Ngay khi bắt được 1 con `Yone` hoặc mở khóa 1 con `Alune` ở 4-1, dùng Máy Nhân Bản đập lên **2-sao ngay lập tức** -> Cửa hàng kế tiếp **tặng ngay Aphelios (5G)**! Dùng 2 Máy Nhân Bản còn lại để lên thẳng **Aphelios 2-sao** ở đầu Stage 4!
 - **Lõi `Stand United (Đoàn Kết)` / `Bronze for Life (Không Phải Chuyện Đùa)`:**
-  - **Combo Khai Thác:** Đánh khung **`Classical Jazz`** (`Lucian, Bard, Galio` + `Swain, Thresh, Jhin, Vladimir, Camille/Locke`) hoặc kết hợp tướng mang tag **Collab** của trận đấu. Lên Cấp 9 kích >= 8 Tộc/Hệ sẽ **mở khóa ngay Smeech (7G - Jazz/Slayer)** ở cửa hàng kế tiếp. Lắp **`Cuồng Đao + Huyết Kiếm + Quyền Năng/Sterak`** cho Smeech để tận dụng nội tại `Upswing` (tích 15+ Beats trên đòn đánh để **in ra Ấn Tộc/Hệ chưa kích hoạt**), đẩy sát thương của `4 Jazz` và lõi Đa Hệ lên ngưỡng tối đa.
+  - **Combo Khai Thác:** Đánh khung **`Classical Jazz`** hoặc kết hợp tướng mang tag **Collab** / **Hitmaker** của trận đấu. Lên Cấp 9 kích >= 9 Tộc/Hệ không phải duy nhất sẽ **mở khóa ngay Smeech (7G - Jazz/Slayer)** ở cửa hàng kế tiếp. Lắp **`Cuồng Đao + Huyết Kiếm + Quyền Năng/Sterak`** cho Smeech để tận dụng nội tại `Upswing` (tích 15+ Beats trên đòn đánh để **in ra Ấn Tộc/Hệ chưa kích hoạt**), đẩy sát thương của `4 Jazz` và lõi Đa Hệ lên ngưỡng tối đa.
 - **Lõi `Bài Học Sơ Khai (Early Learnings)` — Lõi Vàng (CHỈ xuất hiện ở `2-1`):**
   - **Cơ chế:** Đội hình nhận **+3%–5% AD & AP**, cộng thêm **+1% sau mỗi giao tranh người chơi**; **Tướng 1 Vàng nhận GẤP ĐÔI (x2) hiệu quả**.
   - **⚠️ Ràng buộc Vòng Lõi (`2-1 Exclusive`):** Vì chỉ xuất hiện ở `2-1`, lõi này **loại trừ hoàn toàn** với cả 7 Lõi Anh Hùng (*Lillia, Elise, Kennen, Olaf, Sett, Renekton, Annie*) và 5 Lõi *Prismatic Tour* gốc.

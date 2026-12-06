@@ -20,6 +20,7 @@ from typing import Any, Dict, List, Optional, Tuple
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 ENV_PATH = BASE_DIR / ".env"
+LIVE_CATALOG_PATH = BASE_DIR / "data" / "live_catalog.json"
 PBE_PATH = BASE_DIR / "data" / "pbe_19.1.0.json"
 
 LCU_LOCKFILE_CANDIDATES = [
@@ -47,12 +48,13 @@ def load_dotenv(env_path: Path = ENV_PATH) -> Dict[str, str]:
 
 
 def _build_name_maps() -> Tuple[Dict[str, str], Dict[str, str]]:
-    """Build ID -> display name maps from pbe_19.1.0.json."""
+    """Build ID -> display name maps from live_catalog.json (fallback pbe_19.1.0.json)."""
     champ_map: Dict[str, str] = {}
     item_map: Dict[str, str] = {}
-    if not PBE_PATH.exists():
+    catalog_file = LIVE_CATALOG_PATH if LIVE_CATALOG_PATH.exists() else PBE_PATH
+    if not catalog_file.exists():
         return champ_map, item_map
-    data = json.loads(PBE_PATH.read_text(encoding="utf-8"))
+    data = json.loads(catalog_file.read_text(encoding="utf-8"))
     for c in data.get("champions", []):
         cid = c.get("id", "")
         name = c.get("name", cid)

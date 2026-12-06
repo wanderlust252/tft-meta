@@ -35,6 +35,7 @@ sys.path.insert(0, str(BASE_DIR))
 from engine.tactical_engine import TFTSet19Engine
 from scrapers.meta_aggregator import LIVE_META_PATH, sync_live_meta
 from scrapers.source_scrapers import format_scrape_summary, run_scrapers
+from scrapers.sync_live_catalog import LIVE_CATALOG_PATH, run_sync as sync_live_catalog
 
 
 def cmd_meta(engine: TFTSet19Engine) -> None:
@@ -190,6 +191,114 @@ def cmd_unlock(engine: TFTSet19Engine, query: str) -> None:
     print("\n3. ⚠️  CẢNH BÁO 'CẤM MỞ KHÓA' (TRÁNH LÀM LOÃNG BỂ TƯỚNG CỬA HÀNG CỦA BẠN):")
     for trap in plan["do_not_unlock_traps"]:
         print(f"   ❌ Tránh mở {trap['champion']} ({trap['cost']}G): Không làm điều kiện -> \"{trap['accidental_trigger_to_avoid']}\"")
+
+
+def cmd_audit(engine: TFTSet19Engine) -> None:
+    """Kiểm tra độ mới của set19_schema.json so với dữ liệu live và rà soát sai lệch."""
+    import datetime
+    import re
+
+    data_dir = BASE_DIR / "data"
+    schema_path = data_dir / "set19_schema.json"
+    schema_meta = engine.schema.get("schema_meta", {})
+    schema_mtime = datetime.datetime.fromtimestamp(schema_path.stat().st_mtime)
+
+    print("=" * 88)
+    print("🩺 KIỂM TRA ĐỘ MỚI & ĐỒNG BỘ DỮ LIỆU (SCHEMA AUDIT)")
+    print("=" * 88)
+    print(f"• Patch schema     : {schema_meta.get('patch_version', 'unknown')}")
+    print(f"• Ngày xác minh    : {schema_meta.get('last_verified', 'unknown')}")
+    print(f"• Schema file mtime: {schema_mtime:%Y-%m-%d %H:%M}")
+
+    scraped_files = sorted(data_dir.glob("scraped_*.json"))
+    stale_warn = False
+    for sf in scraped_files:
+        sf_mtime = datetime.datetime.fromtimestamp(sf.stat().st_mtime)
+        status = "⚠️  Mới hơn schema" if sf_mtime > schema_mtime else "✅ Đồng bộ"
+        if sf_mtime > schema_mtime:
+            stale_warn = True
+        print(f"  - {sf.name:<28} {sf_mtime:%Y-%m-%d %H:%M}  [{status}]")
+
+    # Cross-check Smeech trait threshold against scraped_tftacademy.json
+    issues = []
+    tfta_path = data_dir / "scraped_tftacademy.json"
+    if tfta_path.exists():
+        tfta_text = tfta_path.read_text(encoding="utf-8")
+        smeech_cond = engine._get_unlock_condition("Smeech")
+        m_schema = re.search(r"(\d+)\s+or more non-unique traits", smeech_cond)
+        schema_traits = m_schema.group(1) if m_schema else "?"
+        for m in re.finditer(r"(\d+)\s+traits[^.\n]{0,40}Smeech|Smeech[^.\n]{0,40}(\d+)\s+traits", tfta_text, re.IGNORECASE):
+            val = m.group(1) or m.group(2)
+            if val != schema_traits:
+                issues.append(f"Smeech: schema={schema_traits} traits vs scraped_tftacademy={val} traits")
+
+    # Check for legacy PBE strings across repo
+    legacy_patterns = [
+        (r"350\s*(?:True Damage\s*)?Bling", "Akali TD cũ (350 Bling -> chuẩn 320 Bling)"),
+        (r"275-300\s*giây", "Thresh cũ (275-300s -> chuẩn 275s)"),
+        (r"20-25\s*vàng", "Janna cũ (20-25g -> chuẩn 25g)"),
+        (r"10\s*(?:cấp\s*)?sao\s*Pentakill", "Mordekaiser cũ (10 sao -> chuẩn 9 sao duy nhất)"),
+        (r"15\s*(?:lần|\*?Inspired)", "Sona cũ (15 Inspired -> chuẩn 20 Inspired)"),
+    ]
+    scan_targets = list((BASE_DIR / "docs").glob("*.md")) + [
+        data_dir / "meta_playbooks.json",
+        BASE_DIR / "AGENTS.md",
+        BASE_DIR / "engine" / "tactical_engine.py",
+    ]
+    for path in scan_targets:
+        if not path.exists():
+            continue
+        content = path.read_text(encoding="utf-8")
+        for pat, desc in legacy_patterns:
+            if re.search(pat, content, re.IGNORECASE):
+                issues.append(f"{path.relative_to(BASE_DIR)}: còn chuỗi cũ ({desc})")
+
+    # Structural diff: compare trait breakpoints in set19_schema.json against live_catalog.json
+    if not LIVE_CATALOG_PATH.exists():
+        issues.append("Chưa có data/live_catalog.json — hãy chạy `python3 assistant/tft19_cli.py sync` để đồng bộ catalog Live.")
+    else:
+        live_cat = json.loads(LIVE_CATALOG_PATH.read_text(encoding="utf-8"))
+        live_bps = {
+            t["name"].strip().lower(): t.get("breakpoints", [])
+            for t in live_cat.get("traits", [])
+            if t.get("name") and t.get("breakpoints")
+        }
+        traits_sec = engine.schema.get("traits", {})
+        for group in ("bands", "classes"):
+            for entry in traits_sec.get(group, []):
+                tname = entry.get("name", "")
+                key = tname.strip().lower()
+                if key in live_bps and entry.get("breakpoints", []) != live_bps[key]:
+                    issues.append(
+                        f"Trait '{tname}': schema breakpoints={entry.get('breakpoints')} vs live_catalog={live_bps[key]}"
+                    )
+
+    print("-" * 88)
+    if issues:
+        print("❌ PHÁT HIỆN SAI LỆCH:")
+        for iss in issues:
+            print(f"   • {iss}")
+    else:
+        print("✅ Không phát hiện sai lệch giữa schema, dữ liệu live và tài liệu.")
+    if stale_warn:
+        print("💡 Lưu ý: Có file scraped_*.json mới hơn set19_schema.json — hãy đối chiếu patch nếu vừa đổi phiên bản.")
+
+
+def cmd_sync(timeout: int = 20) -> None:
+    """Đồng bộ danh mục tướng/tộc/đồ Live vào data/live_catalog.json và cập nhật breakpoints cho schema."""
+    print("=" * 88)
+    print("🔄 ĐỒNG BỘ DỮ LIỆU LIVE CATALOG (TFTraits Set 19 -> live_catalog.json & schema)")
+    print("=" * 88)
+    res = sync_live_catalog(timeout=timeout)
+    print(f"• Đã lưu   : {res['catalog_path']}")
+    print(f"• Số lượng : {res['champions']} tướng | {res['traits']} tộc/hệ | {res['items']} đồ | {res['augments']} lõi")
+    changes = res["schema_changes"]
+    if changes:
+        print("• Đã tự động cập nhật breakpoints trong set19_schema.json:")
+        for name, old_bp, new_bp in changes:
+            print(f"   - {name}: {old_bp} -> {new_bp}")
+    else:
+        print("• Breakpoints trong set19_schema.json đã khớp 100% với Live.")
 
 
 def cmd_odds(engine: TFTSet19Engine, cost: int, level: int, unlocked: int) -> None:
@@ -553,6 +662,14 @@ def main() -> None:
     p_scrape.add_argument("--timeout", type=int, default=20, help="HTTP timeout (giây)")
     p_scrape.add_argument("--json", action="store_true", help="Xuất JSON thay vì tóm tắt")
 
+    sub.add_parser("audit", help="Kiểm tra độ mới và sai lệch giữa set19_schema.json, dữ liệu live và tài liệu")
+
+    p_sync = sub.add_parser("sync", help="Đồng bộ live_catalog.json (tướng, tộc/hệ, đồ, lõi) và cập nhật breakpoints vào schema")
+    p_sync.add_argument("--timeout", type=int, default=20, help="HTTP timeout (giây)")
+
+    p_dash = sub.add_parser("dashboard", help="Xuất trang dashboard.html phân tích thuật toán cho mọi tướng Set 19")
+    p_dash.add_argument("--open", action="store_true", help="Mở dashboard.html bằng trình duyệt mặc định")
+
     args = parser.parse_args()
 
     engine = TFTSet19Engine()
@@ -581,6 +698,17 @@ def main() -> None:
             print(json.dumps(results, indent=2, ensure_ascii=False))
         else:
             print(format_scrape_summary(results, top_n=args.top))
+    elif args.command == "audit":
+        cmd_audit(engine)
+    elif args.command == "sync":
+        cmd_sync(timeout=args.timeout)
+    elif args.command == "dashboard":
+        from assistant.build_dashboard import generate_dashboard
+        import webbrowser
+        out_path = generate_dashboard()
+        print(f"✅ Đã xuất Unit Algorithm Dashboard tại: {out_path}")
+        if args.open:
+            webbrowser.open(out_path.as_uri())
     else:
         cmd_meta(engine)
 

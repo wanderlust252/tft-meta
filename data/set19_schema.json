@@ -6,17 +6,52 @@
     "live_date": "2026-12-01",
     "launch_patch": "19.1"
   },
+  "schema_meta": {
+    "patch_version": "19.1",
+    "last_verified": "2026-12-05",
+    "verification_sources": [
+      "TFTAcademy",
+      "MetaTFT",
+      "PivotTFT",
+      "Mobalytics",
+      "LeagueOfGraphs"
+    ]
+  },
   "roster_summary": {
     "total_champions": 94,
     "base_unlocked_champions": 62,
     "quest_locked_champions": 32,
     "by_cost": {
-      "1": { "total": 15, "base": 14, "locked": 1 },
-      "2": { "total": 18, "base": 13, "locked": 5 },
-      "3": { "total": 16, "base": 14, "locked": 2 },
-      "4": { "total": 22, "base": 13, "locked": 9 },
-      "5": { "total": 19, "base": 8, "locked": 11 },
-      "7": { "total": 4, "base": 0, "locked": 4 }
+      "1": {
+        "total": 15,
+        "base": 14,
+        "locked": 1
+      },
+      "2": {
+        "total": 18,
+        "base": 13,
+        "locked": 5
+      },
+      "3": {
+        "total": 16,
+        "base": 14,
+        "locked": 2
+      },
+      "4": {
+        "total": 22,
+        "base": 13,
+        "locked": 9
+      },
+      "5": {
+        "total": 19,
+        "base": 8,
+        "locked": 11
+      },
+      "7": {
+        "total": 4,
+        "base": 0,
+        "locked": 4
+      }
     }
   },
   "core_mechanics": [
@@ -38,96 +73,743 @@
   ],
   "traits": {
     "bands": [
-      { "name": "Beach Pop", "breakpoints": [3, 5, 7], "emblem_recipe": ["Spatula", "Tear of the Goddess"], "mechanic": "Placeable beach instruments/hexes granting HP regen, AS, and Mana regen." },
-      { "name": "Classical", "breakpoints": [2, 4, 6], "emblem_recipe": ["Spatula", "Recurve Bow"], "mechanic": "Captivates enemies and grants stacking Damage Amp per Captivated enemy." },
-      { "name": "EDM", "breakpoints": [2], "emblem_recipe": null, "mechanic": "Periodic frequency pulses and ability sampling across EDM units." },
-      { "name": "Gu Feng", "breakpoints": [2, 3, 4], "emblem_recipe": null, "mechanic": "Unlock-centric band anchored by Xayah (only base unlocked unit)." },
-      { "name": "Heartsteel", "breakpoints": [3, 5, 7], "emblem_recipe": ["Spatula", "Chain Vest"], "mechanic": "Select a Bias champion to scale high-stakes economic and combat payouts." },
-      { "name": "Hyperpop", "breakpoints": [2, 3, 4, 5], "emblem_recipe": null, "mechanic": "High-tempo spell casting and Hype generation; only Ziggs starts unlocked." },
-      { "name": "Illbeats", "breakpoints": [2, 3, 4], "emblem_recipe": ["Spatula", "Giant's Belt"], "mechanic": "Provides an interactive Mixer console to allocate Decibels into custom stat pools." },
-      { "name": "Ionic Spark", "breakpoints": [3, 5, 7, 10], "emblem_recipe": ["Spatula", "Negatron Cloak"], "mechanic": "Grants Max HP while fans cheer and throw gifts onto the board." },
-      { "name": "Jazz", "breakpoints": [2, 3, 4], "emblem_recipe": null, "mechanic": "Grants team-wide combat bonuses per active non-unique trait." },
-      { "name": "K/DA", "breakpoints": [3, 5, 7, 10, 13, 15, 21], "emblem_recipe": ["Spatula", "Needlessly Large Rod"], "mechanic": "Counts total star levels of K/DA units on board rather than unique unit count." },
-      { "name": "Pentakill", "breakpoints": [3, 5, 7], "emblem_recipe": null, "mechanic": "Grants AD/AP and executes low-HP enemies, replacing them with allied ghouls." },
-      { "name": "R&B", "breakpoints": [2, 3, 4], "emblem_recipe": null, "mechanic": "Team-wide sustain, shielding, and defensive harmonies." },
-      { "name": "Rock", "breakpoints": [2, 4, 6], "emblem_recipe": null, "mechanic": "Frontline resilience and flat Damage Amplification." },
-      { "name": "True Damage", "breakpoints": [3, 5], "emblem_recipe": null, "mechanic": "Flip between A-Side (win streak for Bling & true damage) and B-Side (loss streak for Bling & XP/econ)." }
+      {
+        "name": "Beach Pop",
+        "breakpoints": [
+          3,
+          5,
+          7
+        ],
+        "emblem_recipe": [
+          "Spatula",
+          "Tear of the Goddess"
+        ],
+        "mechanic": "Placeable beach instruments/hexes granting HP regen, AS, and Mana regen."
+      },
+      {
+        "name": "Classical",
+        "breakpoints": [
+          2,
+          4,
+          6
+        ],
+        "emblem_recipe": [
+          "Spatula",
+          "Recurve Bow"
+        ],
+        "mechanic": "Captivates enemies and grants stacking Damage Amp per Captivated enemy."
+      },
+      {
+        "name": "EDM",
+        "breakpoints": [
+          2
+        ],
+        "emblem_recipe": null,
+        "mechanic": "Periodic frequency pulses and ability sampling across EDM units."
+      },
+      {
+        "name": "Gu Feng",
+        "breakpoints": [
+          2,
+          3,
+          4
+        ],
+        "emblem_recipe": null,
+        "mechanic": "Unlock-centric band anchored by Xayah (only base unlocked unit)."
+      },
+      {
+        "name": "Heartsteel",
+        "breakpoints": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "emblem_recipe": [
+          "Spatula",
+          "Chain Vest"
+        ],
+        "mechanic": "Select a Bias champion to scale high-stakes economic and combat payouts."
+      },
+      {
+        "name": "Hyperpop",
+        "breakpoints": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "emblem_recipe": null,
+        "mechanic": "High-tempo spell casting and Hype generation; only Ziggs starts unlocked."
+      },
+      {
+        "name": "Illbeats",
+        "breakpoints": [
+          2,
+          3,
+          4
+        ],
+        "emblem_recipe": [
+          "Spatula",
+          "Giant's Belt"
+        ],
+        "mechanic": "Provides an interactive Mixer console to allocate Decibels into custom stat pools."
+      },
+      {
+        "name": "Ionic Spark",
+        "breakpoints": [
+          3,
+          5,
+          7,
+          10
+        ],
+        "emblem_recipe": [
+          "Spatula",
+          "Negatron Cloak"
+        ],
+        "mechanic": "Grants Max HP while fans cheer and throw gifts onto the board."
+      },
+      {
+        "name": "Jazz",
+        "breakpoints": [
+          2,
+          3,
+          4
+        ],
+        "emblem_recipe": null,
+        "mechanic": "Grants team-wide combat bonuses per active non-unique trait."
+      },
+      {
+        "name": "K/DA",
+        "breakpoints": [
+          3,
+          5,
+          7,
+          10,
+          13,
+          15,
+          21
+        ],
+        "emblem_recipe": [
+          "Spatula",
+          "Needlessly Large Rod"
+        ],
+        "mechanic": "Counts total star levels of K/DA units on board rather than unique unit count."
+      },
+      {
+        "name": "Pentakill",
+        "breakpoints": [
+          3,
+          5,
+          7
+        ],
+        "emblem_recipe": null,
+        "mechanic": "Grants AD/AP and executes low-HP enemies, replacing them with allied ghouls."
+      },
+      {
+        "name": "R&B",
+        "breakpoints": [
+          1,
+          2
+        ],
+        "emblem_recipe": null,
+        "mechanic": "Team-wide sustain, shielding, and defensive harmonies."
+      },
+      {
+        "name": "Rock",
+        "breakpoints": [
+          3,
+          4,
+          5,
+          7
+        ],
+        "emblem_recipe": null,
+        "mechanic": "Summons the Infernal Idol that scales with Rock champions (verified Live 19.1)."
+      },
+      {
+        "name": "True Damage",
+        "breakpoints": [
+          3,
+          5
+        ],
+        "emblem_recipe": null,
+        "mechanic": "Flip between A-Side (win streak for Bling & true damage) and B-Side (loss streak for Bling & XP/econ)."
+      }
     ],
     "classes": [
-      { "name": "Arcanist", "breakpoints": [2, 4, 6], "emblem_recipe": ["Frying Pan", "Needlessly Large Rod"] },
-      { "name": "Bodyguard", "breakpoints": [2, 4, 6], "emblem_recipe": ["Frying Pan", "Chain Vest"] },
-      { "name": "Choreographer", "breakpoints": [2, 3, 4, 5], "emblem_recipe": null },
+      {
+        "name": "Arcanist",
+        "breakpoints": [
+          2,
+          4,
+          6
+        ],
+        "emblem_recipe": [
+          "Frying Pan",
+          "Needlessly Large Rod"
+        ]
+      },
+      {
+        "name": "Bodyguard",
+        "breakpoints": [
+          2,
+          4,
+          6
+        ],
+        "emblem_recipe": [
+          "Frying Pan",
+          "Chain Vest"
+        ]
+      },
+      {
+        "name": "Choreographer",
+        "breakpoints": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "emblem_recipe": null
+      },
       {
         "name": "Collab",
-        "breakpoints": [3, 5],
+        "breakpoints": [
+          3,
+          5
+        ],
         "emblem_recipe": null,
         "note": "Randomized pool of 5-6 champions each game from 40 preset variations (+ Sona 7G always Collab). Grants 12%/22% AD & AP; Collab units become Inspired after dealing/taking damage 8 times in PvP (max 1/round), dropping a Loot Orb every 7 Inspirations. No Collab Crest/Crown augments exist; Patch 19.1 reduced Bonus Gifts proc rate on non-PvE orbs."
       },
-      { "name": "Encore", "breakpoints": [2, 4], "emblem_recipe": null },
-      { "name": "Frontman", "breakpoints": [2, 4, 6], "emblem_recipe": ["Frying Pan", "Giant's Belt"] },
-      { "name": "Hitmaker", "breakpoints": [2, 4], "emblem_recipe": ["Frying Pan", "B.F. Sword"] },
-      { "name": "Juggernaut", "breakpoints": [2, 4, 6], "emblem_recipe": null },
-      { "name": "Manager", "breakpoints": [2, 3, 4], "emblem_recipe": null },
-      { "name": "Prodigy", "breakpoints": [2, 3, 4, 5], "emblem_recipe": ["Frying Pan", "Tear of the Goddess"] },
-      { "name": "Renegade", "breakpoints": [2, 3, 4, 5], "emblem_recipe": ["Frying Pan", "Sparring Gloves"] },
-      { "name": "Slayer", "breakpoints": [2, 4, 6], "emblem_recipe": ["Frying Pan", "Negatron Cloak"] },
-      { "name": "Swiftstriker", "breakpoints": [2, 3, 4, 5], "emblem_recipe": ["Frying Pan", "Recurve Bow"] },
-      { "name": "Trickshot", "breakpoints": [2, 3, 4], "emblem_recipe": null }
+      {
+        "name": "Encore",
+        "breakpoints": [
+          2,
+          4
+        ],
+        "emblem_recipe": null
+      },
+      {
+        "name": "Frontman",
+        "breakpoints": [
+          2,
+          4,
+          6
+        ],
+        "emblem_recipe": [
+          "Frying Pan",
+          "Giant's Belt"
+        ]
+      },
+      {
+        "name": "Hitmaker",
+        "breakpoints": [
+          2,
+          4
+        ],
+        "emblem_recipe": [
+          "Frying Pan",
+          "B.F. Sword"
+        ]
+      },
+      {
+        "name": "Juggernaut",
+        "breakpoints": [
+          2,
+          4,
+          6
+        ],
+        "emblem_recipe": null
+      },
+      {
+        "name": "Manager",
+        "breakpoints": [
+          2,
+          3,
+          4
+        ],
+        "emblem_recipe": null
+      },
+      {
+        "name": "Prodigy",
+        "breakpoints": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "emblem_recipe": [
+          "Frying Pan",
+          "Tear of the Goddess"
+        ]
+      },
+      {
+        "name": "Renegade",
+        "breakpoints": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "emblem_recipe": [
+          "Frying Pan",
+          "Sparring Gloves"
+        ]
+      },
+      {
+        "name": "Slayer",
+        "breakpoints": [
+          2,
+          4,
+          6
+        ],
+        "emblem_recipe": [
+          "Frying Pan",
+          "Negatron Cloak"
+        ]
+      },
+      {
+        "name": "Swiftstriker",
+        "breakpoints": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "emblem_recipe": [
+          "Frying Pan",
+          "Recurve Bow"
+        ]
+      },
+      {
+        "name": "Trickshot",
+        "breakpoints": [
+          2,
+          3,
+          4
+        ],
+        "emblem_recipe": null
+      }
     ],
     "unique_traits": [
-      { "trait": "8-Bit", "champion": "Miss Fortune", "cost": 5 },
-      { "trait": "Beat Master", "champion": "Rell", "cost": 5 },
-      { "trait": "Boy Band", "champion": "Rakan", "cost": 7 },
-      { "trait": "Composer", "champion": "Malzahar", "cost": 3 },
-      { "trait": "Country", "champion": "Alistar", "cost": 4 },
-      { "trait": "Disco", "champion": "Nunu & Willump", "cost": 5 },
-      { "trait": "Emo", "champion": "Amumu", "cost": 3 },
-      { "trait": "Freestyle", "champion": "Akali (True Damage)", "cost": 5 },
-      { "trait": "Goth", "champion": "Zeri", "cost": 5 },
-      { "trait": "Hype Man", "champion": "Teemo", "cost": 5 },
-      { "trait": "Indie", "champion": "Seraphine", "cost": 2 },
-      { "trait": "Mariachi", "champion": "Nidalee", "cost": 5 },
-      { "trait": "Melodic Heart", "champion": "Gwen", "cost": 5 },
-      { "trait": "One Monster Band", "champion": "Baron Nashor", "cost": 7 },
-      { "trait": "Producer", "champion": "Sona", "cost": 7 },
-      { "trait": "Record Mogul", "champion": "Dr. Mundo", "cost": 5 },
-      { "trait": "Synthwave", "champion": "Garen", "cost": 4 },
-      { "trait": "Tango", "champion": "Twisted Fate", "cost": 5 },
-      { "trait": "Windblessed", "champion": "Janna", "cost": 5 }
+      {
+        "trait": "8-Bit",
+        "champion": "Miss Fortune",
+        "cost": 5
+      },
+      {
+        "trait": "Beat Master",
+        "champion": "Rell",
+        "cost": 5
+      },
+      {
+        "trait": "Boy Band",
+        "champion": "Rakan",
+        "cost": 7
+      },
+      {
+        "trait": "Composer",
+        "champion": "Malzahar",
+        "cost": 3
+      },
+      {
+        "trait": "Country",
+        "champion": "Alistar",
+        "cost": 4
+      },
+      {
+        "trait": "Disco",
+        "champion": "Nunu & Willump",
+        "cost": 5
+      },
+      {
+        "trait": "Emo",
+        "champion": "Amumu",
+        "cost": 3
+      },
+      {
+        "trait": "Freestyle",
+        "champion": "Akali (True Damage)",
+        "cost": 5
+      },
+      {
+        "trait": "Goth",
+        "champion": "Zeri",
+        "cost": 5
+      },
+      {
+        "trait": "Hype Man",
+        "champion": "Teemo",
+        "cost": 5
+      },
+      {
+        "trait": "Indie",
+        "champion": "Seraphine",
+        "cost": 2
+      },
+      {
+        "trait": "Mariachi",
+        "champion": "Nidalee",
+        "cost": 5
+      },
+      {
+        "trait": "Melodic Heart",
+        "champion": "Gwen",
+        "cost": 5
+      },
+      {
+        "trait": "One Monster Band",
+        "champion": "Baron Nashor",
+        "cost": 7
+      },
+      {
+        "trait": "Producer",
+        "champion": "Sona",
+        "cost": 7
+      },
+      {
+        "trait": "Record Mogul",
+        "champion": "Dr. Mundo",
+        "cost": 5
+      },
+      {
+        "trait": "Synthwave",
+        "champion": "Garen",
+        "cost": 4
+      },
+      {
+        "trait": "Tango",
+        "champion": "Twisted Fate",
+        "cost": 5
+      },
+      {
+        "trait": "Windblessed",
+        "champion": "Janna",
+        "cost": 5
+      }
     ]
   },
   "unlock_quests": [
-    { "champion": "Kobuko", "cost": 1, "traits": ["Hyperpop", "Frontman"], "min_level": 1, "condition": "Field a 2-star Ziggs holding at least 1 item." },
-    { "champion": "Ashe", "cost": 2, "traits": ["Beach Pop", "Swiftstriker"], "min_level": 1, "condition": "Field a Beach Pop champion holding 2 items." },
-    { "champion": "Lulu", "cost": 2, "traits": ["Hyperpop", "Choreographer"], "min_level": 1, "condition": "Have your Hyperpop champions cast 10 times while Hyperpop is active." },
-    { "champion": "Samira", "cost": 2, "traits": ["Classical", "Renegade", "Trickshot"], "min_level": 1, "condition": "Equip 2 items on a Classical, Renegade, or Trickshot champion." },
-    { "champion": "Seraphine", "cost": 2, "traits": ["Indie", "Swiftstriker"], "min_level": 1, "condition": "Reroll your shop 4 times before the Stage 2 Carousel." },
-    { "champion": "Tristana", "cost": 2, "traits": ["Hyperpop", "Trickshot"], "min_level": 1, "condition": "Get 5 kills while Hyperpop is active." },
-    { "champion": "Evelynn", "cost": 3, "traits": ["K/DA", "Renegade"], "min_level": 1, "condition": "Field 3 unique K/DA or Renegade champions." },
-    { "champion": "Tibbers", "cost": 3, "traits": ["Ionic Spark", "Bodyguard"], "min_level": 1, "condition": "Field a 2-star Annie holding at least 1 item." },
-    { "champion": "Alistar", "cost": 4, "traits": ["Country", "Bodyguard"], "min_level": 7, "condition": "Equip a Chain Vest on a Caster or Marksman role champion at Level 7+." },
-    { "champion": "Alune", "cost": 4, "traits": ["Heartsteel", "Prodigy", "Manager"], "min_level": 7, "condition": "Field 4 unique Heartsteel or Prodigy champions at Level 7+." },
-    { "champion": "Jinx", "cost": 4, "traits": ["Ionic Spark", "Hitmaker"], "min_level": 7, "condition": "Equip 3 items on an Ionic Spark or Hitmaker champion at Level 7+." },
-    { "champion": "Kayle", "cost": 4, "traits": ["Pentakill", "Swiftstriker"], "min_level": 7, "condition": "Field 4 unique Pentakill or Swiftstriker champions at Level 7+." },
-    { "champion": "Thresh", "cost": 4, "traits": ["Classical", "Frontman"], "min_level": 1, "condition": "Have enemies spend a total of 275-300 seconds Captivated by Classical." },
-    { "champion": "Vayne", "cost": 4, "traits": ["Rock", "Trickshot"], "min_level": 7, "condition": "Field the Rock trait for 3 combats at Level 7+." },
-    { "champion": "Wukong", "cost": 4, "traits": ["Gu Feng", "Hitmaker"], "min_level": 1, "condition": "Have your allies deal 25,000 total damage while fielding Xayah." },
-    { "champion": "Yasuo", "cost": 4, "traits": ["True Damage", "Slayer"], "min_level": 7, "condition": "Reach 7 total star levels of True Damage or Slayer champions at Level 7+." },
-    { "champion": "Zac", "cost": 4, "traits": ["Beach Pop", "Juggernaut"], "min_level": 7, "condition": "Field 5 unique Beach Pop or Juggernaut champions at Level 7+." },
-    { "champion": "Akali (K/DA)", "cost": 5, "traits": ["K/DA", "Choreographer"], "min_level": 1, "condition": "Reach 12 total star levels of K/DA units without True Damage Akali unlocked." },
-    { "champion": "Akali (True Damage)", "cost": 5, "traits": ["True Damage", "Freestyle"], "min_level": 1, "condition": "Earn 350 True Damage Bling without K/DA Akali unlocked." },
-    { "champion": "Aphelios", "cost": 5, "traits": ["Heartsteel", "Encore"], "min_level": 1, "condition": "Field a 2-star Alune or a 2-star Yone." },
-    { "champion": "Gwen", "cost": 5, "traits": ["Ionic Spark", "Melodic Heart"], "min_level": 1, "condition": "Have Ionic Spark fans cheer 250 times." },
-    { "champion": "Janna", "cost": 5, "traits": ["Windblessed", "Gu Feng", "Prodigy"], "min_level": 1, "condition": "Earn 20-25 gold of interest while fielding Xayah." },
-    { "champion": "Lee Sin", "cost": 5, "traits": ["Gu Feng"], "min_level": 1, "condition": "Deal 40 player damage while fielding Xayah." },
-    { "champion": "Mordekaiser", "cost": 5, "traits": ["Pentakill", "Juggernaut"], "min_level": 1, "condition": "Reach 10 total star levels of Pentakill champions." },
-    { "champion": "Pyke", "cost": 5, "traits": ["Rock", "Renegade"], "min_level": 7, "condition": "End a combat round with 85 or more gold at Level 7+." },
-    { "champion": "Taliyah", "cost": 5, "traits": ["Beach Pop", "Encore"], "min_level": 1, "condition": "Have a champion of each cost (1 through 4) start combat in a Beach Pop hex." },
-    { "champion": "Teemo", "cost": 5, "traits": ["Hyperpop", "Hype Man"], "min_level": 1, "condition": "Collect 900 total Hyperpop Hype." },
-    { "champion": "Vladimir", "cost": 5, "traits": ["Classical", "Arcanist"], "min_level": 8, "condition": "Start combat with only 1 champion positioned in the front two rows at Level 8+." },
-    { "champion": "Rakan", "cost": 7, "traits": ["Boy Band", "Choreographer"], "min_level": 8, "condition": "Win 4 combats in a row (or lose 3 in a row) at Level 8+." },
-    { "champion": "Smeech", "cost": 7, "traits": ["Jazz", "Slayer"], "min_level": 9, "condition": "Have 8 or more non-unique traits active at Level 9+.", "ability_note": "Upswing (Mana 0/4): Gains Beats on each attack; periodically shields, deals 2-hex physical damage and multi-strikes target (+damage per Beat). Reaching Beat thresholds (starting at 15) prints an Emblem for a trait not currently active." },
-    { "champion": "Sona", "cost": 7, "traits": ["Producer", "Collab"], "min_level": 10, "condition": "Reach Level 10 while playing Collab (Collab units inspired 15 times)." },
-    { "champion": "Baron Nashor", "cost": 7, "traits": ["One Monster Band"], "min_level": 1, "condition": "Collect all 5 Mystical Instruments across shop rarities while fielding Malzahar AND deal 60,000 damage with your strongest Malzahar." }
+    {
+      "champion": "Kobuko",
+      "cost": 1,
+      "traits": [
+        "Hyperpop",
+        "Frontman"
+      ],
+      "min_level": 1,
+      "condition": "Field a 2-star Ziggs holding at least 1 item."
+    },
+    {
+      "champion": "Ashe",
+      "cost": 2,
+      "traits": [
+        "Beach Pop",
+        "Swiftstriker"
+      ],
+      "min_level": 1,
+      "condition": "Field a Beach Pop champion holding 2 items."
+    },
+    {
+      "champion": "Lulu",
+      "cost": 2,
+      "traits": [
+        "Hyperpop",
+        "Choreographer"
+      ],
+      "min_level": 1,
+      "condition": "Have your Hyperpop champions cast 10 times while Hyperpop is active."
+    },
+    {
+      "champion": "Samira",
+      "cost": 2,
+      "traits": [
+        "Classical",
+        "Renegade",
+        "Trickshot"
+      ],
+      "min_level": 1,
+      "condition": "Equip 2 items on a Classical, Renegade, or Trickshot champion."
+    },
+    {
+      "champion": "Seraphine",
+      "cost": 2,
+      "traits": [
+        "Indie",
+        "Swiftstriker"
+      ],
+      "min_level": 1,
+      "condition": "Reroll your shop 4 times before the Stage 2 Carousel."
+    },
+    {
+      "champion": "Tristana",
+      "cost": 2,
+      "traits": [
+        "Hyperpop",
+        "Trickshot"
+      ],
+      "min_level": 1,
+      "condition": "Get 5 kills while Hyperpop is active."
+    },
+    {
+      "champion": "Evelynn",
+      "cost": 3,
+      "traits": [
+        "K/DA",
+        "Renegade"
+      ],
+      "min_level": 1,
+      "condition": "Field 3 unique K/DA or Renegade champions."
+    },
+    {
+      "champion": "Tibbers",
+      "cost": 3,
+      "traits": [
+        "Ionic Spark",
+        "Bodyguard"
+      ],
+      "min_level": 1,
+      "condition": "Field a 2-star Annie holding at least 1 item."
+    },
+    {
+      "champion": "Alistar",
+      "cost": 4,
+      "traits": [
+        "Country",
+        "Bodyguard"
+      ],
+      "min_level": 7,
+      "condition": "Equip a Chain Vest on a Caster or Marksman role champion at Level 7+."
+    },
+    {
+      "champion": "Alune",
+      "cost": 4,
+      "traits": [
+        "Heartsteel",
+        "Prodigy",
+        "Manager"
+      ],
+      "min_level": 7,
+      "condition": "Field 4 unique Heartsteel or Prodigy champions at Level 7+."
+    },
+    {
+      "champion": "Jinx",
+      "cost": 4,
+      "traits": [
+        "Ionic Spark",
+        "Hitmaker"
+      ],
+      "min_level": 7,
+      "condition": "Equip 3 items on an Ionic Spark or Hitmaker champion at Level 7+."
+    },
+    {
+      "champion": "Kayle",
+      "cost": 4,
+      "traits": [
+        "Pentakill",
+        "Swiftstriker"
+      ],
+      "min_level": 7,
+      "condition": "Field 4 unique Pentakill or Swiftstriker champions at Level 7+."
+    },
+    {
+      "champion": "Thresh",
+      "cost": 4,
+      "traits": [
+        "Classical",
+        "Frontman"
+      ],
+      "min_level": 1,
+      "condition": "Have enemies spend a total of 275 seconds Captivated by Classical."
+    },
+    {
+      "champion": "Vayne",
+      "cost": 4,
+      "traits": [
+        "Rock",
+        "Trickshot"
+      ],
+      "min_level": 7,
+      "condition": "Reach a combined total of 5 unique star levels among your Rock or Trickshot champions at Level 7+."
+    },
+    {
+      "champion": "Wukong",
+      "cost": 4,
+      "traits": [
+        "Gu Feng",
+        "Hitmaker"
+      ],
+      "min_level": 1,
+      "condition": "Have your allies deal 25,000 total damage while fielding Xayah."
+    },
+    {
+      "champion": "Yasuo",
+      "cost": 4,
+      "traits": [
+        "True Damage",
+        "Slayer"
+      ],
+      "min_level": 7,
+      "condition": "Reach a combined total of 6 unique star levels among your True Damage or Slayer champions at Level 7+."
+    },
+    {
+      "champion": "Zac",
+      "cost": 4,
+      "traits": [
+        "Beach Pop",
+        "Juggernaut"
+      ],
+      "min_level": 7,
+      "condition": "Reach a combined total of 5 unique star levels among your Beach Pop or Juggernaut champions at Level 7+."
+    },
+    {
+      "champion": "Akali (K/DA)",
+      "cost": 5,
+      "traits": [
+        "K/DA",
+        "Choreographer"
+      ],
+      "min_level": 1,
+      "condition": "Reach 12 total star levels of K/DA units without True Damage Akali unlocked."
+    },
+    {
+      "champion": "Akali (True Damage)",
+      "cost": 5,
+      "traits": [
+        "True Damage",
+        "Freestyle"
+      ],
+      "min_level": 1,
+      "condition": "Earn 320 True Damage Bling without K/DA Akali unlocked."
+    },
+    {
+      "champion": "Aphelios",
+      "cost": 5,
+      "traits": [
+        "Heartsteel",
+        "Encore"
+      ],
+      "min_level": 1,
+      "condition": "Field a 2-star Alune or a 2-star Yone."
+    },
+    {
+      "champion": "Gwen",
+      "cost": 5,
+      "traits": [
+        "Ionic Spark",
+        "Melodic Heart"
+      ],
+      "min_level": 1,
+      "condition": "Have Ionic Spark fans cheer 250 times."
+    },
+    {
+      "champion": "Janna",
+      "cost": 5,
+      "traits": [
+        "Windblessed",
+        "Gu Feng",
+        "Prodigy"
+      ],
+      "min_level": 1,
+      "condition": "Earn 25 gold of interest while fielding Xayah."
+    },
+    {
+      "champion": "Lee Sin",
+      "cost": 5,
+      "traits": [
+        "Gu Feng"
+      ],
+      "min_level": 1,
+      "condition": "Deal 40 player damage while fielding Xayah."
+    },
+    {
+      "champion": "Mordekaiser",
+      "cost": 5,
+      "traits": [
+        "Pentakill",
+        "Juggernaut"
+      ],
+      "min_level": 1,
+      "condition": "Reach 9 unique star levels of Pentakill champions."
+    },
+    {
+      "champion": "Pyke",
+      "cost": 5,
+      "traits": [
+        "Rock",
+        "Renegade"
+      ],
+      "min_level": 7,
+      "condition": "End a combat round with 85 or more gold at Level 7+."
+    },
+    {
+      "champion": "Taliyah",
+      "cost": 5,
+      "traits": [
+        "Beach Pop",
+        "Encore"
+      ],
+      "min_level": 1,
+      "condition": "Have a champion of each cost (1 through 4) start combat in a Beach Pop hex."
+    },
+    {
+      "champion": "Teemo",
+      "cost": 5,
+      "traits": [
+        "Hyperpop",
+        "Hype Man"
+      ],
+      "min_level": 1,
+      "condition": "Collect 900 total Hyperpop Hype."
+    },
+    {
+      "champion": "Vladimir",
+      "cost": 5,
+      "traits": [
+        "Classical",
+        "Arcanist"
+      ],
+      "min_level": 8,
+      "condition": "Start combat with only 1 champion positioned in the front two rows at Level 8+."
+    },
+    {
+      "champion": "Rakan",
+      "cost": 7,
+      "traits": [
+        "Boy Band",
+        "Choreographer"
+      ],
+      "min_level": 8,
+      "condition": "Win 4 combats in a row (or lose 3 in a row) at Level 8+."
+    },
+    {
+      "champion": "Smeech",
+      "cost": 7,
+      "traits": [
+        "Jazz",
+        "Slayer"
+      ],
+      "min_level": 9,
+      "condition": "Have 9 or more non-unique traits active at Level 9+.",
+      "ability_note": "Upswing (Mana 0/4): Gains Beats on each attack; periodically shields, deals 2-hex physical damage and multi-strikes target (+damage per Beat). Reaching Beat thresholds (starting at 15) prints an Emblem for a trait not currently active."
+    },
+    {
+      "champion": "Sona",
+      "cost": 7,
+      "traits": [
+        "Producer",
+        "Collab"
+      ],
+      "min_level": 10,
+      "condition": "Reach Level 10 and have your Collab champions become Inspired 20 times."
+    },
+    {
+      "champion": "Baron Nashor",
+      "cost": 7,
+      "traits": [
+        "One Monster Band"
+      ],
+      "min_level": 1,
+      "condition": "Collect all 5 Mystical Instruments across shop rarities while fielding Malzahar AND deal 60,000 damage with your strongest Malzahar."
+    }
   ]
 }
