@@ -1,10 +1,41 @@
 {
   "source": "datatft",
   "source_url": "https://www.datatft.com/tip",
-  "scraped_at": "2026-12-07T00:27:48.560464+00:00",
+  "scraped_at": "2026-12-07T09:06:47.702819+00:00",
   "set": "TFTSet19",
-  "total_tips": 31,
+  "total_tips": 32,
   "tips": [
+    {
+      "id": 2486,
+      "types": [
+        "unit",
+        "trait",
+        "item"
+      ],
+      "labels": [
+        {
+          "type": "hero",
+          "key": "DA_Garen19",
+          "name": "Garen"
+        },
+        {
+          "type": "trait",
+          "key": "DA_Garen19_UniqueTrait",
+          "name": "Garen19_UniqueTrait"
+        },
+        {
+          "type": "equip",
+          "key": "DA_Crownguard",
+          "name": "Crownguard"
+        }
+      ],
+      "description": "Cloud vs. Shovel diff:\nTFT's Crownguard can amplify shields, but when triggered by Garen's trait it only counts once\nShovel's Crownguard can amplify on the first shield, and then get amplified again when Garen's trait triggers",
+      "author": "云顶风向标",
+      "update_time": "2026-12-07T11:41:46",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
     {
       "id": 2482,
       "types": [
@@ -168,19 +199,19 @@
       "comment": ""
     },
     {
-      "id": 2467,
+      "id": 2468,
       "types": [
         "augment"
       ],
       "labels": [
         {
           "type": "hex",
-          "key": "DA_18_FOURcing",
-          "name": "18_FOURcing"
+          "key": "DA_TraitLadder",
+          "name": "TraitLadder"
         }
       ],
-      "description": "Rumor: FOURcing unit dying removes team-wide Health bonus\nFact: FOURcing unit dying still keeps team-wide Health bonus\n\nFOURcing: Gain a random 4-cost unit. Your team gains 100 Health for each item that unit holds",
-      "author": "云顶CPU",
+      "description": "PC/Mobile differences:\nTFT's Trait Ladder shows your currently active traits and the tier reached this round in the augment UI.\nRewards have no cap — trait tiers after 14 all grant the 14-tier Masterwork upgrade.\nWild Rift's Platter Ladder does not show currently active traits or the tier reached this round in the augment UI.\nRewards cap at 14 tiers; activating more traits beyond that gives no benefit.\nTrait Ladder: Gain 1 random emblem. After fielding 2 non-unique traits in a player-vs-player round, gain 1 reward. Each time, the number of traits required for the reward and the reward's size increase.\nTrait Ladder reward table\nhttps://www.datatft.com/rate#6",
+      "author": "DataTFT顾问团",
       "update_time": "2026-12-02T17:26:06",
       "likes": 0,
       "vip": false,
@@ -272,6 +303,30 @@
       ],
       "description": "Fix:\nTaking both Trade Sector and Commerce Core now stacks, for a total of 4 refreshes\n\nTrade Sector: Gain 1 free shop refresh each round\nCommerce Core: Instantly gain 16 free shop refreshes, plus 3 free shop refreshes every round for the rest of the game.",
       "author": "DataTFT顾问团",
+      "update_time": "2026-12-02T17:26:06",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2446,
+      "types": [
+        "augment"
+      ],
+      "labels": [
+        {
+          "type": "hex",
+          "key": "DA_SweetTreats",
+          "name": "SweetTreats"
+        },
+        {
+          "type": "equip",
+          "key": "DA_ThiefsGloves",
+          "name": "ThiefsGloves"
+        }
+      ],
+      "description": "Component, Ornn artifact, and emblem can all count toward Sweet Treats; Thief's Gloves counts as one item; granting items temporarily after combat starts can change the max health of units on the board\n\nSweet Treats: For each item a unit holds, your team gains 16 health",
+      "author": "云顶CPU",
       "update_time": "2026-12-02T17:26:06",
       "likes": 0,
       "vip": false,
@@ -394,42 +449,37 @@
       "comment": ""
     },
     {
-      "id": 2468,
+      "id": 2447,
       "types": [
         "augment"
       ],
       "labels": [
         {
           "type": "hex",
-          "key": "DA_TraitLadder",
-          "name": "TraitLadder"
+          "key": "DA_URF",
+          "name": "URF"
         }
       ],
-      "description": "PC/Mobile differences:\nTFT's Trait Ladder shows your currently active traits and the tier reached this round in the augment UI.\nRewards have no cap — trait tiers after 14 all grant the 14-tier Masterwork upgrade.\nWild Rift's Platter Ladder does not show currently active traits or the tier reached this round in the augment UI.\nRewards cap at 14 tiers; activating more traits beyond that gives no benefit.\nTrait Ladder: Gain 1 random emblem. After fielding 2 non-unique traits in a player-vs-player round, gain 1 reward. Each time, the number of traits required for the reward and the reward's size increase.\nTrait Ladder reward table\nhttps://www.datatft.com/rate#6",
-      "author": "DataTFT顾问团",
+      "description": "U.R.F: Units holding a Spatula or Frying Pan gain 20% Attack Speed and 3 Mana Regeneration.\nMultiple emblems can stack the mana regen and attack speed.",
+      "author": "云顶小温柔",
       "update_time": "2026-12-02T17:26:06",
       "likes": 0,
       "vip": false,
       "comment": ""
     },
     {
-      "id": 2446,
+      "id": 2467,
       "types": [
         "augment"
       ],
       "labels": [
         {
           "type": "hex",
-          "key": "DA_SweetTreats",
-          "name": "SweetTreats"
-        },
-        {
-          "type": "equip",
-          "key": "DA_ThiefsGloves",
-          "name": "ThiefsGloves"
+          "key": "DA_18_FOURcing",
+          "name": "18_FOURcing"
         }
       ],
-      "description": "Component, Ornn artifact, and emblem can all count toward Sweet Treats; Thief's Gloves counts as one item; granting items temporarily after combat starts can change the max health of units on the board\n\nSweet Treats: For each item a unit holds, your team gains 16 health",
+      "description": "Rumor: FOURcing unit dying removes team-wide Health bonus\nFact: FOURcing unit dying still keeps team-wide Health bonus\n\nFOURcing: Gain a random 4-cost unit. Your team gains 100 Health for each item that unit holds",
       "author": "云顶CPU",
       "update_time": "2026-12-02T17:26:06",
       "likes": 0,
@@ -678,25 +728,6 @@
       ],
       "description": "Glass Cannon only takes effect in the back row.\nGlass Cannon: Allied units that start combat in the back rows begin combat with 80% Health but gain increased damage (Silver 16%, Gold 25%).",
       "author": "",
-      "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
-      "vip": false,
-      "comment": ""
-    },
-    {
-      "id": 2447,
-      "types": [
-        "augment"
-      ],
-      "labels": [
-        {
-          "type": "hex",
-          "key": "DA_URF",
-          "name": "URF"
-        }
-      ],
-      "description": "U.R.F: Units holding a Spatula or Frying Pan gain 20% Attack Speed and 3 Mana Regeneration.\nMultiple emblems can stack the mana regen and attack speed.",
-      "author": "云顶小温柔",
       "update_time": "2026-12-02T17:26:06",
       "likes": 0,
       "vip": false,
