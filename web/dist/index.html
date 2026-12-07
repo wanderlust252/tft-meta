@@ -90,9 +90,23 @@ input[type=search]:focus,select:focus{border-color:var(--accent);box-shadow:0 0 
 
 main{
   max-width:1360px;margin:16px auto 56px;padding:0 20px;
-  display:grid;grid-template-columns:repeat(auto-fill,minmax(580px,1fr));gap:14px;
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(min(580px,100%),1fr));gap:14px;
 }
-@media(max-width:660px){main{grid-template-columns:1fr;padding:0 12px}input[type=search]{width:100%}}
+@media(max-width:660px){
+  header{position:static;padding:10px 12px}
+  .bar{gap:8px}
+  .search-wrap{width:100%;flex:1 1 100%}
+  input[type=search]{width:100%;font-size:16px;padding-right:12px}
+  .kbd{display:none}
+  .tiers{
+    width:100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;
+    -webkit-overflow-scrolling:touch;padding-bottom:2px;
+  }
+  .tiers::-webkit-scrollbar{display:none}
+  .pill{flex-shrink:0}
+  #style{flex:1 1 auto;min-width:120px}
+  main{grid-template-columns:1fr;padding:0 12px;margin:12px auto 40px;gap:12px}
+}
 
 @keyframes cardIn{from{opacity:0;transform:translateY(10px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
 .card{
@@ -266,7 +280,7 @@ main{
 }
 .pos-mini.mech{background:rgba(168,85,247,.12);border-color:rgba(168,85,247,.34);color:#d8b4fe}
 .pos-mini:hover{border-color:var(--accent);color:#fff;transform:translateY(-1px)}
-.pos-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:10px}
+.pos-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(285px,100%),1fr));gap:10px}
 .pos-card{
   background:#0a0f1a;border:1px solid var(--border);border-radius:12px;padding:12px 14px;
   cursor:pointer;display:flex;flex-direction:column;gap:8px;transition:all .18s;
@@ -343,6 +357,34 @@ main{
 }
 .toast.show{opacity:1;transform:translateY(0)}
 .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:64px 0}
+.modal-top code{word-break:break-all;overflow-wrap:anywhere;font-size:11.5px}
+.tboard-stage.compact .thex{width:40px;height:42px;border-radius:7px;padding:1px}
+.tboard-stage.compact .thex img,.tboard-stage.compact .thex-fb{width:22px;height:22px;border-radius:5px;font-size:8.5px}
+.tboard-stage.compact .thex-lbl{font-size:7.5px;max-width:38px;margin-top:1px}
+@media(max-width:640px){
+  .modal-bg{padding:8px}
+  .modal{padding:14px 12px;max-height:92dvh;border-radius:14px;gap:13px}
+  .board{padding:10px 6px;gap:6px}
+  .brow{gap:3px}
+  .brow.odd{margin-left:22px}
+  .hex{width:41px;height:50px;border-radius:7px;padding:4px 2px 2px}
+  .hex img.h-pic{width:24px;height:24px;border-radius:5px}
+  .hex-name{font-size:8.5px;max-width:38px;margin-top:2px}
+  .hex-items{bottom:-5px;gap:1px}
+  .hex-items .it-ico{width:12px;height:12px;border-radius:3px}
+  .toast{left:12px;right:12px;bottom:14px;justify-content:center}
+}
+@media(max-width:520px){
+  .card{padding:12px;gap:10px}
+  .card-head{flex-wrap:wrap;gap:8px 10px}
+  .title-wrap{flex:1 1 calc(100% - 46px)}
+  .actions{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+  .actions .btn{justify-content:center}
+  .units{gap:10px 6px}
+  .u-card{width:54px}
+  .u-pic-wrap{width:46px;height:46px}
+  .it-ico{width:15px;height:15px}
+}
 </style>
 </head>
 <body>
@@ -757,7 +799,10 @@ function renderCompRefChips(list){
 function renderTacticalBoard(pat, mirrored){
   const isDual = pat.board_mode === "dual_8x7";
   const nrows = isDual ? 8 : 4;
-  const hw = 62, hh = 60, gx = 6, gy = 5, indent = 34, padX = 10, padY = isDual ? 30 : 10, river = isDual ? 18 : 0;
+  const isCompact = window.innerWidth <= 560;
+  const hw = isCompact ? 40 : 62, hh = isCompact ? 42 : 60, gx = isCompact ? 3 : 6, gy = isCompact ? 3 : 5;
+  const indent = isCompact ? 21 : 34, padX = isCompact ? 6 : 10, padY = isDual ? (isCompact ? 24 : 30) : (isCompact ? 8 : 10);
+  const river = isDual ? (isCompact ? 14 : 18) : 0;
   const W = padX * 2 + indent + 7 * hw + 6 * gx;
   const H = padY * 2 + nrows * hh + (nrows - 1) * gy + river;
 
@@ -853,7 +898,7 @@ function renderTacticalBoard(pat, mirrored){
 
   return `
     <div class="tboard-scroll">
-      <div class="tboard-stage" style="width:${W}px;height:${H}px">
+      <div class="tboard-stage ${isCompact ? "compact" : ""}" style="width:${W}px;height:${H}px">
         ${sideExtras}
         ${hexesHtml}
         <svg class="tboard-svg" viewBox="0 0 ${W} ${H}">
