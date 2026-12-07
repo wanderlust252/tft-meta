@@ -1,7 +1,7 @@
 {
   "source": "datatft",
   "source_url": "https://www.datatft.com/tip",
-  "scraped_at": "2026-12-05T14:22:45.917471+00:00",
+  "scraped_at": "2026-12-07T00:27:48.560464+00:00",
   "set": "TFTSet19",
   "total_tips": 31,
   "tips": [
@@ -168,29 +168,110 @@
       "comment": ""
     },
     {
-      "id": 2459,
+      "id": 2467,
+      "types": [
+        "augment"
+      ],
+      "labels": [
+        {
+          "type": "hex",
+          "key": "DA_18_FOURcing",
+          "name": "18_FOURcing"
+        }
+      ],
+      "description": "Rumor: FOURcing unit dying removes team-wide Health bonus\nFact: FOURcing unit dying still keeps team-wide Health bonus\n\nFOURcing: Gain a random 4-cost unit. Your team gains 100 Health for each item that unit holds",
+      "author": "云顶CPU",
+      "update_time": "2026-12-02T17:26:06",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2439,
       "types": [
         "item"
       ],
       "labels": [
         {
           "type": "equip",
-          "key": "DA_Artifact_BlightingJewel",
-          "name": "Artifact_BlightingJewel"
+          "key": "DA_TacticiansCrown",
+          "name": "TacticiansCrown"
         },
         {
           "type": "equip",
-          "key": "DA_VoidStaff",
-          "name": "VoidStaff"
+          "key": "DA_TacticiansShield",
+          "name": "TacticiansShield"
         },
         {
           "type": "equip",
-          "key": "DA_IonicSpark",
-          "name": "IonicSpark"
+          "key": "DA_TacticiansCape",
+          "name": "TacticiansCape"
         }
       ],
-      "description": "Cloud vs Mobile difference:\nOn TFT (Cloud), Blighting Jewel has a bug with percent MR shred - it calculates the percentage MR shred first, then Blighting Jewel's flat MR reduction. Using Void Staff or Ionic Spark can help Blighting Jewel directly reduce a large amount of enemy MR.\nOn Mobile (Tactics), Blighting Jewel interacts normally with MR shred - flat MR reduction is calculated first, then percentage MR shred. Usually you don't run both at the same time.",
-      "author": "沈小夏-海克斯评价",
+      "description": "Rumor: Hitting three Tactician's Crown together will always give three different ones, thus completing the three-Tactician's Crown easter egg\n\nFact: Hitting three Tactician's Crown together doesn't always give three different ones. If you hit three identical Tactician's Crown, you definitely won't complete the three-Tactician's Crown easter egg\n\nThree-Tactician's Crown easter egg: When you give three different Tactician's Crown (Tactician's Crown, Tactician's Shield, Tactician's Cape) to the same unit, it keeps giving you infinite gold",
+      "author": "云顶CPU",
+      "update_time": "2026-12-02T17:26:06",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2441,
+      "types": [
+        "item"
+      ],
+      "labels": [
+        {
+          "type": "equip",
+          "key": "DA_Artifact_StatikkShiv",
+          "name": "Artifact_StatikkShiv"
+        }
+      ],
+      "description": "Cloud vs Mobile differences:\nOn TFT PC, Statikk Shiv deals 6 hits of 15 + 35% bonus AP; on TFT Mobile, Statikk Shiv deals 6 hits of 15 + 35% total AP, which is equivalent to 6 hits of 50 + 35% bonus AP. The bonus portion is the same, but the base portion is more than tripled.\nSo on TFT PC, Statikk Shiv needs both attack speed and AP scaling; on TFT Mobile, Statikk Shiv only needs attack speed scaling to deal massive damage. It's the strongest item on Mobile — you can grab it without thinking.\n\nBonus AP scaling: the number shown on the tooltip's AP portion.\nTotal AP scaling: bonus AP scaling + base 100%.\nTFT PC Statikk Shiv: Every 3rd attack deals 15 + 35% of the holder's AP as bonus magic damage to 6 enemies.\nTFT Mobile Statikk Shiv: Every 3rd attack deals 15 + 35% of the holder's AP as bonus magic damage to 6 enemies (BUG description).",
+      "author": "云顶CPU",
+      "update_time": "2026-12-02T17:26:06",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2443,
+      "types": [
+        "augment"
+      ],
+      "labels": [
+        {
+          "type": "hex",
+          "key": "DA_Expedition",
+          "name": "Expedition"
+        }
+      ],
+      "description": "Expedition lets you lose units you've already starred up, and you can also lose them during monster rounds — you lose them at their sell price.\nIf you have a useless 2-star 1-cost, you can put it in the rightmost slot to quickly stack the reward.\n\nExpedition: At the start of each round, lose the unit in the rightmost slot of your bench. When the total value of units lost this way reaches 33 gold, gain a powerful reward.",
+      "author": "虚空妈咪、找Saki暖手",
+      "update_time": "2026-12-02T17:26:06",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2444,
+      "types": [
+        "augment"
+      ],
+      "labels": [
+        {
+          "type": "hex",
+          "key": "DA_TradeSector",
+          "name": "TradeSector"
+        },
+        {
+          "type": "hex",
+          "key": "DA_CommerceCore",
+          "name": "CommerceCore"
+        }
+      ],
+      "description": "Fix:\nTaking both Trade Sector and Commerce Core now stacks, for a total of 4 refreshes\n\nTrade Sector: Gain 1 free shop refresh each round\nCommerce Core: Instantly gain 16 free shop refreshes, plus 3 free shop refreshes every round for the rest of the game.",
+      "author": "DataTFT顾问团",
       "update_time": "2026-12-02T17:26:06",
       "likes": 0,
       "vip": false,
@@ -332,18 +413,23 @@
       "comment": ""
     },
     {
-      "id": 2467,
+      "id": 2446,
       "types": [
         "augment"
       ],
       "labels": [
         {
           "type": "hex",
-          "key": "DA_18_FOURcing",
-          "name": "18_FOURcing"
+          "key": "DA_SweetTreats",
+          "name": "SweetTreats"
+        },
+        {
+          "type": "equip",
+          "key": "DA_ThiefsGloves",
+          "name": "ThiefsGloves"
         }
       ],
-      "description": "Rumor: FOURcing unit dying removes team-wide Health bonus\nFact: FOURcing unit dying still keeps team-wide Health bonus\n\nFOURcing: Gain a random 4-cost unit. Your team gains 100 Health for each item that unit holds",
+      "description": "Component, Ornn artifact, and emblem can all count toward Sweet Treats; Thief's Gloves counts as one item; granting items temporarily after combat starts can change the max health of units on the board\n\nSweet Treats: For each item a unit holds, your team gains 16 health",
       "author": "云顶CPU",
       "update_time": "2026-12-02T17:26:06",
       "likes": 0,
@@ -393,6 +479,35 @@
       ],
       "description": "Rumor: Spirit Visage does not regenerate health at the start\n\nFact: In TFT, Regeneration of less than 20 health is not displayed on screen, so when the health lost is small, Spirit Visage still regenerates health, but the Regeneration number may not be visible on screen",
       "author": "云顶CPU",
+      "update_time": "2026-12-02T17:26:06",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2459,
+      "types": [
+        "item"
+      ],
+      "labels": [
+        {
+          "type": "equip",
+          "key": "DA_Artifact_BlightingJewel",
+          "name": "Artifact_BlightingJewel"
+        },
+        {
+          "type": "equip",
+          "key": "DA_VoidStaff",
+          "name": "VoidStaff"
+        },
+        {
+          "type": "equip",
+          "key": "DA_IonicSpark",
+          "name": "IonicSpark"
+        }
+      ],
+      "description": "Cloud vs Mobile difference:\nOn TFT (Cloud), Blighting Jewel has a bug with percent MR shred - it calculates the percentage MR shred first, then Blighting Jewel's flat MR reduction. Using Void Staff or Ionic Spark can help Blighting Jewel directly reduce a large amount of enemy MR.\nOn Mobile (Tactics), Blighting Jewel interacts normally with MR shred - flat MR reduction is calculated first, then percentage MR shred. Usually you don't run both at the same time.",
+      "author": "沈小夏-海克斯评价",
       "update_time": "2026-12-02T17:26:06",
       "likes": 0,
       "vip": false,
@@ -582,121 +697,6 @@
       ],
       "description": "U.R.F: Units holding a Spatula or Frying Pan gain 20% Attack Speed and 3 Mana Regeneration.\nMultiple emblems can stack the mana regen and attack speed.",
       "author": "云顶小温柔",
-      "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
-      "vip": false,
-      "comment": ""
-    },
-    {
-      "id": 2446,
-      "types": [
-        "augment"
-      ],
-      "labels": [
-        {
-          "type": "hex",
-          "key": "DA_SweetTreats",
-          "name": "SweetTreats"
-        },
-        {
-          "type": "equip",
-          "key": "DA_ThiefsGloves",
-          "name": "ThiefsGloves"
-        }
-      ],
-      "description": "Component, Ornn artifact, and emblem can all count toward Sweet Treats; Thief's Gloves counts as one item; granting items temporarily after combat starts can change the max health of units on the board\n\nSweet Treats: For each item a unit holds, your team gains 16 health",
-      "author": "云顶CPU",
-      "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
-      "vip": false,
-      "comment": ""
-    },
-    {
-      "id": 2444,
-      "types": [
-        "augment"
-      ],
-      "labels": [
-        {
-          "type": "hex",
-          "key": "DA_TradeSector",
-          "name": "TradeSector"
-        },
-        {
-          "type": "hex",
-          "key": "DA_CommerceCore",
-          "name": "CommerceCore"
-        }
-      ],
-      "description": "Fix:\nTaking both Trade Sector and Commerce Core now stacks, for a total of 4 refreshes\n\nTrade Sector: Gain 1 free shop refresh each round\nCommerce Core: Instantly gain 16 free shop refreshes, plus 3 free shop refreshes every round for the rest of the game.",
-      "author": "DataTFT顾问团",
-      "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
-      "vip": false,
-      "comment": ""
-    },
-    {
-      "id": 2443,
-      "types": [
-        "augment"
-      ],
-      "labels": [
-        {
-          "type": "hex",
-          "key": "DA_Expedition",
-          "name": "Expedition"
-        }
-      ],
-      "description": "Expedition lets you lose units you've already starred up, and you can also lose them during monster rounds — you lose them at their sell price.\nIf you have a useless 2-star 1-cost, you can put it in the rightmost slot to quickly stack the reward.\n\nExpedition: At the start of each round, lose the unit in the rightmost slot of your bench. When the total value of units lost this way reaches 33 gold, gain a powerful reward.",
-      "author": "虚空妈咪、找Saki暖手",
-      "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
-      "vip": false,
-      "comment": ""
-    },
-    {
-      "id": 2441,
-      "types": [
-        "item"
-      ],
-      "labels": [
-        {
-          "type": "equip",
-          "key": "DA_Artifact_StatikkShiv",
-          "name": "Artifact_StatikkShiv"
-        }
-      ],
-      "description": "Cloud vs Mobile differences:\nOn TFT PC, Statikk Shiv deals 6 hits of 15 + 35% bonus AP; on TFT Mobile, Statikk Shiv deals 6 hits of 15 + 35% total AP, which is equivalent to 6 hits of 50 + 35% bonus AP. The bonus portion is the same, but the base portion is more than tripled.\nSo on TFT PC, Statikk Shiv needs both attack speed and AP scaling; on TFT Mobile, Statikk Shiv only needs attack speed scaling to deal massive damage. It's the strongest item on Mobile — you can grab it without thinking.\n\nBonus AP scaling: the number shown on the tooltip's AP portion.\nTotal AP scaling: bonus AP scaling + base 100%.\nTFT PC Statikk Shiv: Every 3rd attack deals 15 + 35% of the holder's AP as bonus magic damage to 6 enemies.\nTFT Mobile Statikk Shiv: Every 3rd attack deals 15 + 35% of the holder's AP as bonus magic damage to 6 enemies (BUG description).",
-      "author": "云顶CPU",
-      "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
-      "vip": false,
-      "comment": ""
-    },
-    {
-      "id": 2439,
-      "types": [
-        "item"
-      ],
-      "labels": [
-        {
-          "type": "equip",
-          "key": "DA_TacticiansCrown",
-          "name": "TacticiansCrown"
-        },
-        {
-          "type": "equip",
-          "key": "DA_TacticiansShield",
-          "name": "TacticiansShield"
-        },
-        {
-          "type": "equip",
-          "key": "DA_TacticiansCape",
-          "name": "TacticiansCape"
-        }
-      ],
-      "description": "Rumor: Hitting three Tactician's Crown together will always give three different ones, thus completing the three-Tactician's Crown easter egg\n\nFact: Hitting three Tactician's Crown together doesn't always give three different ones. If you hit three identical Tactician's Crown, you definitely won't complete the three-Tactician's Crown easter egg\n\nThree-Tactician's Crown easter egg: When you give three different Tactician's Crown (Tactician's Crown, Tactician's Shield, Tactician's Cape) to the same unit, it keeps giving you infinite gold",
-      "author": "云顶CPU",
       "update_time": "2026-12-02T17:26:06",
       "likes": 0,
       "vip": false,
