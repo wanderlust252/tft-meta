@@ -259,7 +259,7 @@ def cmd_audit(engine: TFTSet19Engine) -> None:
     else:
         live_cat = json.loads(LIVE_CATALOG_PATH.read_text(encoding="utf-8"))
         live_bps = {
-            t["name"].strip().lower(): t.get("breakpoints", [])
+            t["name"].strip().lower(): sorted(set(t.get("breakpoints", [])) | set(t.get("quest_breakpoints") or []))
             for t in live_cat.get("traits", [])
             if t.get("name") and t.get("breakpoints")
         }
@@ -272,6 +272,35 @@ def cmd_audit(engine: TFTSet19Engine) -> None:
                     issues.append(
                         f"Trait '{tname}': schema breakpoints={entry.get('breakpoints')} vs live_catalog={live_bps[key]}"
                     )
+
+        # Verify live_catalog enrichment health (abilities, utility tags, encounters, augment rounds)
+        champs_cat = live_cat.get("champions", [])
+        missing_abilities = [c.get("name") for c in champs_cat if not (c.get("ability") or {}).get("desc")]
+        if len(champs_cat) != 94:
+            issues.append(f"live_catalog.json có {len(champs_cat)} tướng shop (chuẩn Set 19 là 94).")
+        if missing_abilities:
+            issues.append(f"live_catalog.json thiếu mô tả kỹ năng của {len(missing_abilities)} tướng: {missing_abilities[:5]}")
+        live_enc_count = len(live_cat.get("encounters", []))
+        if live_enc_count < 25:
+            issues.append(f"live_catalog.json mới có {live_enc_count}/25 Kỳ Ngộ — hãy chạy `python3 assistant/tft19_cli.py sync`.")
+        if len(engine.encounters) < live_enc_count:
+            issues.append(f"data/encounters.json mới có {len(engine.encounters)}/{live_enc_count} Kỳ Ngộ chính thức.")
+
+        # Validate all units & Unlock Gate integrity across meta_playbooks.json
+        lookup_map = engine._load_team_planner_lookup()
+        for dform in engine.playbooks.get("early_defense_forms", []):
+            for raw_u in dform.get("core_units", []):
+                for alt in re.split(r"\s+hoặc\s+|\s+or\s+|/", raw_u, flags=re.IGNORECASE):
+                    uk = engine._normalize_unit_label(alt)
+                    if uk and uk not in lookup_map:
+                        issues.append(f"Playbook early_def '{dform.get('id')}': không nhận diện được tướng '{alt.strip()}'")
+        for comp in engine.playbooks.get("meta_comps", []):
+            board_str = ",".join(comp.get("final_board", []))
+            insp = engine.inspect_board(board_str)
+            if insp["missing_units"]:
+                issues.append(f"Playbook comp '{comp.get('id')}': tướng không tồn tại {insp['missing_units']}")
+            for viol in insp["unlock_violations"]:
+                issues.append(f"Playbook comp '{comp.get('id')}' vi phạm Unlock Gate: {viol}")
 
     # Check Web Lite exported assets (if web/dist/comps.json exists)
     web_comps_path = BASE_DIR / "web" / "dist" / "comps.json"
@@ -298,13 +327,16 @@ def cmd_audit(engine: TFTSet19Engine) -> None:
 
 
 def cmd_sync(timeout: int = 20) -> None:
-    """Đồng bộ danh mục tướng/tộc/đồ Live vào data/live_catalog.json và cập nhật breakpoints cho schema."""
+    """Đồng bộ danh mục tướng/kỹ năng/tộc/đồ/lõi/kỳ ngộ Live vào data/live_catalog.json và cập nhật schema."""
     print("=" * 88)
-    print("🔄 ĐỒNG BỘ DỮ LIỆU LIVE CATALOG (TFTraits Set 19 -> live_catalog.json & schema)")
+    print("🔄 ĐỒNG BỘ DỮ LIỆU LIVE CATALOG (MetaTFT Lookup EN/VI + DDragon -> live_catalog.json & schema)")
     print("=" * 88)
     res = sync_live_catalog(timeout=timeout)
     print(f"• Đã lưu   : {res['catalog_path']}")
-    print(f"• Số lượng : {res['champions']} tướng | {res['traits']} tộc/hệ | {res['items']} đồ | {res['augments']} lõi")
+    print(
+        f"• Số lượng : {res['champions']} tướng | {res['traits']} tộc/hệ | "
+        f"{res['items']} đồ | {res['augments']} lõi | {res.get('encounters', 0)} kỳ ngộ"
+    )
     changes = res["schema_changes"]
     if changes:
         print("• Đã tự động cập nhật breakpoints trong set19_schema.json:")
@@ -413,6 +445,24 @@ def cmd_loot(query: str = "") -> None:
             print(f"   • {tier['tier_name']}: {items_str}")
 
 
+def _print_quick_board_guardrails(engine: TFTSet19Engine, unit_names: list[str]) -> None:
+    """Self-enforcing guardrail printed automatically whenever a Team Planner code is generated."""
+    if not unit_names:
+        return
+    insp = engine.inspect_board(",".join(unit_names))
+    active_str = ", ".join(f"{t['count']} {t['name']}" for t in insp["active_traits"] if not t["is_unique"])
+    if active_str:
+        print(f"• Kích hệ : {active_str}")
+    for v in insp["unlock_violations"]:
+        print(f"🚨 CẢNH BÁO CỔNG MỞ KHÓA: {v}")
+    for cw in insp["cap_warnings"]:
+        print(f"   {cw}")
+    for d in insp["item_directives"]:
+        print(f"   {d}")
+    for fw in insp["fragile_utility_warnings"]:
+        print(f"   💡 Vị trí: {fw}")
+
+
 def cmd_code(engine: TFTSet19Engine, query: str, units: str, show_all: bool) -> None:
     print("=" * 88)
     print("📋 MÃ TEAM PLANNER SET 19 (COPY & DÁN VÀO CLIENT TFT)")
@@ -423,7 +473,9 @@ def cmd_code(engine: TFTSet19Engine, query: str, units: str, show_all: bool) -> 
         print(f"• Tướng ({len(res['units'])}/10): {', '.join(res['units'])}")
         if res["missing"]:
             print(f"⚠️  Không tìm thấy tướng: {', '.join(res['missing'])}")
-        print(f"• Mã copy: {res['code']}\n")
+        print(f"• Mã copy: {res['code']}")
+        _print_quick_board_guardrails(engine, res["units"])
+        print()
         return
 
     if show_all or not query:
@@ -444,7 +496,144 @@ def cmd_code(engine: TFTSet19Engine, query: str, units: str, show_all: bool) -> 
     print(f"• Tướng  : {', '.join(res['units'])}")
     if res["missing"]:
         print(f"⚠️  Thiếu : {', '.join(res['missing'])}")
-    print(f"• Mã copy: {res['code']}\n")
+    print(f"• Mã copy: {res['code']}")
+    _print_quick_board_guardrails(engine, res["units"])
+    print()
+
+
+def cmd_inspect(engine: TFTSet19Engine, target: str, as_json: bool = False) -> None:
+    """Giải mã & Kiểm định toàn diện 6 chiều cho mã Team Planner (02...TFTSet19), danh sách tướng, hoặc bài đấu."""
+    insp = engine.inspect_board(target)
+    if as_json:
+        print(json.dumps(insp, indent=2, ensure_ascii=False))
+        return
+
+    print("=" * 88)
+    print(f"🔬 KIỂM ĐỊNH ĐỘI HÌNH & CƠ CHẾ TOÀN DIỆN ({insp['source']})")
+    print("=" * 88)
+    print(f"• Số tướng : {insp['unit_count']} tướng (Chiếm {insp['board_slots']} ô bàn đấu)")
+    print(f"• Mã copy  : {insp['team_planner_code']}")
+    if insp["missing_units"]:
+        print(f"⚠️  Không nhận diện được: {', '.join(insp['missing_units'])}")
+
+    print("\n1. DANH SÁCH TƯỚNG, VAI TRÒ & TIỆN ÍCH KỸ NĂNG NỘI TẠI:")
+    for u in insp["units"]:
+        utags = f" | Tags: {', '.join(u['utility_tags'])}" if u["utility_tags"] else ""
+        print(
+            f"   • {u['name']:<18} ({u['cost']}G | {u['role']:<12} | Range {u['range']} | Mana {u['mana']:<6}) "
+            f"[{', '.join(u['traits'])}]{utags}"
+        )
+
+    print(f"\n2. MẠNG LƯỚI TỘC / HỆ KÍCH HOẠT ({insp['non_unique_active_traits']} hệ thường):")
+    for t in insp["active_traits"]:
+        bp_str = "/".join(str(b) for b in t["all_breakpoints"])
+        uniq_tag = " [Unique]" if t["is_unique"] else ""
+        print(f"   • {t['count']} {t['name']} (Mốc đạt: {t['active_breakpoint']} | Hệ mốc: {bp_str}){uniq_tag}")
+    if insp["orphan_traits"]:
+        orph = ", ".join(f"{o['name']} ({o['count']}/{o['next_breakpoint']})" for o in insp["orphan_traits"])
+        print(f"   • Hệ lẻ chưa kích: {orph}")
+
+    print("\n3. KIỂM ĐỊNH CỔNG MỞ KHÓA (UNLOCK GATE CHECK):")
+    if insp["unlock_violations"]:
+        for v in insp["unlock_violations"]:
+            print(f"   🚨 {v}")
+    if not insp["unlock_audit"]:
+        print("   ✅ Toàn bộ tướng đều MỞ SẴN (Base Unlocked) — không phụ thuộc nhiệm vụ mở khóa.")
+    else:
+        for ua in insp["unlock_audit"]:
+            icon = "🚨" if ua["status"] == "off_trait_violation" else ("⚠️ " if ua["status"] == "needs_pivot_or_emblems" else "✅")
+            print(f"   {icon} {ua['champion']} ({ua['cost']}G | Lv{ua['min_level']}+): {ua['condition']}")
+            if ua["status"] != "in_line_or_generic":
+                print(f"      -> {ua['note']}")
+
+    print("\n4. ĐỘ TRÂU TUYẾN ĐẦU & CHẤT LƯỢNG CAP (BOARD CAP CHECK):")
+    print(f"   • Tuyến đầu 3-5G ({len(insp['frontline_3plus'])}): {', '.join(insp['frontline_3plus']) or 'Không có'}")
+    print(f"   • Hệ phòng thủ ({len(insp['active_defensive_traits'])}): {', '.join(insp['active_defensive_traits']) or 'Không có'}")
+    if insp["fragile_1_2g"]:
+        print(f"   • Tướng 1-2G trên bàn ({len(insp['fragile_1_2g'])}): {', '.join(insp['fragile_1_2g'])}")
+    for cw in insp["cap_warnings"]:
+        print(f"   {cw}")
+
+    print("\n5. KỶ LUẬT TRANG BỊ & TIỆN ÍCH NỘI TẠI (INNATE UTILITY AUDIT):")
+    for d in insp["item_directives"]:
+        print(f"   {d}")
+    for fw in insp["fragile_utility_warnings"]:
+        print(f"   💡 Lưu ý xếp bài: {fw}")
+    if insp["utility_map"]["hard_cc"]:
+        print(f"   • Khống chế cứng (Hard CC) có sẵn: {', '.join(insp['utility_map']['hard_cc'])}")
+    if insp["utility_map"]["econ_loot"]:
+        print(f"   • Động cơ kinh tế/nhặt quà có sẵn: {', '.join(insp['utility_map']['econ_loot'])}")
+
+    if insp["shop_pool_traps"]:
+        print("\n6. BẢO VỆ BỂ TƯỚNG (TRÁNH VÔ TÌNH MỞ KHÓA CÙNG BẬC GIÁ):")
+        for tr in insp["shop_pool_traps"]:
+            print(f"   ❌ {tr}")
+    print()
+
+
+def cmd_lookup(engine: TFTSet19Engine, query: str, as_json: bool = False) -> None:
+    """Tra cứu tức thì thông số Live, kỹ năng, utility tags, vòng xuất hiện lõi & kỳ ngộ."""
+    res = engine.lookup_entity(query)
+    if as_json:
+        print(json.dumps(res, indent=2, ensure_ascii=False))
+        return
+
+    total = sum(len(v) for v in res.values())
+    print("=" * 88)
+    print(f"🔎 TRA CỨU DỮ LIỆU LIVE CATALOG CHO: '{query}' ({total} kết quả)")
+    print("=" * 88)
+    if not total:
+        print("❌ Không tìm thấy thực thể nào khớp truy vấn.")
+        return
+
+    for c in res["champions"][:8]:
+        st = c.get("stats") or {}
+        ab = c.get("ability") or {}
+        ul = c.get("unlock_detail")
+        ul_str = f"Unlock Lv{ul['min_level']}+: {ul['text']}" if ul else "Base (Mở sẵn)"
+        res_flags = []
+        if c.get("is_manaless"):
+            res_flags.append("MANALESS")
+        if c.get("uses_ammo"):
+            res_flags.append("AMMO")
+        flag_str = f" [{'/'.join(res_flags)}]" if res_flags else ""
+        print(
+            f"\n👤 [TƯỚNG] {c['name']} / {c.get('name_vi', c['name'])} "
+            f"({c['cost']}G | {c.get('role')}{flag_str} | Pool: {c.get('pool_count')} | Hex: {c.get('team_planner_hex')})"
+        )
+        print(f"   • Tộc/Hệ : {', '.join(c.get('trait_names') or [])} | {ul_str}")
+        print(
+            f"   • Chỉ số : HP={st.get('hp')} | Mana={st.get('initialMana')}/{st.get('mana')} | "
+            f"AD={st.get('damage')} | AS={st.get('attackSpeed')} | Armor/MR={st.get('armor')}/{st.get('magicResist')} | Range={st.get('range')}"
+        )
+        print(f"   • Kỹ năng: {ab.get('name')} ({ab.get('name_vi')}) | Scale: {ab.get('scalings')} | Utility: {ab.get('utility_tags')}")
+        print(f"     - EN: {ab.get('desc')}")
+        if ab.get("desc_vi") and ab.get("desc_vi") != ab.get("desc"):
+            print(f"     - VI: {ab.get('desc_vi')}")
+
+    for t in res["traits"][:6]:
+        print(f"\n🎵 [TỘC/HỆ] {t['name']} / {t.get('name_vi', t['name'])} (Mốc: {t.get('breakpoints')} | Quest: {t.get('quest_breakpoints')})")
+        print(f"   • Utility: {t.get('utility_tags')} | {t.get('description')}")
+
+    for it in res["items"][:8]:
+        print(f"\n🗡️  [TRANG BỊ - {it.get('category', 'item').upper()}] {it['name']} / {it.get('name_vi', it['name'])}")
+        print(f"   • Ghép từ: {it.get('composition')} | Utility: {it.get('utility_tags')}")
+        print(f"   • Hiệu ứng: {it.get('description')}")
+
+    for aug in res["augments"][:10]:
+        print(
+            f"\n✨ [LÕI - {aug.get('rarity')}] {aug['name']} / {aug.get('name_vi', aug['name'])} "
+            f"| Vòng xuất hiện: {aug.get('rounds') or 'Mọi vòng'}"
+        )
+        if aug.get("associated_traits") or aug.get("incompatible_traits"):
+            print(f"   • Ràng buộc tộc: associated={aug.get('associated_traits')} | incompatible={aug.get('incompatible_traits')}")
+        print(f"   • Mô tả: {aug.get('description')}")
+
+    for enc in res["encounters"][:6]:
+        print(f"\n🗺️  [KỲ NGỘ] {enc['name']} / {enc.get('name_vi', enc['name'])}")
+        print(f"   • EN: {enc.get('description')}")
+        print(f"   • VI: {enc.get('description_vi')}")
+    print()
 
 
 def cmd_item(query: str, show_tiers: bool) -> None:
@@ -680,6 +869,20 @@ def main() -> None:
     p_sync = sub.add_parser("sync", help="Đồng bộ live_catalog.json (tướng, tộc/hệ, đồ, lõi) và cập nhật breakpoints vào schema")
     p_sync.add_argument("--timeout", type=int, default=20, help="HTTP timeout (giây)")
 
+    p_insp = sub.add_parser(
+        "inspect",
+        help="Giải mã & kiểm định 6 chiều (Unlock Gate, Tiện ích nội tại, Tuyến đầu, Hệ) cho mã 02...TFTSet19 hoặc danh sách tướng",
+    )
+    p_insp.add_argument("target", type=str, help="Mã Team Planner (02...TFTSet19), chuỗi tướng 'A,B,C', hoặc tên bài đấu")
+    p_insp.add_argument("--json", action="store_true", help="Xuất JSON chi tiết")
+
+    p_lkp = sub.add_parser(
+        "lookup",
+        help="Tra cứu tức thì chỉ số, kỹ năng, utility tags, vòng lõi (2-1/3-2/4-2) & kỳ ngộ từ live_catalog.json",
+    )
+    p_lkp.add_argument("query", type=str, help="Tên tướng, tộc/hệ, trang bị, lõi nâng cấp hoặc kỳ ngộ")
+    p_lkp.add_argument("--json", action="store_true", help="Xuất JSON chi tiết")
+
     p_dash = sub.add_parser("dashboard", help="Xuất trang dashboard.html phân tích thuật toán cho mọi tướng Set 19")
     p_dash.add_argument("--open", action="store_true", help="Mở dashboard.html bằng trình duyệt mặc định")
 
@@ -701,6 +904,10 @@ def main() -> None:
         cmd_loot(args.query)
     elif args.command == "code":
         cmd_code(engine, args.query, args.units, args.all)
+    elif args.command == "inspect":
+        cmd_inspect(engine, args.target, as_json=args.json)
+    elif args.command == "lookup":
+        cmd_lookup(engine, args.query, as_json=args.json)
     elif args.command == "item":
         cmd_item(args.query, args.tier)
     elif args.command == "history":

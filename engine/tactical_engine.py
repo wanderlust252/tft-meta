@@ -422,22 +422,33 @@ class TFTSet19Engine:
     # -------------------------------------------------------------------------
     # 4. TEAM PLANNER CODE GENERATOR (Sinh mã Team Planner v2 chuẩn TFTSet19)
     # -------------------------------------------------------------------------
-    def _load_team_planner_lookup(self) -> Dict[str, Dict[str, Any]]:
-        """Build a normalized lookup map from champion name/id to team_planner_code."""
-        if hasattr(self, "_planner_lookup"):
-            return self._planner_lookup
-        lookup: Dict[str, Dict[str, Any]] = {}
+    def _load_live_catalog(self) -> Dict[str, Any]:
+        """Load enriched live_catalog.json (fallback pbe_19.1.0.json) once and cache."""
+        if hasattr(self, "_live_catalog"):
+            return self._live_catalog
         catalog_file = LIVE_CATALOG_PATH if LIVE_CATALOG_PATH.exists() else CATALOG_PATH
         if catalog_file.exists():
             with open(catalog_file, "r", encoding="utf-8") as f:
-                catalog = json.load(f)
-            for champ in catalog.get("champions", []):
-                code = champ.get("team_planner_code")
-                if code is None:
-                    continue
-                entry = {"name": champ["name"], "id": champ["id"], "code": int(code)}
-                lookup[champ["name"].strip().lower()] = entry
-                lookup[champ["id"].strip().lower()] = entry
+                self._live_catalog = json.load(f)
+        else:
+            self._live_catalog = {"champions": [], "traits": [], "items": [], "augments": [], "encounters": []}
+        return self._live_catalog
+
+    def _load_team_planner_lookup(self) -> Dict[str, Dict[str, Any]]:
+        """Build a normalized lookup map from champion name/id to team_planner_code and full catalog data."""
+        if hasattr(self, "_planner_lookup"):
+            return self._planner_lookup
+        lookup: Dict[str, Dict[str, Any]] = {}
+        catalog = self._load_live_catalog()
+        for champ in catalog.get("champions", []):
+            code = champ.get("team_planner_code")
+            if code is None:
+                continue
+            entry = {"name": champ["name"], "id": champ["id"], "code": int(code), "champ": champ}
+            lookup[champ["name"].strip().lower()] = entry
+            lookup[champ["id"].strip().lower()] = entry
+            if champ.get("name_vi"):
+                lookup[champ["name_vi"].strip().lower()] = entry
         # Common aliases used in playbooks and user queries.
         aliases = {
             "akali (k/da)": "k/da akali",
@@ -450,12 +461,449 @@ class TFTSet19Engine:
             "mundo": "dr. mundo",
             "ksante": "k'sante",
             "baron": "baron nashor",
+            "nunu": "nunu & willump",
+            "tf": "twisted fate",
+            "mf": "miss fortune",
         }
         for alias, target in aliases.items():
             if target in lookup:
                 lookup[alias] = lookup[target]
         self._planner_lookup = lookup
         return lookup
+
+    def decode_team_planner_code(self, code: str) -> Dict[str, Any]:
+        """Decode a TFTSet19 Team Planner hex code (`02...TFTSet19`) into resolved champion entries."""
+        raw = code.strip()
+        if not raw.lower().startswith("02") or not raw.lower().endswith("tftset19"):
+            raise ValueError(f"Mã Team Planner không đúng định dạng 02...TFTSet19: '{code}'")
+        body = raw[2:-len("TFTSet19")]
+        chunks = [body[i:i + 3].lower() for i in range(0, len(body), 3) if len(body[i:i + 3]) == 3]
+        catalog = self._load_live_catalog()
+        by_hex: Dict[str, Dict[str, Any]] = {}
+        for champ in catalog.get("champions", []):
+            cval = champ.get("team_planner_code")
+            if cval is not None:
+                by_hex[format(int(cval), "03x")] = champ
+            if champ.get("team_planner_hex"):
+                by_hex[str(champ["team_planner_hex"]).lower()] = champ
+
+        units: List[Dict[str, Any]] = []
+        unknown_hex: List[str] = []
+        for ch in chunks:
+            if ch == "000":
+                continue
+            if ch in by_hex:
+                units.append(by_hex[ch])
+            else:
+                unknown_hex.append(ch)
+        return {
+            "code": raw,
+            "units": units,
+            "unit_names": [u["name"] for u in units],
+            "unknown_hex": unknown_hex,
+        }
+
+    def inspect_board(self, query_or_units: str) -> Dict[str, Any]:
+        """
+        Comprehensive 6-Dimensional Tactical & Mechanical Board Inspector.
+        Accepts a Team Planner code (`02...TFTSet19`), a comma-separated unit list, or a comp query.
+        Audits:
+        1. Decoded Roster, Board Slots, Manaless & Ammo resource flags
+        2. Active Trait Breakpoints, Defensive Frontline Traits & Orphan Traits
+        3. Unlock Gate Feasibility (In-Line vs Econ/Generic vs Off-Trait Violations & Exclusive Variants)
+        4. Frontline Integrity & Level 8/9 Cap Quality
+        5. Innate Ability & Trait Utility Coverage (Burn/Wound, %/Flat Sunder, %/Flat Shred, CC, Sustain, Econ)
+        6. Shop Pool Hygiene Warnings for primary 4G/5G carries
+        """
+        q = query_or_units.strip()
+        catalog = self._load_live_catalog()
+        lookup = self._load_team_planner_lookup()
+        source_label = "custom_units"
+        missing_units: List[str] = []
+        resolved_champs: List[Dict[str, Any]] = []
+
+        if q.lower().startswith("02") and q.lower().endswith("tftset19"):
+            dec = self.decode_team_planner_code(q)
+            source_label = f"team_planner_code ({q})"
+            resolved_champs = dec["units"]
+            missing_units = [f"0x{h}" for h in dec["unknown_hex"]]
+        elif "," in q:
+            for part in [x.strip() for x in q.split(",") if x.strip()]:
+                norm_k = self._normalize_unit_label(part)
+                ent = lookup.get(norm_k)
+                if ent and ent.get("champ"):
+                    resolved_champs.append(ent["champ"])
+                else:
+                    missing_units.append(part)
+        else:
+            comp_res = self.get_team_planner_code_for_comp(q)
+            if comp_res:
+                source_label = f"comp:{comp_res.get('comp_name')} ({comp_res.get('source')})"
+                for uname in comp_res.get("units", []):
+                    ent = lookup.get(uname.lower())
+                    if ent and ent.get("champ"):
+                        resolved_champs.append(ent["champ"])
+            else:
+                ent = lookup.get(self._normalize_unit_label(q))
+                if ent and ent.get("champ"):
+                    resolved_champs.append(ent["champ"])
+                else:
+                    missing_units.append(q)
+
+        planner = self.generate_team_planner_code([c["name"] for c in resolved_champs])
+
+        # Trait lookup map
+        trait_meta: Dict[str, Dict[str, Any]] = {t["id"]: t for t in catalog.get("traits", [])}
+        trait_counts: Dict[str, int] = {}
+        for c in resolved_champs:
+            for tr in c.get("traits", []):
+                tid = tr.get("id", "")
+                if tid:
+                    trait_counts[tid] = trait_counts.get(tid, 0) + int(tr.get("amount", 1))
+
+        active_traits: List[Dict[str, Any]] = []
+        orphan_traits: List[Dict[str, Any]] = []
+        non_unique_active_count = 0
+        defensive_trait_names = {"Bodyguard", "Frontman", "Juggernaut", "Manager", "R&B"}
+        active_defensive_traits: List[str] = []
+
+        for tid, cnt in sorted(trait_counts.items(), key=lambda x: -x[1]):
+            tinfo = trait_meta.get(tid, {})
+            tname = tinfo.get("name") or tid.replace("DA_", "").replace("19", "")
+            bps = tinfo.get("breakpoints") or []
+            is_uniq = bool(tinfo.get("is_unique"))
+            reached = [b for b in bps if cnt >= b]
+            if reached:
+                tier_reached = max(reached)
+                if not is_uniq:
+                    non_unique_active_count += 1
+                if tname in defensive_trait_names:
+                    active_defensive_traits.append(f"{cnt} {tname}")
+                active_traits.append({
+                    "id": tid,
+                    "name": tname,
+                    "name_vi": tinfo.get("name_vi", tname),
+                    "count": cnt,
+                    "active_breakpoint": tier_reached,
+                    "all_breakpoints": bps,
+                    "is_unique": is_uniq,
+                    "utility_tags": tinfo.get("utility_tags", []),
+                })
+            elif bps:
+                orphan_traits.append({
+                    "name": tname,
+                    "count": cnt,
+                    "next_breakpoint": bps[0],
+                })
+
+        # Board slots & frontline check
+        unit_names_set = {c["name"] for c in resolved_champs}
+        active_trait_names_lower = {t["name"].lower() for t in active_traits}
+        all_board_trait_names_lower = {
+            (trait_meta.get(tr["id"], {}).get("name") or tr["id"]).lower()
+            for c in resolved_champs
+            for tr in c.get("traits", [])
+        }
+        board_slots = sum(2 if c["name"] == "Baron Nashor" else 1 for c in resolved_champs)
+
+        frontline_3plus: List[str] = []
+        fragile_1_2g: List[str] = []
+        manaless_units: List[str] = []
+        ammo_units: List[str] = []
+        has_ad_carry = False
+        has_ap_carry = False
+
+        for c in resolved_champs:
+            cost = int(c.get("cost") or 1)
+            role = c.get("role") or ""
+            rng = int((c.get("stats") or {}).get("range") or 1)
+            is_front = ("Tank" in role) or ("Fighter" in role) or (rng == 1)
+            if is_front and cost >= 3:
+                frontline_3plus.append(f"{c['name']} ({cost}G)")
+            if cost <= 2:
+                fragile_1_2g.append(f"{c['name']} ({cost}G)")
+            if c.get("is_manaless"):
+                manaless_units.append(c["name"])
+            if c.get("uses_ammo"):
+                ammo_units.append(c["name"])
+            if cost >= 3 and any(k in role for k in ("ADCarry", "ADCaster", "ADFighter", "ADReaper", "ADSpecialist")):
+                has_ad_carry = True
+            if cost >= 3 and any(k in role for k in ("APCarry", "APCaster", "APFighter", "APReaper", "APSpecialist")):
+                has_ap_carry = True
+
+        # Unlock Gate Feasibility Audit
+        schema_unlocks = {q_it["champion"].lower(): q_it for q_it in self.schema.get("unlock_quests", [])}
+        unlock_audit: List[Dict[str, Any]] = []
+        unlock_violations: List[str] = []
+
+        # Mutually exclusive Akali check
+        if "K/DA Akali" in unit_names_set and "True Damage Akali" in unit_names_set:
+            unlock_violations.append(
+                "XUNG ĐỘT BIẾN THỂ ĐỘC QUYỀN: K/DA Akali và True Damage Akali loại trừ lẫn nhau — mở 1 phiên bản sẽ khóa vĩnh viễn phiên bản kia!"
+            )
+
+        for c in resolved_champs:
+            cname = c["name"]
+            sq = schema_unlocks.get(cname.lower())
+            udet = c.get("unlock_detail")
+            if not sq and not udet and not c.get("unlock"):
+                continue
+            cond_str = (sq.get("condition") if sq else None) or (udet.get("text") if udet else None) or str(c.get("unlock"))
+            min_lv = (sq.get("min_level") if sq else None) or (udet.get("min_level") if udet else 1) or 1
+            cond_low = cond_str.lower()
+            cond_positive = re.sub(r"without\s+[^.]*unlocked", "", cond_low)
+
+            # Evaluate anchor requirements against OTHER units on the board (a locked unit cannot unlock itself!)
+            other_champs = [u for u in resolved_champs if u.get("id") != c.get("id")]
+            other_names = {u["name"] for u in other_champs}
+            other_traits = {
+                (trait_meta.get(tr["id"], {}).get("name") or tr["id"]).lower()
+                for u in other_champs
+                for tr in u.get("traits", [])
+            }
+
+            trait_or_unit_anchors = [
+                ("xayah", lambda: "Xayah" in other_names or "gu feng" in other_traits, "Cần triển khai Xayah trên sân gây sát thương"),
+                ("ziggs", lambda: "Ziggs" in other_names or "hyperpop" in other_traits, "Cần Ziggs 2* cầm đồ"),
+                ("annie", lambda: "Annie" in other_names or "ionic spark" in other_traits, "Cần Annie 2* cầm đồ (có thể bỏ Annie ở late sau khi đã mở)"),
+                ("malzahar", lambda: "Malzahar" in other_names, "Cần thu thập đủ 5 Nhạc cụ Thần bí của Malzahar"),
+                ("classical", lambda: "classical" in other_traits, "Cần khung Classical tích thời gian Captivated"),
+                ("hyperpop", lambda: "hyperpop" in other_traits, "Cần khung Hyperpop tích Hype/cast"),
+                ("ionic spark", lambda: "ionic spark" in other_traits or ("hitmaker" in cond_low and "hitmaker" in other_traits), "Cần khung Ionic Spark"),
+                ("true damage", lambda: "true damage" in other_traits, "Cần khung True Damage tích Bling"),
+                ("k/da", lambda: "k/da" in other_traits, "Cần khung K/DA tích cấp sao"),
+                ("heartsteel", lambda: "heartsteel" in other_traits or "Yone" in other_names or "Alune" in other_names, "Cần khung Heartsteel / Yone / Alune"),
+                ("taric or zoe", lambda: "beach pop" in other_traits or "Taric" in other_names or "Zoe" in other_names, "Cần khung Beach Pop (Taric/Zoe)"),
+                ("illaoi", lambda: "illbeats" in other_traits or "Illaoi" in other_names, "Cần khung Illbeats / Illaoi"),
+                ("rock", lambda: "rock" in other_traits or ("trickshot" in cond_low and "trickshot" in other_traits), "Cần khung Rock / Trickshot"),
+            ]
+
+            status = "in_line_or_generic"
+            note = "Khớp khung hoặc mở theo điều kiện kinh tế/giao tranh chung."
+
+            if cname == "Smeech":
+                m_sm = re.search(r"(\d+)\s+or more non-unique", cond_low)
+                req_tr = int(m_sm.group(1)) if m_sm else 8
+                if non_unique_active_count < req_tr:
+                    status = "needs_pivot_or_emblems"
+                    note = f"Hiện bàn chốt mới kích {non_unique_active_count}/{req_tr} hệ thường -> Cần Ấn hoặc mượn tướng kích đủ {req_tr} hệ ở round mở khóa rồi mới thay vào."
+            elif cname == "Mordekaiser":
+                if sum(1 for u in other_champs if "pentakill" in [x.lower() for x in u.get("trait_names", [])]) < 2:
+                    status = "off_trait_violation"
+                    note = "Cần đạt 9 cấp sao tướng Pentakill — KHÔNG THỂ mở để kẹp lẻ ngoài bài Pentakill!"
+                    unlock_violations.append(f"{cname} ({c['cost']}G): {note}")
+            elif cname == "Kayle":
+                if not ("pentakill" in other_traits or "swiftstriker" in other_traits):
+                    status = "off_trait_violation"
+                    note = f"LỆCH KHUNG MỞ KHÓA (Cần khung Pentakill hoặc Swiftstriker) — Điều kiện gốc: '{cond_str}'"
+                    unlock_violations.append(f"{cname} ({c['cost']}G): {note}")
+            else:
+                for kw, check_fn, reason in trait_or_unit_anchors:
+                    if kw in cond_positive and not check_fn():
+                        status = "off_trait_violation"
+                        note = f"LỆCH KHUNG MỞ KHÓA ({reason}) — Điều kiện gốc: '{cond_str}'"
+                        unlock_violations.append(f"{cname} ({c['cost']}G): {note}")
+                        break
+
+            unlock_audit.append({
+                "champion": cname,
+                "cost": c["cost"],
+                "min_level": min_lv,
+                "condition": cond_str,
+                "status": status,
+                "note": note,
+            })
+
+        # Innate Ability & Trait Utility Audit
+        utility_map: Dict[str, List[str]] = {
+            "anti_heal": [],
+            "pct_sunder": [],
+            "flat_sunder": [],
+            "self_armor_pen": [],
+            "pct_shred": [],
+            "flat_shred": [],
+            "hard_cc": [],
+            "shield": [],
+            "heal_sustain": [],
+            "econ_loot": [],
+        }
+        fragile_utility_warnings: List[str] = []
+
+        for c in resolved_champs:
+            ab = c.get("ability") or {}
+            utags = set(ab.get("utility_tags") or [])
+            st = c.get("stats") or {}
+            label = f"{c['name']} ({c['cost']}G, Mana {st.get('initialMana', 0)}/{st.get('mana', 0)})"
+            if "anti_heal" in utags:
+                utility_map["anti_heal"].append(label)
+                if int(c.get("cost") or 1) <= 2:
+                    fragile_utility_warnings.append(
+                        f"{c['name']} ({c['cost']}G, Mana {st.get('initialMana', 0)}/{st.get('mana', 0)}) giữ hiệu ứng Thiêu Đốt/Giảm Hồi Máu nhưng mỏng ở Stage 5+ -> Xếp lệch tâm/hàng 2 cạnh Tank chính để chắc chắn kịp tung chiêu!"
+                    )
+            if "sunder" in utags:
+                if "flat_sunder" in utags:
+                    utility_map["flat_sunder"].append(label)
+                else:
+                    utility_map["pct_sunder"].append(label)
+            if "self_armor_pen" in utags:
+                utility_map["self_armor_pen"].append(label)
+            if "shred" in utags:
+                if "flat_shred" in utags:
+                    utility_map["flat_shred"].append(label)
+                else:
+                    utility_map["pct_shred"].append(label)
+            if "hard_cc" in utags:
+                utility_map["hard_cc"].append(c["name"])
+            if "shield" in utags:
+                utility_map["shield"].append(c["name"])
+            if "heal_sustain" in utags:
+                utility_map["heal_sustain"].append(c["name"])
+            if "econ_loot" in utags:
+                utility_map["econ_loot"].append(c["name"])
+
+        for at in active_traits:
+            ttags = set(at.get("utility_tags") or [])
+            tlabel = f"Tộc/Hệ {at['name']} ({at['count']})"
+            if "anti_heal" in ttags:
+                utility_map["anti_heal"].append(tlabel)
+            if "sunder" in ttags:
+                utility_map["pct_sunder"].append(tlabel)
+            if "shred" in ttags:
+                utility_map["pct_shred"].append(tlabel)
+            if "hard_cc" in ttags:
+                utility_map["hard_cc"].append(tlabel)
+
+        item_directives: List[str] = []
+        if utility_map["anti_heal"]:
+            item_directives.append(
+                f"✅ GIẢM HỒI MÁU NỘI TẠI: Đã có sẵn từ {', '.join(utility_map['anti_heal'])} -> KHÔNG cần ép ghép Giáp Lửa / Quỷ Thư (tiết kiệm 1 slot cho đồ chống chịu/sát thương thuần)."
+            )
+        else:
+            item_directives.append(
+                "⚠️ THIẾU GIẢM HỒI MÁU: Khung tướng chưa có Burn/Wound nội tại -> BẮT BUỘC ghép Giáp Lửa (trên Tank) hoặc Quỷ Thư / Bùa Đỏ (trên Phụ đam)."
+            )
+
+        if has_ad_carry:
+            if utility_map["pct_sunder"]:
+                item_directives.append(
+                    f"✅ XUYÊN GIÁP (% SUNDER): Đã có từ {', '.join(utility_map['pct_sunder'])}."
+                )
+            elif utility_map["flat_sunder"]:
+                item_directives.append(
+                    f"ℹ️ TRỪ GIÁP PHẲNG (FLAT SUNDER): Có {', '.join(utility_map['flat_sunder'])} — vẫn NÊN có Cung Xanh (Last Whisper) hoặc Giáp Vai Nguyệt Thần (Evenshroud) vì % Sunder tính trước Flat Sunder giúp xuyên Tank 200+ Giáp hiệu quả hơn nhiều."
+                )
+            else:
+                item_directives.append(
+                    "⚠️ THIẾU XUYÊN GIÁP CHO CARRY AD: Chưa có Sunder nội tại -> BẮT BUỘC ghép Cung Xanh (Last Whisper) hoặc Giáp Vai Nguyệt Thần (Evenshroud)."
+                )
+
+        if has_ap_carry:
+            if utility_map["pct_shred"]:
+                extra_flat = f" (cộng hưởng cực mạnh với trừ kháng phẳng từ {', '.join(utility_map['flat_shred'])} vì % Shred tính trước Flat Shred!)" if utility_map["flat_shred"] else ""
+                item_directives.append(
+                    f"✅ XUYÊN KHÁNG PHÉP (% SHRED): Đã có từ {', '.join(utility_map['pct_shred'])}{extra_flat}."
+                )
+            elif utility_map["flat_shred"]:
+                item_directives.append(
+                    f"ℹ️ TRỪ KHÁNG PHẲNG (FLAT SHRED): Có {', '.join(utility_map['flat_shred'])} — nếu đánh AP làm chủ lực chính vẫn nên kẹp Nỏ Sét (Ionic Spark) hoặc Trượng Hư Vô (Void Staff) để % Shred nhân trước Flat Shred."
+                )
+            else:
+                item_directives.append(
+                    "⚠️ THIẾU XUYÊN KHÁNG CHO CARRY AP: Chưa có Shred nội tại -> BẮT BUỘC ghép Nỏ Sét (Ionic Spark) hoặc Trượng Hư Vô (Void Staff) nếu dồn đồ AP."
+                )
+
+        if manaless_units:
+            item_directives.append(
+                f"🚫 TƯỚNG KHÔNG DÙNG MANA ({', '.join(manaless_units)}): Tuyệt đối KHÔNG gắn đồ hồi Mana (Bùa Xanh, Shojin, Lời Thề Hộ Vệ, Mũ Thích Nghi)."
+            )
+        if ammo_units:
+            item_directives.append(
+                f"🔫 TƯỚNG CƠ CHẾ ĐẠN ({', '.join(ammo_units)}): Kiểm tra cơ chế chuyển hóa Tốc đánh / nạp đạn trước khi đóng Cuồng Đao."
+            )
+
+        # Frontline cap warnings
+        cap_warnings: List[str] = []
+        if len(resolved_champs) >= 8:
+            if len(frontline_3plus) < 4:
+                cap_warnings.append(
+                    f"⚠️ TUYẾN ĐẦU MỎNG Ở CẤP 8/9: Mới có {len(frontline_3plus)} tướng tuyến đầu 3-5G ({', '.join(frontline_3plus) or 'Không có'}) — chuẩn Cấp 9 cần >= 4 tướng 3-5G (trừ bài Reroll 3-sao)."
+                )
+            if len(active_defensive_traits) < 2:
+                cap_warnings.append(
+                    f"⚠️ THIẾU HỆ PHÒNG THỦ: Mới kích {len(active_defensive_traits)} hệ phòng thủ ({', '.join(active_defensive_traits) or 'Không có'}) — chuẩn Cấp 9 nên có >= 2 hệ (Bodyguard, Frontman, Juggernaut, Manager, R&B)."
+                )
+
+        # Shop pool traps at 4G/5G
+        unlocked_on_board = {u["champion"] for u in unlock_audit}
+        carry_costs = sorted({int(c["cost"]) for c in resolved_champs if int(c.get("cost") or 1) in (4, 5)})
+        pool_traps = [
+            f"{uq['champion']} ({uq['cost']}G): Tránh '{uq['condition']}'"
+            for uq in self.schema.get("unlock_quests", [])
+            if uq["cost"] in carry_costs and uq["champion"] not in unlocked_on_board
+        ][:6]
+
+        return {
+            "source": source_label,
+            "team_planner_code": planner["code"],
+            "board_slots": board_slots,
+            "unit_count": len(resolved_champs),
+            "missing_units": missing_units,
+            "units": [
+                {
+                    "name": c["name"],
+                    "cost": c["cost"],
+                    "role": c.get("role"),
+                    "traits": c.get("trait_names") or [tr["id"] for tr in c.get("traits", [])],
+                    "mana": f"{(c.get('stats') or {}).get('initialMana', 0)}/{(c.get('stats') or {}).get('mana', 0)}",
+                    "range": (c.get("stats") or {}).get("range"),
+                    "utility_tags": (c.get("ability") or {}).get("utility_tags", []),
+                }
+                for c in resolved_champs
+            ],
+            "active_traits": active_traits,
+            "non_unique_active_traits": non_unique_active_count,
+            "orphan_traits": orphan_traits,
+            "frontline_3plus": frontline_3plus,
+            "fragile_1_2g": fragile_1_2g,
+            "active_defensive_traits": active_defensive_traits,
+            "cap_warnings": cap_warnings,
+            "unlock_audit": unlock_audit,
+            "unlock_violations": unlock_violations,
+            "utility_map": utility_map,
+            "fragile_utility_warnings": fragile_utility_warnings,
+            "item_directives": item_directives,
+            "shop_pool_traps": pool_traps,
+        }
+
+    def lookup_entity(self, query: str) -> Dict[str, Any]:
+        """Instant live lookup across champions, traits, items, augments, and encounters in live_catalog.json."""
+        q = query.strip().lower()
+        catalog = self._load_live_catalog()
+        matches: Dict[str, List[Dict[str, Any]]] = {
+            "champions": [],
+            "traits": [],
+            "items": [],
+            "augments": [],
+            "encounters": [],
+        }
+        for c in catalog.get("champions", []):
+            if q in c.get("name", "").lower() or q in c.get("name_vi", "").lower() or q == c.get("id", "").lower():
+                matches["champions"].append(c)
+        for t in catalog.get("traits", []):
+            if q in t.get("name", "").lower() or q in t.get("name_vi", "").lower() or q == t.get("id", "").lower():
+                matches["traits"].append(t)
+        for it in catalog.get("items", []):
+            if q in it.get("name", "").lower() or q in it.get("name_vi", "").lower() or q == it.get("id", "").lower():
+                matches["items"].append(it)
+        for aug in catalog.get("augments", []):
+            if not aug.get("excluded_from_catalog") and (
+                q in aug.get("name", "").lower() or q in aug.get("name_vi", "").lower() or q == aug.get("id", "").lower()
+            ):
+                matches["augments"].append(aug)
+        for enc in catalog.get("encounters", []):
+            if q in enc.get("name", "").lower() or q in enc.get("name_vi", "").lower() or q == enc.get("id", "").lower():
+                matches["encounters"].append(enc)
+        return matches
 
     @staticmethod
     def _normalize_unit_label(raw_unit: str) -> str:

@@ -8,7 +8,7 @@
       "core_units": [
         "Elise (1G)",
         "Annie (2G)",
-        "Yunara (1G) hoặc Varus (1G)",
+        "Yunara (1G)",
         "Sett (1G) hoặc Lux (2G)"
       ],
       "active_traits": [
@@ -19,7 +19,7 @@
       "unlock_trigger": "Khi Annie lên 2-sao cầm 1 đồ Tank -> Mở khóa ngay Tibbers (3G) ở shop kế tiếp, tạo dàn chắn bất tử ở Stage 2-3.",
       "item_holders": {
         "tank": "Annie 2* (Crownguard, Giáp Máu, Giáp Lửa) hoặc Elise 2*",
-        "ad_carry": "Varus 2* / Yunara 2* (Cuồng Đao, Vô Cực, Cung Xanh -> cầm hộ cho Jinx/Aphelios/Xayah)",
+        "ad_carry": "Yunara 2* (Cuồng Đao, Vô Cực, Cung Xanh -> cầm hộ cho Jinx/Aphelios/Xayah)",
         "ap_carry": "Lux 2* (Bùa Xanh, Găng Bảo Thạch, Mũ Phù Thủy -> cầm hộ cho Ahri/Malzahar/Gwen)"
       },
       "pivot_paths": [
@@ -267,7 +267,7 @@
       ],
       "unlock_sequence": [
         "Bước 1 (Stage 2): Lên Annie 2-sao cầm 1 đồ Tank -> Mở khóa Tibbers (3G) làm dàn chắn.",
-        "Bước 2 (Stage 2-3): Kích 3/5 Ionic Spark càng sớm càng tốt để tích lượt Fan Cheer. Lắp đủ 3 đồ AD lên Varus/Briar.",
+        "Bước 2 (Stage 2-3): Kích 3/5 Ionic Spark càng sớm càng tốt để tích lượt Fan Cheer. Lắp đủ 3 đồ AD lên Yunara/Briar.",
         "Bước 3 (Stage 4-1): Vừa lên Cấp 7 (có sẵn tướng Ionic Spark cầm 3 đồ) -> Shop sau chắc chắn ra Jinx (4G). Chuyển đồ cho Jinx.",
         "Bước 4 (Stage 4-5): Đạt đủ 250 lượt Fan Cheer -> Shop sau chắc chắn ra Gwen (5G)."
       ],
@@ -580,7 +580,7 @@
         "1 Heartsteel"
       ],
       "unlock_sequence": [
-        "Bước 1 (Stage 2-3): Def bằng Annie 2* cầm 1 đồ Tank để mở khóa Tibbers (3G). Lắp đồ AD lên tướng Ionic Spark (Varus/Briar) và kẹp Lucian + Galio + Ấn Jazz.",
+        "Bước 1 (Stage 2-3): Def bằng Annie 2* cầm 1 đồ Tank để mở khóa Tibbers (3G). Lắp đồ AD lên tướng Ionic Spark (Yunara/Briar) và kẹp Lucian + Galio + Ấn Jazz.",
         "Bước 2 (Stage 4-1, Cấp 7): Có sẵn tướng Ionic Spark cầm 3 đồ -> Mở khóa Jinx (4G) ở shop kế tiếp, chuyển đồ AD cho Jinx.",
         "Bước 3 (Stage 4-5, Cấp 8-9): Khi tìm được Shyvana (4G), BỎ Annie ra để nâng cap tuyến đầu (vẫn giữ Tibbers trên sân). Kẹp Leona (4G) + Dr. Mundo (5G) kích 2 Bodyguard + 2 Manager (Ô Spotlight).",
         "Bước 4 (Stage 5, Cấp 9): Kẹp tạm Viego vào slot thứ 9 (cùng Yone + Tibbers + Jinx + Shyvana + Lucian + Galio + Leona + Dr. Mundo) để chạm >= 9 Tộc/Hệ không phải duy nhất -> Mở khóa Smeech (7G), rồi bán Viego thay Smeech vào kích 2 Mosher + 4 Jazz."
@@ -618,7 +618,7 @@
       "playstyle": "Fast 8/9 High-Tempo Backline Carry",
       "difficulty": "Medium",
       "final_board": [
-        "Varus (1G) hoặc Ashe (2G-Unlock)",
+        "Yunara (1G) hoặc Ashe (2G-Unlock)",
         "Jax (2G)",
         "Bard (3G)",
         "Galio (3G)",
@@ -638,8 +638,8 @@
         "2 Frontman"
       ],
       "unlock_sequence": [
-        "Bước 1 (Stage 2-3): Giữ máu bằng khung Swiftstriker (Varus + Yunara + Jax) hoặc lắp 2 đồ lên Taric/Zoe để mở khóa Ashe (2G - Beach Pop/Swiftstriker) cầm hộ đồ tốc đánh/STVL.",
-        "Bước 2 (Stage 4-1, Cấp 7): Triển khai 4 tướng Swiftstriker/Pentakill trên sân (Varus, Jax, Bard, Locke/Olaf) -> Mở khóa ngay Kayle (4G - Pentakill/Swiftstriker) ở shop kế tiếp làm phụ đam/giảm kháng.",
+        "Bước 1 (Stage 2-3): Giữ máu bằng khung Swiftstriker (Yunara + Ziggs + Jax) hoặc lắp 2 đồ lên Taric/Zoe để mở khóa Ashe (2G - Beach Pop/Swiftstriker) cầm hộ đồ tốc đánh/STVL.",
+        "Bước 2 (Stage 4-1, Cấp 7): Triển khai 4 tướng Swiftstriker/Pentakill trên sân (Yunara/Ashe, Jax, Bard, Locke/Olaf) -> Mở khóa ngay Kayle (4G - Pentakill/Swiftstriker) ở shop kế tiếp làm phụ đam phép tốc đánh.",
         "Bước 3 (Stage 4-2 / Stage 5, Cấp 8-9): Kỷ luật Bể Tướng 5 Vàng (Shop Pool Hygiene) — Vì Zeri (5G - Goth/Swiftstriker) và Dr. Mundo (5G - Record Mogul/Manager) là TƯỚNG 5 VÀNG MỞ SẴN (Base 5-Cost), hãy TUYỆT ĐỐI TRÁNH mở khóa các tướng 5G ngoài bài (không tích 320 Bling, không tích 12 sao K/DA, không để 1 tướng hàng đầu mở Vladimir) để giữ bể 5 vàng chỉ có đúng 8 tướng gốc, giúp roll Zeri 2* ở Cấp 8/9 dễ hơn +137.5%!",
         "Bước 4 (Chốt bài): Đặt Zeri vào Ô Spotlight của Manager (Dr. Mundo / Alune) để Zeri nhận thêm chỉ số khuếch đại và bắn tia laser xuyên giáp toàn bản đồ."
       ],
