@@ -21,3 +21,22 @@ Hướng dẫn riêng cho `web/` (tách khỏi `AGENTS.md` gốc để tránh t�
 ## 3. Xử lý khi thiếu ảnh tướng
 - Nếu ảnh đã có trong `assets/champions/` nhưng `comps.json` bị `icon: null`: bổ sung alias tên tướng từ TFTAcademy vào `normalize_unit_key` trong `web/src/main.rs`, rồi export và check lại.
 - Các token vật thể/triệu hồi trên bàn cờ (vd: `Demonvision_InfernalIdol`, `Maracas`, `Ukelele`) không phải tướng Set 19 và được phân loại riêng trong `NON_CHAMPION_TOKENS` của `scrapers/check_web_assets.py`.
+
+## 4. Kiến Trúc Module & Design Pattern (`web/src/`)
+`web/src/main.rs` dùng `include_str!` gộp các module nguồn thành 1 file `web/dist/index.html` duy nhất (giữ 0 dependency JS và 1 HTTP request HTML duy nhất). Khi thêm tính năng mới, **bắt buộc đặt code đúng module**:
+- `web/src/index.html`: Khung HTML shell (`<header>`, `#grid`, `#pageView`, `#modalBg`, `#toast`) và placeholder `/*__APP_CSS__*/`, `/*__APP_JS__*/`.
+- `web/src/styles.css`: Toàn bộ CSS, biến theme, responsive breakpoints.
+- `web/src/core.js`: State toàn cục (`ALL_COMPS`, `POS_DATA`, `activePage`, `lang`...), DOM helper (`$`, `esc`), `ICO`, `showToast`, `copyCode`.
+- `web/src/i18n.js`: Từ điển `I18N` EN/VI và helper dịch (`tUI`, `tMap`, `tEnt`, `tComp`, `ensureViData`, `compChipName`).
+- `web/src/board.js`: Render bàn cờ (`unitPortraitHtml`, `renderTacticalBoard`) và logic đảo bàn cờ cục bộ (`toggleCompMirror`, `togglePosMirror`).
+- `web/src/pages.js`: Trang danh sách bài (`buildCompsGrid`, `render`), trang phụ (`renderPositioningPage`, `renderGeneralTipsPage`), điều hướng trang (`setPage`, `syncPageChrome`).
+- `web/src/modals.js`: Stack điều hướng modal (`navigateTo`, `goBackModal`, `closeModal`) và render nội dung modal (`renderCompModal`, `renderPosHubModal`, `renderPosDetailModal`).
+- `web/src/app.js`: `buildFilters`, `syncLangUI`, `setLang`, `loadData` và gắn event listeners khởi chạy app.
+
+## 5. Kỷ luật Render & Tối ưu DOM (Zero-Flicker UI Rules)
+- **Không `innerHTML` vùng cha khi chỉ đổi vùng con:**
+  - Khi lọc hoặc tìm kiếm danh sách bài (`#grid`), chỉ dựng DOM một lần (`buildCompsGrid`) và bật/tắt `style.display` trên các `.card` có sẵn.
+  - Ở các trang phụ (`positioning`, `tips`), giữ cố định header và thanh tab, chỉ cập nhật `#pageBody`.
+  - Khi đổi trạng thái trong modal (vd: lật bàn cờ, đổi tab nhỏ), chỉ cập nhật đúng vùng DOM và nút bấm liên quan — tuyệt đối không thay toàn bộ `$("#modal").innerHTML`.
+- **Di chuyển DOM node thay vì vẽ lại khi đảo/sắp xếp `<img>`:** Dùng `parent.append(...nodes)` (như `toggleCompMirror`) để trình duyệt giữ nguyên thẻ `<img>` đang có, không hủy và decode lại ảnh.
+- **Tách animation mở màn khỏi thao tác lọc:** Chỉ chạy `cardIn` ở lần tải đầu tiên (giữ `#grid.no-anim` cho các lần lọc/đổi ngôn ngữ/reload sau) để tránh danh sách nháy từ `opacity: 0`.

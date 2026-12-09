@@ -19,7 +19,21 @@ use tower_http::{
     set_header::SetResponseHeaderLayer,
 };
 
-const INDEX_HTML: &str = include_str!("index.html");
+const INDEX_HTML_SHELL: &str = include_str!("index.html");
+const STYLES_CSS: &str = include_str!("styles.css");
+const CORE_JS: &str = include_str!("core.js");
+const I18N_JS: &str = include_str!("i18n.js");
+const BOARD_JS: &str = include_str!("board.js");
+const PAGES_JS: &str = include_str!("pages.js");
+const MODALS_JS: &str = include_str!("modals.js");
+const APP_JS: &str = include_str!("app.js");
+
+fn build_index_html() -> String {
+    let app_js = [CORE_JS, I18N_JS, BOARD_JS, PAGES_JS, MODALS_JS, APP_JS].join("\n");
+    INDEX_HTML_SHELL
+        .replace("/*__APP_CSS__*/", STYLES_CSS)
+        .replace("/*__APP_JS__*/", &app_js)
+}
 
 // ---------------------------------------------------------------------------
 // Raw JSON input models
@@ -336,8 +350,12 @@ struct PosZone {
 struct PosArrow {
     from: [u8; 2],
     to: [u8; 2],
-    #[serde(default)]
+    #[serde(default, skip_serializing_if = "Option::is_none")]
     via: Option<[u8; 2]>,
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    waypoints: Vec<[u8; 2]>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    curve: Option<String>,
     kind: String,
 }
 
@@ -1741,8 +1759,8 @@ fn build_i18n_vi(
 // HTTP Handlers
 // ---------------------------------------------------------------------------
 
-async fn serve_index() -> Html<&'static str> {
-    Html(INDEX_HTML)
+async fn serve_index() -> Html<String> {
+    Html(build_index_html())
 }
 
 async fn get_i18n_vi(State(state): State<Arc<AppState>>) -> Json<serde_json::Value> {
@@ -1918,7 +1936,7 @@ fn copy_referenced_assets(
 fn export_static_dist(out_dir: &FsPath, data_dir: &FsPath, assets_dir: &FsPath) {
     let idx = build_index(data_dir, assets_dir).expect("Failed to load TFT data for export");
     std::fs::create_dir_all(out_dir).expect("Failed to create export dir");
-    std::fs::write(out_dir.join("index.html"), INDEX_HTML).expect("Failed to write index.html");
+    std::fs::write(out_dir.join("index.html"), build_index_html()).expect("Failed to write index.html");
 
     let payload = CompsResponse {
         source: idx.source.clone(),

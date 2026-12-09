@@ -1,0 +1,225 @@
+const I18N = {
+  en: {
+    searchPh: "Search comp, unit, item, augment…",
+    all: "All",
+    allStyles: "All Styles",
+    reload: "Reload",
+    reloading: "Reloading…",
+    reloaded: "Data reloaded",
+    loading: "Loading…",
+    compsCount: (n, t) => `${n} / ${t} comps`,
+    empty: "No matching comps found.",
+    copyCode: "Copy Code",
+    copied: "Copied",
+    copiedToast: c => `Copied Team Code: ${c.slice(0,14)}…`,
+    copyPrompt: "Copy Team Planner Code:",
+    guide: "Guide",
+    source: "Source",
+    unlockable: "Unlockable Champion",
+    tierXTitle: "Situational / Conditional Comps (ranked S/A/B/C)",
+    situationalTier: st => `Situational • ${st} Tier`,
+    positioning: "Positioning (4×7 Hex Board)",
+    posBtn: "Positioning",
+    advBtn: "Advanced Tips",
+    ddPosTitle: "Positioning Tips",
+    ddPosSub: "Patterns, 8×7 counters & position tricks",
+    ddGenTitle: "General Tips",
+    ddGenSub: "All DataTFT tricks: items, augments, units…",
+    backToComps: "Back to Comps",
+    genTipsTitle: "General Tips & Set 19 Interactions (DataTFT)",
+    genTipsSub: "Live mechanics, bugfixes, item/augment interactions & comp synergies",
+    searchTipsPh: "Search tips, units, items, augments…",
+    searchPosPh: "Search positioning patterns or tricks…",
+    tipsCount: (n, t) => `${n} / ${t} tips`,
+    patternsCount: (n, t) => `${n} / ${t} patterns`,
+    emptyTips: "No matching tips found.",
+    tipTypes: {
+      ALL: "All",
+      augment: "Augment",
+      item: "Item",
+      unit: "Champion",
+      trait: "Trait",
+      position: "Position",
+      other: "Other"
+    },
+    posHubTitle: "Positioning Playbook & Counter Setups",
+    posHubSub: "Interactive Set 19 trait mechanics, 8×7 matchup counters & two-way comp references",
+    posTabAll: "All Patterns",
+    posTabCounter: "Matchup & Counters",
+    posTabMech: "Set 19 Mechanics",
+    posTabLive: "Live Tricks (DataTFT)",
+    posCatCounter: "Counter Setup",
+    posCatMech: "Set 19 Mechanic",
+    posMirror: "Mirror L/R",
+    posMirroredOn: "Mirrored (Flipped)",
+    posBack: "Back",
+    posAllTips: "All Positioning Tips",
+    posApplyLabel: "Positioning Tips & Variants for This Comp",
+    posWatchLabel: "Matchup Watch-Out (How Opponents Counter You)",
+    posWatchPrefix: "Watch out:",
+    posWhen: "When to Use",
+    posDo: "How to Position",
+    posAvoid: "Mistake to Avoid",
+    posMatchedComps: "Comps Using This Setup",
+    posCounteredComps: "Meta Comps Countered by This Setup",
+    posEnemySide: "Enemy Board (Scout Target)",
+    posAllySide: "Your Board (Counter Setup)",
+    posLegendFocus: "Focus Fire",
+    posLegendFlank: "Flank / Wrap Path",
+    posLegendDanger: "Danger / Target Hex",
+    posLegendBuff: "Spotlight / Buff Zone",
+    timings: {
+      all_stages: "All Stages",
+      early_unlock: "Stage 2–3 / Unlock",
+      stage4_plus: "Stage 4+ Scouting"
+    },
+    earlyOpener: "Early Opener (Stage 2–3)",
+    levelUpAdd: "Level Up Additions (Lv 8 / 9 / 10)",
+    levelTag: lv => lv ? `Lv ${lv}` : "Flex",
+    maxCapUpgrades: "Max Cap & Late-Game Upgrades",
+    maxCapAdd: "+ Add",
+    altBuilds: "Alt / Artifact Builds",
+    augments: "Augments & Priority",
+    augNotes: "Augment & Flex Notes",
+    gameplan: "Gameplan & Tips",
+    priority: n => `Priority #${n}`,
+    styles: {},
+    diffs: {},
+    augTypes: { ECON: "Econ", ITEMS: "Items", COMBAT: "Combat", EMBLEM: "Emblem", HERO: "Hero" },
+    stages: {}
+  },
+  vi: {
+    searchPh: "Tìm đội hình, tướng, trang bị, lõi…",
+    all: "Tất cả",
+    allStyles: "Mọi lối chơi",
+    reload: "Tải lại",
+    reloading: "Đang tải…",
+    reloaded: "Đã tải lại dữ liệu",
+    loading: "Đang tải…",
+    compsCount: (n, t) => `${n} / ${t} đội hình`,
+    empty: "Không tìm thấy đội hình phù hợp.",
+    copyCode: "Chép Mã",
+    copied: "Đã chép",
+    copiedToast: c => `Đã chép mã đội hình: ${c.slice(0,14)}…`,
+    copyPrompt: "Sao chép mã Team Planner:",
+    guide: "Chi tiết",
+    source: "Nguồn",
+    unlockable: "Tướng mở khóa",
+    tierXTitle: "Bài theo điều kiện triển khai (vẫn xếp hạng S/A/B/C)",
+    situationalTier: st => `Điều kiện • Hạng ${st}`,
+    positioning: "Xếp bài (Bàn cờ 4×7)",
+    posBtn: "Mẹo Xếp Bài",
+    advBtn: "Mẹo Nâng Cao",
+    ddPosTitle: "Mẹo Xếp Bài",
+    ddPosSub: "Sơ đồ đối vị 8×7, cơ chế ô & mẹo xếp bài",
+    ddGenTitle: "Mẹo Nói Chung",
+    ddGenSub: "Toàn bộ mẹo DataTFT: đồ, lõi, tướng, tộc/hệ…",
+    backToComps: "Quay lại Đội hình",
+    genTipsTitle: "Mẹo Nói Chung & Tương Tác Mùa 19 (DataTFT)",
+    genTipsSub: "Tổng hợp mẹo tương tác trang bị, lõi nâng cấp, tướng, tộc/hệ & sửa lỗi thực chiến",
+    searchTipsPh: "Tìm mẹo, tướng, trang bị, lõi…",
+    searchPosPh: "Tìm mẫu xếp bài hoặc mẹo đối vị…",
+    tipsCount: (n, t) => `${n} / ${t} mẹo`,
+    patternsCount: (n, t) => `${n} / ${t} mẫu`,
+    emptyTips: "Không tìm thấy mẹo phù hợp.",
+    tipTypes: {
+      ALL: "Tất cả",
+      augment: "Lõi nâng cấp",
+      item: "Trang bị",
+      unit: "Tướng",
+      trait: "Tộc/Hệ",
+      position: "Xếp bài",
+      other: "Khác"
+    },
+    posHubTitle: "Cẩm Nang Xếp Bài & Đối Vị Counter",
+    posHubSub: "Cơ chế ô đặc thù Mùa 19, sơ đồ đối kháng 8×7 (Counter Solo Tank, Sát thủ, AOE) & tham chiếu đội hình 2 chiều",
+    posTabAll: "Tất cả mẫu",
+    posTabCounter: "Đối vị & Counter",
+    posTabMech: "Cơ chế Mùa 19",
+    posTabLive: "Mẹo Live (DataTFT)",
+    posCatCounter: "Counter Thế Trận",
+    posCatMech: "Cơ Chế Mùa 19",
+    posMirror: "Lật Trái/Phải",
+    posMirroredOn: "Đang lật góc",
+    posBack: "Quay lại",
+    posAllTips: "Tất cả mẹo xếp bài",
+    posApplyLabel: "Mẹo Xếp Bài & Biến Thể Áp Dụng Cho Bài Này",
+    posWatchLabel: "Điểm Yếu Thế Đứng (Cách Địch Xếp Bài Khắc Chế Bạn)",
+    posWatchPrefix: "Coi chừng:",
+    posWhen: "Khi nào áp dụng",
+    posDo: "Cách xếp chi tiết",
+    posAvoid: "Lỗi chí mạng cần tránh",
+    posMatchedComps: "Đội hình áp dụng hiệu quả",
+    posCounteredComps: "Đội hình địch trong Meta bị cách xếp này khắc chế",
+    posEnemySide: "Sân Địch (Thế trận giả định)",
+    posAllySide: "Sân Mình (Cách xếp đáp trả)",
+    posLegendFocus: "Dồn sát thương",
+    posLegendFlank: "Đường lách hông",
+    posLegendDanger: "Ô nguy hiểm / Bị nhắm",
+    posLegendBuff: "Ô Spotlight / Hào quang",
+    timings: {
+      all_stages: "Mọi giai đoạn",
+      early_unlock: "Stage 2–3 / Mở khóa",
+      stage4_plus: "Stage 4+ & Cuối trận"
+    },
+    earlyOpener: "Khung đầu trận (Stage 2–3)",
+    levelUpAdd: "Bổ sung tướng khi lên cấp (Cấp 8 / 9 / 10)",
+    levelTag: lv => lv ? `Cấp ${lv}` : "Linh hoạt",
+    maxCapUpgrades: "Nâng Cap cuối trận (Thay tướng)",
+    maxCapAdd: "+ Kẹp",
+    altBuilds: "Trang bị thay thế / Tạo Tác",
+    augments: "Lõi nâng cấp & Thứ tự ưu tiên",
+    augNotes: "Ghi chú Lõi & Xoay bài",
+    gameplan: "Lối chơi & Mẹo theo Stage",
+    priority: n => `Ưu tiên #${n}`,
+    styles: {
+      "1-Cost Reroll": "Reroll 1 Vàng",
+      "2-Cost Reroll": "Reroll 2 Vàng",
+      "3-Cost Reroll": "Reroll 3 Vàng",
+      "4-Cost Fast 8": "Fast 8 (4 Vàng)",
+      "Fast 9": "Fast 9"
+    },
+    diffs: { EASY: "Dễ", MEDIUM: "Trung bình", HARD: "Khó" },
+    augTypes: { ECON: "Kinh tế", ITEMS: "Trang bị", COMBAT: "Giao tranh", EMBLEM: "Ấn", HERO: "Anh hùng" },
+    stages: { "Stage 2": "Giai đoạn 2", "Stage 3": "Giai đoạn 3", "Stage 4": "Giai đoạn 4" }
+  }
+};
+
+function tUI(k){ return (I18N[lang]||I18N.en)[k]; }
+function tMap(group, val){
+  if(lang !== "vi") return val;
+  return (I18N.vi[group] && I18N.vi[group][val]) || val;
+}
+function tEnt(kind, en){
+  if(lang !== "vi" || !VI_DATA || !VI_DATA.entities || !VI_DATA.entities[kind]) return en;
+  return VI_DATA.entities[kind][en] || en;
+}
+function tComp(c){
+  if(lang !== "vi" || !VI_DATA || !VI_DATA.comps || !VI_DATA.comps[c.slug]){
+    return { name: c.name, augments_tip: c.augments_tip, tips: c.tips };
+  }
+  const ov = VI_DATA.comps[c.slug];
+  return {
+    name: ov.name || c.name,
+    augments_tip: ov.augments_tip || c.augments_tip,
+    tips: (c.tips || []).map((t, i) => ({
+      stage: tMap("stages", t.stage),
+      tip: (ov.tips && ov.tips[i]) || t.tip
+    }))
+  };
+}
+
+async function ensureViData(){
+  if(VI_DATA) return;
+  const res = await fetch("/i18n_vi.json").catch(()=>null);
+  if(res && res.ok) VI_DATA = await res.json();
+}
+
+
+function compChipName(slug, fallback){
+  if(lang === "vi" && VI_DATA && VI_DATA.comps && VI_DATA.comps[slug] && VI_DATA.comps[slug].name){
+    return VI_DATA.comps[slug].name;
+  }
+  return fallback;
+}
+
