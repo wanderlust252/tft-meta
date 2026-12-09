@@ -895,7 +895,7 @@ fn build_index(data_dir: &FsPath, assets_dir: &FsPath) -> Result<AppIndex, Strin
             let (display_name, cost, is_unlock) = if let Some(m) = meta {
                 if hex_slots.len() < 10 {
                     if let Some(code) = m.team_planner_code {
-                        hex_slots.push(format!("{:03x}", code));
+                        hex_slots.push(format!("{:03X}", code));
                     }
                 }
                 if !seen_units_for_traits.contains(&m.name) {

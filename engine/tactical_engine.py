@@ -932,7 +932,7 @@ class TFTSet19Engine:
                 missing.append(raw)
                 continue
             if len(hex_slots) < 10:
-                hex_slots.append(format(entry["code"], "03x"))
+                hex_slots.append(format(entry["code"], "03X"))
                 resolved.append(entry)
 
         while len(hex_slots) < 10:
