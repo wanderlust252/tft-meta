@@ -44,6 +44,10 @@ struct RawComp {
     name: String,
     #[serde(default)]
     tier: String,
+    #[serde(default)]
+    sub_tier: Option<String>,
+    #[serde(default)]
+    display_index: Option<u32>,
     rank: Option<u32>,
     #[serde(default)]
     style: String,
@@ -328,6 +332,8 @@ struct CompRefChip {
     slug: String,
     name: String,
     tier: String,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    sub_tier: Option<String>,
     icon: Option<String>,
 }
 
@@ -382,6 +388,7 @@ struct EnrichedTipLabel {
 #[derive(Debug, Clone, Serialize)]
 struct EnrichedLivePosTip {
     id: u64,
+    types: Vec<String>,
     labels: Vec<EnrichedTipLabel>,
     description: String,
     description_vi: String,
@@ -396,6 +403,7 @@ struct PositioningResponse {
     total_patterns: usize,
     patterns: Vec<EnrichedPosPattern>,
     live_tips: Vec<EnrichedLivePosTip>,
+    general_tips: Vec<EnrichedLivePosTip>,
 }
 
 #[derive(Debug, Clone, Serialize)]
@@ -404,6 +412,10 @@ struct EnrichedComp {
     slug: String,
     name: String,
     tier: String,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    sub_tier: Option<String>,
+    #[serde(skip_serializing)]
+    display_index: Option<u32>,
     rank: Option<u32>,
     style: String,
     difficulty: String,
@@ -822,6 +834,8 @@ fn build_index(data_dir: &FsPath, assets_dir: &FsPath) -> Result<AppIndex, Strin
             slug: raw.slug,
             name: raw.name,
             tier: raw.tier,
+            sub_tier: raw.sub_tier,
+            display_index: raw.display_index,
             rank: raw.rank,
             style: raw.style,
             difficulty: raw.difficulty,
@@ -845,6 +859,12 @@ fn build_index(data_dir: &FsPath, assets_dir: &FsPath) -> Result<AppIndex, Strin
     comps.sort_by(|a, b| {
         tier_sort_weight(&a.tier)
             .cmp(&tier_sort_weight(&b.tier))
+            .then_with(|| {
+                let wa = a.sub_tier.as_deref().map(tier_sort_weight).unwrap_or(99);
+                let wb = b.sub_tier.as_deref().map(tier_sort_weight).unwrap_or(99);
+                wa.cmp(&wb)
+            })
+            .then_with(|| a.display_index.unwrap_or(9999).cmp(&b.display_index.unwrap_or(9999)))
             .then_with(|| a.rank.unwrap_or(999).cmp(&b.rank.unwrap_or(999)))
             .then_with(|| a.name.cmp(&b.name))
     });
@@ -887,6 +907,7 @@ fn comp_chip(c: &EnrichedComp) -> CompRefChip {
         slug: c.slug.clone(),
         name: c.name.clone(),
         tier: c.tier.clone(),
+        sub_tier: c.sub_tier.clone(),
         icon,
     }
 }
@@ -1082,7 +1103,7 @@ fn build_positioning(
         });
     }
 
-    // Load DataTFT live "position" tricks
+    // Load DataTFT live tricks (all -> general_tips, "position" -> live_tips)
     let dt_path = data_dir.join("scraped_datatft.json");
     let raw_dt: RawDataTftFile = std::fs::read_to_string(&dt_path)
         .ok()
@@ -1090,10 +1111,9 @@ fn build_positioning(
         .unwrap_or_default();
 
     let mut live_tips: Vec<EnrichedLivePosTip> = Vec::new();
+    let mut general_tips: Vec<EnrichedLivePosTip> = Vec::new();
     for tip in raw_dt.tips {
-        if !tip.types.iter().any(|t| t.eq_ignore_ascii_case("position")) {
-            continue;
-        }
+        let is_position = tip.types.iter().any(|t| t.eq_ignore_ascii_case("position"));
         let desc = tip.description.trim().to_string();
         if desc.is_empty() {
             continue;
@@ -1141,6 +1161,9 @@ fn build_positioning(
                 }) || c.augments.iter().any(|a| {
                     let sa = slug_key(&a.name);
                     label_slugs.iter().any(|ls| !ls.is_empty() && sa.contains(ls))
+                }) || c.traits.iter().any(|tr| {
+                    let st = slug_key(&tr.name);
+                    label_slugs.iter().any(|ls| !ls.is_empty() && ls == &st)
                 });
                 if hit {
                     matched_comps.push(comp_chip(c));
@@ -1148,14 +1171,19 @@ fn build_positioning(
             }
         }
 
-        live_tips.push(EnrichedLivePosTip {
+        let enriched = EnrichedLivePosTip {
             id: tip.id,
+            types: tip.types,
             labels,
             description: desc,
             description_vi: desc_vi,
             update_time: tip.update_time,
             matched_comps,
-        });
+        };
+        if is_position {
+            live_tips.push(enriched.clone());
+        }
+        general_tips.push(enriched);
     }
 
     PositioningResponse {
@@ -1164,6 +1192,7 @@ fn build_positioning(
         total_patterns: patterns.len(),
         patterns,
         live_tips,
+        general_tips,
     }
 }
 
@@ -1391,7 +1420,7 @@ fn build_i18n_vi(
             }
         }
     }
-    for lt in &positioning.live_tips {
+    for lt in &positioning.general_tips {
         for lb in &lt.labels {
             if let Some(vi) = lookup_vi_entity(&entities.champions, &lb.name) {
                 champ_out.entry(lb.name.clone()).or_insert(vi);
@@ -1399,6 +1428,8 @@ fn build_i18n_vi(
                 aug_out.entry(lb.name.clone()).or_insert(vi);
             } else if let Some(vi) = lookup_vi_entity(&entities.items, &lb.name) {
                 item_out.entry(lb.name.clone()).or_insert(vi);
+            } else if let Some(vi) = lookup_vi_entity(&entities.traits, &lb.name) {
+                trait_out.entry(lb.name.clone()).or_insert(vi);
             }
         }
     }
@@ -1562,7 +1593,7 @@ fn copy_referenced_assets(
             collect(&tk.icon);
         }
     }
-    for lt in &positioning.live_tips {
+    for lt in &positioning.general_tips {
         for lb in &lt.labels {
             collect(&lb.icon);
         }
@@ -1613,10 +1644,11 @@ fn export_static_dist(out_dir: &FsPath, data_dir: &FsPath, assets_dir: &FsPath) 
         &out_dir.join("assets"),
     );
     println!(
-        "📦 Exported {} ({} comps, {} pos patterns, {} KB comps.json, {} KB positioning.json, {} KB i18n_vi.json, {} referenced icons) in {}ms",
+        "📦 Exported {} ({} comps, {} pos patterns, {} general tips, {} KB comps.json, {} KB positioning.json, {} KB i18n_vi.json, {} referenced icons) in {}ms",
         out_dir.display(),
         idx.comps.len(),
         idx.positioning.patterns.len(),
+        idx.positioning.general_tips.len(),
         json_bytes.len() / 1024,
         pos_bytes.len() / 1024,
         i18n_bytes.len() / 1024,

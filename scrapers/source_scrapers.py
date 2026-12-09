@@ -142,11 +142,20 @@ def scrape_tftacademy(timeout: int = 20) -> Dict[str, Any]:
             if a.get("apiName") and not a.get("disabled")
         ]
 
+        tier = str(g.get("tier", "") or "").strip().upper()
+        sticker = g.get("sticker")
+        sticker_tier_map = {8: "S", 9: "A", 10: "B", 11: "C", 12: "D"}
+        sub_tier = sticker_tier_map.get(sticker) if tier == "X" else None
+        display_index = g.get("displayIndex")
+
         comps.append({
             "id": g.get("id", ""),
             "slug": slug,
             "name": g.get("title", ""),
-            "tier": g.get("tier", ""),
+            "tier": tier,
+            "sub_tier": sub_tier,
+            "sticker": sticker,
+            "display_index": display_index,
             "rank": g.get("rank") or None,
             "style": g.get("style", ""),
             "difficulty": g.get("difficulty", ""),
@@ -162,8 +171,14 @@ def scrape_tftacademy(timeout: int = 20) -> Dict[str, Any]:
             "url": f"https://tftacademy.com/tierlist/comps/{slug}" if slug else url,
         })
 
-    tier_order = {"S+": 0, "S": 1, "S-": 2, "A+": 3, "A": 4, "A-": 5, "B+": 6, "B": 7, "C": 8}
-    comps.sort(key=lambda c: (tier_order.get(c["tier"], 99), c["name"]))
+    tier_order = {"S+": 0, "S": 1, "S-": 2, "A+": 3, "A": 4, "A-": 5, "B+": 6, "B": 7, "C": 8, "D": 9, "X": 10}
+    sub_tier_order = {"S": 0, "A": 1, "B": 2, "C": 3, "D": 4}
+    comps.sort(key=lambda c: (
+        tier_order.get(c["tier"], 99),
+        sub_tier_order.get(c.get("sub_tier"), 99) if c["tier"] == "X" else 0,
+        c.get("display_index") if isinstance(c.get("display_index"), (int, float)) else 9999,
+        c["name"],
+    ))
 
     payload = {
         "source": "tftacademy",

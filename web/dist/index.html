@@ -80,8 +80,59 @@ input[type=search]:focus,select:focus{border-color:var(--accent);box-shadow:0 0 
 .btn-pos:hover{border-color:var(--accent);color:#fff;box-shadow:0 4px 16px rgba(129,140,248,.28)}
 .pos-cnt{
   background:rgba(56,189,248,.22);color:var(--accent);font-size:10.5px;font-weight:800;
-  padding:1px 6px;border-radius:99px;
+  padding:1px 6px;border-radius:99px;flex-shrink:0;
 }
+.brand{cursor:pointer}
+.dropdown{position:relative;display:inline-flex}
+.dd-caret{width:13px;height:13px;opacity:.8;transition:transform .18s}
+.dropdown.open .dd-caret{transform:rotate(180deg)}
+.dd-menu{
+  position:absolute;top:calc(100% + 7px);right:0;z-index:45;
+  display:none;flex-direction:column;gap:4px;min-width:260px;padding:6px;
+  background:var(--card);border:1px solid var(--border-hi);border-radius:12px;
+  box-shadow:0 16px 40px rgba(0,0,0,.62);
+}
+.dropdown.open .dd-menu{display:flex;animation:cardIn .14s ease both}
+.dd-item{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;
+  background:transparent;border:1px solid transparent;border-radius:9px;
+  padding:9px 11px;text-align:left;cursor:pointer;color:var(--text);
+  transition:background .15s,border-color .15s;
+}
+.dd-item:hover{background:rgba(56,189,248,.1);border-color:rgba(56,189,248,.3)}
+.dd-item.active{background:rgba(56,189,248,.16);border-color:rgba(56,189,248,.48)}
+.dd-item-main{display:flex;flex-direction:column;gap:2px;min-width:0}
+.dd-item-title{font-size:13px;font-weight:700;color:var(--text)}
+.dd-item-sub{font-size:11px;color:var(--muted);line-height:1.3}
+.page-view{
+  max-width:1360px;margin:16px auto 56px;padding:0 20px;
+  display:none;flex-direction:column;gap:16px;
+}
+.page-view.active{display:flex}
+.page-head{
+  display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  padding-bottom:12px;border-bottom:1px solid var(--border);
+}
+.page-head h1{font-size:21px;font-weight:800;letter-spacing:-.2px;margin:0}
+.tips-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(min(440px,100%),1fr));gap:12px;
+}
+.tip-card{
+  background:var(--card);border:1px solid var(--border);border-radius:14px;
+  padding:14px 16px;display:flex;flex-direction:column;gap:10px;
+  transition:border-color .18s,box-shadow .18s;
+}
+.tip-card:hover{border-color:var(--border-hi);box-shadow:0 10px 26px -10px rgba(0,0,0,.55)}
+.tip-type-tag{
+  font-size:10px;font-weight:800;letter-spacing:.35px;text-transform:uppercase;
+  padding:2px 7px;border-radius:6px;border:1px solid var(--border);color:#cbd5e1;
+  background:rgba(148,163,184,.12);
+}
+.tip-type-augment{background:rgba(168,85,247,.16);border-color:rgba(168,85,247,.42);color:#e9d5ff}
+.tip-type-item{background:rgba(250,204,21,.14);border-color:rgba(250,204,21,.4);color:#fde68a}
+.tip-type-unit{background:rgba(56,189,248,.14);border-color:rgba(56,189,248,.4);color:#bae6fd}
+.tip-type-trait{background:rgba(52,211,153,.14);border-color:rgba(52,211,153,.4);color:#a7f3d0}
+.tip-type-position{background:rgba(251,146,60,.16);border-color:rgba(251,146,60,.45);color:#fed7aa}
 .lang-sw{display:inline-flex;background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:2px;gap:2px}
 .lang-sw button{background:transparent;border:0;color:var(--muted);font-size:11px;font-weight:700;padding:4px 8px;border-radius:6px;cursor:pointer;transition:all .15s}
 .lang-sw button:hover{color:var(--text)}
@@ -106,6 +157,8 @@ main{
   .pill{flex-shrink:0}
   #style{flex:1 1 auto;min-width:120px}
   main{grid-template-columns:1fr;padding:0 12px;margin:12px auto 40px;gap:12px}
+  .page-view{padding:0 12px;margin:12px auto 40px}
+  .tips-grid{grid-template-columns:1fr}
 }
 
 @keyframes cardIn{from{opacity:0;transform:translateY(10px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
@@ -122,7 +175,20 @@ main{
 .card-head{display:flex;align-items:center;gap:12px;cursor:pointer}
 .tier{
   width:34px;height:34px;border-radius:9px;display:grid;place-items:center;
-  font-weight:900;font-size:15px;flex-shrink:0;
+  font-weight:900;font-size:15px;flex-shrink:0;position:relative;
+}
+.tier-sub{
+  position:absolute;top:-6px;right:-7px;min-width:18px;height:18px;padding:0 4px;
+  border-radius:6px;display:grid;place-items:center;font-size:10px;font-weight:900;
+  line-height:1;box-shadow:0 0 0 2px var(--card);
+}
+.tier-sub.tier-S,.tier-sub.tier-S\+{background:#f97316;color:#0b0f17;border:0}
+.tier-sub.tier-A{background:#a855f7;color:#fff;border:0}
+.tier-sub.tier-B{background:#38bdf8;color:#070a10;border:0}
+.tier-sub.tier-C,.tier-sub.tier-D{background:#64748b;color:#fff;border:0}
+.sub-tier-pill{
+  display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;
+  padding:1px 7px;border-radius:6px;line-height:1.4;
 }
 .tier-S,.tier-S\+{background:rgba(249,115,22,.16);color:var(--ts);border:1px solid rgba(249,115,22,.45)}
 .tier-A{background:rgba(168,85,247,.16);color:var(--ta);border:1px solid rgba(168,85,247,.45)}
@@ -390,7 +456,7 @@ main{
 <body>
 <header>
   <div class="bar">
-    <div class="brand">
+    <div class="brand" id="brandHome" title="Back to Comps">
       <svg class="ico" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="7.5 4.21 12 6.81 16.5 4.21"/><polyline points="7.5 19.79 7.5 14.6 3 12"/><polyline points="21 12 16.5 14.6 16.5 19.79"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
       <span>TFTAcademy Lite</span>
       <span class="brand-badge">Set 19</span>
@@ -403,11 +469,29 @@ main{
       <button class="pill active" data-tier="ALL">All</button>
     </div>
     <select id="style"><option value="ALL">All Styles</option></select>
-    <button class="btn btn-pos" id="posBtn" title="Positioning Playbook">
-      <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/></svg>
-      <span id="posBtnLbl">Positioning</span>
-      <span class="pos-cnt" id="posCnt">12</span>
-    </button>
+    <div class="dropdown" id="advDrop">
+      <button type="button" class="btn btn-pos" id="advBtn" aria-haspopup="menu" aria-expanded="false">
+        <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/></svg>
+        <span id="advBtnLbl">Advanced Tips</span>
+        <svg class="ico dd-caret" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="dd-menu" id="advMenu" role="menu">
+        <button type="button" class="dd-item" data-page="positioning" role="menuitem">
+          <div class="dd-item-main">
+            <span class="dd-item-title" id="ddPosTitle">Positioning Tips</span>
+            <span class="dd-item-sub" id="ddPosSub">Patterns, 8×7 counters & position tricks</span>
+          </div>
+          <span class="pos-cnt" id="ddPosCnt">12</span>
+        </button>
+        <button type="button" class="dd-item" data-page="tips" role="menuitem">
+          <div class="dd-item-main">
+            <span class="dd-item-title" id="ddGenTitle">General Tips</span>
+            <span class="dd-item-sub" id="ddGenSub">All DataTFT tricks: items, augments, units…</span>
+          </div>
+          <span class="pos-cnt" id="ddGenCnt">35</span>
+        </button>
+      </div>
+    </div>
     <button class="btn" id="reload" title="Reload data">
       <svg class="ico" viewBox="0 0 24 24"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
       <span id="reloadLbl">Reload</span>
@@ -423,6 +507,7 @@ main{
 </header>
 
 <main id="grid"></main>
+<section class="page-view" id="pageView"></section>
 
 <div class="modal-bg" id="modalBg">
   <div class="modal" id="modal"></div>
@@ -432,9 +517,11 @@ main{
 <script>
 const $ = s => document.querySelector(s);
 let ALL_COMPS = [];
-let POS_DATA = { patterns: [], live_tips: [] };
+let POS_DATA = { patterns: [], live_tips: [], general_tips: [] };
+let activePage = "comps";
 let activeTier = "ALL";
 let activeStyle = "ALL";
+let activeTipType = "ALL";
 let query = "";
 let toastTimer;
 let lang = localStorage.getItem("tft_lang") === "vi" ? "vi" : "en";
@@ -463,8 +550,32 @@ const I18N = {
     guide: "Guide",
     source: "Source",
     unlockable: "Unlockable Champion",
+    tierXTitle: "Situational / Conditional Comps (ranked S/A/B/C)",
+    situationalTier: st => `Situational • ${st} Tier`,
     positioning: "Positioning (4×7 Hex Board)",
     posBtn: "Positioning",
+    advBtn: "Advanced Tips",
+    ddPosTitle: "Positioning Tips",
+    ddPosSub: "Patterns, 8×7 counters & position tricks",
+    ddGenTitle: "General Tips",
+    ddGenSub: "All DataTFT tricks: items, augments, units…",
+    backToComps: "Back to Comps",
+    genTipsTitle: "General Tips & Set 19 Interactions (DataTFT)",
+    genTipsSub: "Live mechanics, bugfixes, item/augment interactions & comp synergies",
+    searchTipsPh: "Search tips, units, items, augments…",
+    searchPosPh: "Search positioning patterns or tricks…",
+    tipsCount: (n, t) => `${n} / ${t} tips`,
+    patternsCount: (n, t) => `${n} / ${t} patterns`,
+    emptyTips: "No matching tips found.",
+    tipTypes: {
+      ALL: "All",
+      augment: "Augment",
+      item: "Item",
+      unit: "Champion",
+      trait: "Trait",
+      position: "Position",
+      other: "Other"
+    },
     posHubTitle: "Positioning Playbook & Counter Setups",
     posHubSub: "Interactive Set 19 trait mechanics, 8×7 matchup counters & two-way comp references",
     posTabAll: "All Patterns",
@@ -524,8 +635,32 @@ const I18N = {
     guide: "Chi tiết",
     source: "Nguồn",
     unlockable: "Tướng mở khóa",
+    tierXTitle: "Bài theo điều kiện triển khai (vẫn xếp hạng S/A/B/C)",
+    situationalTier: st => `Điều kiện • Hạng ${st}`,
     positioning: "Xếp bài (Bàn cờ 4×7)",
     posBtn: "Mẹo Xếp Bài",
+    advBtn: "Mẹo Nâng Cao",
+    ddPosTitle: "Mẹo Xếp Bài",
+    ddPosSub: "Sơ đồ đối vị 8×7, cơ chế ô & mẹo xếp bài",
+    ddGenTitle: "Mẹo Nói Chung",
+    ddGenSub: "Toàn bộ mẹo DataTFT: đồ, lõi, tướng, tộc/hệ…",
+    backToComps: "Quay lại Đội hình",
+    genTipsTitle: "Mẹo Nói Chung & Tương Tác Mùa 19 (DataTFT)",
+    genTipsSub: "Tổng hợp mẹo tương tác trang bị, lõi nâng cấp, tướng, tộc/hệ & sửa lỗi thực chiến",
+    searchTipsPh: "Tìm mẹo, tướng, trang bị, lõi…",
+    searchPosPh: "Tìm mẫu xếp bài hoặc mẹo đối vị…",
+    tipsCount: (n, t) => `${n} / ${t} mẹo`,
+    patternsCount: (n, t) => `${n} / ${t} mẫu`,
+    emptyTips: "Không tìm thấy mẹo phù hợp.",
+    tipTypes: {
+      ALL: "Tất cả",
+      augment: "Lõi nâng cấp",
+      item: "Trang bị",
+      unit: "Tướng",
+      trait: "Tộc/Hệ",
+      position: "Xếp bài",
+      other: "Khác"
+    },
     posHubTitle: "Cẩm Nang Xếp Bài & Đối Vị Counter",
     posHubSub: "Cơ chế ô đặc thù Mùa 19, sơ đồ đối kháng 8×7 (Counter Solo Tank, Sát thủ, AOE) & tham chiếu đội hình 2 chiều",
     posTabAll: "Tất cả mẫu",
@@ -697,10 +832,14 @@ function render(){
     return `
     <article class="card" style="animation-delay:${Math.min(idx*18,280)}ms">
       <div class="card-head" onclick="openModal('${esc(c.slug)}')">
-        <div class="tier tier-${esc(c.tier)}">${esc(c.tier||"?")}</div>
+        <div class="tier tier-${esc(c.tier)}" ${c.tier==="X"&&c.sub_tier?`title="${esc(tUI("situationalTier")(c.sub_tier))}"`:""}>
+          ${esc(c.tier||"?")}
+          ${c.tier==="X"&&c.sub_tier?`<span class="tier-sub tier-${esc(c.sub_tier)}">${esc(c.sub_tier)}</span>`:""}
+        </div>
         <div class="title-wrap">
           <div class="title">${esc(tc.name)}</div>
           <div class="sub">
+            ${c.tier==="X"&&c.sub_tier?`<span class="sub-tier-pill tier-${esc(c.sub_tier)}">${esc(tUI("situationalTier")(c.sub_tier))}</span>`:""}
             <span>${esc(tMap("styles", c.style)||"—")}</span>
             <span>• ${esc(tMap("diffs", c.difficulty)||"—")}</span>
             ${c.updated?`<span>• ${esc(c.updated.slice(0,10))}</span>`:""}
@@ -758,10 +897,233 @@ function openModal(slug){
 
 function openPosHub(tab){
   if(tab){
-    const inHub = $("#modalBg").classList.contains("open") && currentView && currentView.kind === "pos_hub";
-    activePosTab = (inHub && tab !== "ALL" && activePosTab === tab) ? "ALL" : tab;
+    const onPosPage = activePage === "positioning";
+    activePosTab = (onPosPage && tab !== "ALL" && activePosTab === tab) ? "ALL" : tab;
   }
-  navigateTo({ kind: "pos_hub" });
+  closeModal();
+  setPage("positioning");
+}
+
+function closeAdvDropdown(){
+  const dd = $("#advDrop");
+  if(dd){
+    dd.classList.remove("open");
+    const btn = $("#advBtn");
+    if(btn) btn.setAttribute("aria-expanded", "false");
+  }
+}
+
+function toggleAdvDropdown(e){
+  if(e) e.stopPropagation();
+  const dd = $("#advDrop");
+  if(!dd) return;
+  const next = !dd.classList.contains("open");
+  dd.classList.toggle("open", next);
+  const btn = $("#advBtn");
+  if(btn) btn.setAttribute("aria-expanded", next ? "true" : "false");
+}
+
+function pageFromHash(){
+  const h = (location.hash || "").replace(/^#/, "").toLowerCase();
+  if(h === "positioning") return "positioning";
+  if(h === "tips") return "tips";
+  return "comps";
+}
+
+function setPage(page, opts){
+  const next = (page === "positioning" || page === "tips") ? page : "comps";
+  const changed = activePage !== next;
+  activePage = next;
+  closeAdvDropdown();
+  if(changed){
+    query = "";
+    const qEl = $("#q");
+    if(qEl) qEl.value = "";
+  }
+  if(!opts || !opts.fromHash){
+    const targetHash = next === "comps" ? "" : `#${next}`;
+    if(location.hash !== targetHash){
+      history.pushState(null, "", targetHash || location.pathname + location.search);
+    }
+  }
+  syncPageChrome();
+  renderActivePage();
+  if(changed) window.scrollTo({ top: 0, behavior: "instant" });
+}
+
+function syncPageChrome(){
+  const isComps = activePage === "comps";
+  $("#grid").style.display = isComps ? "" : "none";
+  $("#pageView").classList.toggle("active", !isComps);
+  $("#tiers").style.display = isComps ? "" : "none";
+  $("#style").style.display = isComps ? "" : "none";
+  const qEl = $("#q");
+  if(qEl){
+    qEl.placeholder = activePage === "tips" ? tUI("searchTipsPh")
+      : (activePage === "positioning" ? tUI("searchPosPh") : tUI("searchPh"));
+  }
+  document.querySelectorAll("#advMenu .dd-item").forEach(it => {
+    it.classList.toggle("active", it.dataset.page === activePage);
+  });
+}
+
+function renderActivePage(){
+  if(activePage === "positioning") renderPositioningPage();
+  else if(activePage === "tips") renderGeneralTipsPage();
+  else render();
+}
+
+function setPosTab(tab){
+  activePosTab = (tab !== "ALL" && activePosTab === tab) ? "ALL" : tab;
+  renderPositioningPage();
+}
+
+function setTipType(tp){
+  activeTipType = (tp !== "ALL" && activeTipType === tp) ? "ALL" : tp;
+  renderGeneralTipsPage();
+}
+
+function renderTipCardHtml(lt, showTypes){
+  const txt = lang === "vi" ? (lt.description_vi || lt.description) : lt.description;
+  const typeMap = tUI("tipTypes") || {};
+  const typeBadges = showTypes ? (lt.types || []).map(tp => {
+    const k = tp.toLowerCase();
+    return `<span class="tip-type-tag tip-type-${esc(k)}">${esc(typeMap[k] || tp)}</span>`;
+  }).join("") : "";
+  return `
+    <article class="tip-card">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;flex-wrap:wrap">
+        <div class="chips">${(lt.labels||[]).map(lb => {
+          const nm = tEnt("champions", lb.name) !== lb.name ? tEnt("champions", lb.name)
+            : (tEnt("augments", lb.name) !== lb.name ? tEnt("augments", lb.name)
+              : (tEnt("items", lb.name) !== lb.name ? tEnt("items", lb.name) : tEnt("traits", lb.name)));
+          return `<span class="chip">${lb.icon?`<img src="${esc(lb.icon)}" alt="" loading="lazy">`:""}<b>${esc(nm)}</b></span>`;
+        }).join("")}</div>
+        <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+          ${typeBadges}
+          <span style="font-size:11px;color:var(--muted)">#${esc(lt.id)} • ${esc((lt.update_time||"").slice(0,10))}</span>
+        </div>
+      </div>
+      <div style="font-size:13.5px;line-height:1.6;color:#e2e8f0;white-space:pre-line">${esc(txt)}</div>
+      ${lt.matched_comps && lt.matched_comps.length ? `<div class="chips" style="margin-top:auto;padding-top:2px">${renderCompRefChips(lt.matched_comps.slice(0,8))}</div>` : ""}
+    </article>`;
+}
+
+function renderPositioningPage(){
+  const patterns = POS_DATA.patterns || [];
+  const liveTips = POS_DATA.live_tips || [];
+  const cntCounter = patterns.filter(p => p.category === "counter").length;
+  const cntMech = patterns.filter(p => p.category === "set19_mechanic").length;
+  const q = query.trim().toLowerCase();
+
+  let bodyHtml = "";
+  if(activePosTab === "LIVE"){
+    const filteredLive = liveTips.filter(lt => {
+      if(!q) return true;
+      const blob = [lt.description, lt.description_vi, ...(lt.labels||[]).map(l=>l.name), ...(lt.matched_comps||[]).map(c=>c.name)].join(" ").toLowerCase();
+      return blob.includes(q);
+    });
+    $("#status").textContent = tUI("tipsCount")(filteredLive.length, liveTips.length);
+    bodyHtml = filteredLive.length
+      ? `<div class="tips-grid">${filteredLive.map(lt => renderTipCardHtml(lt, false)).join("")}</div>`
+      : `<div class="empty">${esc(tUI("emptyTips"))}</div>`;
+  } else {
+    const filtered = patterns.filter(p => {
+      if(activePosTab !== "ALL" && p.category !== activePosTab) return false;
+      if(!q) return true;
+      const loc = lang === "vi" ? p.vi : p.en;
+      const blob = [p.badge, p.id, loc.title, loc.subtitle, loc.when, loc.do_text, loc.avoid, ...(p.matched_comps||[]).map(c=>c.name)].join(" ").toLowerCase();
+      return blob.includes(q);
+    });
+    $("#status").textContent = tUI("patternsCount")(filtered.length, patterns.length);
+    bodyHtml = filtered.length ? `<div class="pos-grid">` + filtered.map(p => {
+      const loc = lang === "vi" ? p.vi : p.en;
+      const isCounter = p.category === "counter";
+      const timingLbl = (tUI("timings") || {})[p.timing] || p.timing;
+      return `
+        <div class="pos-card" onclick="openPosPattern('${esc(p.id)}')">
+          <div class="pos-card-top">
+            ${p.icon ? `<img class="pos-card-ico" src="${esc(p.icon)}" alt="">` : `<div class="pos-card-ico"></div>`}
+            <div style="min-width:0;flex:1">
+              <div style="display:flex;gap:5px;align-items:center;flex-wrap:wrap">
+                <span class="pos-cat-tag ${isCounter?"pos-cat-counter":"pos-cat-mech"}">${esc(p.badge)}</span>
+                <span style="font-size:10.5px;color:var(--muted)">• ${esc(timingLbl)}</span>
+              </div>
+              <div style="font-weight:700;font-size:14px;margin-top:3px;line-height:1.3">${esc(loc.title)}</div>
+            </div>
+          </div>
+          <div style="font-size:12px;color:var(--muted);line-height:1.45">${esc(loc.subtitle)}</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:4px;font-size:11px;color:#94a3b8">
+            ${p.matched_comps.length ? `<span>✓ ${p.matched_comps.length} ${lang==="vi"?"đội hình":"comps"}</span>` : ""}
+            ${p.countered_comps.length ? `<span style="color:#fb923c">⚔ Counter ${p.countered_comps.length} ${lang==="vi"?"bài meta":"meta comps"}</span>` : ""}
+          </div>
+        </div>`;
+    }).join("") + `</div>` : `<div class="empty">${esc(tUI("emptyTips"))}</div>`;
+  }
+
+  $("#pageView").innerHTML = `
+    <div class="page-head">
+      <div>
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+          <button type="button" class="btn" onclick="setPage('comps')">${ICO.back}<span>${esc(tUI("backToComps"))}</span></button>
+          <h1>${esc(tUI("posHubTitle"))}</h1>
+        </div>
+        <div class="sub" style="margin-top:6px">${esc(tUI("posHubSub"))}</div>
+      </div>
+    </div>
+    <div class="tiers">
+      <button class="pill ${activePosTab==="ALL"?"active":""}" onclick="setPosTab('ALL')">${esc(tUI("posTabAll"))} (${patterns.length})</button>
+      <button class="pill ${activePosTab==="counter"?"active":""}" onclick="setPosTab('counter')">${esc(tUI("posTabCounter"))} (${cntCounter})</button>
+      <button class="pill ${activePosTab==="set19_mechanic"?"active":""}" onclick="setPosTab('set19_mechanic')">${esc(tUI("posTabMech"))} (${cntMech})</button>
+      ${liveTips.length ? `<button class="pill ${activePosTab==="LIVE"?"active":""}" onclick="setPosTab('LIVE')">${esc(tUI("posTabLive"))} (${liveTips.length})</button>` : ""}
+    </div>
+    ${bodyHtml}
+  `;
+}
+
+function renderGeneralTipsPage(){
+  const allTips = POS_DATA.general_tips || [];
+  const typeOrder = ["augment", "item", "unit", "trait", "position", "other"];
+  const typeCounts = {};
+  for(const tp of typeOrder){
+    typeCounts[tp] = allTips.filter(t => (t.types||[]).some(x => x.toLowerCase() === tp)).length;
+  }
+  const q = query.trim().toLowerCase();
+  const filtered = allTips.filter(lt => {
+    if(activeTipType !== "ALL" && !(lt.types||[]).some(x => x.toLowerCase() === activeTipType)) return false;
+    if(!q) return true;
+    const blob = [
+      lt.description, lt.description_vi,
+      ...(lt.types||[]),
+      ...(lt.labels||[]).map(l => `${l.name} ${tEnt("champions", l.name)} ${tEnt("items", l.name)} ${tEnt("augments", l.name)} ${tEnt("traits", l.name)}`),
+      ...(lt.matched_comps||[]).map(c => c.name)
+    ].join(" ").toLowerCase();
+    return blob.includes(q);
+  });
+
+  $("#status").textContent = tUI("tipsCount")(filtered.length, allTips.length);
+  const typeMap = tUI("tipTypes") || {};
+
+  $("#pageView").innerHTML = `
+    <div class="page-head">
+      <div>
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+          <button type="button" class="btn" onclick="setPage('comps')">${ICO.back}<span>${esc(tUI("backToComps"))}</span></button>
+          <h1>${esc(tUI("genTipsTitle"))}</h1>
+        </div>
+        <div class="sub" style="margin-top:6px">${esc(tUI("genTipsSub"))}</div>
+      </div>
+    </div>
+    <div class="tiers">
+      <button class="pill ${activeTipType==="ALL"?"active":""}" onclick="setTipType('ALL')">${esc(typeMap.ALL || "All")} (${allTips.length})</button>
+      ${typeOrder.filter(tp => typeCounts[tp] > 0).map(tp => `
+        <button class="pill ${activeTipType===tp?"active":""}" onclick="setTipType('${tp}')">${esc(typeMap[tp] || tp)} (${typeCounts[tp]})</button>
+      `).join("")}
+    </div>
+    ${filtered.length
+      ? `<div class="tips-grid">${filtered.map(lt => renderTipCardHtml(lt, true)).join("")}</div>`
+      : `<div class="empty">${esc(tUI("emptyTips"))}</div>`}
+  `;
 }
 
 function openPosPattern(id){
@@ -789,7 +1151,7 @@ function compChipName(slug, fallback){
 function renderCompRefChips(list){
   return list.map(ch => `
     <button type="button" class="comp-ref-chip" onclick="openModal('${esc(ch.slug)}')">
-      <span class="comp-ref-tier tier-${esc(ch.tier)}">${esc(ch.tier)}</span>
+      <span class="comp-ref-tier tier-${esc(ch.tier)}">${esc(ch.tier)}${ch.tier==="X"&&ch.sub_tier?`·${esc(ch.sub_tier)}`:""}</span>
       ${ch.icon ? `<img src="${esc(ch.icon)}" alt="" loading="lazy">` : ""}
       <span>${esc(compChipName(ch.slug, ch.name))}</span>
     </button>
@@ -1098,7 +1460,10 @@ function renderCompModal(slug){
       <div>
         <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
           ${navStack.length ? `<button class="btn" onclick="goBackModal()">${ICO.back}<span>${esc(tUI("posBack"))}</span></button>` : ""}
-          <span class="tier tier-${esc(c.tier)}">${esc(c.tier)}</span>
+          <span class="tier tier-${esc(c.tier)}" ${c.tier==="X"&&c.sub_tier?`title="${esc(tUI("situationalTier")(c.sub_tier))}"`:""}>
+            ${esc(c.tier)}
+            ${c.tier==="X"&&c.sub_tier?`<span class="tier-sub tier-${esc(c.sub_tier)}">${esc(c.sub_tier)}</span>`:""}
+          </span>
           <h2 style="font-size:19px;font-weight:800">${esc(tc.name)}</h2>
         </div>
         <div class="sub" style="margin-top:5px">${esc(tMap("styles",c.style))} • ${esc(tMap("diffs",c.difficulty))} • <code>${esc(c.team_code)}</code></div>
@@ -1197,8 +1562,11 @@ function closeModal(){
 }
 $("#modalBg").addEventListener("click", e=>{ if(e.target.id==="modalBg") closeModal(); });
 document.addEventListener("keydown", e=>{
-  if(e.key==="Escape") closeModal();
+  if(e.key==="Escape"){ closeModal(); closeAdvDropdown(); }
   if(e.key==="/" && document.activeElement.tagName!=="INPUT"){ e.preventDefault(); $("#q").focus(); }
+});
+document.addEventListener("click", e=>{
+  if(!e.target.closest("#advDrop")) closeAdvDropdown();
 });
 
 function buildFilters(){
@@ -1207,7 +1575,7 @@ function buildFilters(){
   $("#tiers").innerHTML = `<button class="pill ${activeTier==="ALL"?"active":""}" data-tier="ALL">${esc(tUI("all"))} (${ALL_COMPS.length})</button>` +
     tiersPresent.map(t=>{
       const cnt = ALL_COMPS.filter(c=>c.tier===t).length;
-      return `<button class="pill ${activeTier===t?"active":""}" data-tier="${esc(t)}">${esc(t)} (${cnt})</button>`;
+      return `<button class="pill ${activeTier===t?"active":""}" data-tier="${esc(t)}" ${t==="X"?`title="${esc(tUI("tierXTitle"))}"`:""}>${esc(t)} (${cnt})</button>`;
     }).join("");
   const styles = [...new Set(ALL_COMPS.map(c=>c.style).filter(Boolean))].sort();
   $("#style").innerHTML = `<option value="ALL">${esc(tUI("allStyles"))}</option>` + styles.map(s=>`<option value="${esc(s)}" ${activeStyle===s?"selected":""}>${esc(tMap("styles",s))}</option>`).join("");
@@ -1215,11 +1583,16 @@ function buildFilters(){
 
 function syncLangUI(){
   document.documentElement.lang = lang;
-  $("#q").placeholder = tUI("searchPh");
   const rl = $("#reloadLbl");
   if(rl) rl.textContent = tUI("reload");
-  const pl = $("#posBtnLbl");
-  if(pl) pl.textContent = tUI("posBtn");
+  const al = $("#advBtnLbl");
+  if(al) al.textContent = tUI("advBtn");
+  const dpt = $("#ddPosTitle"); if(dpt) dpt.textContent = tUI("ddPosTitle");
+  const dps = $("#ddPosSub"); if(dps) dps.textContent = tUI("ddPosSub");
+  const dgt = $("#ddGenTitle"); if(dgt) dgt.textContent = tUI("ddGenTitle");
+  const dgs = $("#ddGenSub"); if(dgs) dgs.textContent = tUI("ddGenSub");
+  const bh = $("#brandHome"); if(bh) bh.title = tUI("backToComps");
+  syncPageChrome();
   document.querySelectorAll("#langSw button").forEach(b=>b.classList.toggle("active", b.dataset.lang===lang));
 }
 
@@ -1229,12 +1602,13 @@ async function setLang(next){
   if(lang === "vi") await ensureViData();
   syncLangUI();
   buildFilters();
-  render();
+  renderActivePage();
   if($("#modalBg").classList.contains("open") && currentView) renderCurrentModal();
 }
 
 async function loadData(){
   const t0 = performance.now();
+  activePage = pageFromHash();
   syncLangUI();
   if(lang === "vi") await ensureViData();
   let [res, pRes] = await Promise.all([
@@ -1247,22 +1621,33 @@ async function loadData(){
   ALL_COMPS = data.comps || [];
   if(pRes && pRes.ok){
     POS_DATA = await pRes.json();
-    const pc = $("#posCnt");
-    if(pc) pc.textContent = (POS_DATA.patterns || []).length;
+    const dpc = $("#ddPosCnt");
+    if(dpc) dpc.textContent = (POS_DATA.patterns || []).length;
+    const dgc = $("#ddGenCnt");
+    if(dgc) dgc.textContent = (POS_DATA.general_tips || []).length;
   }
   buildFilters();
-  render();
+  syncPageChrome();
+  renderActivePage();
   const dt = (performance.now()-t0).toFixed(1);
   $("#status").textContent += ` • ${dt}ms`;
 }
 
-$("#posBtn").addEventListener("click", ()=>openPosHub());
+$("#brandHome").addEventListener("click", ()=>setPage("comps"));
+$("#advBtn").addEventListener("click", toggleAdvDropdown);
+$("#advMenu").addEventListener("click", e=>{
+  const item = e.target.closest(".dd-item[data-page]");
+  if(item) setPage(item.dataset.page);
+});
+window.addEventListener("hashchange", ()=>{
+  setPage(pageFromHash(), { fromHash: true });
+});
 
 $("#langSw").addEventListener("click", e=>{
   const btn = e.target.closest("button[data-lang]");
   if(btn && btn.dataset.lang !== lang) setLang(btn.dataset.lang);
 });
-$("#q").addEventListener("input", e=>{ query=e.target.value; render(); });
+$("#q").addEventListener("input", e=>{ query=e.target.value; renderActivePage(); });
 $("#style").addEventListener("change", e=>{ activeStyle=e.target.value; render(); });
 $("#tiers").addEventListener("click", e=>{
   const btn = e.target.closest(".pill");
