@@ -619,25 +619,25 @@
         "do_list": [
           "EMPTY CENTER, SPLIT WINGS: Leave columns 2–5 empty on Row 1–2. Stack your Main Tank (Gragas) at Row 1 Col 1 beside Qiyana at the outer edge (Row 1 Col 0), and anchor an off-tank pair (K'Sante / Kennen) on the opposite corner (Col 6) to pull enemy frontliners apart.",
           "QIYANA EDGE SLIP (Row 1 Col 0): With the enemy frontline pulled inward/split, Qiyana (with Edge of Night) wraps around the open flank and dashes in a straight line directly into enemy carries.",
-          "EVELYNN ROW 3 FLANK (Row 3 Col 0): Evelynn teleports behind her target, turns untargetable for 15s, and gains 50% Durability while 3+ allies live — placing her behind the open wing with split-wing survivors lets her dive past the stretched frontline."
+          "EVELYNN ROW 3 FLANK (Row 3 Col 0): Evelynn teleports behind her nearest target (the enemy tank pulled inward), landing in the gap behind their frontline while staying untargetable for 15s with 50% Durability (3+ allies alive)."
         ],
         "avoid": "Walling off Row 1 shoulder-to-shoulder across the center (traps Qiyana behind tanks and forces Evelynn to teleport behind a clump of frontliners)."
       },
       "vi": {
         "title": "Reroll Qiyana & Evelynn: Bỏ Trống Giữa Bàn, Chia 2 Rìa Vòng Tuyến Sau",
-        "subtitle": "Kéo dãn dàn Tank địch để mở khe sườn ngoài cho Qiyana lướt và Evelynn nhảy thẳng ra hàng sau",
+        "subtitle": "Kéo dãn dàn Tank địch để mở khe sườn ngoài cho Qiyana lướt và Evelynn nhảy ra sau lưng Tank địch",
         "when": "Đánh bài Renegade Reroll (Qiyana 3* + Evelynn 3*) hoặc đội hình sát thủ/đấu sĩ lách hông.",
         "do_list": [
           "TRỐNG GIỮA BÀN, CHIA 2 RÌA: Bỏ trống các cột giữa (cột 2–5) ở Hàng 1–2. Xếp Qiyana sát mép ngoài Hàng 1 (Cột 0) ngay cạnh Tank chính Gragas (Cột 1), đồng thời đặt cụm Tank phụ (K'Sante / Kennen) ở rìa đối diện (Cột 6) để kéo dãn đội hình địch ra hai phía.",
           "QIYANA MÉP NGOÀI (Hàng 1 Cột 0): Khi tuyến đầu địch bị kéo vào giữa/tách cánh, Qiyana (cầm Áo Choàng Bóng Tối) sẽ lách qua khe sườn hở và dùng chiêu lướt đường thẳng chọc thẳng vào Carry địch.",
-          "EVELYNN HÀNG 3 CÙNG CÁNH (Hàng 3 Cột 0): Evelynn dịch chuyển ra sau lưng mục tiêu, ẩn mình 15s không bị chọn mục tiêu và nhận 50% Chống Chịu khi còn ≥ 3 đồng minh sống — xếp sau cánh hở kết hợp cụm sống dai ở rìa đối diện giúp cô ta nhảy xuyên ra hàng sau dễ dàng."
+          "EVELYNN HÀNG 3 (Hàng 3 Cột 0): Evelynn dịch chuyển ra ngay SAU LƯNG mục tiêu gần nhất (Tank địch bị kéo vào giữa), lọt vào khoảng trống giữa 2 tuyến trong khi ẩn mình 15s không bị chọn mục tiêu và có 50% Chống Chịu (còn ≥ 3 đồng minh)."
         ],
         "avoid": "Xếp dàn Tank giăng ngang kín giữa Hàng 1 (làm Qiyana kẹt sau lưng đồng đội và khiến Evelynn nhảy ra ngay giữa đám Tank địch)."
       },
       "tokens": [
         { "side": "enemy", "row": 0, "col": 0, "role": "ENEMY_CARRY", "unit": "Jinx", "label_en": "Enemy Carry", "label_vi": "Carry Địch" },
-        { "side": "enemy", "row": 2, "col": 1, "role": "ENEMY_SUP", "unit": "Lux", "label_en": "Backline Sup", "label_vi": "Hỗ Trợ Địch" },
-        { "side": "enemy", "row": 3, "col": 2, "role": "ENEMY_TANK", "unit": "Leona", "label_en": "Pulled Center", "label_vi": "Bị Kéo Giữa" },
+        { "side": "enemy", "row": 1, "col": 1, "role": "ENEMY_SUP", "unit": "Lux", "label_en": "Backline Sup", "label_vi": "Hỗ Trợ Địch" },
+        { "side": "enemy", "row": 3, "col": 2, "role": "ENEMY_TANK", "unit": "Leona", "label_en": "Nearest Target", "label_vi": "Mục Tiêu Gần" },
         { "side": "enemy", "row": 3, "col": 5, "role": "ENEMY_TANK", "unit": "Garen", "label_en": "Split Tank", "label_vi": "Tank Bị Tách" },
         { "side": "ally", "row": 4, "col": 0, "role": "ALLY_CARRY", "unit": "Qiyana", "label_en": "Edge Flank", "label_vi": "Qiyana Lách" },
         { "side": "ally", "row": 4, "col": 1, "role": "ALLY_TANK", "unit": "Gragas", "label_en": "Main Tank", "label_vi": "Tank Chính" },
@@ -648,11 +648,12 @@
       ],
       "zones": [
         { "row": 4, "col": 0, "kind": "aura" },
+        { "row": 2, "col": 2, "kind": "spotlight" },
         { "row": 6, "col": 0, "kind": "spotlight" }
       ],
       "arrows": [
         { "from": [4, 0], "to": [0, 0], "via": [2, 0], "kind": "flank" },
-        { "from": [6, 0], "to": [2, 1], "via": [3, 0], "kind": "focus" }
+        { "from": [6, 0], "to": [2, 2], "kind": "focus" }
       ],
       "match_rules": {
         "any_traits": ["Renegade"],
