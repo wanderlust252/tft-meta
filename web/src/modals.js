@@ -258,9 +258,6 @@ function renderCompModal(slug){
     `;
   };
 
-  const boardMetrics = getCompBoardMetrics();
-  const boardArrowsSvg = renderCompBoardArrowsSvg(c, compMirrored);
-
   $("#modal").innerHTML = `
     <div class="modal-top">
       <div>
@@ -288,12 +285,7 @@ function renderCompModal(slug){
           <button id="compMirrorBtn" class="btn ${compMirrored?"btn-primary":""}" onclick="toggleCompMirror()">${ICO.flip}<span>${esc(compMirrored ? tUI("posMirroredOn") : tUI("posMirror"))}</span></button>
         </div>
       </div>
-      <div class="board" id="compBoard">
-        <div class="board-stage" style="width:${boardMetrics.width}px;height:${boardMetrics.height}px">
-          ${rowsHtml}
-          ${boardArrowsSvg}
-        </div>
-      </div>
+      <div class="board" id="compBoard">${rowsHtml}</div>
     </div>
 
     ${c.early_comp.length?`

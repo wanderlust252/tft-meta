@@ -274,7 +274,6 @@ main{
   display:flex;flex-direction:column;gap:10px;background:#080b12;
   border:1px solid var(--border);border-radius:12px;padding:18px 16px;overflow-x:auto;
 }
-.board-stage{position:relative;margin:0 auto;display:flex;flex-direction:column;gap:10px}
 .brow{display:flex;gap:6px}
 .brow.odd{margin-left:38px}
 .hex{
@@ -452,7 +451,6 @@ main{
   .modal-bg{padding:8px}
   .modal{padding:14px 12px;max-height:92dvh;border-radius:14px;gap:13px}
   .board{padding:10px 6px;gap:6px}
-  .board-stage{gap:6px}
   .brow{gap:3px}
   .brow.odd{margin-left:22px}
   .hex{width:41px;height:50px;border-radius:7px;padding:4px 2px 2px}

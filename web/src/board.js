@@ -29,11 +29,6 @@ function toggleCompMirror(){
     boardEl.querySelectorAll(".brow").forEach(brow => {
       brow.append(...Array.from(brow.children).reverse());
     });
-    const comp = ALL_COMPS.find(x => x.slug === currentView.slug);
-    const svgEl = boardEl.querySelector(".comp-board-svg");
-    if(comp && svgEl){
-      svgEl.outerHTML = renderCompBoardArrowsSvg(comp, compMirrored);
-    }
     const btn = $("#compMirrorBtn");
     if(btn){
       btn.classList.toggle("btn-primary", compMirrored);
@@ -255,114 +250,5 @@ function renderTacticalBoard(pat, mirrored){
       <span><i class="legend-dot" style="background:rgba(250,204,21,.55)"></i>${esc(tUI("posLegendBuff"))}</span>
     </div>
   `;
-}
-
-function _hexDist(r1, c1, r2, c2){
-  const q1 = c1 - Math.floor(r1 / 2);
-  const q2 = c2 - Math.floor(r2 / 2);
-  const dq = q1 - q2, dr = r1 - r2;
-  return Math.max(Math.abs(dq), Math.abs(dr), Math.abs(-dq - dr));
-}
-
-function buildCompBoardArrows(c){
-  const placed = [];
-  for(const u of (c?.final_comp || [])){
-    if(u.board_index !== null && u.board_index >= 0 && u.board_index < 28){
-      placed.push({
-        u,
-        r: Math.floor(u.board_index / 7),
-        col: u.board_index % 7,
-        name: (u.display_name || "").toLowerCase()
-      });
-    }
-  }
-  const propNames = new Set(["maracas", "ukelele", "demonvision_infernal idol", "demonvision_infernalidol"]);
-  const isProp = p => p.u.cost === 0 || propNames.has(p.name);
-  const auraItems = new Set(["zeke's herald", "chalice of power", "locket of the iron solari", "aegis of the legion", "banshee's veil"]);
-  const flankers = new Set(["pyke", "akali", "katarina", "nocturne", "yone", "zed", "qiyana", "evelynn", "gwen"]);
-
-  const arrows = [];
-  const seen = new Set();
-  const addArrow = (ar) => {
-    const key = `${ar.kind}:${ar.from[0]},${ar.from[1]}->${ar.to[0]},${ar.to[1]}`;
-    if(seen.has(key)) return;
-    seen.add(key);
-    arrows.push(ar);
-  };
-
-  for(const p of placed){
-    if(isProp(p)){
-      const adj = placed
-        .filter(q => !isProp(q) && _hexDist(p.r, p.col, q.r, q.col) === 1)
-        .sort((a, b) => ((b.u.items?.length || 0) - (a.u.items?.length || 0)) || ((b.u.cost || 0) - (a.u.cost || 0)));
-      for(const q of adj){
-        addArrow({ from: [p.r, p.col], to: [q.r, q.col], kind: "link" });
-      }
-      continue;
-    }
-
-    if(p.name === "twisted fate" || p.name === "twistedfate"){
-      const others = placed.filter(q => q !== p && !isProp(q));
-      if(others.length){
-        others.sort((a, b) => {
-          const da = _hexDist(p.r, p.col, a.r, a.col);
-          const db = _hexDist(p.r, p.col, b.r, b.col);
-          return da - db || ((b.u.items?.length || 0) - (a.u.items?.length || 0)) || ((b.u.cost || 0) - (a.u.cost || 0));
-        });
-        const target = others[0];
-        addArrow({ from: [p.r, p.col], to: [target.r, target.col], kind: "link" });
-      }
-    }
-
-    const hasAura = (p.u.items || []).some(it => auraItems.has((it.name || "").toLowerCase()));
-    if(hasAura){
-      for(const q of placed){
-        if(!isProp(q) && q.r === p.r && Math.abs(q.col - p.col) === 1){
-          addArrow({ from: [p.r, p.col], to: [q.r, q.col], kind: "link" });
-        }
-      }
-    }
-
-    if(flankers.has(p.name) && p.r >= 1){
-      const targetCol = p.col <= 3 ? 0 : 6;
-      const ar = { from: [p.r, p.col], to: [0, targetCol], kind: "flank" };
-      if(p.r >= 2 && p.col !== targetCol) ar.via = [1, targetCol];
-      addArrow(ar);
-    }
-  }
-  return arrows;
-}
-
-function getCompBoardMetrics(){
-  const isCompact = window.innerWidth <= 640;
-  const hw = isCompact ? 41 : 72;
-  const hh = isCompact ? 50 : 82;
-  const gx = isCompact ? 3 : 6;
-  const gy = isCompact ? 6 : 10;
-  const indent = isCompact ? 22 : 38;
-  return {
-    hw, hh, gx, gy, indent,
-    width: indent + 7 * hw + 6 * gx,
-    height: 4 * hh + 3 * gy
-  };
-}
-
-function renderCompBoardArrowsSvg(c, mirrored){
-  const m = getCompBoardMetrics();
-  const arrows = buildCompBoardArrows(c);
-  const hexPos = (r, col) => {
-    const mc = mirrored ? (6 - col) : col;
-    const x = (r % 2 === 1 ? m.indent : 0) + mc * (m.hw + m.gx);
-    const y = r * (m.hh + m.gy);
-    return { x, y, cx: x + m.hw / 2, cy: y + m.hh / 2 };
-  };
-  return renderBoardArrowsSvg(arrows, hexPos, {
-    width: m.width,
-    height: m.height,
-    hexW: m.hw,
-    hexH: m.hh,
-    className: "tboard-svg comp-board-svg",
-    idPrefix: "comp-arr"
-  });
 }
 
