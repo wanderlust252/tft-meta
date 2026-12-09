@@ -679,7 +679,8 @@
           "Stack your tanks and ranged frontline (Gragas, Kennen, K'Sante, Graves) tightly to the right of her to block her from pathing inward.",
           "Focus-fire the leftmost enemy frontliner: once it dies, Qiyana's path to the right is bodyblocked, forcing her to wrap up the left edge directly onto the enemy backline carries.",
           "Optional: Anchor a solo tank (Ekko) on the far right (Row 1 Col 6) with Col 5 empty to soak an isolated opposite-corner carry.",
-          "Pro Reference (Yby1 Livestream): https://www.youtube.com/live/uzBVD81CvVo?si=LhVynkoFA2E80urp&t=4107"
+          "Pro Reference (Yby1 Livestream): https://www.youtube.com/live/uzBVD81CvVo?si=LhVynkoFA2E80urp&t=4107",
+          "Additional Solo-Tank References (Yby1 Livestream): https://www.youtube.com/live/Q_eOy8KRfLw?si=y-xSsvqIgiJLYHmm&t=8222 & https://www.youtube.com/live/Q_eOy8KRfLw?si=iqiAyRaef6iKZbew&t=11499"
         ],
         "avoid": "Leaving gaps to the right of Qiyana (she will walk inward into the enemy frontline clump instead of wrapping around the edge)."
       },
@@ -692,7 +693,8 @@
           "Xếp kín dàn Tank và tướng tuyến giữa (Gragas, Kennen, K'Sante, Graves) ngay bên phải để chặn đường đi ngang sang phải.",
           "Dồn sát thương 2 chủ lực hạ nhanh tank ngoài cùng bên trái của địch: khi tank này chết, Qiyana bị cản đường sang phải nên có tỉ lệ rất cao vòng ngược lên trên chọc thẳng vào 2 carry góc trên.",
           "Kết hợp tách 1 Tank tự hồi (Ekko) sang góc phải Hàng 1 (bỏ trống Cột 5) nếu địch có thêm 1 carry lẻ ở góc trên bên phải.",
-          "Nguồn tham khảo từ livestream của Yby1: https://www.youtube.com/live/uzBVD81CvVo?si=LhVynkoFA2E80urp&t=4107"
+          "Nguồn tham khảo từ livestream của Yby1: https://www.youtube.com/live/uzBVD81CvVo?si=LhVynkoFA2E80urp&t=4107",
+          "Tham khảo thêm xếp bài gặp Solo Tank (Yby1 Livestream): https://www.youtube.com/live/Q_eOy8KRfLw?si=y-xSsvqIgiJLYHmm&t=8222 và https://www.youtube.com/live/Q_eOy8KRfLw?si=iqiAyRaef6iKZbew&t=11499"
         ],
         "avoid": "Để hở ô trống bên phải Qiyana khiến cô nàng đi ngang vào giữa đám tank địch thay vì vòng ra sau lưng."
       },
@@ -701,10 +703,12 @@
         { "side": "enemy", "row": 0, "col": 1, "role": "ENEMY_SUP", "unit": "Senna", "label_en": "2nd Carry", "label_vi": "Carry Phụ" },
         { "side": "enemy", "row": 0, "col": 6, "role": "ENEMY_SUP", "unit": "Lucian", "label_en": "Solo Corner", "label_vi": "Góc Lẻ" },
         { "side": "enemy", "row": 3, "col": 1, "role": "ENEMY_TANK", "unit": "Twisted Fate", "label_en": "Focus Target", "label_vi": "Mục Tiêu Dồn" },
+        { "side": "enemy", "row": 3, "col": 2, "role": "ENEMY_TANK", "unit": "Nasus", "label_en": "Enemy Front", "label_vi": "Tank Địch" },
         { "side": "enemy", "row": 3, "col": 3, "role": "ENEMY_TANK", "unit": "K'Sante", "label_en": "Enemy Front", "label_vi": "Tank Địch" },
+        { "side": "enemy", "row": 3, "col": 4, "role": "ENEMY_TANK", "unit": "Yorick", "label_en": "Enemy Front", "label_vi": "Tank Địch" },
         { "side": "ally", "row": 4, "col": 0, "role": "ALLY_FLANK", "unit": "Qiyana", "label_en": "Edge Wrap", "label_vi": "Qiyana Vòng" },
         { "side": "ally", "row": 4, "col": 1, "role": "ALLY_TANK", "unit": "Gragas", "label_en": "Block Right", "label_vi": "Chặn Phải" },
-        { "side": "ally", "row": 4, "col": 2, "role": "ALLY_SUP", "unit": "Vayne", "label_en": "Focus DPS", "label_vi": "Dồn Đam" },
+        { "side": "ally", "row": 4, "col": 2, "role": "ALLY_FLANK", "unit": "Evelynn", "label_en": "Evelynn", "label_vi": "Evelynn" },
         { "side": "ally", "row": 4, "col": 3, "role": "ALLY_TANK", "unit": "Kennen", "label_en": "Wall", "label_vi": "Chắn Đường" },
         { "side": "ally", "row": 4, "col": 4, "role": "ALLY_TANK", "unit": "K'Sante", "label_en": "Main Tank", "label_vi": "Tank Chính" },
         { "side": "ally", "row": 4, "col": 6, "role": "ALLY_TANK", "unit": "Ekko", "label_en": "Split Bait", "label_vi": "Hút Góc Phải" },
