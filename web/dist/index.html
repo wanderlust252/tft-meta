@@ -172,6 +172,7 @@ main{
   transform:translateY(-2px);border-color:var(--border-hi);
   box-shadow:0 12px 30px -10px rgba(0,0,0,.6);
 }
+#grid.no-anim .card{animation:none}
 .card-head{display:flex;align-items:center;gap:12px;cursor:pointer}
 .tier{
   width:34px;height:34px;border-radius:9px;display:grid;place-items:center;
@@ -557,6 +558,8 @@ let currentView = null;
 let compMirrored = false;
 let posMirrored = false;
 let activePosTab = "ALL";
+let gridBuilt = false;
+let searchTimer = null;
 
 const I18N = {
   en: {
@@ -841,29 +844,13 @@ function unitPortraitHtml(u){
     </div>`;
 }
 
-function render(){
-  const ql = query.trim().toLowerCase();
-  const list = ALL_COMPS.filter(c=>{
-    if(activeTier!=="ALL" && c.tier.toUpperCase()!==activeTier) return false;
-    if(activeStyle!=="ALL" && c.style!==activeStyle) return false;
-    if(!ql) return true;
-    const tc = tComp(c);
-    if(c.name.toLowerCase().includes(ql) || tc.name.toLowerCase().includes(ql) || c.style.toLowerCase().includes(ql) || c.main_champion.toLowerCase().includes(ql)) return true;
-    if(c.final_comp.some(u=>u.display_name.toLowerCase().includes(ql) || tEnt("champions",u.display_name).toLowerCase().includes(ql) || u.items.some(i=>i.name.toLowerCase().includes(ql) || tEnt("items",i.name).toLowerCase().includes(ql)))) return true;
-    if(c.augments.some(a=>a.name.toLowerCase().includes(ql) || tEnt("augments",a.name).toLowerCase().includes(ql))) return true;
-    if((c.positioning_refs||[]).some(r=>r.badge.toLowerCase().includes(ql) || r.title_en.toLowerCase().includes(ql) || r.title_vi.toLowerCase().includes(ql))) return true;
-    return false;
-  });
-
-  $("#status").textContent = tUI("compsCount")(list.length, ALL_COMPS.length);
+function buildCompsGrid(){
   const grid = $("#grid");
-  if(!list.length){grid.innerHTML=`<div class="empty">${esc(tUI("empty"))}</div>`;return;}
-
-  grid.innerHTML = list.map((c, idx)=>{
+  grid.innerHTML = ALL_COMPS.map((c, idx)=>{
     const tc = tComp(c);
     const activeTraits = c.traits.filter(t=>t.active_tier>0).slice(0,6);
     return `
-    <article class="card" style="animation-delay:${Math.min(idx*18,280)}ms">
+    <article class="card" data-idx="${idx}" style="${gridBuilt ? "" : `animation-delay:${Math.min(idx*18,280)}ms`}">
       <div class="card-head" onclick="openModal('${esc(c.slug)}')">
         <div class="tier tier-${esc(c.tier)}" ${c.tier==="X"&&c.sub_tier?`title="${esc(tUI("situationalTier")(c.sub_tier))}"`:""}>
           ${esc(c.tier||"?")}
@@ -887,12 +874,45 @@ function render(){
         <div class="traits">
           ${activeTraits.map(t=>`
             <span class="trait">
-              ${t.icon?`<img src="${esc(t.icon)}" alt="" loading="lazy">`:""}
+              ${t.icon?`<img src="${esc(t.icon)}" alt="" loading="lazy" decoding="async">`:""}
               <span>${t.count} ${esc(tEnt("traits", t.name))}</span>
             </span>`).join("")}
         </div>`:""}
     </article>`;
-  }).join("");
+  }).join("") + `<div class="empty" id="gridEmpty" style="display:none">${esc(tUI("empty"))}</div>`;
+  gridBuilt = true;
+  if(!grid.classList.contains("no-anim")){
+    setTimeout(()=>grid.classList.add("no-anim"), 420);
+  }
+}
+
+function render(){
+  if(!gridBuilt) buildCompsGrid();
+  const ql = query.trim().toLowerCase();
+  const grid = $("#grid");
+  const cards = grid.querySelectorAll("article.card");
+  let shown = 0;
+  for(let i = 0; i < ALL_COMPS.length; i++){
+    const c = ALL_COMPS[i];
+    let match = true;
+    if(activeTier!=="ALL" && c.tier.toUpperCase()!==activeTier) match = false;
+    else if(activeStyle!=="ALL" && c.style!==activeStyle) match = false;
+    else if(ql){
+      const tc = tComp(c);
+      match = c.name.toLowerCase().includes(ql)
+        || tc.name.toLowerCase().includes(ql)
+        || c.style.toLowerCase().includes(ql)
+        || c.main_champion.toLowerCase().includes(ql)
+        || c.final_comp.some(u=>u.display_name.toLowerCase().includes(ql) || tEnt("champions",u.display_name).toLowerCase().includes(ql) || u.items.some(it=>it.name.toLowerCase().includes(ql) || tEnt("items",it.name).toLowerCase().includes(ql)))
+        || c.augments.some(a=>a.name.toLowerCase().includes(ql) || tEnt("augments",a.name).toLowerCase().includes(ql))
+        || (c.positioning_refs||[]).some(r=>r.badge.toLowerCase().includes(ql) || r.title_en.toLowerCase().includes(ql) || r.title_vi.toLowerCase().includes(ql));
+    }
+    if(cards[i]) cards[i].style.display = match ? "" : "none";
+    if(match) shown++;
+  }
+  const emptyEl = $("#gridEmpty");
+  if(emptyEl) emptyEl.style.display = shown ? "none" : "";
+  $("#status").textContent = tUI("compsCount")(shown, ALL_COMPS.length);
 }
 
 function navigateTo(nextView){
@@ -1086,24 +1106,31 @@ function renderPositioningPage(){
     }).join("") + `</div>` : `<div class="empty">${esc(tUI("emptyTips"))}</div>`;
   }
 
-  $("#pageView").innerHTML = `
-    <div class="page-head">
-      <div>
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <button type="button" class="btn" onclick="setPage('comps')">${ICO.back}<span>${esc(tUI("backToComps"))}</span></button>
-          <h1>${esc(tUI("posHubTitle"))}</h1>
+  const pv = $("#pageView");
+  if(pv.dataset.page !== "positioning" || pv.dataset.lang !== lang || !$("#pageBody")){
+    pv.dataset.page = "positioning";
+    pv.dataset.lang = lang;
+    pv.innerHTML = `
+      <div class="page-head">
+        <div>
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+            <button type="button" class="btn" onclick="setPage('comps')">${ICO.back}<span>${esc(tUI("backToComps"))}</span></button>
+            <h1>${esc(tUI("posHubTitle"))}</h1>
+          </div>
+          <div class="sub" style="margin-top:6px">${esc(tUI("posHubSub"))}</div>
         </div>
-        <div class="sub" style="margin-top:6px">${esc(tUI("posHubSub"))}</div>
       </div>
-    </div>
-    <div class="tiers">
-      <button class="pill ${activePosTab==="ALL"?"active":""}" onclick="setPosTab('ALL')">${esc(tUI("posTabAll"))} (${patterns.length})</button>
-      <button class="pill ${activePosTab==="counter"?"active":""}" onclick="setPosTab('counter')">${esc(tUI("posTabCounter"))} (${cntCounter})</button>
-      <button class="pill ${activePosTab==="set19_mechanic"?"active":""}" onclick="setPosTab('set19_mechanic')">${esc(tUI("posTabMech"))} (${cntMech})</button>
-      ${liveTips.length ? `<button class="pill ${activePosTab==="LIVE"?"active":""}" onclick="setPosTab('LIVE')">${esc(tUI("posTabLive"))} (${liveTips.length})</button>` : ""}
-    </div>
-    ${bodyHtml}
-  `;
+      <div class="tiers" id="posTabs">
+        <button class="pill" data-postab="ALL" onclick="setPosTab('ALL')">${esc(tUI("posTabAll"))} (${patterns.length})</button>
+        <button class="pill" data-postab="counter" onclick="setPosTab('counter')">${esc(tUI("posTabCounter"))} (${cntCounter})</button>
+        <button class="pill" data-postab="set19_mechanic" onclick="setPosTab('set19_mechanic')">${esc(tUI("posTabMech"))} (${cntMech})</button>
+        ${liveTips.length ? `<button class="pill" data-postab="LIVE" onclick="setPosTab('LIVE')">${esc(tUI("posTabLive"))} (${liveTips.length})</button>` : ""}
+      </div>
+      <div id="pageBody"></div>
+    `;
+  }
+  pv.querySelectorAll("#posTabs .pill").forEach(b=>b.classList.toggle("active", b.dataset.postab === activePosTab));
+  $("#pageBody").innerHTML = bodyHtml;
 }
 
 function renderGeneralTipsPage(){
@@ -1129,26 +1156,33 @@ function renderGeneralTipsPage(){
   $("#status").textContent = tUI("tipsCount")(filtered.length, allTips.length);
   const typeMap = tUI("tipTypes") || {};
 
-  $("#pageView").innerHTML = `
-    <div class="page-head">
-      <div>
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <button type="button" class="btn" onclick="setPage('comps')">${ICO.back}<span>${esc(tUI("backToComps"))}</span></button>
-          <h1>${esc(tUI("genTipsTitle"))}</h1>
+  const pv = $("#pageView");
+  if(pv.dataset.page !== "tips" || pv.dataset.lang !== lang || !$("#pageBody")){
+    pv.dataset.page = "tips";
+    pv.dataset.lang = lang;
+    pv.innerHTML = `
+      <div class="page-head">
+        <div>
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+            <button type="button" class="btn" onclick="setPage('comps')">${ICO.back}<span>${esc(tUI("backToComps"))}</span></button>
+            <h1>${esc(tUI("genTipsTitle"))}</h1>
+          </div>
+          <div class="sub" style="margin-top:6px">${esc(tUI("genTipsSub"))}</div>
         </div>
-        <div class="sub" style="margin-top:6px">${esc(tUI("genTipsSub"))}</div>
       </div>
-    </div>
-    <div class="tiers">
-      <button class="pill ${activeTipType==="ALL"?"active":""}" onclick="setTipType('ALL')">${esc(typeMap.ALL || "All")} (${allTips.length})</button>
-      ${typeOrder.filter(tp => typeCounts[tp] > 0).map(tp => `
-        <button class="pill ${activeTipType===tp?"active":""}" onclick="setTipType('${tp}')">${esc(typeMap[tp] || tp)} (${typeCounts[tp]})</button>
-      `).join("")}
-    </div>
-    ${filtered.length
-      ? `<div class="tips-grid">${filtered.map(lt => renderTipCardHtml(lt, true)).join("")}</div>`
-      : `<div class="empty">${esc(tUI("emptyTips"))}</div>`}
-  `;
+      <div class="tiers" id="tipTabs">
+        <button class="pill" data-tiptype="ALL" onclick="setTipType('ALL')">${esc(typeMap.ALL || "All")} (${allTips.length})</button>
+        ${typeOrder.filter(tp => typeCounts[tp] > 0).map(tp => `
+          <button class="pill" data-tiptype="${tp}" onclick="setTipType('${tp}')">${esc(typeMap[tp] || tp)} (${typeCounts[tp]})</button>
+        `).join("")}
+      </div>
+      <div id="pageBody"></div>
+    `;
+  }
+  pv.querySelectorAll("#tipTabs .pill").forEach(b=>b.classList.toggle("active", b.dataset.tiptype === activeTipType));
+  $("#pageBody").innerHTML = filtered.length
+    ? `<div class="tips-grid">${filtered.map(lt => renderTipCardHtml(lt, true)).join("")}</div>`
+    : `<div class="empty">${esc(tUI("emptyTips"))}</div>`;
 }
 
 function openPosPattern(id){
@@ -1158,12 +1192,43 @@ function openPosPattern(id){
 
 function toggleCompMirror(){
   compMirrored = !compMirrored;
-  if(currentView && currentView.kind === "comp") renderCompModal(currentView.slug);
+  if(!currentView || currentView.kind !== "comp") return;
+  const boardEl = $("#compBoard");
+  if(boardEl){
+    boardEl.querySelectorAll(".brow").forEach(brow => {
+      brow.append(...Array.from(brow.children).reverse());
+    });
+    const btn = $("#compMirrorBtn");
+    if(btn){
+      btn.classList.toggle("btn-primary", compMirrored);
+      const lbl = btn.querySelector("span");
+      if(lbl) lbl.textContent = compMirrored ? tUI("posMirroredOn") : tUI("posMirror");
+    }
+    return;
+  }
+  renderCompModal(currentView.slug);
 }
 
 function togglePosMirror(){
   posMirrored = !posMirrored;
-  if(currentView && currentView.kind === "pos_detail") renderPosDetailModal(currentView.id);
+  if(!currentView || currentView.kind !== "pos_detail") return;
+  const wrap = $("#posBoardWrap");
+  const pat = (POS_DATA.patterns || []).find(p => p.id === currentView.id);
+  if(wrap && pat){
+    const prevScroll = wrap.querySelector(".tboard-scroll");
+    const sx = prevScroll ? prevScroll.scrollLeft : 0;
+    wrap.innerHTML = renderTacticalBoard(pat, posMirrored);
+    const nextScroll = wrap.querySelector(".tboard-scroll");
+    if(nextScroll && sx) nextScroll.scrollLeft = sx;
+    const btn = $("#posMirrorBtn");
+    if(btn){
+      btn.classList.toggle("btn-primary", posMirrored);
+      const lbl = btn.querySelector("span");
+      if(lbl) lbl.textContent = posMirrored ? tUI("posMirroredOn") : tUI("posMirror");
+    }
+    return;
+  }
+  renderPosDetailModal(currentView.id);
 }
 
 function compChipName(slug, fallback){
@@ -1402,13 +1467,13 @@ function renderPosDetailModal(id){
         <div class="sub" style="margin-top:3px">${esc(loc.subtitle)}</div>
       </div>
       <div style="display:flex;gap:6px">
-        <button class="btn ${posMirrored?"btn-primary":""}" onclick="togglePosMirror()">${ICO.flip}<span>${esc(posMirrored ? tUI("posMirroredOn") : tUI("posMirror"))}</span></button>
+        <button id="posMirrorBtn" class="btn ${posMirrored?"btn-primary":""}" onclick="togglePosMirror()">${ICO.flip}<span>${esc(posMirrored ? tUI("posMirroredOn") : tUI("posMirror"))}</span></button>
         <button class="btn" onclick="closeModal()" aria-label="Close">${ICO.close}</button>
       </div>
     </div>
 
     <div class="pos-detail-layout">
-      <div>${renderTacticalBoard(pat, posMirrored)}</div>
+      <div id="posBoardWrap">${renderTacticalBoard(pat, posMirrored)}</div>
       <div style="display:flex;flex-direction:column;gap:12px;min-width:0">
         <div>
           <div class="sec-h">${esc(tUI("posWhen"))}</div>
@@ -1529,10 +1594,10 @@ function renderCompModal(slug){
       <div class="sec-row">
         <div class="sec-h">${esc(tUI("positioning"))}</div>
         <div style="display:flex;gap:6px">
-          <button class="btn ${compMirrored?"btn-primary":""}" onclick="toggleCompMirror()">${ICO.flip}<span>${esc(compMirrored ? tUI("posMirroredOn") : tUI("posMirror"))}</span></button>
+          <button id="compMirrorBtn" class="btn ${compMirrored?"btn-primary":""}" onclick="toggleCompMirror()">${ICO.flip}<span>${esc(compMirrored ? tUI("posMirroredOn") : tUI("posMirror"))}</span></button>
         </div>
       </div>
-      <div class="board">${rowsHtml}</div>
+      <div class="board" id="compBoard">${rowsHtml}</div>
     </div>
 
     ${c.early_comp.length?`
@@ -1685,6 +1750,7 @@ async function setLang(next){
   lang = next === "vi" ? "vi" : "en";
   localStorage.setItem("tft_lang", lang);
   if(lang === "vi") await ensureViData();
+  gridBuilt = false;
   syncLangUI();
   buildFilters();
   renderActivePage();
@@ -1704,6 +1770,9 @@ async function loadData(){
   if(!pRes || !pRes.ok) pRes = await fetch("/positioning.json").catch(()=>null);
   const data = await res.json();
   ALL_COMPS = data.comps || [];
+  gridBuilt = false;
+  const pv = $("#pageView");
+  if(pv){ pv.dataset.page = ""; pv.dataset.lang = ""; }
   if(pRes && pRes.ok){
     POS_DATA = await pRes.json();
     const dpc = $("#ddPosCnt");
@@ -1732,7 +1801,12 @@ $("#langSw").addEventListener("click", e=>{
   const btn = e.target.closest("button[data-lang]");
   if(btn && btn.dataset.lang !== lang) setLang(btn.dataset.lang);
 });
-$("#q").addEventListener("input", e=>{ query=e.target.value; renderActivePage(); });
+$("#q").addEventListener("input", e=>{
+  query = e.target.value;
+  clearTimeout(searchTimer);
+  const delay = activePage === "comps" ? 30 : 80;
+  searchTimer = setTimeout(renderActivePage, delay);
+});
 $("#style").addEventListener("change", e=>{ activeStyle=e.target.value; render(); });
 $("#tiers").addEventListener("click", e=>{
   const btn = e.target.closest(".pill");
