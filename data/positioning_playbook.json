@@ -16,7 +16,8 @@
         "do_list": [
           "Stack Main Carry + Secondary DPS + Shred/Sunder + Wound on the SAME side directly facing the Solo Tank to burst it before its 2nd cast.",
           "Place 1 melee carry/diver on the outer edge of Row 1 (2–3 hexes away from the Solo Tank) so it avoids initial aggro and wraps straight into enemy carries.",
-          "Keep your Main Tank slightly inward to absorb enemy backline return fire without bodyblocking your flanker."
+          "Keep your Main Tank slightly inward to absorb enemy backline return fire without bodyblocking your flanker.",
+          "Pro Reference (Yby1 Livestream): https://www.youtube.com/live/Q_eOy8KRfLw?si=y-xSsvqIgiJLYHmm&t=8222 & https://www.youtube.com/live/Q_eOy8KRfLw?si=iqiAyRaef6iKZbew&t=11499"
         ],
         "avoid": "Splitting two carries into opposite corners (splits DPS across shields/heals) or clumping melee bruisers right in front of Amumu/Rell AoE stun."
       },
@@ -27,7 +28,8 @@
         "do_list": [
           "Gom Carry chính + Phụ đam + Tướng cầm Xuyên Giáp/KP + Giảm hồi máu đứng CÙNG CÁNH bắn thẳng mặt Solo Tank để dứt điểm trước lần tung chiêu thứ 2.",
           "Đặt 1 Đấu sĩ/Sát thủ tay ngắn ở rìa ngoài Hàng 1 (cách Solo Tank 2–3 ô) để không bị hút aggro đầu trận, tự đi vòng qua sườn cắn thẳng vào dàn sau địch.",
-          "Đặt Tank chính hơi chếch vào giữa để hứng đạn phản công mà không cản đường di chuyển của tướng lách hông."
+          "Đặt Tank chính hơi chếch vào giữa để hứng đạn phản công mà không cản đường di chuyển của tướng lách hông.",
+          "Nguồn tham khảo từ livestream của Yby1: https://www.youtube.com/live/Q_eOy8KRfLw?si=y-xSsvqIgiJLYHmm&t=8222 và https://www.youtube.com/live/Q_eOy8KRfLw?si=iqiAyRaef6iKZbew&t=11499"
         ],
         "avoid": "Tách 2 Carry ra 2 góc trái-phải (chia đôi sát thương không xuyên nổi hồi phục) hoặc chụm đấu sĩ ngay trước mặt ăn trọn choáng diện rộng."
       },
@@ -658,6 +660,69 @@
       "match_rules": {
         "any_traits": ["Renegade"],
         "any_units": ["Qiyana", "Evelynn"]
+      },
+      "counter_target_rules": {}
+    },
+    {
+      "id": "counter-left-flank-wrap",
+      "category": "counter",
+      "timing": "stage4_plus",
+      "badge": "FLANK WRAP",
+      "icon_unit": "Qiyana",
+      "board_mode": "dual_8x7",
+      "en": {
+        "title": "Blocked-Right Edge Wrap (Qiyana / Melee Flank)",
+        "subtitle": "Trap a melee flanker on the open outer hex while walling off the right path so they wrap straight into corner carries",
+        "when": "Enemy shifts their frontline inward (leaving Row 1 Col 0 open) and stacks 2 carries in the top-left corner.",
+        "do_list": [
+          "Place your melee flanker (Qiyana) at the outer edge (Row 1 Col 0) so she steps straight into the empty enemy flank hex at round start.",
+          "Stack your tanks and ranged frontline (Gragas, Kennen, K'Sante, Graves) tightly to the right of her to block her from pathing inward.",
+          "Focus-fire the leftmost enemy frontliner: once it dies, Qiyana's path to the right is bodyblocked, forcing her to wrap up the left edge directly onto the enemy backline carries.",
+          "Optional: Anchor a solo tank (Ekko) on the far right (Row 1 Col 6) with Col 5 empty to soak an isolated opposite-corner carry.",
+          "Pro Reference (Yby1 Livestream): https://www.youtube.com/live/uzBVD81CvVo?si=LhVynkoFA2E80urp&t=4107"
+        ],
+        "avoid": "Leaving gaps to the right of Qiyana (she will walk inward into the enemy frontline clump instead of wrapping around the edge)."
+      },
+      "vi": {
+        "title": "Mẹo Chặn Đường Phải Để Lòn Khe Cánh Trái (Yby1)",
+        "subtitle": "Đặt Qiyana ở mép ngoài và bịt kín đường sang phải để khi tank rìa địch chết, tướng tự vòng thẳng lên carry góc trên",
+        "when": "Địch xếp hàng trước lệch vào giữa (bỏ trống ô rìa ngoài cùng bên trái) và nhét 2 chủ lực ở góc trên bên trái.",
+        "do_list": [
+          "Đặt tướng đấu sĩ/sát thủ (Qiyana) ở đúng ô mép ngoài Hàng 1 (Cột 0) để ngay start round tự bước lên ô trống bên sườn trái của tank địch.",
+          "Xếp kín dàn Tank và tướng tuyến giữa (Gragas, Kennen, K'Sante, Graves) ngay bên phải để chặn đường đi ngang sang phải.",
+          "Dồn sát thương 2 chủ lực hạ nhanh tank ngoài cùng bên trái của địch: khi tank này chết, Qiyana bị cản đường sang phải nên có tỉ lệ rất cao vòng ngược lên trên chọc thẳng vào 2 carry góc trên.",
+          "Kết hợp tách 1 Tank tự hồi (Ekko) sang góc phải Hàng 1 (bỏ trống Cột 5) nếu địch có thêm 1 carry lẻ ở góc trên bên phải.",
+          "Nguồn tham khảo từ livestream của Yby1: https://www.youtube.com/live/uzBVD81CvVo?si=LhVynkoFA2E80urp&t=4107"
+        ],
+        "avoid": "Để hở ô trống bên phải Qiyana khiến cô nàng đi ngang vào giữa đám tank địch thay vì vòng ra sau lưng."
+      },
+      "tokens": [
+        { "side": "enemy", "row": 0, "col": 0, "role": "ENEMY_CARRY", "unit": "Kayle", "label_en": "Enemy Carry", "label_vi": "Carry Địch" },
+        { "side": "enemy", "row": 0, "col": 1, "role": "ENEMY_SUP", "unit": "Senna", "label_en": "2nd Carry", "label_vi": "Carry Phụ" },
+        { "side": "enemy", "row": 0, "col": 6, "role": "ENEMY_SUP", "unit": "Lucian", "label_en": "Solo Corner", "label_vi": "Góc Lẻ" },
+        { "side": "enemy", "row": 3, "col": 1, "role": "ENEMY_TANK", "unit": "Twisted Fate", "label_en": "Focus Target", "label_vi": "Mục Tiêu Dồn" },
+        { "side": "enemy", "row": 3, "col": 3, "role": "ENEMY_TANK", "unit": "K'Sante", "label_en": "Enemy Front", "label_vi": "Tank Địch" },
+        { "side": "ally", "row": 4, "col": 0, "role": "ALLY_FLANK", "unit": "Qiyana", "label_en": "Edge Wrap", "label_vi": "Qiyana Vòng" },
+        { "side": "ally", "row": 4, "col": 1, "role": "ALLY_TANK", "unit": "Gragas", "label_en": "Block Right", "label_vi": "Chặn Phải" },
+        { "side": "ally", "row": 4, "col": 2, "role": "ALLY_SUP", "unit": "Vayne", "label_en": "Focus DPS", "label_vi": "Dồn Đam" },
+        { "side": "ally", "row": 4, "col": 3, "role": "ALLY_TANK", "unit": "Kennen", "label_en": "Wall", "label_vi": "Chắn Đường" },
+        { "side": "ally", "row": 4, "col": 4, "role": "ALLY_TANK", "unit": "K'Sante", "label_en": "Main Tank", "label_vi": "Tank Chính" },
+        { "side": "ally", "row": 4, "col": 6, "role": "ALLY_TANK", "unit": "Ekko", "label_en": "Split Bait", "label_vi": "Hút Góc Phải" },
+        { "side": "ally", "row": 5, "col": 2, "role": "ALLY_CARRY", "unit": "Graves", "label_en": "2nd DPS", "label_vi": "Chủ Lực 2" },
+        { "side": "ally", "row": 7, "col": 0, "role": "ALLY_CARRY", "unit": "Seraphine", "label_en": "Back Carry", "label_vi": "Chủ Lực Sau" }
+      ],
+      "zones": [
+        { "row": 3, "col": 0, "kind": "aura" },
+        { "row": 3, "col": 1, "kind": "danger" }
+      ],
+      "arrows": [
+        { "from": [4, 0], "to": [0, 0], "via": [3, 0], "kind": "flank" },
+        { "from": [5, 2], "to": [3, 1], "kind": "focus" },
+        { "from": [7, 0], "to": [3, 1], "kind": "focus" }
+      ],
+      "match_rules": {
+        "any_traits": ["Renegade"],
+        "any_units": ["Qiyana", "Graves"]
       },
       "counter_target_rules": {}
     }
