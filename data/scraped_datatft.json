@@ -1,10 +1,85 @@
 {
   "source": "datatft",
   "source_url": "https://www.datatft.com/tip",
-  "scraped_at": "2026-12-07T09:06:47.702819+00:00",
+  "scraped_at": "2026-12-09T07:17:19.149434+00:00",
   "set": "TFTSet19",
-  "total_tips": 32,
+  "total_tips": 35,
   "tips": [
+    {
+      "id": 2495,
+      "types": [
+        "item",
+        "augment"
+      ],
+      "labels": [
+        {
+          "type": "hex",
+          "key": "DA_TheGoldenDragon",
+          "name": "TheGoldenDragon"
+        },
+        {
+          "type": "equip",
+          "key": "DA_Artifact_MogulsMail",
+          "name": "Artifact_MogulsMail"
+        }
+      ],
+      "description": "If you have The Golden Dragon along with two Mogul's Mail, you'll be down two unit slots.\n\nThe Golden Dragon: Gain 1 Mogul's Mail. Units holding Mogul's Mail occupy +1 unit slot but gain 600 Health and 15% damage reduction.",
+      "author": "",
+      "update_time": "2026-12-08T15:14:39",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2489,
+      "types": [
+        "trait"
+      ],
+      "labels": [
+        {
+          "type": "trait",
+          "key": "DA_TrueDamage19",
+          "name": "TrueDamage"
+        }
+      ],
+      "description": "Fix: Battle Fix has resolved the issue where the \"True Damage\" trait's bonus damage was calculated incorrectly\nOriginal bug: TFT used a \"pseudo-True Damage\" algorithm, while Battle Fix uses a \"full True Damage\" algorithm",
+      "author": "云顶精神力",
+      "update_time": "2026-12-08T14:56:41",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2485,
+      "types": [
+        "unit",
+        "item",
+        "trait"
+      ],
+      "labels": [
+        {
+          "type": "hero",
+          "key": "DA_Garen19",
+          "name": "Garen"
+        },
+        {
+          "type": "trait",
+          "key": "DA_Garen19_UniqueTrait",
+          "name": "Garen19_UniqueTrait"
+        },
+        {
+          "type": "equip",
+          "key": "DA_SteraksGage",
+          "name": "SteraksGage"
+        }
+      ],
+      "description": "The shield from Sterak's Gage is a large decaying shield, which normally gets wasted.\nGaren's trait Synthwave grants a 6-second shield at 35% health equal to 50% of the healing and shielding effects gained during this combat.\nGaren's trait can preserve the full Sterak's Gage shield, giving double value and synergy payoff, which supports a double Sterak's Gage build.\nhttps://www.datatft.com/explorer?share=AEAAAAAA0FViL2E4|BbE3CVi|F000",
+      "author": "爱吃蓝莓",
+      "update_time": "2026-12-08T12:54:11",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
     {
       "id": 2486,
       "types": [
@@ -199,6 +274,146 @@
       "comment": ""
     },
     {
+      "id": 2474,
+      "types": [
+        "augment"
+      ],
+      "labels": [
+        {
+          "type": "hex",
+          "key": "DA_CapitalGainsII",
+          "name": "CapitalGainsII"
+        },
+        {
+          "type": "hex",
+          "key": "DA_CapitalGainsI",
+          "name": "CapitalGainsI"
+        }
+      ],
+      "description": "云铲差异：\n云顶3-2的利息无法增加资本利得收益\n铲铲3-2的利息一并计算入资本利得收益\n\n资本利得：储存相当于你获得利息的金币。在3-3回合，获得相当于你一定百分比已储存金币的金币",
+      "author": "清蒸鱼汤、云顶精神力",
+      "update_time": "2026-12-02T17:26:06",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2472,
+      "types": [
+        "other"
+      ],
+      "labels": [],
+      "description": "In patch 18.5, the Little Legends' health list on the right side now shows a level number in the bottom-right corner of each avatar, making it easier to get info on your opponents",
+      "author": "小波",
+      "update_time": "2026-12-02T17:26:06",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2471,
+      "types": [
+        "item",
+        "augment"
+      ],
+      "labels": [
+        {
+          "type": "hex",
+          "key": "DA_CookingPot",
+          "name": "CookingPot"
+        },
+        {
+          "type": "equip",
+          "key": "DA_Component_Spatula",
+          "name": "Component_Spatula"
+        },
+        {
+          "type": "equip",
+          "key": "DA_Component_FryingPan",
+          "name": "Component_FryingPan"
+        }
+      ],
+      "description": "TFT vs. Golden Spatula differences:\nTFT's Cooking Pot grants health at the start of each planning phase, not at the start of each combat phase—meaning you don't get the health on the round you acquire the augment.\nGolden Spatula's Cooking Pot grants health at the start of each combat phase, not at the start of each planning phase, so Golden Spatula's Cooking Pot stacks one round ahead of TFT's every round.\n\nCooking Pot: At the start of each round, all allies holding a 【Frying Pan】 or 【Spatula】 item grant 70 permanent Health to the nearest unit",
+      "author": "封侯",
+      "update_time": "2026-12-02T17:26:06",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2470,
+      "types": [
+        "item",
+        "augment"
+      ],
+      "labels": [
+        {
+          "type": "hex",
+          "key": "DA_PromisedProtection",
+          "name": "PromisedProtection"
+        },
+        {
+          "type": "equip",
+          "key": "DA_ProtectorsVow",
+          "name": "ProtectorsVow"
+        }
+      ],
+      "description": "Cloud vs. TFT differences:\nIn TFT, Protector's Vow's unique effect applies to items—each equipped item triggers it once.\nIn Wild Rift, Protector's Vow's unique effect applies to the unit—carrying multiple items still only triggers the health bonus and mana regen bonus once.\n\nPromised Protection: [Protector's Vow] grants its holder 20% bonus mana from all sources and 175 max health.",
+      "author": "云顶CPU",
+      "update_time": "2026-12-02T17:26:06",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2469,
+      "types": [
+        "augment"
+      ],
+      "labels": [
+        {
+          "type": "hex",
+          "key": "DA_BonusGift",
+          "name": "BonusGift"
+        },
+        {
+          "type": "hex",
+          "key": "DA_Pilfer",
+          "name": "Pilfer"
+        }
+      ],
+      "description": "Bonus Gift and Pilfer can synergize; units pilfered by Pilfer appear as orbs, and picking up an orb with Bonus Gift grants an extra orb\n\nBonus Gift: Whenever you open a loot orb, you have a chance to gain 1 gray loot orb\nPilfer: Each round, gain a 1-star copy of the first unit you killed in the previous combat",
+      "author": "小国",
+      "update_time": "2026-12-02T17:26:06",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2461,
+      "types": [
+        "augment"
+      ],
+      "labels": [
+        {
+          "type": "hex",
+          "key": "DA_URF",
+          "name": "URF"
+        },
+        {
+          "type": "hex",
+          "key": "DA_CookingPot",
+          "name": "CookingPot"
+        }
+      ],
+      "description": "A Tacticians Crown grants double stats, providing stats to champions based on the number of spatulas they carry.",
+      "author": "叶起舞",
+      "update_time": "2026-12-02T17:26:06",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
       "id": 2468,
       "types": [
         "augment"
@@ -212,6 +427,25 @@
       ],
       "description": "PC/Mobile differences:\nTFT's Trait Ladder shows your currently active traits and the tier reached this round in the augment UI.\nRewards have no cap — trait tiers after 14 all grant the 14-tier Masterwork upgrade.\nWild Rift's Platter Ladder does not show currently active traits or the tier reached this round in the augment UI.\nRewards cap at 14 tiers; activating more traits beyond that gives no benefit.\nTrait Ladder: Gain 1 random emblem. After fielding 2 non-unique traits in a player-vs-player round, gain 1 reward. Each time, the number of traits required for the reward and the reward's size increase.\nTrait Ladder reward table\nhttps://www.datatft.com/rate#6",
       "author": "DataTFT顾问团",
+      "update_time": "2026-12-02T17:26:06",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2450,
+      "types": [
+        "augment"
+      ],
+      "labels": [
+        {
+          "type": "hex",
+          "key": "DA_CalculatedLoss",
+          "name": "CalculatedLoss"
+        }
+      ],
+      "description": "Cloud/Spatula difference:\nCalculated Loss: After you lose a battle, gain 2 gold and 1 free shop refresh.\nIn TFT, you get the gold at the start of the next round's planning phase after losing. In Spatula, you get the gold immediately after losing. Spatula lets you hit interest earlier — Spatula is stronger.",
+      "author": "云顶精神力",
       "update_time": "2026-12-02T17:26:06",
       "likes": 0,
       "vip": false,
@@ -333,122 +567,6 @@
       "comment": ""
     },
     {
-      "id": 2474,
-      "types": [
-        "augment"
-      ],
-      "labels": [
-        {
-          "type": "hex",
-          "key": "DA_CapitalGainsII",
-          "name": "CapitalGainsII"
-        },
-        {
-          "type": "hex",
-          "key": "DA_CapitalGainsI",
-          "name": "CapitalGainsI"
-        }
-      ],
-      "description": "云铲差异：\n云顶3-2的利息无法增加资本利得收益\n铲铲3-2的利息一并计算入资本利得收益\n\n资本利得：储存相当于你获得利息的金币。在3-3回合，获得相当于你一定百分比已储存金币的金币",
-      "author": "清蒸鱼汤、云顶精神力",
-      "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
-      "vip": false,
-      "comment": ""
-    },
-    {
-      "id": 2472,
-      "types": [
-        "other"
-      ],
-      "labels": [],
-      "description": "In patch 18.5, the Little Legends' health list on the right side now shows a level number in the bottom-right corner of each avatar, making it easier to get info on your opponents",
-      "author": "小波",
-      "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
-      "vip": false,
-      "comment": ""
-    },
-    {
-      "id": 2471,
-      "types": [
-        "item",
-        "augment"
-      ],
-      "labels": [
-        {
-          "type": "hex",
-          "key": "DA_CookingPot",
-          "name": "CookingPot"
-        },
-        {
-          "type": "equip",
-          "key": "DA_Component_Spatula",
-          "name": "Component_Spatula"
-        },
-        {
-          "type": "equip",
-          "key": "DA_Component_FryingPan",
-          "name": "Component_FryingPan"
-        }
-      ],
-      "description": "TFT vs. Golden Spatula differences:\nTFT's Cooking Pot grants health at the start of each planning phase, not at the start of each combat phase—meaning you don't get the health on the round you acquire the augment.\nGolden Spatula's Cooking Pot grants health at the start of each combat phase, not at the start of each planning phase, so Golden Spatula's Cooking Pot stacks one round ahead of TFT's every round.\n\nCooking Pot: At the start of each round, all allies holding a 【Frying Pan】 or 【Spatula】 item grant 70 permanent Health to the nearest unit",
-      "author": "封侯",
-      "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
-      "vip": false,
-      "comment": ""
-    },
-    {
-      "id": 2470,
-      "types": [
-        "item",
-        "augment"
-      ],
-      "labels": [
-        {
-          "type": "hex",
-          "key": "DA_PromisedProtection",
-          "name": "PromisedProtection"
-        },
-        {
-          "type": "equip",
-          "key": "DA_ProtectorsVow",
-          "name": "ProtectorsVow"
-        }
-      ],
-      "description": "Cloud vs. TFT differences:\nIn TFT, Protector's Vow's unique effect applies to items—each equipped item triggers it once.\nIn Wild Rift, Protector's Vow's unique effect applies to the unit—carrying multiple items still only triggers the health bonus and mana regen bonus once.\n\nPromised Protection: [Protector's Vow] grants its holder 20% bonus mana from all sources and 175 max health.",
-      "author": "云顶CPU",
-      "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
-      "vip": false,
-      "comment": ""
-    },
-    {
-      "id": 2469,
-      "types": [
-        "augment"
-      ],
-      "labels": [
-        {
-          "type": "hex",
-          "key": "DA_BonusGift",
-          "name": "BonusGift"
-        },
-        {
-          "type": "hex",
-          "key": "DA_Pilfer",
-          "name": "Pilfer"
-        }
-      ],
-      "description": "Bonus Gift and Pilfer can synergize; units pilfered by Pilfer appear as orbs, and picking up an orb with Bonus Gift grants an extra orb\n\nBonus Gift: Whenever you open a loot orb, you have a chance to gain 1 gray loot orb\nPilfer: Each round, gain a 1-star copy of the first unit you killed in the previous combat",
-      "author": "小国",
-      "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
-      "vip": false,
-      "comment": ""
-    },
-    {
       "id": 2447,
       "types": [
         "augment"
@@ -462,6 +580,50 @@
       ],
       "description": "U.R.F: Units holding a Spatula or Frying Pan gain 20% Attack Speed and 3 Mana Regeneration.\nMultiple emblems can stack the mana regen and attack speed.",
       "author": "云顶小温柔",
+      "update_time": "2026-12-02T17:26:06",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2448,
+      "types": [
+        "augment",
+        "position"
+      ],
+      "labels": [
+        {
+          "type": "hex",
+          "key": "DA_GlassCannon_Silver",
+          "name": "GlassCannon_Silver"
+        },
+        {
+          "type": "hex",
+          "key": "DA_GlassCannon_Gold",
+          "name": "GlassCannon_Gold"
+        }
+      ],
+      "description": "Glass Cannon only takes effect in the back row.\nGlass Cannon: Allied units that start combat in the back rows begin combat with 80% Health but gain increased damage (Silver 16%, Gold 25%).",
+      "author": "",
+      "update_time": "2026-12-02T17:26:06",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2449,
+      "types": [
+        "augment"
+      ],
+      "labels": [
+        {
+          "type": "hex",
+          "key": "DA_Hustler",
+          "name": "Hustler"
+        }
+      ],
+      "description": "Cloud vs Tactics difference:\nOn TFT, Hustler pays out during the next round's planning phase, while on Tactics it pays out when this round's combat starts. Tactics is half a round earlier than TFT overall.\n\nHustler: You no longer earn interest, but gain 3 gold at the start of each player combat round.",
+      "author": "云顶CPU、仙境长白山",
       "update_time": "2026-12-02T17:26:06",
       "likes": 0,
       "vip": false,
@@ -487,134 +649,24 @@
       "comment": ""
     },
     {
-      "id": 2461,
+      "id": 2451,
       "types": [
         "augment"
       ],
       "labels": [
         {
           "type": "hex",
-          "key": "DA_URF",
-          "name": "URF"
-        },
-        {
-          "type": "hex",
-          "key": "DA_CookingPot",
-          "name": "CookingPot"
-        }
-      ],
-      "description": "A Tacticians Crown grants double stats, providing stats to champions based on the number of spatulas they carry.",
-      "author": "叶起舞",
-      "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
-      "vip": false,
-      "comment": ""
-    },
-    {
-      "id": 2438,
-      "types": [
-        "item"
-      ],
-      "labels": [
-        {
-          "type": "equip",
-          "key": "DA_SpiritVisage",
-          "name": "SpiritVisage"
+          "key": "DA_SoloPlate",
+          "name": "SoloPlate"
         },
         {
           "type": "equip",
-          "key": "DA_HextechGunblade",
-          "name": "HextechGunblade"
+          "key": "DA_GargoyleStoneplate",
+          "name": "GargoyleStoneplate"
         }
       ],
-      "description": "Rumor: Spirit Visage does not regenerate health at the start\n\nFact: In TFT, Regeneration of less than 20 health is not displayed on screen, so when the health lost is small, Spirit Visage still regenerates health, but the Regeneration number may not be visible on screen",
-      "author": "云顶CPU",
-      "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
-      "vip": false,
-      "comment": ""
-    },
-    {
-      "id": 2459,
-      "types": [
-        "item"
-      ],
-      "labels": [
-        {
-          "type": "equip",
-          "key": "DA_Artifact_BlightingJewel",
-          "name": "Artifact_BlightingJewel"
-        },
-        {
-          "type": "equip",
-          "key": "DA_VoidStaff",
-          "name": "VoidStaff"
-        },
-        {
-          "type": "equip",
-          "key": "DA_IonicSpark",
-          "name": "IonicSpark"
-        }
-      ],
-      "description": "Cloud vs Mobile difference:\nOn TFT (Cloud), Blighting Jewel has a bug with percent MR shred - it calculates the percentage MR shred first, then Blighting Jewel's flat MR reduction. Using Void Staff or Ionic Spark can help Blighting Jewel directly reduce a large amount of enemy MR.\nOn Mobile (Tactics), Blighting Jewel interacts normally with MR shred - flat MR reduction is calculated first, then percentage MR shred. Usually you don't run both at the same time.",
-      "author": "沈小夏-海克斯评价",
-      "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
-      "vip": false,
-      "comment": ""
-    },
-    {
-      "id": 2457,
-      "types": [
-        "augment"
-      ],
-      "labels": [
-        {
-          "type": "hex",
-          "key": "DA_InvestedPlus",
-          "name": "InvestedPlus"
-        }
-      ],
-      "description": "Investment: Investment must reach 80 gold at round settlement to grant 3 refreshes, not at the start of combat prep.\nCurrently, refreshes are settled before interest.\n\nInvestment: At the start of each round, for every 10 gold you have above 50, gain 1 shop refresh (up to 80 gold).",
-      "author": "王守仁",
-      "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
-      "vip": true,
-      "comment": ""
-    },
-    {
-      "id": 2456,
-      "types": [
-        "item"
-      ],
-      "labels": [
-        {
-          "type": "equip",
-          "key": "DA_Artifact_Fishbones",
-          "name": "Artifact_Fishbones"
-        }
-      ],
-      "description": "Fishbones' effect has been updated, now adding 2 attack range\nCurrent stats are 35% attack damage, 25% attack speed, 2 attack range, hits a random enemy within attack range",
-      "author": "",
-      "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
-      "vip": false,
-      "comment": ""
-    },
-    {
-      "id": 2455,
-      "types": [
-        "augment"
-      ],
-      "labels": [
-        {
-          "type": "hex",
-          "key": "DA_EarlyLearnings",
-          "name": "EarlyLearnings"
-        }
-      ],
-      "description": "Now TFT and Sling Sling Early Learnings are consistent: Early Learnings base 3% dual power is doubled on 1-cost units, 1-cost units come with 6% dual power by default\n\nEarly Learnings: Your team gains 3% Attack Damage and Ability Power. After each player combat round, this bonus increases by 1%. 1-cost champions gain double this bonus.",
-      "author": "封侯",
+      "description": "Solo Plate this augment only triggers the health bonus effect once, even if the unit wears two or more\n\nSolo Plate: At combat start, allied units holding a [Gargoyle Stoneplate] and standing alone in their row gain 17% max health.",
+      "author": "云顶精神力",
       "update_time": "2026-12-02T17:26:06",
       "likes": 0,
       "vip": false,
@@ -647,87 +699,110 @@
       "comment": ""
     },
     {
-      "id": 2451,
+      "id": 2455,
       "types": [
         "augment"
       ],
       "labels": [
         {
           "type": "hex",
-          "key": "DA_SoloPlate",
-          "name": "SoloPlate"
+          "key": "DA_EarlyLearnings",
+          "name": "EarlyLearnings"
+        }
+      ],
+      "description": "Now TFT and Sling Sling Early Learnings are consistent: Early Learnings base 3% dual power is doubled on 1-cost units, 1-cost units come with 6% dual power by default\n\nEarly Learnings: Your team gains 3% Attack Damage and Ability Power. After each player combat round, this bonus increases by 1%. 1-cost champions gain double this bonus.",
+      "author": "封侯",
+      "update_time": "2026-12-02T17:26:06",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2456,
+      "types": [
+        "item"
+      ],
+      "labels": [
+        {
+          "type": "equip",
+          "key": "DA_Artifact_Fishbones",
+          "name": "Artifact_Fishbones"
+        }
+      ],
+      "description": "Fishbones' effect has been updated, now adding 2 attack range\nCurrent stats are 35% attack damage, 25% attack speed, 2 attack range, hits a random enemy within attack range",
+      "author": "",
+      "update_time": "2026-12-02T17:26:06",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2457,
+      "types": [
+        "augment"
+      ],
+      "labels": [
+        {
+          "type": "hex",
+          "key": "DA_InvestedPlus",
+          "name": "InvestedPlus"
+        }
+      ],
+      "description": "Investment: Investment must reach 80 gold at round settlement to grant 3 refreshes, not at the start of combat prep.\nCurrently, refreshes are settled before interest.\n\nInvestment: At the start of each round, for every 10 gold you have above 50, gain 1 shop refresh (up to 80 gold).",
+      "author": "王守仁",
+      "update_time": "2026-12-02T17:26:06",
+      "likes": 0,
+      "vip": true,
+      "comment": ""
+    },
+    {
+      "id": 2459,
+      "types": [
+        "item"
+      ],
+      "labels": [
+        {
+          "type": "equip",
+          "key": "DA_Artifact_BlightingJewel",
+          "name": "Artifact_BlightingJewel"
         },
         {
           "type": "equip",
-          "key": "DA_GargoyleStoneplate",
-          "name": "GargoyleStoneplate"
-        }
-      ],
-      "description": "Solo Plate this augment only triggers the health bonus effect once, even if the unit wears two or more\n\nSolo Plate: At combat start, allied units holding a [Gargoyle Stoneplate] and standing alone in their row gain 17% max health.",
-      "author": "云顶精神力",
-      "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
-      "vip": false,
-      "comment": ""
-    },
-    {
-      "id": 2450,
-      "types": [
-        "augment"
-      ],
-      "labels": [
-        {
-          "type": "hex",
-          "key": "DA_CalculatedLoss",
-          "name": "CalculatedLoss"
-        }
-      ],
-      "description": "Cloud/Spatula difference:\nCalculated Loss: After you lose a battle, gain 2 gold and 1 free shop refresh.\nIn TFT, you get the gold at the start of the next round's planning phase after losing. In Spatula, you get the gold immediately after losing. Spatula lets you hit interest earlier — Spatula is stronger.",
-      "author": "云顶精神力",
-      "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
-      "vip": false,
-      "comment": ""
-    },
-    {
-      "id": 2449,
-      "types": [
-        "augment"
-      ],
-      "labels": [
-        {
-          "type": "hex",
-          "key": "DA_Hustler",
-          "name": "Hustler"
-        }
-      ],
-      "description": "Cloud vs Tactics difference:\nOn TFT, Hustler pays out during the next round's planning phase, while on Tactics it pays out when this round's combat starts. Tactics is half a round earlier than TFT overall.\n\nHustler: You no longer earn interest, but gain 3 gold at the start of each player combat round.",
-      "author": "云顶CPU、仙境长白山",
-      "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
-      "vip": false,
-      "comment": ""
-    },
-    {
-      "id": 2448,
-      "types": [
-        "augment",
-        "position"
-      ],
-      "labels": [
-        {
-          "type": "hex",
-          "key": "DA_GlassCannon_Silver",
-          "name": "GlassCannon_Silver"
+          "key": "DA_VoidStaff",
+          "name": "VoidStaff"
         },
         {
-          "type": "hex",
-          "key": "DA_GlassCannon_Gold",
-          "name": "GlassCannon_Gold"
+          "type": "equip",
+          "key": "DA_IonicSpark",
+          "name": "IonicSpark"
         }
       ],
-      "description": "Glass Cannon only takes effect in the back row.\nGlass Cannon: Allied units that start combat in the back rows begin combat with 80% Health but gain increased damage (Silver 16%, Gold 25%).",
-      "author": "",
+      "description": "Cloud vs Mobile difference:\nOn TFT (Cloud), Blighting Jewel has a bug with percent MR shred - it calculates the percentage MR shred first, then Blighting Jewel's flat MR reduction. Using Void Staff or Ionic Spark can help Blighting Jewel directly reduce a large amount of enemy MR.\nOn Mobile (Tactics), Blighting Jewel interacts normally with MR shred - flat MR reduction is calculated first, then percentage MR shred. Usually you don't run both at the same time.",
+      "author": "沈小夏-海克斯评价",
+      "update_time": "2026-12-02T17:26:06",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2438,
+      "types": [
+        "item"
+      ],
+      "labels": [
+        {
+          "type": "equip",
+          "key": "DA_SpiritVisage",
+          "name": "SpiritVisage"
+        },
+        {
+          "type": "equip",
+          "key": "DA_HextechGunblade",
+          "name": "HextechGunblade"
+        }
+      ],
+      "description": "Rumor: Spirit Visage does not regenerate health at the start\n\nFact: In TFT, Regeneration of less than 20 health is not displayed on screen, so when the health lost is small, Spirit Visage still regenerates health, but the Regeneration number may not be visible on screen",
+      "author": "云顶CPU",
       "update_time": "2026-12-02T17:26:06",
       "likes": 0,
       "vip": false,

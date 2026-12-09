@@ -2,7 +2,7 @@
   "set": 19,
   "channel": "Live",
   "source_build": "metatft_lookup_live",
-  "synced_at": "2026-12-08T05:04:54.951454+00:00",
+  "synced_at": "2026-12-09T07:17:08.791054+00:00",
   "source_landing": "https://data.metatft.com/lookups/TFTSet19_latest_en_us.json",
   "sources": {
     "en_us": {
