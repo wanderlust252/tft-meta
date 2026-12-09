@@ -24,12 +24,13 @@ const STYLES_CSS: &str = include_str!("styles.css");
 const CORE_JS: &str = include_str!("core.js");
 const I18N_JS: &str = include_str!("i18n.js");
 const BOARD_JS: &str = include_str!("board.js");
+const EXPERIMENTS_JS: &str = include_str!("experiments.js");
 const PAGES_JS: &str = include_str!("pages.js");
 const MODALS_JS: &str = include_str!("modals.js");
 const APP_JS: &str = include_str!("app.js");
 
 fn build_index_html() -> String {
-    let app_js = [CORE_JS, I18N_JS, BOARD_JS, PAGES_JS, MODALS_JS, APP_JS].join("\n");
+    let app_js = [CORE_JS, I18N_JS, BOARD_JS, EXPERIMENTS_JS, PAGES_JS, MODALS_JS, APP_JS].join("\n");
     INDEX_HTML_SHELL
         .replace("/*__APP_CSS__*/", STYLES_CSS)
         .replace("/*__APP_JS__*/", &app_js)

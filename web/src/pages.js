@@ -90,16 +90,30 @@ function toggleAdvDropdown(e){
 }
 
 function pageFromHash(){
-  const h = (location.hash || "").replace(/^#/, "").toLowerCase();
+  const raw = (location.hash || "").replace(/^#/, "");
+  const h = raw.toLowerCase();
   if(h === "positioning") return "positioning";
   if(h === "tips") return "tips";
+  if(h === "experiment" || h.startsWith("experiment/")) return "experiment";
   return "comps";
 }
 
+function experimentSlugFromHash(){
+  const raw = (location.hash || "").replace(/^#/, "");
+  if(raw.toLowerCase().startsWith("experiment/")){
+    return raw.slice("experiment/".length).trim() || null;
+  }
+  return null;
+}
+
 function setPage(page, opts){
-  const next = (page === "positioning" || page === "tips") ? page : "comps";
-  const changed = activePage !== next;
+  const next = (page === "positioning" || page === "tips" || page === "experiment") ? page : "comps";
+  const nextExpSlug = next === "experiment"
+    ? ((opts && "slug" in opts) ? opts.slug : (opts && opts.fromHash ? experimentSlugFromHash() : null))
+    : null;
+  const changed = activePage !== next || activeExperimentSlug !== nextExpSlug;
   activePage = next;
+  activeExperimentSlug = nextExpSlug;
   closeAdvDropdown();
   if(changed){
     query = "";
@@ -107,7 +121,8 @@ function setPage(page, opts){
     if(qEl) qEl.value = "";
   }
   if(!opts || !opts.fromHash){
-    const targetHash = next === "comps" ? "" : `#${next}`;
+    const targetHash = next === "comps" ? ""
+      : (next === "experiment" && nextExpSlug ? `#experiment/${nextExpSlug}` : `#${next}`);
     if(location.hash !== targetHash){
       history.pushState(null, "", targetHash || location.pathname + location.search);
     }
@@ -117,6 +132,12 @@ function setPage(page, opts){
   if(changed) window.scrollTo({ top: 0, behavior: "instant" });
 }
 
+function openExperimentArticle(slug){
+  expDecisionTab = "keep";
+  expDecisionFilter = "ALL";
+  setPage("experiment", { slug });
+}
+
 function syncPageChrome(){
   const isComps = activePage === "comps";
   $("#grid").style.display = isComps ? "" : "none";
@@ -124,10 +145,17 @@ function syncPageChrome(){
   $("#tiers").style.display = isComps ? "" : "none";
   $("#style").style.display = isComps ? "" : "none";
   const qEl = $("#q");
+  const swEl = qEl ? qEl.closest(".search-wrap") : null;
   if(qEl){
     qEl.placeholder = activePage === "tips" ? tUI("searchTipsPh")
-      : (activePage === "positioning" ? tUI("searchPosPh") : tUI("searchPh"));
+      : (activePage === "positioning" ? tUI("searchPosPh")
+      : (activePage === "experiment" ? tUI("searchExpPh") : tUI("searchPh")));
   }
+  if(swEl){
+    swEl.style.display = (activePage === "experiment" && activeExperimentSlug) ? "none" : "";
+  }
+  const expBtn = $("#expBtn");
+  if(expBtn) expBtn.classList.toggle("active", activePage === "experiment");
   document.querySelectorAll("#advMenu .dd-item").forEach(it => {
     it.classList.toggle("active", it.dataset.page === activePage);
   });
@@ -136,6 +164,7 @@ function syncPageChrome(){
 function renderActivePage(){
   if(activePage === "positioning") renderPositioningPage();
   else if(activePage === "tips") renderGeneralTipsPage();
+  else if(activePage === "experiment") renderExperimentPage();
   else render();
 }
 
@@ -312,5 +341,86 @@ function renderCompRefChips(list){
       <span>${esc(compChipName(ch.slug, ch.name))}</span>
     </button>
   `).join("");
+}
+
+function renderExperimentPage(){
+  const articles = typeof EXPERIMENT_ARTICLES !== "undefined" ? EXPERIMENT_ARTICLES : [];
+  const pv = $("#pageView");
+  const article = activeExperimentSlug ? articles.find(a => a.slug === activeExperimentSlug) : null;
+
+  if(article){
+    const loc = lang === "vi" ? article.vi : article.en;
+    $("#status").textContent = `${tUI("expBtn")} • ${loc.title}`;
+    const viewKey = `experiment:${article.slug}`;
+    if(pv.dataset.page !== viewKey || pv.dataset.lang !== lang || !$("#pageBody")){
+      pv.dataset.page = viewKey;
+      pv.dataset.lang = lang;
+      pv.innerHTML = `
+        <div class="page-head">
+          <div style="width:100%">
+            <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+              <button type="button" class="btn" onclick="setPage('experiment', { slug: null })">${ICO.back}<span>${esc(tUI("expBackHub"))}</span></button>
+              <div class="exp-tags">${article.tags.map(tg => `<span class="exp-tag">${esc(tg)}</span>`).join("")}</div>
+              <span class="exp-meta-item">${esc(tUI("expUpdated"))}: ${esc(article.updated)} • ${esc(tUI("expReadTime")(article.readMinutes))}</span>
+            </div>
+            <h1 style="margin-top:10px">${esc(loc.title)}</h1>
+            <div class="sub" style="margin-top:6px">${esc(loc.summary)}</div>
+          </div>
+        </div>
+        <div id="pageBody">${article.renderBody(article)}</div>
+      `;
+    }
+    return;
+  }
+
+  const q = query.trim().toLowerCase();
+  const filtered = articles.filter(a => {
+    if(!q) return true;
+    const loc = lang === "vi" ? a.vi : a.en;
+    const blob = [a.slug, loc.title, loc.summary, ...(a.tags||[])].join(" ").toLowerCase();
+    return blob.includes(q);
+  });
+  $("#status").textContent = tUI("expCount")(filtered.length, articles.length);
+
+  if(pv.dataset.page !== "experiment" || pv.dataset.lang !== lang || !$("#pageBody")){
+    pv.dataset.page = "experiment";
+    pv.dataset.lang = lang;
+    pv.innerHTML = `
+      <div class="page-head">
+        <div>
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+            <button type="button" class="btn" onclick="setPage('comps')">${ICO.back}<span>${esc(tUI("backToComps"))}</span></button>
+            <h1>${esc(tUI("expHubTitle"))}</h1>
+          </div>
+          <div class="sub" style="margin-top:6px">${esc(tUI("expHubSub"))}</div>
+        </div>
+      </div>
+      <div id="pageBody"></div>
+    `;
+  }
+
+  $("#pageBody").innerHTML = filtered.length
+    ? `<div class="exp-hub-grid">${filtered.map(a => {
+        const loc = lang === "vi" ? a.vi : a.en;
+        return `
+          <article class="exp-hub-card" onclick="openExperimentArticle('${esc(a.slug)}')">
+            <div class="exp-hub-card-top">
+              <div class="exp-hub-icons">
+                ${a.coverIcon ? `<img class="exp-hub-ico" src="${esc(a.coverIcon)}" alt="" loading="lazy">` : ""}
+                ${a.secondaryIcon ? `<img class="exp-hub-ico exp-hub-ico-sub" src="${esc(a.secondaryIcon)}" alt="" loading="lazy">` : ""}
+              </div>
+              <div class="exp-tags">${a.tags.map(tg => `<span class="exp-tag">${esc(tg)}</span>`).join("")}</div>
+            </div>
+            <h2 class="exp-hub-title">${esc(loc.title)}</h2>
+            <p class="exp-hub-summary">${esc(loc.summary)}</p>
+            <div class="exp-hub-foot">
+              <span>${esc(tUI("expUpdated"))}: ${esc(a.updated)}</span>
+              <span>•</span>
+              <span>${esc(tUI("expReadTime")(a.readMinutes))}</span>
+              <span class="exp-hub-cta">${lang === "vi" ? "Đọc bài" : "Read"} ${ICO.chev}</span>
+            </div>
+          </article>`;
+      }).join("")}</div>`
+    : `<div class="empty">${esc(tUI("expEmpty"))}</div>`;
 }
 

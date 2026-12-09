@@ -2,6 +2,7 @@ const $ = s => document.querySelector(s);
 let ALL_COMPS = [];
 let POS_DATA = { patterns: [], live_tips: [], general_tips: [] };
 let activePage = "comps";
+let activeExperimentSlug = null;
 let activeTier = "ALL";
 let activeStyle = "ALL";
 let activeTipType = "ALL";

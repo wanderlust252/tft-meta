@@ -23,6 +23,10 @@ function syncLangUI(){
   document.documentElement.lang = lang;
   const rl = $("#reloadLbl");
   if(rl) rl.textContent = tUI("reload");
+  const el = $("#expBtnLbl");
+  if(el) el.textContent = tUI("expBtn");
+  const ec = $("#expCnt");
+  if(ec && typeof EXPERIMENT_ARTICLES !== "undefined") ec.textContent = EXPERIMENT_ARTICLES.length;
   const al = $("#advBtnLbl");
   if(al) al.textContent = tUI("advBtn");
   const dpt = $("#ddPosTitle"); if(dpt) dpt.textContent = tUI("ddPosTitle");
@@ -48,6 +52,7 @@ async function setLang(next){
 async function loadData(){
   const t0 = performance.now();
   activePage = pageFromHash();
+  activeExperimentSlug = activePage === "experiment" ? experimentSlugFromHash() : null;
   syncLangUI();
   if(lang === "vi") await ensureViData();
   let [res, pRes] = await Promise.all([
@@ -81,6 +86,7 @@ async function loadData(){
 }
 
 $("#brandHome").addEventListener("click", ()=>setPage("comps"));
+$("#expBtn").addEventListener("click", ()=>setPage("experiment", { slug: null }));
 $("#advBtn").addEventListener("click", toggleAdvDropdown);
 $("#advMenu").addEventListener("click", e=>{
   const item = e.target.closest(".dd-item[data-page]");

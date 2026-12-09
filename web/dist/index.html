@@ -479,6 +479,163 @@ main{
   .it-ico{width:15px;height:15px}
 }
 
+/* Experiment Hub & Interactive Articles */
+.btn-exp{
+  background:linear-gradient(135deg,rgba(16,185,129,.16),rgba(56,189,248,.16));
+  border-color:rgba(52,211,153,.42);color:#d1fae5;font-weight:700;
+}
+.btn-exp:hover,.btn-exp.active{
+  border-color:#34d399;color:#fff;box-shadow:0 4px 16px rgba(52,211,153,.26);
+}
+.btn-exp.active{background:linear-gradient(135deg,rgba(16,185,129,.3),rgba(56,189,248,.28))}
+.exp-hub-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(min(380px,100%),1fr));gap:14px;
+}
+.exp-hub-card{
+  background:var(--card);border:1px solid var(--border);border-radius:16px;
+  padding:16px 18px;display:flex;flex-direction:column;gap:10px;cursor:pointer;
+  transition:border-color .18s,transform .18s,box-shadow .18s;
+}
+.exp-hub-card:hover{
+  border-color:rgba(52,211,153,.55);transform:translateY(-2px);
+  box-shadow:0 14px 30px -12px rgba(0,0,0,.65);
+}
+.exp-hub-card-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.exp-hub-icons{display:flex;align-items:center}
+.exp-hub-ico{width:42px;height:42px;border-radius:10px;object-fit:cover;border:2px solid var(--c2);background:var(--bg2)}
+.exp-hub-ico-sub{width:34px;height:34px;margin-left:-10px;border-color:var(--c7)}
+.exp-tags{display:flex;gap:6px;flex-wrap:wrap}
+.exp-tag{
+  font-size:10.5px;font-weight:800;letter-spacing:.3px;text-transform:uppercase;
+  padding:2px 8px;border-radius:99px;background:rgba(52,211,153,.14);color:#6ee7b7;
+  border:1px solid rgba(52,211,153,.35);
+}
+.exp-hub-title{font-size:16.5px;font-weight:800;line-height:1.35;color:var(--text)}
+.exp-hub-summary{
+  font-size:13px;color:var(--muted);line-height:1.5;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+}
+.exp-hub-foot{
+  display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--muted);
+  margin-top:auto;padding-top:6px;border-top:1px solid var(--border);
+}
+.exp-hub-cta{margin-left:auto;color:#6ee7b7;font-weight:700;display:inline-flex;align-items:center;gap:3px}
+.exp-meta-item{font-size:12px;color:var(--muted)}
+
+.exp-article-stack{display:flex;flex-direction:column;gap:20px}
+.exp-section{
+  background:var(--card);border:1px solid var(--border);border-radius:16px;
+  padding:18px 20px;display:flex;flex-direction:column;gap:14px;
+}
+.exp-sec-head h2{font-size:17px;font-weight:800;margin:0}
+.exp-muted{font-size:12.8px;color:var(--muted);line-height:1.5}
+.exp-hero-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:14px}
+.exp-pillar-card{
+  background:var(--bg2);border:1px solid var(--border);border-radius:14px;
+  padding:14px 16px;display:flex;flex-direction:column;gap:10px;
+}
+.exp-pillar-top{display:flex;align-items:center;gap:12px}
+.exp-pillar-ico{width:48px;height:48px;border-radius:12px;object-fit:cover;border:2px solid var(--border-hi);background:var(--card)}
+.exp-pillar-ico.cost-2{border-color:var(--c2)}
+.exp-pillar-kicker{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.35px;color:#6ee7b7}
+.exp-pillar-top h2{font-size:16px;font-weight:800;margin:2px 0 0;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.exp-cost-tag{font-size:11.5px;font-weight:600;color:var(--muted)}
+.exp-stat-pills{display:flex;flex-wrap:wrap;gap:6px}
+.exp-stat-pills>span{
+  font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:8px;
+  background:rgba(148,163,184,.1);border:1px solid var(--border);color:#e2e8f0;
+  display:inline-flex;align-items:center;gap:5px;
+}
+.exp-stat-pills .exp-plat-pill{background:rgba(56,189,248,.14);border-color:rgba(56,189,248,.4);color:#7dd3fc}
+.exp-stat-pills .exp-sona-pill{background:rgba(244,114,182,.14);border-color:rgba(244,114,182,.42);color:#f9a8d4}
+.exp-sona-pill img{width:16px;height:16px;border-radius:4px;object-fit:cover}
+
+.exp-calc-box{
+  background:linear-gradient(135deg,rgba(15,23,42,.9),rgba(17,24,39,.9));
+  border:1px solid rgba(56,189,248,.28);border-radius:14px;padding:14px 16px;
+  display:flex;flex-direction:column;gap:12px;
+}
+.exp-calc-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.exp-calc-title{font-size:14.5px;font-weight:800;color:#e0f2fe}
+.exp-gold-pills{display:flex;gap:5px;flex-wrap:wrap}
+.exp-gold-pill{padding:4px 9px;font-size:11.5px}
+.exp-calc-controls{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.exp-calc-controls input[type=range]{flex:1 1 240px;accent-color:#38bdf8;cursor:pointer}
+.exp-calc-metrics{display:flex;gap:10px;flex-wrap:wrap}
+.exp-metric{
+  background:var(--bg2);border:1px solid var(--border);border-radius:10px;
+  padding:7px 12px;display:flex;flex-direction:column;gap:2px;min-width:98px;
+}
+.exp-metric span{font-size:11px;color:var(--muted)}
+.exp-metric strong{font-size:17px;font-weight:900;color:var(--text)}
+.exp-metric strong.accent{color:#38bdf8}
+.exp-metric strong.plat{color:#6ee7b7}
+.exp-bar-wrap{display:flex;flex-direction:column;gap:5px}
+.exp-bar-track{height:9px;background:rgba(148,163,184,.16);border-radius:99px;overflow:hidden}
+.exp-bar-fill{height:100%;background:linear-gradient(90deg,#38bdf8,#34d399);border-radius:99px;transition:width .18s ease}
+.exp-bar-labels{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);gap:8px;flex-wrap:wrap}
+
+.exp-tree-controls{display:flex;flex-direction:column;gap:10px}
+.exp-mode-tabs{display:flex;gap:8px;flex-wrap:wrap}
+.exp-tab-btn{font-size:12.5px;padding:8px 13px}
+.exp-comp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(440px,100%),1fr));gap:12px}
+.exp-comp-card{
+  background:var(--bg2);border:1px solid var(--border);border-radius:14px;
+  padding:14px 16px;display:flex;flex-direction:column;gap:10px;
+}
+.exp-comp-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.exp-comp-head h3{font-size:15.5px;font-weight:800;margin:4px 0 0}
+.exp-comp-badge{
+  display:inline-block;font-size:10.5px;font-weight:800;padding:2px 8px;border-radius:99px;
+  text-transform:uppercase;letter-spacing:.3px;
+}
+.exp-cat-ad{background:rgba(249,115,22,.16);color:#fdba74;border:1px solid rgba(249,115,22,.4)}
+.exp-cat-ap{background:rgba(56,189,248,.16);color:#7dd3fc;border:1px solid rgba(56,189,248,.4)}
+.exp-cat-hybrid{background:rgba(168,85,247,.16);color:#d8b4fe;border:1px solid rgba(168,85,247,.4)}
+.exp-cat-cap{background:rgba(244,114,182,.16);color:#f9a8d4;border:1px solid rgba(244,114,182,.42)}
+.exp-comp-traits{font-size:12px;color:#93c5fd;font-weight:600}
+.exp-u-row{display:flex;flex-wrap:wrap;gap:6px}
+.exp-u{display:flex;flex-direction:column;align-items:center;gap:3px;width:48px}
+.exp-u img{width:38px;height:38px;border-radius:8px;object-fit:cover;border:2px solid var(--border-hi);background:var(--card)}
+.exp-u img.cost-1{border-color:var(--c1)}
+.exp-u img.cost-2{border-color:var(--c2)}
+.exp-u img.cost-3{border-color:var(--c3)}
+.exp-u img.cost-4{border-color:var(--c4)}
+.exp-u img.cost-5{border-color:var(--c5)}
+.exp-u img.cost-7{border-color:var(--c7)}
+.exp-u span{font-size:10px;color:var(--muted);text-align:center;line-height:1.15;max-width:48px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.exp-it-row{display:flex;flex-wrap:wrap;gap:6px}
+.exp-it{
+  display:inline-flex;align-items:center;gap:5px;font-size:11.5px;color:#e2e8f0;
+  background:rgba(148,163,184,.1);border:1px solid var(--border);border-radius:7px;padding:3px 7px;
+}
+.exp-it img{width:18px;height:18px;border-radius:4px;object-fit:cover}
+.exp-comp-warn{
+  display:flex;align-items:flex-start;gap:7px;font-size:12px;line-height:1.45;
+  color:#fde68a;background:rgba(234,179,8,.08);border:1px solid rgba(234,179,8,.28);
+  border-radius:9px;padding:8px 10px;margin-top:auto;
+}
+.exp-comp-warn svg{color:#fbbf24;margin-top:2px}
+
+.exp-timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:12px}
+.exp-step{
+  background:var(--bg2);border:1px solid var(--border);border-radius:14px;
+  padding:14px 15px;display:flex;flex-direction:column;gap:6px;position:relative;
+}
+.exp-step-num{
+  width:24px;height:24px;border-radius:99px;background:rgba(56,189,248,.18);color:#38bdf8;
+  border:1px solid rgba(56,189,248,.4);font-size:12px;font-weight:800;
+  display:flex;align-items:center;justify-content:center;
+}
+.exp-step-stage{font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.3px;color:#6ee7b7}
+.exp-step h3{font-size:14.5px;font-weight:800;margin:0}
+.exp-step p{font-size:12.5px;color:var(--muted);line-height:1.5}
+
+@media(max-width:640px){
+  .exp-section{padding:14px 12px}
+  .exp-comp-head{flex-wrap:wrap}
+}
+
 </style>
 </head>
 <body>
@@ -497,6 +654,11 @@ main{
       <button class="pill active" data-tier="ALL">All</button>
     </div>
     <select id="style"><option value="ALL">All Styles</option></select>
+    <button type="button" class="btn btn-exp" id="expBtn">
+      <svg class="ico" viewBox="0 0 24 24"><path d="M9 3h6"/><path d="M10 3v6l-5.2 9.1A2 2 0 0 0 6.5 21h11a2 2 0 0 0 1.7-2.9L14 9V3"/><path d="M7.5 15h9"/></svg>
+      <span id="expBtnLbl">Experiment</span>
+      <span class="pos-cnt" id="expCnt">1</span>
+    </button>
     <div class="dropdown" id="advDrop">
       <button type="button" class="btn btn-pos" id="advBtn" aria-haspopup="menu" aria-expanded="false">
         <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/></svg>
@@ -547,6 +709,7 @@ const $ = s => document.querySelector(s);
 let ALL_COMPS = [];
 let POS_DATA = { patterns: [], live_tips: [], general_tips: [] };
 let activePage = "comps";
+let activeExperimentSlug = null;
 let activeTier = "ALL";
 let activeStyle = "ALL";
 let activeTipType = "ALL";
@@ -636,6 +799,15 @@ const I18N = {
     ddGenTitle: "General Tips",
     ddGenSub: "All DataTFT tricks: items, augments, units…",
     backToComps: "Back to Comps",
+    expBtn: "Experiment",
+    expHubTitle: "Experiment Lab — Deep-Dive Playbooks & Tech",
+    expHubSub: "Interactive Set 19 strategy articles, econ engines, decision trees & tempo guides",
+    searchExpPh: "Search experiments, tech, champions…",
+    expBackHub: "Back to Experiment",
+    expReadTime: m => `${m} min read`,
+    expUpdated: "Updated",
+    expEmpty: "No matching experiments found.",
+    expCount: (n, t) => `${n} / ${t} articles`,
     genTipsTitle: "General Tips & Set 19 Interactions (DataTFT)",
     genTipsSub: "Live mechanics, bugfixes, item/augment interactions & comp synergies",
     searchTipsPh: "Search tips, units, items, augments…",
@@ -725,6 +897,15 @@ const I18N = {
     ddGenTitle: "Mẹo Nói Chung",
     ddGenSub: "Toàn bộ mẹo DataTFT: đồ, lõi, tướng, tộc/hệ…",
     backToComps: "Quay lại Đội hình",
+    expBtn: "Experiment",
+    expHubTitle: "Experiment Lab — Cẩm Nang Chuyên Sâu & Tech",
+    expHubSub: "Bài viết chiến thuật Set 19 tương tác: động cơ in tiền, cây quyết định xoay bài & nhịp độ thực chiến",
+    searchExpPh: "Tìm bài viết, tech, tướng, cơ chế…",
+    expBackHub: "Quay lại Experiment",
+    expReadTime: m => `${m} phút đọc`,
+    expUpdated: "Cập nhật",
+    expEmpty: "Không tìm thấy bài viết phù hợp.",
+    expCount: (n, t) => `${n} / ${t} bài viết`,
     genTipsTitle: "Mẹo Nói Chung & Tương Tác Mùa 19 (DataTFT)",
     genTipsSub: "Tổng hợp mẹo tương tác trang bị, lõi nâng cấp, tướng, tộc/hệ & sửa lỗi thực chiến",
     searchTipsPh: "Tìm mẹo, tướng, trang bị, lõi…",
@@ -1089,6 +1270,517 @@ function renderTacticalBoard(pat, mirrored){
 }
 
 
+/* Extensible Experiment Blog Hub Registry & Custom Interactive Article Renderers */
+
+const EXP_UNITS = {
+  Illaoi: { name: "Illaoi", cost: 2, icon: "/assets/champions/da_illaoi19.png" },
+  Sona: { name: "Sona", cost: 7, icon: "/assets/champions/da_sona19.png" },
+  Gnar: { name: "Gnar", cost: 1, icon: "/assets/champions/da_gnar19.png" },
+  Olaf: { name: "Olaf", cost: 1, icon: "/assets/champions/da_olaf19.png" },
+  Braum: { name: "Braum", cost: 3, icon: "/assets/champions/da_braum19.png" },
+  Draven: { name: "Draven", cost: 3, icon: "/assets/champions/da_draven19.png" },
+  Yorick: { name: "Yorick", cost: 4, icon: "/assets/champions/da_yorick19.png" },
+  Vayne: { name: "Vayne", cost: 4, icon: "/assets/champions/da_vayne19.png" },
+  Zac: { name: "Zac", cost: 4, icon: "/assets/champions/da_zac19.png" },
+  Pyke: { name: "Pyke", cost: 5, icon: "/assets/champions/da_pyke19.png" },
+  Yuumi: { name: "Yuumi", cost: 4, icon: "/assets/champions/da_yuumi19.png" },
+  Swain: { name: "Swain", cost: 3, icon: "/assets/champions/da_swain19.png" },
+  Galio: { name: "Galio", cost: 3, icon: "/assets/champions/da_galio19.png" },
+  Lucian: { name: "Lucian", cost: 3, icon: "/assets/champions/da_lucian19.png" },
+  Nunu: { name: "Nunu & Willump", cost: 2, icon: "/assets/champions/da_nunu19.png" },
+  Mel: { name: "Mel", cost: 4, icon: "/assets/champions/da_mel19.png" },
+  Rell: { name: "Rell", cost: 1, icon: "/assets/champions/da_rell19.png" },
+  Taric: { name: "Taric", cost: 1, icon: "/assets/champions/da_taric19.png" },
+  Zoe: { name: "Zoe", cost: 1, icon: "/assets/champions/da_zoe19.png" },
+  Renekton: { name: "Renekton", cost: 2, icon: "/assets/champions/da_renekton19.png" },
+  Graves: { name: "Graves", cost: 4, icon: "/assets/champions/da_graves19.png" },
+  Taliyah: { name: "Taliyah", cost: 5, icon: "/assets/champions/da_taliyah19.png" },
+  TwistedFate: { name: "Twisted Fate", cost: 5, icon: "/assets/champions/da_twistedfate19.png" },
+  Jax: { name: "Jax", cost: 2, icon: "/assets/champions/da_jax19.png" },
+  Kayle: { name: "Kayle", cost: 4, icon: "/assets/champions/da_kayle19.png" },
+  Vi: { name: "Vi", cost: 5, icon: "/assets/champions/da_vi19.png" },
+  Annie: { name: "Annie", cost: 2, icon: "/assets/champions/da_annie19.png" },
+  Bard: { name: "Bard", cost: 3, icon: "/assets/champions/da_bard19.png" },
+  Locke: { name: "Locke", cost: 4, icon: "/assets/champions/da_locke19.png" },
+  Alistar: { name: "Alistar", cost: 4, icon: "/assets/champions/da_alistar19.png" },
+  Aurora: { name: "Aurora", cost: 4, icon: "/assets/champions/da_aurora19.png" },
+  KSante: { name: "K'Sante", cost: 3, icon: "/assets/champions/da_ksante19.png" },
+  Malzahar: { name: "Malzahar", cost: 3, icon: "/assets/champions/da_malzahar19.png" },
+  Viego: { name: "Viego", cost: 3, icon: "/assets/champions/da_viego19.png" },
+  Leona: { name: "Leona", cost: 4, icon: "/assets/champions/da_leona19.png" },
+  Yone: { name: "Yone", cost: 4, icon: "/assets/champions/da_yone19.png" },
+  Ahri: { name: "Ahri", cost: 4, icon: "/assets/champions/da_ahri19.png" },
+  Alune: { name: "Alune", cost: 4, icon: "/assets/champions/da_alune19.png" },
+  Garen: { name: "Garen", cost: 4, icon: "/assets/champions/da_garen19.png" },
+  DrMundo: { name: "Dr. Mundo", cost: 5, icon: "/assets/champions/da_drmundo19.png" },
+  Jinx: { name: "Jinx", cost: 4, icon: "/assets/champions/da_jinx19.png" },
+  Smeech: { name: "Smeech", cost: 7, icon: "/assets/champions/da_smeech19.png" },
+  Rakan: { name: "Rakan", cost: 7, icon: "/assets/champions/da_rakan19.png" }
+};
+
+const EXP_ITEMS = {
+  Guinsoo: { name: "Guinsoo's Rageblade", icon: "/assets/items/da_guinsoosrageblade.png" },
+  LastWhisper: { name: "Last Whisper", icon: "/assets/items/da_lastwhisper.png" },
+  Evenshroud: { name: "Evenshroud", icon: "/assets/items/da_evenshroud.png" },
+  Sunfire: { name: "Sunfire Cape", icon: "/assets/items/da_sunfirecape.png" },
+  RedBuff: { name: "Red Buff", icon: "/assets/items/da_redbuff.png" },
+  Shojin: { name: "Spear of Shojin", icon: "/assets/items/da_spearofshojin.png" },
+  JG: { name: "Jeweled Gauntlet", icon: "/assets/items/da_jeweledgauntlet.png" },
+  Ionic: { name: "Ionic Spark", icon: "/assets/items/da_ionicspark.png" },
+  VoidStaff: { name: "Void Staff", icon: "/assets/items/da_voidstaff.png" },
+  Gargoyle: { name: "Gargoyle Stoneplate", icon: "/assets/items/da_gargoylestoneplate.png" },
+  Warmog: { name: "Warmog's Armor", icon: "/assets/items/da_warmogsarmor.png" },
+  SpiritVisage: { name: "Spirit Visage", icon: "/assets/items/da_spiritvisage.png" }
+};
+
+const ILLBEATS_DECISION_COMPS = [
+  // TAB 1: Keep Illaoi 3*
+  {
+    tab: "keep",
+    cat: "ad",
+    name: "AD Juggs (Vayne)",
+    badge_en: "AD / Guinsoo (Vayne + Zac + Pyke)",
+    badge_vi: "AD / Cuồng Đao (Vayne + Zac + Pyke)",
+    code: "024024473F63FA43F437442420405000TFTSet19",
+    units: ["Gnar", "Olaf", "Braum", "Draven", "Yorick", "Vayne", "Zac", "Pyke", "Illaoi"],
+    items: ["Guinsoo", "LastWhisper", "Sunfire", "RedBuff"],
+    traits_en: "4 Juggernaut + 3 Illbeats + 3 Rock + 3 Trickshot + 3 Pentakill",
+    traits_vi: "4 Juggernaut + 3 Illbeats + 3 Rock + 3 Trickshot + 3 Pentakill",
+    warn_en: "No innate Burn or Sunder: MUST slam Sunfire/Red Buff + Last Whisper/Evenshroud.",
+    warn_vi: "Thiếu Burn & Sunder nội tại: BẮT BUỘC ghép Giáp Lửa/Bùa Đỏ + Cung Xanh/Giáp Vai."
+  },
+  {
+    tab: "keep",
+    cat: "ap",
+    name: "Illbeats Yuumi / Mel Jazz",
+    badge_en: "AP / Mana (Yuumi + Mel)",
+    badge_vi: "Phép / Mana (Yuumi + Mel)",
+    code: "0240544142D40041541E4193F6422000TFTSet19",
+    units: ["Illaoi", "Yuumi", "Swain", "Galio", "Lucian", "Nunu", "Mel", "Braum", "Rell"],
+    items: ["Shojin", "JG", "Ionic", "Sunfire"],
+    traits_en: "100% Base Unlocked • 4 Frontman + 3 Illbeats + 2 R&B",
+    traits_vi: "100% Mở sẵn • 4 Frontman + 3 Illbeats + 2 R&B",
+    warn_en: "Yuumi has Flat Shred (0/20 Mana); still pair % Shred (Ionic/Void) + Burn for late-game tanks.",
+    warn_vi: "Yuumi có Trừ Kháng Phẳng (0/20 Mana); vẫn nên kẹp % Shred (Nỏ Sét/Trượng Hư Vô) + Giáp Lửa."
+  },
+  {
+    tab: "keep",
+    cat: "hybrid",
+    name: "Beach Beats",
+    badge_en: "Fighter / Hybrid (Graves + Taliyah)",
+    badge_vi: "Đấu sĩ / Hybrid (Graves + Taliyah)",
+    code: "0243044542440544944244142042F000TFTSet19",
+    units: ["Taric", "Zoe", "Renekton", "Illaoi", "Graves", "Zac", "Yuumi", "Pyke", "Taliyah"],
+    items: ["Guinsoo", "JG", "Sunfire", "Evenshroud"],
+    traits_en: "2 Juggernaut + 2 Frontman + 2 Illbeats + 2 Renegade + 2 Encore",
+    traits_vi: "2 Juggernaut + 2 Frontman + 2 Illbeats + 2 Renegade + 2 Encore",
+    warn_en: "Unlock Taliyah by placing 1 unit of each cost (1–5G) in Beach Pop hexes; add Burn + Sunder.",
+    warn_vi: "Mở Taliyah bằng cách đặt 1 tướng mỗi giá 1–5G vào ô Beach Pop; nhớ ghép Burn + Sunder."
+  },
+  // TAB 2: Illaoi as Econ Bridge (Sell/Pivot Late)
+  {
+    tab: "pivot",
+    cat: "ad",
+    name: "AD Juggs (Vayne — Twisted Fate)",
+    badge_en: "AD / Guinsoo • Pivot TF (5G)",
+    badge_vi: "AD / Cuồng Đao • Bản Twisted Fate",
+    code: "024024473F63FA43F437442420435000TFTSet19",
+    units: ["Gnar", "Olaf", "Braum", "Draven", "Yorick", "Vayne", "Zac", "Pyke", "TwistedFate"],
+    items: ["Guinsoo", "LastWhisper", "Evenshroud"],
+    traits_en: "4 Trickshot + 4 Juggernaut + 3 Pentakill + 3 Rock + 1 Tango (Innate Burn!)",
+    traits_vi: "4 Trickshot + 4 Juggernaut + 3 Pentakill + 3 Rock + 1 Tango (Có sẵn Burn!)",
+    warn_en: "Tango provides innate Burn (skip Sunfire/Red Buff); still build Last Whisper/Evenshroud.",
+    warn_vi: "Tango có sẵn Thiêu Đốt (bỏ qua Giáp Lửa/Bùa Đỏ); vẫn bắt buộc ghép Cung Xanh/Giáp Vai."
+  },
+  {
+    tab: "pivot",
+    cat: "ad",
+    name: "Vayne Graves",
+    badge_en: "AD / Guinsoo • Fast 8 Standard",
+    badge_vi: "AD / Cuồng Đao • Vayne Graves",
+    code: "0240243743044243F449420447000000TFTSet19",
+    units: ["Olaf", "Taric", "Gnar", "Vayne", "Zac", "Graves", "Yorick", "Pyke"],
+    items: ["Guinsoo", "LastWhisper", "Sunfire"],
+    traits_en: "4 Juggernaut + 3 Rock + 2 Trickshot + 2 Beach Pop + 2 Renegade",
+    traits_vi: "4 Juggernaut + 3 Rock + 2 Trickshot + 2 Beach Pop + 2 Renegade",
+    warn_en: "Pivot here if you natural Graves 2★ on Stage 4 instead of rolling Illaoi 3★.",
+    warn_vi: "Xoay sang khung này nếu ra Graves 2★ sớm ở Stage 4 thay vì cố giữ Illaoi 3★."
+  },
+  {
+    tab: "pivot",
+    cat: "ap",
+    name: "AP Juggs (Kayle)",
+    badge_en: "AP + Guinsoo (Zac + Kayle)",
+    badge_vi: "AP + Cuồng Đao (Zac + Kayle)",
+    code: "024073F643F40D4424383F0447000000TFTSet19",
+    units: ["Jax", "Braum", "Yorick", "Kayle", "Zac", "Vi", "Annie", "Olaf"],
+    items: ["Guinsoo", "JG", "Ionic", "VoidStaff"],
+    traits_en: "6 Juggernaut + 3 Pentakill + 2 EDM + 2 Swiftstriker",
+    traits_vi: "6 Juggernaut + 3 Pentakill + 2 EDM + 2 Swiftstriker",
+    warn_en: "Annie (2G) provides innate Burn — position her row 2 / off-center so she casts before dying!",
+    warn_vi: "Annie (2G) có sẵn Burn — xếp hàng 2 / lệch cạnh Tank chính để kịp tung chiêu; ghép thêm % Shred."
+  },
+  {
+    tab: "pivot",
+    cat: "ap",
+    name: "Backstage Access",
+    badge_en: "Pure AP / Mana",
+    badge_vi: "AP / Mana Thuần",
+    code: "023F44144193ED3F342040042D000000TFTSet19",
+    units: ["Bard", "Locke", "Mel", "Alistar", "Aurora", "Pyke", "Galio", "Swain"],
+    items: ["Shojin", "JG", "Ionic", "Sunfire"],
+    traits_en: "3 Rock + 2 Jazz + 2 Swiftstriker + 2 Arcanist + 2 Renegade + 2 Frontman",
+    traits_vi: "3 Rock + 2 Jazz + 2 Swiftstriker + 2 Arcanist + 2 Renegade + 2 Frontman",
+    warn_en: "Unlock Alistar at Lv7+ with Chain Vest on a Caster/Marksman; add Burn + % Shred.",
+    warn_vi: "Mở Alistar ở Lv7+ bằng Giáp Lưới trên Caster/Marksman; bổ sung Burn + % Shred."
+  },
+  {
+    tab: "pivot",
+    cat: "ap",
+    name: "Ahri Alune",
+    badge_en: "AP / Mana (Prodigy)",
+    badge_vi: "AP / Mana (Prodigy)",
+    code: "0241141843941243E3E93EE401000000TFTSet19",
+    units: ["K'Sante", "Malzahar", "Viego", "Leona", "Yone", "Ahri", "Alune", "Garen"].map(n => n === "K'Sante" ? "KSante" : n),
+    items: ["Shojin", "JG", "Sunfire"],
+    traits_en: "3 Heartsteel + 2 Prodigy + 2 Bodyguard + 2 Slayer + 2 Choreographer",
+    traits_vi: "3 Heartsteel + 2 Prodigy + 2 Bodyguard + 2 Slayer + 2 Choreographer",
+    warn_en: "Malzahar & Leona provide Shred; unlock Alune by fielding 4 unique Heartsteel/Prodigy at Lv7+.",
+    warn_vi: "Malzahar & Leona có sẵn Shred; mở Alune bằng 4 tướng Heartsteel/Prodigy ở Lv7+."
+  },
+  {
+    tab: "pivot",
+    cat: "cap",
+    name: "Goth Baddie",
+    badge_en: "Rich Cap (Lv 9 • Jinx + Smeech)",
+    badge_vi: "Giàu Tột Đỉnh (Lv 9 • Jinx + Smeech)",
+    code: "024073F44004124383FB41E44342A000TFTSet19",
+    units: ["Jax", "Alistar", "Galio", "Leona", "Vi", "DrMundo", "Nunu", "Jinx", "Smeech"],
+    items: ["Guinsoo", "LastWhisper", "Sunfire", "Gargoyle"],
+    traits_en: "High-Econ Lv9 Cap • Heavy Frontline + Smeech (7G)",
+    traits_vi: "Khung Lv9 Siêu Giàu • Dàn Chắn Cứng + Smeech (7G)",
+    warn_en: "Requires 9 non-unique traits active at Lv9+ to unlock Smeech (use Emblem/temp units for 1 round).",
+    warn_vi: "Mở Smeech (7G) ở Lv9+ bằng 9 hệ thường (dùng Ấn hoặc mượn tướng kích đủ 9 hệ 1 round)."
+  },
+  {
+    tab: "pivot",
+    cat: "cap",
+    name: "Sona Max Cap",
+    badge_en: "Ultra Cap (Lv 10 • Sona + Rakan + Smeech)",
+    badge_vi: "Trần Tối Thượng (Lv 10 • Sona + Rakan + Smeech)",
+    code: "0240041142D4014194123FB42A44842CTFTSet19",
+    units: ["Galio", "KSante", "Swain", "Garen", "Mel", "Leona", "DrMundo", "Smeech", "Rakan", "Sona"],
+    items: ["Shojin", "JG", "Ionic", "Warmog"],
+    traits_en: "Lv10 Exodia • 20 Collab Inspired (Sona) + 9 Traits (Smeech) + Win 4 / Lose 3 (Rakan)",
+    traits_vi: "Exodia Cấp 10 • Sona (20 Collab Inspired) + Smeech (9 hệ thường) + Rakan (Win 4 / Lose 3 Lv8+)",
+    warn_en: "Sona unlocks at Lv10+ after 20 Collab Inspired triggers; Smeech needs 9 non-unique traits at Lv9+; Rakan needs 4W/3L streak at Lv8+.",
+    warn_vi: "Mở Sona ở Lv10+ sau 20 lần Collab Inspired; Smeech cần 9 hệ thường ở Lv9+; Rakan cần thắng 4 / thua 3 ở Lv8+."
+  }
+];
+
+let expIllaoiGold = 70;
+let expDecisionTab = "keep";
+let expDecisionFilter = "ALL";
+
+function expCalcFame(gold){
+  const g = Math.max(0, Math.min(70, Number(gold) || 0));
+  const perCast = 2 + Math.floor(g / 10);
+  const casts = Math.ceil(185 / perCast);
+  return { gold: g, perCast, casts };
+}
+
+function expSetGold(val){
+  expIllaoiGold = Math.max(0, Math.min(70, Number(val) || 0));
+  const res = expCalcFame(expIllaoiGold);
+  const slider = $("#expGoldSlider");
+  if(slider && Number(slider.value) !== res.gold) slider.value = res.gold;
+  const gEl = $("#expGoldVal");
+  if(gEl) gEl.textContent = `${res.gold}g`;
+  const fEl = $("#expFamePerCast");
+  if(fEl) fEl.textContent = `+${res.perCast}`;
+  const cEl = $("#expCastsNeeded");
+  if(cEl) cEl.textContent = `${res.casts}`;
+  const barEl = $("#expFameBar");
+  if(barEl) barEl.style.width = `${Math.round((res.perCast / 9) * 100)}%`;
+  document.querySelectorAll(".exp-gold-pill").forEach(b => {
+    b.classList.toggle("active", Number(b.dataset.gold) === res.gold);
+  });
+}
+
+function renderIllbeatsDecisionCards(){
+  const list = ILLBEATS_DECISION_COMPS.filter(c => {
+    if(c.tab !== expDecisionTab) return false;
+    if(expDecisionFilter !== "ALL" && c.cat !== expDecisionFilter) return false;
+    return true;
+  });
+  if(!list.length){
+    return `<div class="empty">${esc(tUI("expEmpty"))}</div>`;
+  }
+  return list.map(c => {
+    const badge = lang === "vi" ? c.badge_vi : c.badge_en;
+    const traits = lang === "vi" ? c.traits_vi : c.traits_en;
+    const warn = lang === "vi" ? c.warn_vi : c.warn_en;
+    const unitsHtml = c.units.map(k => {
+      const u = EXP_UNITS[k];
+      if(!u) return "";
+      const nm = tEnt("champions", u.name);
+      return `<div class="exp-u" title="${esc(nm)} (${u.cost}G)">
+        <img class="cost-${u.cost}" src="${esc(u.icon)}" alt="${esc(nm)}" loading="lazy" decoding="async">
+        <span>${esc(nm)}</span>
+      </div>`;
+    }).join("");
+    const itemsHtml = c.items.map(k => {
+      const it = EXP_ITEMS[k];
+      if(!it) return "";
+      const nm = tEnt("items", it.name);
+      return `<span class="exp-it" title="${esc(nm)}"><img src="${esc(it.icon)}" alt="${esc(nm)}" loading="lazy"><span>${esc(nm)}</span></span>`;
+    }).join("");
+    return `
+      <article class="exp-comp-card">
+        <div class="exp-comp-head">
+          <div>
+            <span class="exp-comp-badge exp-cat-${esc(c.cat)}">${esc(badge)}</span>
+            <h3>${esc(c.name)}</h3>
+          </div>
+          <button type="button" class="btn btn-primary" onclick="copyCode('${esc(c.code)}', this)">
+            ${ICO.copy}<span>${esc(tUI("copyCode"))}</span>
+          </button>
+        </div>
+        <div class="exp-comp-traits">${esc(traits)}</div>
+        <div class="exp-u-row">${unitsHtml}</div>
+        <div class="exp-it-row">${itemsHtml}</div>
+        <div class="exp-comp-warn">${ICO.warn}<span>${esc(warn)}</span></div>
+      </article>`;
+  }).join("");
+}
+
+function expSetDecisionTab(tab){
+  if(expDecisionTab === tab) return;
+  expDecisionTab = tab;
+  expDecisionFilter = "ALL";
+  document.querySelectorAll(".exp-tab-btn").forEach(b => b.classList.toggle("active", b.dataset.exptab === tab));
+  document.querySelectorAll(".exp-filter-pill").forEach(b => b.classList.toggle("active", b.dataset.expcat === "ALL"));
+  const capPill = document.querySelector('.exp-filter-pill[data-expcat="cap"]');
+  if(capPill) capPill.style.display = tab === "pivot" ? "" : "none";
+  const hybPill = document.querySelector('.exp-filter-pill[data-expcat="hybrid"]');
+  if(hybPill) hybPill.style.display = tab === "keep" ? "" : "none";
+  const box = $("#expDecisionCards");
+  if(box) box.innerHTML = renderIllbeatsDecisionCards();
+}
+
+function expSetDecisionFilter(cat){
+  expDecisionFilter = (cat !== "ALL" && expDecisionFilter === cat) ? "ALL" : cat;
+  document.querySelectorAll(".exp-filter-pill").forEach(b => b.classList.toggle("active", b.dataset.expcat === expDecisionFilter));
+  const box = $("#expDecisionCards");
+  if(box) box.innerHTML = renderIllbeatsDecisionCards();
+}
+
+function renderIllbeatsArticleBody(){
+  const isVi = lang === "vi";
+  const calc = expCalcFame(expIllaoiGold);
+  const steps = isVi ? [
+    {
+      stage: "Stage 2–3",
+      title: "Ôm 70g & Slam Đồ Tank Illaoi",
+      body: "Giữ kinh tế chạm mốc 70g (hoặc max lợi tức sớm). Slam thẳng đồ chống chịu đa dụng cho Illaoi: Thú Tượng Thạch Giáp, Giáp Máu Warmog, Giáp Tâm Linh hoặc Giáp Lửa để vừa giữ máu vừa câu thêm lượt cast tích Danh Vọng."
+    },
+    {
+      stage: "Cấp 6 (Bailout 4-1/4-2)",
+      title: "Slow-roll 60–70g & Ngưỡng Thoát Hiểm",
+      body: "Nếu đánh nhánh Illaoi 3★: slow-roll ở Cấp 6 trên ngưỡng 60–70g. Đặt Bailout Gate ở 4-1 / 4-2: nếu máu dưới 35–40 HP mà mới có 4–5 Illaoi → bỏ 3★, đẩy thẳng Cấp 8 để ổn định bàn với carry 4G."
+    },
+    {
+      stage: "Stage 4–5",
+      title: "Bảo Vệ Bể Tướng 4G & Xếp Bài",
+      body: "Tuyệt đối tránh vô tình kích mở khóa Alistar, Jinx, Kayle hoặc Alune nếu không đánh bài đó để không loãng shop 4G. Nếu Illaoi mới 2★, xếp lệch cạnh tránh dồn sát thương đầu giao tranh để chắc chắn cast đủ lần."
+    },
+    {
+      stage: "Stage 5-5 / Stage 6+",
+      title: "Xả Cạn 0g & Tối Ưu Slot Cuối",
+      body: "Khi máu xuống ngưỡng 1–2 mạng, xả cạn 0g nâng 2★ các tướng còn kẹt hoặc đẩy cấp. Sẵn sàng bán Illaoi 2★ lấy slot kẹp tướng 5G/7G ở combat quyết định."
+    }
+  ] : [
+    {
+      stage: "Stage 2–3",
+      title: "Hold 70g & Slam Illaoi Tank Items",
+      body: "Build economy toward 70g (max Fame scaling). Slam flexible tank items on Illaoi—Gargoyle Stoneplate, Warmog's Armor, Spirit Visage, or Sunfire Cape—to save HP and maximize casts per round."
+    },
+    {
+      stage: "Lv 6 (Bailout 4-1/4-2)",
+      title: "Slow-roll 60–70g & Bailout Gate",
+      body: "If playing Illaoi 3★: slow-roll at Lv6 above 60–70g. Set a strict Bailout Gate at 4-1 / 4-2: if below 35–40 HP with only 4–5 Illaois, abandon 3★ and push Lv8 immediately to stabilize around 4-cost carries."
+    },
+    {
+      stage: "Stage 4–5",
+      title: "Protect 4-Cost Pool & Positioning",
+      body: "Avoid accidentally unlocking off-plan 4-costs (Alistar, Jinx, Kayle, Alune) so you don't dilute your Lv8 shop. If Illaoi is still 2★, position her off-center to dodge initial focus fire and guarantee casts."
+    },
+    {
+      stage: "Stage 5-5 / Stage 6+",
+      title: "Zero-Gold-Left & Final Slot Swap",
+      body: "When at 1–2 lives left, roll down to 0g to hit missing 2★ upgrades or push levels. Never hesitate to sell a 2★ Illaoi to field a capped 5-cost or 7-cost unit for the final fight."
+    }
+  ];
+
+  return `
+    <div class="exp-article-stack">
+      <!-- 1. Hero & Core Identity -->
+      <section class="exp-section">
+        <div class="exp-hero-grid">
+          <div class="exp-pillar-card">
+            <div class="exp-pillar-top">
+              <img class="exp-pillar-ico cost-2" src="${EXP_UNITS.Illaoi.icon}" alt="Illaoi">
+              <div>
+                <div class="exp-pillar-kicker">${isVi ? "Trụ cột 1 • Động cơ In tiền" : "Pillar 1 • Econ Engine"}</div>
+                <h2>Illaoi <span class="exp-cost-tag">2G • Illbeats / Frontman</span></h2>
+              </div>
+            </div>
+            <div class="exp-stat-pills">
+              <span>Mana 30/90</span>
+              <span>${isVi ? "Nhiệm vụ: 185 Danh Vọng" : "Quest: 185 Fame"}</span>
+              <span class="exp-plat-pill">${isVi ? "Đĩa Bạch Kim: +15% Chống Chịu & +1g/cast" : "Platinum: +15% Durability & +1g/cast"}</span>
+            </div>
+            <p class="exp-muted">${isVi
+              ? "Mỗi lần tung chiêu trong giao tranh người chơi nhận 2 Danh Vọng + 1 cho mỗi 10g đang ôm (tối đa 70g = 9 Danh Vọng/cast)."
+              : "On cast in player combat, gains 2 Fame + 1 per 10g held (capped at 70g = 9 Fame/cast)."}</p>
+          </div>
+
+          <div class="exp-pillar-card">
+            <div class="exp-pillar-top">
+              <img class="exp-pillar-ico" src="/assets/traits/da_collab19.png" alt="Collab">
+              <div>
+                <div class="exp-pillar-kicker">${isVi ? "Trụ cột 2 • In tướng & Mở Sona" : "Pillar 2 • Printer & Sona Gate"}</div>
+                <h2>Collab <span class="exp-cost-tag">3 / 5</span></h2>
+              </div>
+            </div>
+            <div class="exp-stat-pills">
+              <span>${isVi ? "7 Inspired → Nhả bản sao Collab" : "7 Inspired → Drop Collab copy"}</span>
+              <span class="exp-sona-pill">
+                <img src="${EXP_UNITS.Sona.icon}" alt="Sona">
+                ${isVi ? "20 Inspired → Mở Sona (7G) ở Cấp 10+" : "20 Inspired → Unlock Sona (7G) at Lv10+"}
+              </span>
+            </div>
+            <p class="exp-muted">${isVi
+              ? "Tướng Collab trở nên Inspired sau 8 lần gây/nhận sát thương. Kết hợp cùng Illaoi tạo nguồn vàng và tài nguyên kép để lên Cấp 9/10."
+              : "Collab units become Inspired after dealing or taking damage 8 times. Paired with Illaoi, this creates a dual gold-and-copy engine to reach Lv9/10."}</p>
+          </div>
+        </div>
+
+        <!-- Interactive Fame Calculator -->
+        <div class="exp-calc-box">
+          <div class="exp-calc-head">
+            <div>
+              <div class="exp-calc-title">${isVi ? "Máy Tính Danh Vọng Illaoi (Interactive Fame Calculator)" : "Interactive Illaoi Fame Calculator"}</div>
+              <div class="exp-muted">${isVi ? "Kéo thanh vàng hoặc chọn mốc để xem tốc độ chạm Đĩa Bạch Kim (185 Danh Vọng)" : "Drag the gold slider or pick a threshold to see Platinum (185 Fame) speed"}</div>
+            </div>
+            <div class="exp-gold-pills">
+              ${[0, 20, 40, 50, 60, 70].map(g => `
+                <button type="button" class="pill exp-gold-pill ${calc.gold === g ? "active" : ""}" data-gold="${g}" onclick="expSetGold(${g})">${g}g</button>
+              `).join("")}
+            </div>
+          </div>
+          <div class="exp-calc-controls">
+            <input id="expGoldSlider" type="range" min="0" max="70" step="1" value="${calc.gold}" oninput="expSetGold(this.value)">
+            <div class="exp-calc-metrics">
+              <div class="exp-metric">
+                <span>${isVi ? "Vàng đang ôm" : "Gold Held"}</span>
+                <strong id="expGoldVal">${calc.gold}g</strong>
+              </div>
+              <div class="exp-metric">
+                <span>${isVi ? "Danh Vọng / Cast" : "Fame / Cast"}</span>
+                <strong id="expFamePerCast" class="accent">+${calc.perCast}</strong>
+              </div>
+              <div class="exp-metric">
+                <span>${isVi ? "Số lần Cast cần" : "Casts to 185"}</span>
+                <strong id="expCastsNeeded" class="plat">${calc.casts}</strong>
+              </div>
+            </div>
+          </div>
+          <div class="exp-bar-wrap">
+            <div class="exp-bar-track">
+              <div class="exp-bar-fill" id="expFameBar" style="width:${Math.round((calc.perCast / 9) * 100)}%"></div>
+            </div>
+            <div class="exp-bar-labels">
+              <span>0g (+2/cast • 93 casts)</span>
+              <span>50g (+7/cast • 27 casts)</span>
+              <span>70g+ (+9/cast • 21 casts)</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Interactive Decision Tree -->
+      <section class="exp-section">
+        <div class="exp-sec-head">
+          <div>
+            <h2>${isVi ? "Cây Quyết Định: Giàu Rồi Thì Xoay Bài Gì?" : "Interactive Decision Tree: Rich Already — What Do You Pivot Into?"}</h2>
+            <p class="exp-muted">${isVi ? "Chọn hướng giữ Illaoi 3★ hay dùng làm bước đệm, sau đó lọc theo đồ đang có." : "Choose whether to keep Illaoi 3★ or pivot out, then filter by your current items."}</p>
+          </div>
+        </div>
+
+        <div class="exp-tree-controls">
+          <div class="exp-mode-tabs">
+            <button type="button" class="pill exp-tab-btn active" data-exptab="keep" onclick="expSetDecisionTab('keep')">
+              ${isVi ? "Tab 1: Giữ Illaoi 3★ Tank Chính (Slow-roll Lv6)" : "Tab 1: Keep Illaoi 3★ Main Tank (Lv6 Slow-roll)"}
+            </button>
+            <button type="button" class="pill exp-tab-btn" data-exptab="pivot" onclick="expSetDecisionTab('pivot')">
+              ${isVi ? "Tab 2: Illaoi Chỉ Làm Bước Đệm In Tiền (Bán Late)" : "Tab 2: Illaoi as Econ Bridge (Sell / Pivot Late)"}
+            </button>
+          </div>
+          <div class="tiers exp-filter-row">
+            <button type="button" class="pill exp-filter-pill active" data-expcat="ALL" onclick="expSetDecisionFilter('ALL')">${esc(tUI("all"))}</button>
+            <button type="button" class="pill exp-filter-pill" data-expcat="ad" onclick="expSetDecisionFilter('ad')">${isVi ? "AD / Cuồng Đao" : "AD / Guinsoo"}</button>
+            <button type="button" class="pill exp-filter-pill" data-expcat="ap" onclick="expSetDecisionFilter('ap')">${isVi ? "Phép / Mana" : "AP / Mana"}</button>
+            <button type="button" class="pill exp-filter-pill" data-expcat="hybrid" onclick="expSetDecisionFilter('hybrid')">${isVi ? "Đấu sĩ / Hybrid" : "Fighter / Hybrid"}</button>
+            <button type="button" class="pill exp-filter-pill" data-expcat="cap" style="display:none" onclick="expSetDecisionFilter('cap')">${isVi ? "Giàu Tột Đỉnh (Lv9/10)" : "Ultra Cap (Lv9/10)"}</button>
+          </div>
+        </div>
+
+        <div class="exp-comp-grid" id="expDecisionCards">
+          ${renderIllbeatsDecisionCards()}
+        </div>
+      </section>
+
+      <!-- 3. Tempo Timeline -->
+      <section class="exp-section">
+        <div class="exp-sec-head">
+          <h2>${isVi ? "Timeline Nhịp Độ & Kỷ Luật Thực Chiến (Stage 2 → Stage 6)" : "Tempo Timeline & Practical Discipline (Stage 2 → Stage 6)"}</h2>
+        </div>
+        <div class="exp-timeline">
+          ${steps.map((st, idx) => `
+            <div class="exp-step">
+              <div class="exp-step-num">${idx + 1}</div>
+              <div class="exp-step-stage">${esc(st.stage)}</div>
+              <h3>${esc(st.title)}</h3>
+              <p>${esc(st.body)}</p>
+            </div>
+          `).join("")}
+        </div>
+      </section>
+    </div>
+  `;
+}
+
+const EXPERIMENT_ARTICLES = [
+  {
+    slug: "illbeats-illaoi-collab-flex",
+    tags: ["Econ Tech", "Flex Guide", "Patch 19.1"],
+    updated: "2026-12-10",
+    readMinutes: 6,
+    coverIcon: "/assets/champions/da_illaoi19.png",
+    secondaryIcon: "/assets/champions/da_sona19.png",
+    en: {
+      title: "Illbeats / Illaoi 3★ + Collab Flex Playbook",
+      summary: "Dual gold-and-copy econ engine using Platinum Illaoi (185 Fame) + Collab (Sona 7G gate), complete with Fame Calculator and interactive pivot tree."
+    },
+    vi: {
+      title: "Illbeats / Illaoi 3★ + Collab Flex Playbook",
+      summary: "Động cơ in tiền kép từ Illaoi Đĩa Bạch Kim (185 Danh Vọng) + Collab (mở Sona 7G), kèm máy tính Danh Vọng và cây quyết định xoay bài tương tác."
+    },
+    renderBody: renderIllbeatsArticleBody
+  }
+];
+
 function buildCompsGrid(){
   const grid = $("#grid");
   grid.innerHTML = ALL_COMPS.map((c, idx)=>{
@@ -1181,16 +1873,30 @@ function toggleAdvDropdown(e){
 }
 
 function pageFromHash(){
-  const h = (location.hash || "").replace(/^#/, "").toLowerCase();
+  const raw = (location.hash || "").replace(/^#/, "");
+  const h = raw.toLowerCase();
   if(h === "positioning") return "positioning";
   if(h === "tips") return "tips";
+  if(h === "experiment" || h.startsWith("experiment/")) return "experiment";
   return "comps";
 }
 
+function experimentSlugFromHash(){
+  const raw = (location.hash || "").replace(/^#/, "");
+  if(raw.toLowerCase().startsWith("experiment/")){
+    return raw.slice("experiment/".length).trim() || null;
+  }
+  return null;
+}
+
 function setPage(page, opts){
-  const next = (page === "positioning" || page === "tips") ? page : "comps";
-  const changed = activePage !== next;
+  const next = (page === "positioning" || page === "tips" || page === "experiment") ? page : "comps";
+  const nextExpSlug = next === "experiment"
+    ? ((opts && "slug" in opts) ? opts.slug : (opts && opts.fromHash ? experimentSlugFromHash() : null))
+    : null;
+  const changed = activePage !== next || activeExperimentSlug !== nextExpSlug;
   activePage = next;
+  activeExperimentSlug = nextExpSlug;
   closeAdvDropdown();
   if(changed){
     query = "";
@@ -1198,7 +1904,8 @@ function setPage(page, opts){
     if(qEl) qEl.value = "";
   }
   if(!opts || !opts.fromHash){
-    const targetHash = next === "comps" ? "" : `#${next}`;
+    const targetHash = next === "comps" ? ""
+      : (next === "experiment" && nextExpSlug ? `#experiment/${nextExpSlug}` : `#${next}`);
     if(location.hash !== targetHash){
       history.pushState(null, "", targetHash || location.pathname + location.search);
     }
@@ -1208,6 +1915,12 @@ function setPage(page, opts){
   if(changed) window.scrollTo({ top: 0, behavior: "instant" });
 }
 
+function openExperimentArticle(slug){
+  expDecisionTab = "keep";
+  expDecisionFilter = "ALL";
+  setPage("experiment", { slug });
+}
+
 function syncPageChrome(){
   const isComps = activePage === "comps";
   $("#grid").style.display = isComps ? "" : "none";
@@ -1215,10 +1928,17 @@ function syncPageChrome(){
   $("#tiers").style.display = isComps ? "" : "none";
   $("#style").style.display = isComps ? "" : "none";
   const qEl = $("#q");
+  const swEl = qEl ? qEl.closest(".search-wrap") : null;
   if(qEl){
     qEl.placeholder = activePage === "tips" ? tUI("searchTipsPh")
-      : (activePage === "positioning" ? tUI("searchPosPh") : tUI("searchPh"));
+      : (activePage === "positioning" ? tUI("searchPosPh")
+      : (activePage === "experiment" ? tUI("searchExpPh") : tUI("searchPh")));
   }
+  if(swEl){
+    swEl.style.display = (activePage === "experiment" && activeExperimentSlug) ? "none" : "";
+  }
+  const expBtn = $("#expBtn");
+  if(expBtn) expBtn.classList.toggle("active", activePage === "experiment");
   document.querySelectorAll("#advMenu .dd-item").forEach(it => {
     it.classList.toggle("active", it.dataset.page === activePage);
   });
@@ -1227,6 +1947,7 @@ function syncPageChrome(){
 function renderActivePage(){
   if(activePage === "positioning") renderPositioningPage();
   else if(activePage === "tips") renderGeneralTipsPage();
+  else if(activePage === "experiment") renderExperimentPage();
   else render();
 }
 
@@ -1403,6 +2124,87 @@ function renderCompRefChips(list){
       <span>${esc(compChipName(ch.slug, ch.name))}</span>
     </button>
   `).join("");
+}
+
+function renderExperimentPage(){
+  const articles = typeof EXPERIMENT_ARTICLES !== "undefined" ? EXPERIMENT_ARTICLES : [];
+  const pv = $("#pageView");
+  const article = activeExperimentSlug ? articles.find(a => a.slug === activeExperimentSlug) : null;
+
+  if(article){
+    const loc = lang === "vi" ? article.vi : article.en;
+    $("#status").textContent = `${tUI("expBtn")} • ${loc.title}`;
+    const viewKey = `experiment:${article.slug}`;
+    if(pv.dataset.page !== viewKey || pv.dataset.lang !== lang || !$("#pageBody")){
+      pv.dataset.page = viewKey;
+      pv.dataset.lang = lang;
+      pv.innerHTML = `
+        <div class="page-head">
+          <div style="width:100%">
+            <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+              <button type="button" class="btn" onclick="setPage('experiment', { slug: null })">${ICO.back}<span>${esc(tUI("expBackHub"))}</span></button>
+              <div class="exp-tags">${article.tags.map(tg => `<span class="exp-tag">${esc(tg)}</span>`).join("")}</div>
+              <span class="exp-meta-item">${esc(tUI("expUpdated"))}: ${esc(article.updated)} • ${esc(tUI("expReadTime")(article.readMinutes))}</span>
+            </div>
+            <h1 style="margin-top:10px">${esc(loc.title)}</h1>
+            <div class="sub" style="margin-top:6px">${esc(loc.summary)}</div>
+          </div>
+        </div>
+        <div id="pageBody">${article.renderBody(article)}</div>
+      `;
+    }
+    return;
+  }
+
+  const q = query.trim().toLowerCase();
+  const filtered = articles.filter(a => {
+    if(!q) return true;
+    const loc = lang === "vi" ? a.vi : a.en;
+    const blob = [a.slug, loc.title, loc.summary, ...(a.tags||[])].join(" ").toLowerCase();
+    return blob.includes(q);
+  });
+  $("#status").textContent = tUI("expCount")(filtered.length, articles.length);
+
+  if(pv.dataset.page !== "experiment" || pv.dataset.lang !== lang || !$("#pageBody")){
+    pv.dataset.page = "experiment";
+    pv.dataset.lang = lang;
+    pv.innerHTML = `
+      <div class="page-head">
+        <div>
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+            <button type="button" class="btn" onclick="setPage('comps')">${ICO.back}<span>${esc(tUI("backToComps"))}</span></button>
+            <h1>${esc(tUI("expHubTitle"))}</h1>
+          </div>
+          <div class="sub" style="margin-top:6px">${esc(tUI("expHubSub"))}</div>
+        </div>
+      </div>
+      <div id="pageBody"></div>
+    `;
+  }
+
+  $("#pageBody").innerHTML = filtered.length
+    ? `<div class="exp-hub-grid">${filtered.map(a => {
+        const loc = lang === "vi" ? a.vi : a.en;
+        return `
+          <article class="exp-hub-card" onclick="openExperimentArticle('${esc(a.slug)}')">
+            <div class="exp-hub-card-top">
+              <div class="exp-hub-icons">
+                ${a.coverIcon ? `<img class="exp-hub-ico" src="${esc(a.coverIcon)}" alt="" loading="lazy">` : ""}
+                ${a.secondaryIcon ? `<img class="exp-hub-ico exp-hub-ico-sub" src="${esc(a.secondaryIcon)}" alt="" loading="lazy">` : ""}
+              </div>
+              <div class="exp-tags">${a.tags.map(tg => `<span class="exp-tag">${esc(tg)}</span>`).join("")}</div>
+            </div>
+            <h2 class="exp-hub-title">${esc(loc.title)}</h2>
+            <p class="exp-hub-summary">${esc(loc.summary)}</p>
+            <div class="exp-hub-foot">
+              <span>${esc(tUI("expUpdated"))}: ${esc(a.updated)}</span>
+              <span>•</span>
+              <span>${esc(tUI("expReadTime")(a.readMinutes))}</span>
+              <span class="exp-hub-cta">${lang === "vi" ? "Đọc bài" : "Read"} ${ICO.chev}</span>
+            </div>
+          </article>`;
+      }).join("")}</div>`
+    : `<div class="empty">${esc(tUI("expEmpty"))}</div>`;
 }
 
 
@@ -1833,6 +2635,10 @@ function syncLangUI(){
   document.documentElement.lang = lang;
   const rl = $("#reloadLbl");
   if(rl) rl.textContent = tUI("reload");
+  const el = $("#expBtnLbl");
+  if(el) el.textContent = tUI("expBtn");
+  const ec = $("#expCnt");
+  if(ec && typeof EXPERIMENT_ARTICLES !== "undefined") ec.textContent = EXPERIMENT_ARTICLES.length;
   const al = $("#advBtnLbl");
   if(al) al.textContent = tUI("advBtn");
   const dpt = $("#ddPosTitle"); if(dpt) dpt.textContent = tUI("ddPosTitle");
@@ -1858,6 +2664,7 @@ async function setLang(next){
 async function loadData(){
   const t0 = performance.now();
   activePage = pageFromHash();
+  activeExperimentSlug = activePage === "experiment" ? experimentSlugFromHash() : null;
   syncLangUI();
   if(lang === "vi") await ensureViData();
   let [res, pRes] = await Promise.all([
@@ -1891,6 +2698,7 @@ async function loadData(){
 }
 
 $("#brandHome").addEventListener("click", ()=>setPage("comps"));
+$("#expBtn").addEventListener("click", ()=>setPage("experiment", { slug: null }));
 $("#advBtn").addEventListener("click", toggleAdvDropdown);
 $("#advMenu").addEventListener("click", e=>{
   const item = e.target.closest(".dd-item[data-page]");
