@@ -43,7 +43,9 @@ const EXP_UNITS = {
   DrMundo: { name: "Dr. Mundo", cost: 5, icon: "/assets/champions/da_drmundo19.png" },
   Jinx: { name: "Jinx", cost: 4, icon: "/assets/champions/da_jinx19.png" },
   Smeech: { name: "Smeech", cost: 7, icon: "/assets/champions/da_smeech19.png" },
-  Rakan: { name: "Rakan", cost: 7, icon: "/assets/champions/da_rakan19.png" }
+  Rakan: { name: "Rakan", cost: 7, icon: "/assets/champions/da_rakan19.png" },
+  Xayah: { name: "Xayah", cost: 4, icon: "/assets/champions/da_xayah19.png" },
+  Wukong: { name: "Wukong", cost: 4, icon: "/assets/champions/da_wukong19.png" }
 };
 
 const EXP_ITEMS = {
@@ -104,6 +106,34 @@ const ILLBEATS_DECISION_COMPS = [
     traits_vi: "2 Juggernaut + 2 Frontman + 2 Illbeats + 2 Renegade + 2 Encore",
     warn_en: "Unlock Taliyah by placing 1 unit of each cost (1–5G) in Beach Pop hexes; add Burn + Sunder.",
     warn_vi: "Mở Taliyah bằng cách đặt 1 tướng mỗi giá 1–5G vào ô Beach Pop; nhớ ghép Burn + Sunder."
+  },
+  {
+    tab: "keep",
+    cat: "ad",
+    name: "Xayah Flex (Smeech 9 Traits)",
+    badge_en: "AD / Jazz Flex (Xayah + Wukong + Smeech)",
+    badge_vi: "AD / Jazz Flex (Xayah + Wukong + Smeech)",
+    code: "0241543C43B42244143E42A405400000TFTSet19",
+    units: ["Lucian", "Illaoi", "Galio", "Xayah", "Wukong", "Yuumi", "Yone", "Rell", "Smeech"],
+    items: ["Shojin", "LastWhisper", "Sunfire", "Gargoyle"],
+    traits_en: "3 Jazz + 2 Illbeats + 2 Frontman + 2 Hitmaker + 2 Encore + 2 Gu Feng + 2 Slayer (9 Traits!)",
+    traits_vi: "3 Jazz + 2 Illbeats + 2 Frontman + 2 Hitmaker + 2 Encore + 2 Gu Feng + 2 Slayer (Đủ 9 hệ!)",
+    warn_en: "Naturally activates 9 non-unique traits for Smeech (7G) while keeping Illaoi! Still build Burn + % Sunder.",
+    warn_vi: "Kích sẵn 9 hệ thường mở Smeech (7G) mà vẫn giữ Illaoi đến late! Nhớ ghép Burn + % Sunder."
+  },
+  {
+    tab: "keep",
+    cat: "ap",
+    name: "Ahri Yuumi (Illbeats Jazz)",
+    badge_en: "AP / Jazz Cap (Ahri + Yuumi + Smeech)",
+    badge_vi: "Phép / Jazz Cap (Ahri + Yuumi + Smeech)",
+    code: "024054154004114124413E940142A000TFTSet19",
+    units: ["Illaoi", "Lucian", "Galio", "KSante", "Leona", "Yuumi", "Ahri", "Garen", "Smeech"],
+    items: ["Shojin", "JG", "Ionic", "Sunfire"],
+    traits_en: "3 Jazz + 2 Illbeats + 2 Frontman + 2 Bodyguard + 2 Encore + 2 Choreographer",
+    traits_vi: "3 Jazz + 2 Illbeats + 2 Frontman + 2 Bodyguard + 2 Encore + 2 Choreographer",
+    warn_en: "Leona & Yuumi provide Flat Shred; pair % Shred (Ionic/Void) + Burn, and flex 9 traits briefly to unlock Smeech.",
+    warn_vi: "Leona & Yuumi có Flat Shred; kẹp % Shred + Burn, và mượn đủ 9 hệ ở Lv9 để mở Smeech."
   },
   // TAB 2: Illaoi as Econ Bridge (Sell/Pivot Late)
   {
@@ -292,6 +322,8 @@ function expSetDecisionTab(tab){
   if(capPill) capPill.style.display = tab === "pivot" ? "" : "none";
   const hybPill = document.querySelector('.exp-filter-pill[data-expcat="hybrid"]');
   if(hybPill) hybPill.style.display = tab === "keep" ? "" : "none";
+  const keepBox = $("#expKeepFocusBox");
+  if(keepBox) keepBox.style.display = tab === "keep" ? "" : "none";
   const box = $("#expDecisionCards");
   if(box) box.innerHTML = renderIllbeatsDecisionCards();
 }
@@ -461,6 +493,26 @@ function renderIllbeatsArticleBody(){
             <button type="button" class="pill exp-filter-pill" data-expcat="ap" onclick="expSetDecisionFilter('ap')">${isVi ? "Phép / Mana" : "AP / Mana"}</button>
             <button type="button" class="pill exp-filter-pill" data-expcat="hybrid" onclick="expSetDecisionFilter('hybrid')">${isVi ? "Đấu sĩ / Hybrid" : "Fighter / Hybrid"}</button>
             <button type="button" class="pill exp-filter-pill" data-expcat="cap" style="display:none" onclick="expSetDecisionFilter('cap')">${isVi ? "Giàu Tột Đỉnh (Lv9/10)" : "Ultra Cap (Lv9/10)"}</button>
+          </div>
+        </div>
+
+        <div class="exp-keep-focus" id="expKeepFocusBox">
+          <div class="exp-keep-focus-title">${isVi ? "Kỷ Luật Giữ Illaoi 3★ Đến Late Game" : "Core Rules for Keeping Illaoi 3★ to Late Game"}</div>
+          <div class="exp-keep-focus-grid">
+            <div class="exp-keep-tip">
+              <strong>${isVi ? "Đồ Chuẩn Illaoi Tank" : "Illaoi Tank BIS"}</strong>
+              <div class="exp-it-row" style="margin:6px 0">
+                <span class="exp-it"><img src="${EXP_ITEMS.Gargoyle.icon}" alt=""><span>${esc(tEnt("items", EXP_ITEMS.Gargoyle.name))}</span></span>
+                <span class="exp-it"><img src="${EXP_ITEMS.Warmog.icon}" alt=""><span>${esc(tEnt("items", EXP_ITEMS.Warmog.name))}</span></span>
+                <span class="exp-it"><img src="${EXP_ITEMS.SpiritVisage.icon}" alt=""><span>${esc(tEnt("items", EXP_ITEMS.SpiritVisage.name))}</span></span>
+                <span class="exp-it"><img src="${EXP_ITEMS.Sunfire.icon}" alt=""><span>${esc(tEnt("items", EXP_ITEMS.Sunfire.name))}</span></span>
+              </div>
+              <p>${isVi ? "Độ trâu + hồi máu giúp Illaoi cast 3–4 lần/round; sau khi đạt Đĩa Bạch Kim (185 Danh Vọng) mỗi lần cast in thêm +1g nuôi thẳng lên Cấp 9." : "Sustain + durability lets Illaoi cast 3–4 times per round; once Platinum (185 Fame), each cast prints +1g to fund Lv 9."}</p>
+            </div>
+            <div class="exp-keep-tip">
+              <strong>${isVi ? "Xếp Bài & Tuyến Đầu Cấp 8/9" : "Positioning & Lv 8/9 Frontline"}</strong>
+              <p>${isVi ? "• Nếu Illaoi 3★ + 3 đồ: đứng tâm/solo hàng 1 ăn sát thương lấy Mana cast liên tục (tối ưu Thú Tượng).\n• Nếu vẫn Illaoi 2★ ở Stage 4–5: xếp lệch cạnh để không bị sốc chết trước khi kịp cast.\n• Luôn kẹp đủ tuyến đầu 3–5G (Braum, Yorick, Zac, Galio, Wukong) để kích >= 2 hệ phòng thủ." : "• Illaoi 3★ + 3 items: center/solo front row to soak mana (max Gargoyle value).\n• Still Illaoi 2★ in Stage 4–5: position off-center so she casts before dying.\n• Pair 3–5G frontline (Braum, Yorick, Zac, Galio, Wukong) for >= 2 defensive traits."}</p>
+            </div>
           </div>
         </div>
 
