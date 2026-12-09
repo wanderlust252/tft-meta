@@ -17,6 +17,7 @@ import urllib.request
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 ACADEMY_PATH = BASE_DIR / "data" / "scraped_tftacademy.json"
+DATATFT_PATH = BASE_DIR / "data" / "scraped_datatft.json"
 TRANSLATIONS_PATH = BASE_DIR / "data" / "translations_vi.json"
 
 
@@ -24,32 +25,43 @@ def text_hash(text: str) -> str:
     return hashlib.sha256(text.strip().encode("utf-8")).hexdigest()[:16]
 
 
-def collect_editorial_strings(academy_path: Path = ACADEMY_PATH) -> Dict[str, str]:
-    with open(academy_path, "r", encoding="utf-8") as f:
-        data = json.load(f)
+def collect_editorial_strings(
+    academy_path: Path = ACADEMY_PATH,
+    datatft_path: Path = DATATFT_PATH,
+) -> Dict[str, str]:
     strings: Dict[str, str] = {}
-    for comp in data.get("comps", []):
-        for val in (comp.get("name"), comp.get("augments_tip")):
-            s = (val or "").strip()
-            if s:
-                strings[text_hash(s)] = s
-        tips = comp.get("tips")
-        if isinstance(tips, dict):
-            for tip_list in tips.values():
-                if isinstance(tip_list, list):
-                    for item in tip_list:
-                        s = (str(item) if item is not None else "").strip()
+    if academy_path.exists():
+        with open(academy_path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        for comp in data.get("comps", []):
+            for val in (comp.get("name"), comp.get("augments_tip")):
+                s = (val or "").strip()
+                if s:
+                    strings[text_hash(s)] = s
+            tips = comp.get("tips")
+            if isinstance(tips, dict):
+                for tip_list in tips.values():
+                    if isinstance(tip_list, list):
+                        for item in tip_list:
+                            s = (str(item) if item is not None else "").strip()
+                            if s:
+                                strings[text_hash(s)] = s
+                    elif isinstance(tip_list, str) and tip_list.strip():
+                        s = tip_list.strip()
+                        strings[text_hash(s)] = s
+            elif isinstance(tips, list):
+                for row in tips:
+                    if isinstance(row, dict):
+                        s = (row.get("tip") or "").strip()
                         if s:
                             strings[text_hash(s)] = s
-                elif isinstance(tip_list, str) and tip_list.strip():
-                    s = tip_list.strip()
-                    strings[text_hash(s)] = s
-        elif isinstance(tips, list):
-            for row in tips:
-                if isinstance(row, dict):
-                    s = (row.get("tip") or "").strip()
-                    if s:
-                        strings[text_hash(s)] = s
+    if datatft_path.exists():
+        with open(datatft_path, "r", encoding="utf-8") as f:
+            dt_data = json.load(f)
+        for tip in dt_data.get("tips", []):
+            s = (tip.get("description") or "").strip()
+            if s:
+                strings[text_hash(s)] = s
     return strings
 
 
@@ -71,8 +83,11 @@ def save_cache(entries: Dict[str, str], path: Path = TRANSLATIONS_PATH) -> None:
 
 def translate_batch_gemini(missing: Dict[str, str], api_key: str) -> Dict[str, str]:
     prompt = (
-        "Translate these Teamfight Tactics Set 19 strategy strings from English to natural Vietnamese.\n"
-        "Keep TFT terms natural for Vietnamese players (slow roll, fast 8/9, chuỗi thắng, chuỗi thua, ghép đồ, mở khóa, 2*, 3*).\n"
+        "Translate these Teamfight Tactics Set 19 strategy & trick strings to natural Vietnamese.\n"
+        "Rules:\n"
+        "- Preserve champion names (Ahri, Garen, Seraphine, Smeech, Xayah, Wukong...) and trait/item proper nouns using official Riot Vietnamese TFT Set 19 names (e.g. Gu Feng -> Cổ Phong, Prodigy -> Phi Thường, Classical -> Cổ Điển, Swiftstriker -> Tốc Kích, Mogul's Mail -> Giáp Đại Hãn, Blighting Jewel -> Đá Hắc Hóa, Striker's Flail -> Chùy Đoản Côn).\n"
+        "- In DataTFT strings machine-translated from Chinese ('云铲差异'), 'Cloud'/'Rift'/'TFT PC'/'云顶' means ĐTCL (TFT), while 'Shovel'/'Soda'/'Wild Rift'/'Spatula'/'Tactics'/'铲铲' means Golden Spatula (bản Mobile TQ) — never translate those literally as Mây, Xẻng, Soda or Tốc Chiến.\n"
+        "- Keep TFT gameplay terms natural for Vietnamese players (slow roll, Fast 8/9, chuỗi thắng, chuỗi thua, ghép đồ, mở khóa, 2*, 3*).\n"
         "Return ONLY a valid JSON object mapping the exact hash keys to Vietnamese translations.\n\n"
         + json.dumps(missing, ensure_ascii=False)
     )

@@ -60,6 +60,10 @@ struct RawComp {
     #[serde(default)]
     final_comp: Vec<RawUnitSlot>,
     #[serde(default)]
+    level_up_units: Vec<RawUpgradeSlot>,
+    #[serde(default)]
+    max_cap: Vec<RawUpgradeSlot>,
+    #[serde(default)]
     alt_builds: Vec<RawAltBuild>,
     #[serde(default)]
     augments: Vec<String>,
@@ -90,6 +94,19 @@ fn default_stars() -> u8 {
 }
 
 #[derive(Debug, Deserialize)]
+struct RawUpgradeSlot {
+    unit: String,
+    #[serde(default)]
+    level: Option<u8>,
+    #[serde(default = "default_stars")]
+    stars: u8,
+    #[serde(default)]
+    items: Vec<String>,
+    #[serde(default)]
+    predecessors: Vec<String>,
+}
+
+#[derive(Debug, Deserialize)]
 struct RawAltBuild {
     unit: String,
     #[serde(default = "default_stars")]
@@ -104,6 +121,28 @@ struct RawCatalog {
     champions: Vec<RawCatalogChamp>,
     #[serde(default)]
     traits: Vec<RawCatalogTrait>,
+    #[serde(default)]
+    items: Vec<RawCatalogItem>,
+    #[serde(default)]
+    augments: Vec<RawCatalogAugment>,
+}
+
+#[derive(Debug, Deserialize)]
+struct RawCatalogItem {
+    id: String,
+    name: String,
+    #[serde(default)]
+    name_vi: String,
+}
+
+#[derive(Debug, Deserialize)]
+struct RawCatalogAugment {
+    id: String,
+    name: String,
+    #[serde(default)]
+    name_vi: String,
+    #[serde(default)]
+    rarity: String,
 }
 
 #[derive(Debug, Deserialize)]
@@ -127,6 +166,8 @@ struct RawChampTrait {
 struct RawCatalogTrait {
     id: String,
     name: String,
+    #[serde(default)]
+    name_vi: String,
     #[serde(default)]
     breakpoints: Vec<u8>,
 }
@@ -176,6 +217,20 @@ struct EnrichedEarlyUnit {
     name: String,
     icon: Option<String>,
     cost: u8,
+}
+
+#[derive(Debug, Clone, Serialize)]
+struct EnrichedUpgradeUnit {
+    unit: String,
+    display_name: String,
+    icon: Option<String>,
+    cost: u8,
+    stars: u8,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    level: Option<u8>,
+    items: Vec<EnrichedItem>,
+    predecessors: Vec<EnrichedEarlyUnit>,
+    is_unlock: bool,
 }
 
 #[derive(Debug, Clone, Serialize)]
@@ -422,6 +477,8 @@ struct EnrichedComp {
     main_champion: String,
     early_comp: Vec<EnrichedEarlyUnit>,
     final_comp: Vec<EnrichedUnit>,
+    level_up_units: Vec<EnrichedUpgradeUnit>,
+    max_cap: Vec<EnrichedUpgradeUnit>,
     alt_builds: Vec<EnrichedAltBuild>,
     augments: Vec<EnrichedAugment>,
     augment_types: Vec<String>,
@@ -512,8 +569,29 @@ fn slug_key(s: &str) -> String {
         .collect()
 }
 
+fn strip_api_prefix(raw: &str) -> &str {
+    let s = raw.trim();
+    for pref in [
+        "TFT19_Augment_",
+        "TFT_Augment_",
+        "TFT19_Item_",
+        "TFT_Item_",
+        "DA_19_",
+        "TFT19_",
+        "DA_",
+    ] {
+        if let Some(rest) = s.strip_prefix(pref) {
+            return rest;
+        }
+    }
+    s
+}
+
 fn lookup_asset(map: &HashMap<String, String>, candidates: &[&str]) -> Option<String> {
     for raw in candidates {
+        if raw.trim().is_empty() {
+            continue;
+        }
         let low = raw.trim().to_lowercase();
         if let Some(rel) = map.get(&low) {
             return Some(format!("/assets/{}", rel));
@@ -523,6 +601,10 @@ fn lookup_asset(map: &HashMap<String, String>, candidates: &[&str]) -> Option<St
             return Some(format!("/assets/{}", rel));
         }
         let stripped = low
+            .replace("da_19_", "")
+            .replace("da_", "")
+            .replace("tft19_augment_", "")
+            .replace("tft_augment_", "")
             .replace("artifact_", "")
             .replace("radiant_", "")
             .replace("tft19_", "")
@@ -622,13 +704,83 @@ fn build_index(data_dir: &FsPath, assets_dir: &FsPath) -> Result<AppIndex, Strin
 
     let mut champ_map: HashMap<String, Arc<ChampMeta>> = HashMap::new();
     let mut trait_map: HashMap<String, RawCatalogTrait> = HashMap::new();
+    let mut trait_alias_map: HashMap<String, (String, String, String)> = HashMap::new();
+    let mut item_alias_map: HashMap<String, (String, String, String)> = HashMap::new();
+    let mut aug_alias_map: HashMap<String, (String, String, String)> = HashMap::new();
 
     let catalog_path = data_dir.join("live_catalog.json");
     if catalog_path.exists() {
         if let Ok(cat_raw) = std::fs::read_to_string(&catalog_path) {
             if let Ok(cat) = serde_json::from_str::<RawCatalog>(&cat_raw) {
                 for t in cat.traits {
+                    let stripped = strip_api_prefix(&t.id);
+                    let no19 = stripped.strip_suffix("19").unwrap_or(stripped);
+                    let triple = (t.id.clone(), t.name.clone(), t.name_vi.clone());
+                    for k in [
+                        t.id.to_lowercase(),
+                        stripped.to_lowercase(),
+                        no19.to_lowercase(),
+                        t.name.to_lowercase(),
+                        slug_key(&t.id),
+                        slug_key(stripped),
+                        slug_key(no19),
+                        slug_key(&t.name),
+                    ] {
+                        if !k.is_empty() {
+                            trait_alias_map.entry(k).or_insert_with(|| triple.clone());
+                        }
+                    }
                     trait_map.insert(t.id.clone(), t);
+                }
+                for it in cat.items {
+                    let stripped = strip_api_prefix(&it.id);
+                    let no19 = stripped.strip_suffix("19").unwrap_or(stripped);
+                    let triple = (it.id.clone(), it.name.clone(), it.name_vi.clone());
+                    for k in [
+                        it.id.to_lowercase(),
+                        stripped.to_lowercase(),
+                        no19.to_lowercase(),
+                        it.name.to_lowercase(),
+                        slug_key(&it.id),
+                        slug_key(stripped),
+                        slug_key(no19),
+                        slug_key(&it.name),
+                    ] {
+                        if !k.is_empty() {
+                            item_alias_map.entry(k).or_insert_with(|| triple.clone());
+                        }
+                    }
+                }
+                for aug in cat.augments {
+                    let stripped = strip_api_prefix(&aug.id);
+                    let no19 = stripped.strip_suffix("19").unwrap_or(stripped);
+                    let rar = aug.rarity.trim().to_lowercase();
+                    let triple = (aug.id.clone(), aug.name.clone(), aug.name_vi.clone());
+                    // Insert rarity-qualified keys first so Gold/Silver variants never collide
+                    if !rar.is_empty() {
+                        for k in [
+                            format!("{}_{}", stripped.to_lowercase(), rar),
+                            format!("{}{}", stripped.to_lowercase(), rar),
+                            format!("{}_{}", slug_key(stripped), rar),
+                            format!("{}{}", slug_key(stripped), rar),
+                        ] {
+                            aug_alias_map.insert(k, triple.clone());
+                        }
+                    }
+                    for k in [
+                        aug.id.to_lowercase(),
+                        stripped.to_lowercase(),
+                        no19.to_lowercase(),
+                        aug.name.to_lowercase(),
+                        slug_key(&aug.id),
+                        slug_key(stripped),
+                        slug_key(no19),
+                        slug_key(&aug.name),
+                    ] {
+                        if !k.is_empty() {
+                            aug_alias_map.entry(k).or_insert_with(|| triple.clone());
+                        }
+                    }
                 }
                 for c in cat.champions {
                     let meta = Arc::new(ChampMeta {
@@ -646,6 +798,67 @@ fn build_index(data_dir: &FsPath, assets_dir: &FsPath) -> Result<AppIndex, Strin
             }
         }
     }
+
+    let resolve_item = |raw_item: &str| -> EnrichedItem {
+        let low = raw_item.trim().to_lowercase();
+        let sk = slug_key(&low);
+        if let Some((cid, cname, _)) = item_alias_map.get(&low).or_else(|| item_alias_map.get(&sk)) {
+            let icon = lookup_asset(&manifest.items, &[raw_item, cid, cname]);
+            EnrichedItem {
+                name: cname.clone(),
+                icon,
+            }
+        } else {
+            let pretty = prettify_token(raw_item);
+            let icon = lookup_asset(&manifest.items, &[raw_item, &pretty]);
+            EnrichedItem { name: pretty, icon }
+        }
+    };
+
+    let resolve_upgrade_list = |slots: Vec<RawUpgradeSlot>| -> Vec<EnrichedUpgradeUnit> {
+        slots
+            .into_iter()
+            .map(|sl| {
+                let key = normalize_unit_key(&sl.unit);
+                let meta = champ_map
+                    .get(&key)
+                    .or_else(|| champ_map.get(&key.replace([' ', '\'', '.'], "")));
+                let (display_name, cost, is_unlock) = meta
+                    .map(|m| (m.name.clone(), m.cost, m.is_unlock))
+                    .unwrap_or_else(|| (prettify_token(&sl.unit), 0, false));
+                let icon = lookup_asset(&manifest.champions, &[&display_name, &sl.unit]);
+                let items = sl.items.iter().map(|it| resolve_item(it)).collect();
+                let predecessors = sl
+                    .predecessors
+                    .into_iter()
+                    .map(|p| {
+                        let pk = normalize_unit_key(&p);
+                        let pmeta = champ_map
+                            .get(&pk)
+                            .or_else(|| champ_map.get(&pk.replace([' ', '\'', '.'], "")));
+                        let pname = pmeta.map(|m| m.name.clone()).unwrap_or_else(|| prettify_token(&p));
+                        let picon = lookup_asset(&manifest.champions, &[&pname, &p]);
+                        EnrichedEarlyUnit {
+                            name: pname,
+                            icon: picon,
+                            cost: pmeta.map(|m| m.cost).unwrap_or(1),
+                        }
+                    })
+                    .collect();
+                EnrichedUpgradeUnit {
+                    unit: sl.unit,
+                    display_name,
+                    icon,
+                    cost,
+                    stars: sl.stars,
+                    level: sl.level,
+                    items,
+                    predecessors,
+                    is_unlock,
+                }
+            })
+            .collect()
+    };
 
     let mut comps: Vec<EnrichedComp> = Vec::with_capacity(academy.comps.len());
 
@@ -680,14 +893,8 @@ fn build_index(data_dir: &FsPath, assets_dir: &FsPath) -> Result<AppIndex, Strin
 
             let items: Vec<EnrichedItem> = slot
                 .items
-                .into_iter()
-                .map(|raw_item| {
-                    let icon = lookup_asset(&manifest.items, &[&raw_item]);
-                    EnrichedItem {
-                        name: prettify_token(&raw_item),
-                        icon,
-                    }
-                })
+                .iter()
+                .map(|raw_item| resolve_item(raw_item))
                 .collect();
 
             let icon = lookup_asset(&manifest.champions, &[&display_name, &slot.unit]);
@@ -730,6 +937,9 @@ fn build_index(data_dir: &FsPath, assets_dir: &FsPath) -> Result<AppIndex, Strin
             })
             .collect();
 
+        let level_up_units = resolve_upgrade_list(raw.level_up_units);
+        let max_cap = resolve_upgrade_list(raw.max_cap);
+
         let alt_builds: Vec<EnrichedAltBuild> = raw
             .alt_builds
             .into_iter()
@@ -745,14 +955,7 @@ fn build_index(data_dir: &FsPath, assets_dir: &FsPath) -> Result<AppIndex, Strin
                     icon,
                     cost: meta.map(|m| m.cost).unwrap_or(0),
                     stars: ab.stars,
-                    items: ab
-                        .items
-                        .into_iter()
-                        .map(|raw_item| EnrichedItem {
-                            icon: lookup_asset(&manifest.items, &[&raw_item]),
-                            name: prettify_token(&raw_item),
-                        })
-                        .collect(),
+                    items: ab.items.iter().map(|raw_item| resolve_item(raw_item)).collect(),
                 }
             })
             .collect();
@@ -761,10 +964,18 @@ fn build_index(data_dir: &FsPath, assets_dir: &FsPath) -> Result<AppIndex, Strin
             .augments
             .into_iter()
             .map(|raw_aug| {
-                let icon = lookup_asset(&manifest.augments, &[&raw_aug]);
-                EnrichedAugment {
-                    name: prettify_token(&raw_aug),
-                    icon,
+                let low = raw_aug.trim().to_lowercase();
+                let sk = slug_key(&low);
+                if let Some((aid, aname, _)) = aug_alias_map.get(&low).or_else(|| aug_alias_map.get(&sk)) {
+                    let icon = lookup_asset(&manifest.augments, &[&raw_aug, aid, aname]);
+                    EnrichedAugment {
+                        name: aname.clone(),
+                        icon,
+                    }
+                } else {
+                    let pretty = prettify_token(&raw_aug);
+                    let icon = lookup_asset(&manifest.augments, &[&raw_aug, &pretty]);
+                    EnrichedAugment { name: pretty, icon }
                 }
             })
             .collect();
@@ -842,6 +1053,8 @@ fn build_index(data_dir: &FsPath, assets_dir: &FsPath) -> Result<AppIndex, Strin
             main_champion: raw.main_champion,
             early_comp,
             final_comp,
+            level_up_units,
+            max_cap,
             alt_builds,
             augments,
             augment_types: raw.augment_types,
@@ -869,14 +1082,29 @@ fn build_index(data_dir: &FsPath, assets_dir: &FsPath) -> Result<AppIndex, Strin
             .then_with(|| a.name.cmp(&b.name))
     });
 
-    let positioning = build_positioning(data_dir, &manifest, &champ_map, &mut comps);
+    let positioning = build_positioning(
+        data_dir,
+        &manifest,
+        &champ_map,
+        &trait_alias_map,
+        &item_alias_map,
+        &aug_alias_map,
+        &mut comps,
+    );
 
     let mut by_slug = HashMap::with_capacity(comps.len());
     for (idx, c) in comps.iter().enumerate() {
         by_slug.insert(c.slug.clone(), idx);
     }
 
-    let i18n_vi = build_i18n_vi(data_dir, &comps, &positioning);
+    let i18n_vi = build_i18n_vi(
+        data_dir,
+        &comps,
+        &positioning,
+        &trait_alias_map,
+        &item_alias_map,
+        &aug_alias_map,
+    );
     let load_ms = started.elapsed().as_millis();
 
     Ok(AppIndex {
@@ -986,6 +1214,9 @@ fn build_positioning(
     data_dir: &FsPath,
     manifest: &AssetManifest,
     champ_map: &HashMap<String, Arc<ChampMeta>>,
+    trait_alias_map: &HashMap<String, (String, String, String)>,
+    item_alias_map: &HashMap<String, (String, String, String)>,
+    aug_alias_map: &HashMap<String, (String, String, String)>,
     comps: &mut [EnrichedComp],
 ) -> PositioningResponse {
     let translations: RawTranslations =
@@ -1127,17 +1358,38 @@ fn build_positioning(
         let mut labels: Vec<EnrichedTipLabel> = Vec::new();
         let mut label_slugs: Vec<String> = Vec::new();
         for lb in tip.labels {
-            let pretty = prettify_token(&lb.name);
+            let low = lb.name.trim().to_lowercase();
+            let sk = slug_key(&low);
             let uk = normalize_unit_key(&lb.name);
-            let disp = champ_map
+            let (disp, icon) = if let Some(m) = champ_map
                 .get(&uk)
                 .or_else(|| champ_map.get(&uk.replace([' ', '\'', '.'], "")))
-                .map(|m| m.name.clone())
-                .unwrap_or(pretty);
-            let icon = lookup_asset(&manifest.champions, &[&disp, &lb.name])
-                .or_else(|| lookup_asset(&manifest.augments, &[&lb.name, &disp]))
-                .or_else(|| lookup_asset(&manifest.items, &[&lb.name, &disp]))
-                .or_else(|| lookup_asset(&manifest.traits, &[&lb.name, &disp]));
+            {
+                let ic = lookup_asset(&manifest.champions, &[&m.name, &lb.name]);
+                (m.name.clone(), ic)
+            } else if let Some((tid, tname, _)) =
+                trait_alias_map.get(&low).or_else(|| trait_alias_map.get(&sk))
+            {
+                let ic = lookup_asset(&manifest.traits, &[tid, tname, &lb.name]);
+                (tname.clone(), ic)
+            } else if let Some((aid, aname, _)) =
+                aug_alias_map.get(&low).or_else(|| aug_alias_map.get(&sk))
+            {
+                let ic = lookup_asset(&manifest.augments, &[aid, aname, &lb.name]);
+                (aname.clone(), ic)
+            } else if let Some((iid, iname, _)) =
+                item_alias_map.get(&low).or_else(|| item_alias_map.get(&sk))
+            {
+                let ic = lookup_asset(&manifest.items, &[iid, iname, &lb.name]);
+                (iname.clone(), ic)
+            } else {
+                let pretty = prettify_token(&lb.name);
+                let ic = lookup_asset(&manifest.champions, &[&pretty, &lb.name])
+                    .or_else(|| lookup_asset(&manifest.augments, &[&lb.name, &pretty]))
+                    .or_else(|| lookup_asset(&manifest.items, &[&lb.name, &pretty]))
+                    .or_else(|| lookup_asset(&manifest.traits, &[&lb.name, &pretty]));
+                (pretty, ic)
+            };
             label_slugs.push(slug_key(&disp));
             label_slugs.push(slug_key(&lb.name));
             labels.push(EnrichedTipLabel {
@@ -1306,6 +1558,9 @@ fn build_i18n_vi(
     data_dir: &FsPath,
     comps: &[EnrichedComp],
     positioning: &PositioningResponse,
+    trait_alias_map: &HashMap<String, (String, String, String)>,
+    item_alias_map: &HashMap<String, (String, String, String)>,
+    aug_alias_map: &HashMap<String, (String, String, String)>,
 ) -> serde_json::Value {
     let entities: RawI18nEntities = std::fs::read_to_string(data_dir.join("i18n_entities_vi.json"))
         .ok()
@@ -1315,6 +1570,20 @@ fn build_i18n_vi(
         .ok()
         .and_then(|s| serde_json::from_str(&s).ok())
         .unwrap_or_default();
+
+    let resolve_vi = |primary: &HashMap<String, String>,
+                      alias_map: &HashMap<String, (String, String, String)>,
+                      name: &str|
+     -> Option<String> {
+        lookup_vi_entity(primary, name).or_else(|| {
+            let low = name.trim().to_lowercase();
+            let sk = slug_key(&low);
+            alias_map
+                .get(&low)
+                .or_else(|| alias_map.get(&sk))
+                .and_then(|(_, _, vi)| (!vi.is_empty()).then(|| vi.clone()))
+        })
+    };
 
     let mut champ_out: HashMap<String, String> = HashMap::new();
     let mut item_out: HashMap<String, String> = HashMap::new();
@@ -1333,7 +1602,7 @@ fn build_i18n_vi(
             }
             for it in &u.items {
                 if !item_out.contains_key(&it.name) {
-                    if let Some(vi) = lookup_vi_entity(&entities.items, &it.name) {
+                    if let Some(vi) = resolve_vi(&entities.items, item_alias_map, &it.name) {
                         item_out.insert(it.name.clone(), vi);
                     }
                 }
@@ -1346,6 +1615,29 @@ fn build_i18n_vi(
                 }
             }
         }
+        for up in c.level_up_units.iter().chain(c.max_cap.iter()) {
+            if !champ_out.contains_key(&up.display_name) {
+                if let Some(vi) = lookup_vi_entity(&entities.champions, &up.display_name)
+                    .or_else(|| lookup_vi_entity(&entities.champions, &up.unit))
+                {
+                    champ_out.insert(up.display_name.clone(), vi);
+                }
+            }
+            for pred in &up.predecessors {
+                if !champ_out.contains_key(&pred.name) {
+                    if let Some(vi) = lookup_vi_entity(&entities.champions, &pred.name) {
+                        champ_out.insert(pred.name.clone(), vi);
+                    }
+                }
+            }
+            for it in &up.items {
+                if !item_out.contains_key(&it.name) {
+                    if let Some(vi) = resolve_vi(&entities.items, item_alias_map, &it.name) {
+                        item_out.insert(it.name.clone(), vi);
+                    }
+                }
+            }
+        }
         for ab in &c.alt_builds {
             if !champ_out.contains_key(&ab.unit) {
                 if let Some(vi) = lookup_vi_entity(&entities.champions, &ab.unit) {
@@ -1354,7 +1646,7 @@ fn build_i18n_vi(
             }
             for it in &ab.items {
                 if !item_out.contains_key(&it.name) {
-                    if let Some(vi) = lookup_vi_entity(&entities.items, &it.name) {
+                    if let Some(vi) = resolve_vi(&entities.items, item_alias_map, &it.name) {
                         item_out.insert(it.name.clone(), vi);
                     }
                 }
@@ -1362,14 +1654,14 @@ fn build_i18n_vi(
         }
         for tr in &c.traits {
             if !trait_out.contains_key(&tr.name) {
-                if let Some(vi) = lookup_vi_entity(&entities.traits, &tr.name) {
+                if let Some(vi) = resolve_vi(&entities.traits, trait_alias_map, &tr.name) {
                     trait_out.insert(tr.name.clone(), vi);
                 }
             }
         }
         for aug in &c.augments {
             if !aug_out.contains_key(&aug.name) {
-                if let Some(vi) = lookup_vi_entity(&entities.augments, &aug.name) {
+                if let Some(vi) = resolve_vi(&entities.augments, aug_alias_map, &aug.name) {
                     aug_out.insert(aug.name.clone(), vi);
                 }
             }
@@ -1424,11 +1716,11 @@ fn build_i18n_vi(
         for lb in &lt.labels {
             if let Some(vi) = lookup_vi_entity(&entities.champions, &lb.name) {
                 champ_out.entry(lb.name.clone()).or_insert(vi);
-            } else if let Some(vi) = lookup_vi_entity(&entities.augments, &lb.name) {
+            } else if let Some(vi) = resolve_vi(&entities.augments, aug_alias_map, &lb.name) {
                 aug_out.entry(lb.name.clone()).or_insert(vi);
-            } else if let Some(vi) = lookup_vi_entity(&entities.items, &lb.name) {
+            } else if let Some(vi) = resolve_vi(&entities.items, item_alias_map, &lb.name) {
                 item_out.entry(lb.name.clone()).or_insert(vi);
-            } else if let Some(vi) = lookup_vi_entity(&entities.traits, &lb.name) {
+            } else if let Some(vi) = resolve_vi(&entities.traits, trait_alias_map, &lb.name) {
                 trait_out.entry(lb.name.clone()).or_insert(vi);
             }
         }
@@ -1573,6 +1865,15 @@ fn copy_referenced_assets(
         }
         for eu in &c.early_comp {
             collect(&eu.icon);
+        }
+        for up in c.level_up_units.iter().chain(c.max_cap.iter()) {
+            collect(&up.icon);
+            for pred in &up.predecessors {
+                collect(&pred.icon);
+            }
+            for it in &up.items {
+                collect(&it.icon);
+            }
         }
         for ab in &c.alt_builds {
             collect(&ab.icon);

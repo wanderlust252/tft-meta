@@ -55,6 +55,24 @@ def check_web_assets(show_all: bool = False) -> int:
     missing_items: Set[str] = set()
     missing_traits: Set[str] = set()
     missing_augments: Set[str] = set()
+    missing_tip_labels: Set[str] = set()
+    broken_other_files: List[Tuple[str, str, str]] = []
+
+    def _verify_file(kind: str, label: str, icon: Any) -> None:
+        if not icon:
+            return
+        fpath = WEB_DIST_DIR / str(icon).lstrip("/")
+        if not fpath.exists() or fpath.stat().st_size == 0:
+            broken_other_files.append((kind, label, str(icon)))
+
+    def _check_unit_ref(raw_unit: str, disp: str, icon: Any, slug: str, section: str) -> None:
+        seen_units.add(disp or raw_unit)
+        if not icon:
+            missing_champ_icons[(raw_unit, disp or raw_unit)].append((slug, section))
+        else:
+            fpath = WEB_DIST_DIR / str(icon).lstrip("/")
+            if not fpath.exists() or fpath.stat().st_size == 0:
+                broken_champ_files[(raw_unit, disp or raw_unit, str(icon))].append((slug, section))
 
     for comp in comps_data.get("comps", []):
         slug = comp.get("slug") or comp.get("id") or "<unknown>"
@@ -62,52 +80,52 @@ def check_web_assets(show_all: bool = False) -> int:
         for u in comp.get("final_comp", []):
             raw_unit = u.get("unit") or ""
             disp = u.get("display_name") or raw_unit
-            seen_units.add(disp)
-            icon = u.get("icon")
-            if not icon:
-                missing_champ_icons[(raw_unit, disp)].append((slug, "final_comp"))
-            else:
-                fpath = WEB_DIST_DIR / icon.lstrip("/")
-                if not fpath.exists() or fpath.stat().st_size == 0:
-                    broken_champ_files[(raw_unit, disp, icon)].append((slug, "final_comp"))
+            _check_unit_ref(raw_unit, disp, u.get("icon"), slug, "final_comp")
 
             for it in u.get("items", []):
                 if not it.get("icon"):
                     missing_items.add(it.get("name") or "")
+                else:
+                    _verify_file("item", it.get("name") or "", it.get("icon"))
 
         for eu in comp.get("early_comp", []):
             name = eu.get("name") or ""
-            seen_units.add(name)
-            icon = eu.get("icon")
-            if not icon:
-                missing_champ_icons[(name, name)].append((slug, "early_comp"))
-            else:
-                fpath = WEB_DIST_DIR / icon.lstrip("/")
-                if not fpath.exists() or fpath.stat().st_size == 0:
-                    broken_champ_files[(name, name, icon)].append((slug, "early_comp"))
+            _check_unit_ref(name, name, eu.get("icon"), slug, "early_comp")
+
+        for section_key in ("level_up_units", "max_cap"):
+            for lu in comp.get(section_key, []):
+                u_name = lu.get("display_name") or lu.get("unit") or ""
+                _check_unit_ref(lu.get("unit") or u_name, u_name, lu.get("icon"), slug, section_key)
+                for pred in lu.get("predecessors", []):
+                    p_name = pred.get("name") or ""
+                    _check_unit_ref(p_name, p_name, pred.get("icon"), slug, f"{section_key}.predecessor")
+                for it in lu.get("items", []):
+                    if not it.get("icon"):
+                        missing_items.add(it.get("name") or "")
+                    else:
+                        _verify_file("item", it.get("name") or "", it.get("icon"))
 
         for ab in comp.get("alt_builds", []):
             unit = ab.get("unit") or ""
-            seen_units.add(unit)
-            icon = ab.get("icon")
-            if not icon:
-                missing_champ_icons[(unit, unit)].append((slug, "alt_builds"))
-            else:
-                fpath = WEB_DIST_DIR / icon.lstrip("/")
-                if not fpath.exists() or fpath.stat().st_size == 0:
-                    broken_champ_files[(unit, unit, icon)].append((slug, "alt_builds"))
+            _check_unit_ref(unit, unit, ab.get("icon"), slug, "alt_builds")
 
             for it in ab.get("items", []):
                 if not it.get("icon"):
                     missing_items.add(it.get("name") or "")
+                else:
+                    _verify_file("item", it.get("name") or "", it.get("icon"))
 
         for tr in comp.get("traits", []):
             if not tr.get("icon"):
                 missing_traits.add(tr.get("name") or "")
+            else:
+                _verify_file("trait", tr.get("name") or "", tr.get("icon"))
 
         for aug in comp.get("augments", []):
             if not aug.get("icon"):
                 missing_augments.add(aug.get("name") or "")
+            else:
+                _verify_file("augment", aug.get("name") or "", aug.get("icon"))
 
     # Also check catalog champions against manifest
     catalog_missing_manifest: List[Tuple[str, str]] = []
@@ -138,6 +156,14 @@ def check_web_assets(show_all: bool = False) -> int:
                         pos_broken_files.append((f"{pid}:{t_unit}", t_icon))
                 elif t_unit and t_unit not in NON_CHAMPION_TOKENS:
                     missing_champ_icons[(t_unit, tk.get("display_name") or t_unit)].append((pid, "positioning"))
+        for lt in pos_data.get("general_tips", []):
+            for lb in lt.get("labels", []):
+                lb_name = lb.get("name") or ""
+                lb_icon = lb.get("icon")
+                if not lb_icon:
+                    missing_tip_labels.add(f"{lb.get('kind', '?')}:{lb_name}")
+                else:
+                    _verify_file(f"tip_label:{lb.get('kind', '?')}", lb_name, lb_icon)
 
     missing_champs = {
         k: v for k, v in missing_champ_icons.items() if k[0] not in NON_CHAMPION_TOKENS
@@ -153,7 +179,7 @@ def check_web_assets(show_all: bool = False) -> int:
         f"Missing icons : {len(missing_champs)} unique champions "
         f"({sum(len(v) for v in missing_champs.values())} occurrences)"
     )
-    print(f"Broken files  : {len(broken_champ_files)}")
+    print(f"Broken files  : {len(broken_champ_files) + len(broken_other_files)}")
 
     if missing_champs:
         print("\n[MISSING CHAMPION ICONS (icon=null in comps.json)]")
@@ -172,20 +198,28 @@ def check_web_assets(show_all: bool = False) -> int:
         for (raw_unit, disp, icon), refs in sorted(broken_champ_files.items()):
             print(f"  - unit={raw_unit!r} (display={disp!r}) -> {icon} ({len(refs)}x)")
 
+    if broken_other_files:
+        print("\n[BROKEN ITEM / TRAIT / AUGMENT FILES]")
+        for kind, label, icon in sorted(set(broken_other_files)):
+            print(f"  - [{kind}] {label!r} -> {icon}")
+
     if catalog_missing_manifest:
         print(f"\n[CATALOG CHAMPIONS MISSING IN assets/manifest.json]: {len(catalog_missing_manifest)}")
         for cid, cname in catalog_missing_manifest:
             print(f"  - {cid} ({cname})")
 
-    if show_all:
+    if show_all or missing_items or missing_traits or missing_augments or missing_tip_labels:
         print(f"\n[OTHER MISSING ICONS]")
         print(f"  Items ({len(missing_items)}): {sorted(missing_items)}")
         print(f"  Traits ({len(missing_traits)}): {sorted(missing_traits)}")
-        print(f"  Augments ({len(missing_augments)}): {sorted(missing_augments)[:15]}...")
+        print(f"  Augments ({len(missing_augments)}): {sorted(missing_augments)}")
+        if missing_tip_labels:
+            print(f"  Tip labels ({len(missing_tip_labels)}): {sorted(missing_tip_labels)}")
     else:
         print(
             f"\nOther missing icons: {len(missing_items)} items, "
-            f"{len(missing_traits)} traits, {len(missing_augments)} augments (use --all for details)"
+            f"{len(missing_traits)} traits, {len(missing_augments)} augments, "
+            f"{len(missing_tip_labels)} tip labels"
         )
 
     if pos_broken_files:
@@ -193,8 +227,18 @@ def check_web_assets(show_all: bool = False) -> int:
         for ref, icon in pos_broken_files:
             print(f"  - {ref} -> {icon}")
 
-    has_champ_issue = bool(missing_champs or broken_champ_files or catalog_missing_manifest or pos_broken_files)
-    return 1 if has_champ_issue else 0
+    has_any_issue = bool(
+        missing_champs
+        or broken_champ_files
+        or broken_other_files
+        or catalog_missing_manifest
+        or pos_broken_files
+        or missing_items
+        or missing_traits
+        or missing_augments
+        or missing_tip_labels
+    )
+    return 1 if has_any_issue else 0
 
 
 def main() -> int:

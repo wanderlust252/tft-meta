@@ -302,6 +302,32 @@ main{
   padding:5px 10px;font-size:12.5px;display:inline-flex;align-items:center;gap:6px;
 }
 .chip img{width:22px;height:22px;border-radius:5px;object-fit:cover}
+.lvl-groups{display:flex;flex-wrap:wrap;gap:10px}
+.lvl-group{
+  background:#0a0f1a;border:1px solid var(--border);border-radius:10px;
+  padding:8px 10px;display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;
+}
+.lvl-badge{
+  font-size:11px;font-weight:800;letter-spacing:.3px;padding:3px 8px;border-radius:6px;
+  background:rgba(56,189,248,.16);border:1px solid rgba(56,189,248,.42);color:var(--accent);
+  white-space:nowrap;
+}
+.lvl-badge.lv9{background:rgba(168,85,247,.16);border-color:rgba(168,85,247,.45);color:#e9d5ff}
+.lvl-badge.lv10{background:rgba(234,179,8,.16);border-color:rgba(234,179,8,.45);color:#fde68a}
+.up-chip{
+  background:var(--card2);border:1px solid var(--border);border-radius:8px;
+  padding:4px 9px;font-size:12.5px;display:inline-flex;align-items:center;gap:6px;
+}
+.up-chip img.up-ava{width:24px;height:24px;border-radius:5px;object-fit:cover}
+.up-prev{display:inline-flex;align-items:center;gap:5px;color:var(--muted);font-size:12px}
+.up-prev img{width:20px;height:20px;border-radius:5px;object-fit:cover;opacity:.78}
+.up-arrow{color:var(--accent);display:inline-flex;align-items:center}
+.up-plus{
+  font-size:10.5px;font-weight:800;padding:1px 6px;border-radius:5px;
+  background:rgba(34,197,94,.16);border:1px solid rgba(34,197,94,.4);color:#86efac;
+}
+.up-items{display:inline-flex;align-items:center;gap:2px;margin-left:2px}
+.up-items img{width:17px;height:17px;border-radius:4px;border:1px solid rgba(255,255,255,.28)}
 .aug-rank{
   font-size:10.5px;font-weight:800;min-width:20px;height:20px;border-radius:5px;
   display:grid;place-items:center;background:rgba(148,163,184,.12);color:var(--muted);
@@ -608,6 +634,10 @@ const I18N = {
       stage4_plus: "Stage 4+ Scouting"
     },
     earlyOpener: "Early Opener (Stage 2–3)",
+    levelUpAdd: "Level Up Additions (Lv 8 / 9 / 10)",
+    levelTag: lv => lv ? `Lv ${lv}` : "Flex",
+    maxCapUpgrades: "Max Cap & Late-Game Upgrades",
+    maxCapAdd: "+ Add",
     altBuilds: "Alt / Artifact Builds",
     augments: "Augments & Priority",
     augNotes: "Augment & Flex Notes",
@@ -693,6 +723,10 @@ const I18N = {
       stage4_plus: "Stage 4+ & Cuối trận"
     },
     earlyOpener: "Khung đầu trận (Stage 2–3)",
+    levelUpAdd: "Bổ sung tướng khi lên cấp (Cấp 8 / 9 / 10)",
+    levelTag: lv => lv ? `Cấp ${lv}` : "Linh hoạt",
+    maxCapUpgrades: "Nâng Cap cuối trận (Thay tướng)",
+    maxCapAdd: "+ Kẹp",
     altBuilds: "Trang bị thay thế / Tạo Tác",
     augments: "Lõi nâng cấp & Thứ tự ưu tiên",
     augNotes: "Ghi chú Lõi & Xoay bài",
@@ -827,7 +861,6 @@ function render(){
 
   grid.innerHTML = list.map((c, idx)=>{
     const tc = tComp(c);
-    const cardPosRefs = (c.positioning_refs||[]).filter(r=>r.relation==="apply").slice(0,3);
     const activeTraits = c.traits.filter(t=>t.active_tier>0).slice(0,6);
     return `
     <article class="card" style="animation-delay:${Math.min(idx*18,280)}ms">
@@ -842,7 +875,6 @@ function render(){
             ${c.tier==="X"&&c.sub_tier?`<span class="sub-tier-pill tier-${esc(c.sub_tier)}">${esc(tUI("situationalTier")(c.sub_tier))}</span>`:""}
             <span>${esc(tMap("styles", c.style)||"—")}</span>
             <span>• ${esc(tMap("diffs", c.difficulty)||"—")}</span>
-            ${c.updated?`<span>• ${esc(c.updated.slice(0,10))}</span>`:""}
           </div>
         </div>
         <div class="actions" onclick="event.stopPropagation()">
@@ -851,17 +883,13 @@ function render(){
         </div>
       </div>
       <div class="units">${c.final_comp.map(unitPortraitHtml).join("")}</div>
-      ${(activeTraits.length || cardPosRefs.length)?`
+      ${activeTraits.length?`
         <div class="traits">
           ${activeTraits.map(t=>`
             <span class="trait">
               ${t.icon?`<img src="${esc(t.icon)}" alt="" loading="lazy">`:""}
               <span>${t.count} ${esc(tEnt("traits", t.name))}</span>
             </span>`).join("")}
-          ${cardPosRefs.map(r=>`
-            <button type="button" class="pos-mini ${r.category==="set19_mechanic"?"mech":""}" title="${esc(lang==="vi"?r.title_vi:r.title_en)}" onclick="openPosPattern('${esc(r.id)}')">
-              ${ICO.target}<span>${esc(r.badge)}</span>
-            </button>`).join("")}
         </div>`:""}
     </article>`;
   }).join("");
@@ -999,10 +1027,7 @@ function renderTipCardHtml(lt, showTypes){
               : (tEnt("items", lb.name) !== lb.name ? tEnt("items", lb.name) : tEnt("traits", lb.name)));
           return `<span class="chip">${lb.icon?`<img src="${esc(lb.icon)}" alt="" loading="lazy">`:""}<b>${esc(nm)}</b></span>`;
         }).join("")}</div>
-        <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
-          ${typeBadges}
-          <span style="font-size:11px;color:var(--muted)">#${esc(lt.id)} • ${esc((lt.update_time||"").slice(0,10))}</span>
-        </div>
+        ${typeBadges ? `<div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">${typeBadges}</div>` : ""}
       </div>
       <div style="font-size:13.5px;line-height:1.6;color:#e2e8f0;white-space:pre-line">${esc(txt)}</div>
       ${lt.matched_comps && lt.matched_comps.length ? `<div class="chips" style="margin-top:auto;padding-top:2px">${renderCompRefChips(lt.matched_comps.slice(0,8))}</div>` : ""}
@@ -1298,10 +1323,10 @@ function renderPosHubModal(){
           <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
             <div class="chips">${(lt.labels||[]).map(lb => {
               const nm = tEnt("champions", lb.name) !== lb.name ? tEnt("champions", lb.name)
-                : (tEnt("augments", lb.name) !== lb.name ? tEnt("augments", lb.name) : tEnt("items", lb.name));
+                : (tEnt("augments", lb.name) !== lb.name ? tEnt("augments", lb.name)
+                  : (tEnt("items", lb.name) !== lb.name ? tEnt("items", lb.name) : tEnt("traits", lb.name)));
               return `<span class="chip">${lb.icon?`<img src="${esc(lb.icon)}" alt="">`:""}<b>${esc(nm)}</b></span>`;
             }).join("")}</div>
-            <span style="font-size:11px;color:var(--muted)">DataTFT #${esc(lt.id)} • ${esc((lt.update_time||"").slice(0,10))}</span>
           </div>
           <div style="white-space:pre-line">${esc(txt)}</div>
           ${lt.matched_comps && lt.matched_comps.length ? `<div class="chips" style="margin-top:2px">${renderCompRefChips(lt.matched_comps.slice(0,8))}</div>` : ""}
@@ -1455,6 +1480,31 @@ function renderCompModal(slug){
   const applyRefs = (c.positioning_refs || []).filter(r => r.relation === "apply");
   const watchRefs = (c.positioning_refs || []).filter(r => r.relation === "watch_out");
 
+  const levelGroupsMap = new Map();
+  for(const lu of (c.level_up_units || [])){
+    const lk = lu.level || 0;
+    if(!levelGroupsMap.has(lk)) levelGroupsMap.set(lk, []);
+    levelGroupsMap.get(lk).push(lu);
+  }
+  const levelGroups = [...levelGroupsMap.entries()].sort((a, b) => (a[0] || 99) - (b[0] || 99));
+
+  const renderUpgradeUnitInner = (u) => {
+    const uName = tEnt("champions", u.display_name);
+    const itemsHtml = (u.items && u.items.length)
+      ? `<span class="up-items">${u.items.map(it => {
+          const itName = tEnt("items", it.name);
+          return it.icon ? `<img src="${esc(it.icon)}" title="${esc(itName)}" alt="${esc(itName)}">` : "";
+        }).join("")}</span>`
+      : "";
+    return `
+      ${u.icon ? `<img class="up-ava" src="${esc(u.icon)}" alt="${esc(uName)}" loading="lazy">` : ""}
+      <b>${esc(uName)}</b>
+      ${u.stars >= 3 ? `<span style="color:#facc15;font-size:11px;font-weight:800">3★</span>` : ""}
+      ${u.is_unlock ? `<span title="${esc(tUI("unlockable"))}" style="display:inline-flex;color:#94a3b8">${ICO.lock}</span>` : ""}
+      ${itemsHtml}
+    `;
+  };
+
   $("#modal").innerHTML = `
     <div class="modal-top">
       <div>
@@ -1480,29 +1530,9 @@ function renderCompModal(slug){
         <div class="sec-h">${esc(tUI("positioning"))}</div>
         <div style="display:flex;gap:6px">
           <button class="btn ${compMirrored?"btn-primary":""}" onclick="toggleCompMirror()">${ICO.flip}<span>${esc(compMirrored ? tUI("posMirroredOn") : tUI("posMirror"))}</span></button>
-          <button class="btn" onclick="openPosHub()">${ICO.target}<span>${esc(tUI("posBtn"))}</span></button>
         </div>
       </div>
       <div class="board">${rowsHtml}</div>
-      ${applyRefs.length ? `
-        <div style="margin-top:10px">
-          <div class="sec-h" style="margin-bottom:5px">${esc(tUI("posApplyLabel"))}</div>
-          <div class="pos-pills">${applyRefs.map(r => `
-            <button type="button" class="pos-pill ${r.category==="set19_mechanic"?"mech":""}" onclick="openPosPattern('${esc(r.id)}')">
-              <span class="pos-badge">${esc(r.badge)}</span>
-              <span>${esc(lang==="vi" ? r.title_vi : r.title_en)}</span>
-            </button>`).join("")}
-          </div>
-        </div>` : ""}
-      ${watchRefs.length ? `
-        <div style="margin-top:8px">
-          <div class="pos-pills">${watchRefs.map(r => `
-            <button type="button" class="pos-pill warn" onclick="openPosPattern('${esc(r.id)}')">
-              ${ICO.warn}
-              <span><b>${esc(tUI("posWatchPrefix"))}</b> ${esc(lang==="vi" ? r.title_vi : r.title_en)}</span>
-            </button>`).join("")}
-          </div>
-        </div>` : ""}
     </div>
 
     ${c.early_comp.length?`
@@ -1515,6 +1545,39 @@ function renderCompModal(slug){
           </span>`).join("")}
         </div>
       </div>`:""}
+
+    ${levelGroups.length ? `
+      <div>
+        <div class="sec-h">${esc(tUI("levelUpAdd"))}</div>
+        <div class="lvl-groups">${levelGroups.map(([lv, units]) => `
+          <div class="lvl-group">
+            <span class="lvl-badge ${lv===9?"lv9":(lv>=10?"lv10":"")}">${esc(tUI("levelTag")(lv))}</span>
+            <div class="chips">${units.map(u => `
+              <span class="up-chip" style="border-left:3px solid var(--c${u.cost || 1})">
+                ${(u.predecessors && u.predecessors.length) ? `
+                  <span class="up-prev">${u.predecessors.map(p => `${p.icon?`<img src="${esc(p.icon)}" alt="">`:""}<span>${esc(tEnt("champions", p.name))}</span>`).join(" / ")}</span>
+                  <span class="up-arrow">${ICO.chev}</span>
+                ` : ""}
+                ${renderUpgradeUnitInner(u)}
+              </span>`).join("")}
+            </div>
+          </div>`).join("")}
+        </div>
+      </div>` : ""}
+
+    ${(c.max_cap && c.max_cap.length) ? `
+      <div>
+        <div class="sec-h">${esc(tUI("maxCapUpgrades"))}</div>
+        <div class="chips">${c.max_cap.map(mc => `
+          <span class="up-chip" style="border-left:3px solid var(--c${mc.cost || 1})">
+            ${(mc.predecessors && mc.predecessors.length) ? `
+              <span class="up-prev">${mc.predecessors.map(p => `${p.icon?`<img src="${esc(p.icon)}" alt="">`:""}<span>${esc(tEnt("champions", p.name))}</span>`).join(" / ")}</span>
+              <span class="up-arrow">${ICO.chev}</span>
+            ` : `<span class="up-plus">${esc(tUI("maxCapAdd"))}</span>`}
+            ${renderUpgradeUnitInner(mc)}
+          </span>`).join("")}
+        </div>
+      </div>` : ""}
 
     ${c.alt_builds.length?`
       <div>
@@ -1552,6 +1615,28 @@ function renderCompModal(slug){
 
     ${tc.augments_tip?`<div><div class="sec-h">${esc(tUI("augNotes"))}</div><div class="tip-box">${esc(tc.augments_tip)}</div></div>`:""}
     ${tc.tips&&tc.tips.length?`<div><div class="sec-h">${esc(tUI("gameplan"))}</div><div class="tip-box">${tc.tips.map(t=>`<div><b>${esc(t.stage)}:</b> ${esc(t.tip)}</div>`).join('<div style="height:8px"></div>')}</div></div>`:""}
+
+    ${(applyRefs.length || watchRefs.length) ? `
+      <div>
+        <div class="sec-row">
+          <div class="sec-h">${esc(tUI("posApplyLabel"))}</div>
+          <button class="btn" onclick="openPosHub()">${ICO.target}<span>${esc(tUI("posBtn"))}</span></button>
+        </div>
+        ${applyRefs.length ? `
+          <div class="pos-pills" style="margin-top:0">${applyRefs.map(r => `
+            <button type="button" class="pos-pill ${r.category==="set19_mechanic"?"mech":""}" onclick="openPosPattern('${esc(r.id)}')">
+              <span class="pos-badge">${esc(r.badge)}</span>
+              <span>${esc(lang==="vi" ? r.title_vi : r.title_en)}</span>
+            </button>`).join("")}
+          </div>` : ""}
+        ${watchRefs.length ? `
+          <div class="pos-pills" style="${applyRefs.length ? "margin-top:8px" : "margin-top:0"}">${watchRefs.map(r => `
+            <button type="button" class="pos-pill warn" onclick="openPosPattern('${esc(r.id)}')">
+              ${ICO.warn}
+              <span><b>${esc(tUI("posWatchPrefix"))}</b> ${esc(lang==="vi" ? r.title_vi : r.title_en)}</span>
+            </button>`).join("")}
+          </div>` : ""}
+      </div>` : ""}
   `;
 }
 

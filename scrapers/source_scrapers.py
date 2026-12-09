@@ -128,6 +128,34 @@ def scrape_tftacademy(timeout: int = 20) -> Dict[str, Any]:
             if u.get("apiName")
         ]
 
+        def _parse_upgrade_slots(raw_slots: Any) -> List[Dict[str, Any]]:
+            parsed: List[Dict[str, Any]] = []
+            for sl in raw_slots or []:
+                if not isinstance(sl, dict) or not sl.get("apiName"):
+                    continue
+                lvl: Optional[int] = None
+                unit_preds: List[str] = []
+                for p in sl.get("predecessors") or []:
+                    m = re.search(r"Lv(\d+)", str(p), flags=re.IGNORECASE)
+                    if m:
+                        lvl = int(m.group(1))
+                    elif p:
+                        cp = _clean_api_name(p)
+                        if cp:
+                            unit_preds.append(cp)
+                parsed.append({
+                    "unit": _clean_api_name(sl.get("apiName", "")),
+                    "level": lvl,
+                    "stars": sl.get("stars", 2),
+                    "items": [_clean_api_name(it) for it in (sl.get("items") or [])],
+                    "predecessors": unit_preds,
+                    "board_index": sl.get("boardIndex"),
+                })
+            return parsed
+
+        level_up_units = _parse_upgrade_slots(g.get("levelUpUnits"))
+        max_cap = _parse_upgrade_slots(g.get("maxCap"))
+
         alt_builds = []
         for ab in g.get("altBuilds", []) or []:
             alt_builds.append({
@@ -162,6 +190,8 @@ def scrape_tftacademy(timeout: int = 20) -> Dict[str, Any]:
             "main_champion": _clean_api_name(g.get("mainChampion", "")),
             "early_comp": early_units,
             "final_comp": final_units,
+            "level_up_units": level_up_units,
+            "max_cap": max_cap,
             "alt_builds": alt_builds,
             "augments": augments,
             "augment_types": g.get("augmentTypes") or [],

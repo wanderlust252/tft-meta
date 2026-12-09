@@ -1,7 +1,7 @@
 {
   "source": "tftacademy",
   "source_url": "https://tftacademy.com/tierlist/comps",
-  "scraped_at": "2026-12-09T07:37:56.643102+00:00",
+  "scraped_at": "2026-12-09T07:55:48.439610+00:00",
   "set": "TFTSet19",
   "total_comps": 54,
   "comps": [
@@ -95,6 +95,38 @@
           "stars": 2,
           "items": [],
           "board_index": 22
+        }
+      ],
+      "level_up_units": [
+        {
+          "unit": "TwistedFate",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Braum",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Yorick"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Draven",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Gnar"
+          ],
+          "board_index": null
         }
       ],
       "alt_builds": [
@@ -237,6 +269,48 @@
           "board_index": 3
         }
       ],
+      "level_up_units": [
+        {
+          "unit": "Rell",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Rakan",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Smeech",
+          "level": 9,
+          "stars": 1,
+          "items": [
+            "SteraksGage",
+            "Bloodthirster",
+            "TitansResolve"
+          ],
+          "predecessors": [],
+          "board_index": 13
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Kayle",
+          "level": null,
+          "stars": 2,
+          "items": [
+            "Artifact_StatikkShiv"
+          ],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
       "alt_builds": [],
       "augments": [
         "LuckyGlovesPlus",
@@ -351,6 +425,64 @@
             "SteraksGage"
           ],
           "board_index": 4
+        }
+      ],
+      "level_up_units": [
+        {
+          "unit": "DrMundo",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Nidalee",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Rakan",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Aphelios",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Yone"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "DrMundo",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Viego"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Nidalee",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Viego"
+          ],
+          "board_index": null
         }
       ],
       "alt_builds": [],
@@ -476,6 +608,46 @@
           "board_index": 2
         }
       ],
+      "level_up_units": [
+        {
+          "unit": "Rell",
+          "level": 10,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Gragas",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Smeech"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Alistar",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Smeech"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Rakan",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
       "alt_builds": [
         {
           "unit": "Zeri",
@@ -599,6 +771,25 @@
           "board_index": 17
         }
       ],
+      "level_up_units": [
+        {
+          "unit": "Rell",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Smeech",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [],
       "alt_builds": [
         {
           "unit": "Jhin",
@@ -730,6 +921,46 @@
           "stars": 2,
           "items": [],
           "board_index": 23
+        }
+      ],
+      "level_up_units": [
+        {
+          "unit": "Graves",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Rell",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Elise",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Mel"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Shyvana",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Alistar"
+          ],
+          "board_index": null
         }
       ],
       "alt_builds": [
@@ -865,6 +1096,38 @@
           "board_index": 21
         }
       ],
+      "level_up_units": [
+        {
+          "unit": "Pyke",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Akali_TrueDamage",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Kennen"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Pyke",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "KSante"
+          ],
+          "board_index": null
+        }
+      ],
       "alt_builds": [
         {
           "unit": "Qiyana",
@@ -983,6 +1246,33 @@
           "board_index": 9
         }
       ],
+      "level_up_units": [
+        {
+          "unit": "Garen",
+          "level": 8,
+          "stars": 1,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Alistar",
+          "level": 8,
+          "stars": 1,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Vladimir",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [],
       "alt_builds": [],
       "augments": [
         "Glitterbomb19_RerollExe",
@@ -1096,6 +1386,17 @@
           "board_index": 3
         }
       ],
+      "level_up_units": [
+        {
+          "unit": "AkaliKDA",
+          "level": 9,
+          "stars": 1,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [],
       "alt_builds": [
         {
           "unit": "Seraphine19_Indie",
@@ -1242,6 +1543,29 @@
           "board_index": 21
         }
       ],
+      "level_up_units": [],
+      "max_cap": [
+        {
+          "unit": "Lucian",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Yuumi"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Galio",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Illaoi"
+          ],
+          "board_index": null
+        }
+      ],
       "alt_builds": [
         {
           "unit": "Graves",
@@ -1376,6 +1700,28 @@
           "board_index": 6
         }
       ],
+      "level_up_units": [],
+      "max_cap": [
+        {
+          "unit": "Kennen",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Zeri",
+          "level": null,
+          "stars": 1,
+          "items": [
+            "InfinityEdge",
+            "SpearOfShojin"
+          ],
+          "predecessors": [],
+          "board_index": 27
+        }
+      ],
       "alt_builds": [
         {
           "unit": "Jax",
@@ -1507,6 +1853,38 @@
           "stars": 2,
           "items": [],
           "board_index": 27
+        }
+      ],
+      "level_up_units": [
+        {
+          "unit": "Pyke",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": 23
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Samira",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "TwistedFate"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Vi",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Zac"
+          ],
+          "board_index": null
         }
       ],
       "alt_builds": [
@@ -1643,6 +2021,36 @@
           "board_index": 14
         }
       ],
+      "level_up_units": [
+        {
+          "unit": "Garen",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Rakan",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Zeri",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Locke"
+          ],
+          "board_index": null
+        }
+      ],
       "alt_builds": [],
       "augments": [
         "SpeedyDoubleKill",
@@ -1769,6 +2177,17 @@
           "board_index": 16
         }
       ],
+      "level_up_units": [
+        {
+          "unit": "Zeri",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [],
       "alt_builds": [
         {
           "unit": "Graves",
@@ -1908,6 +2327,36 @@
           "board_index": 26
         }
       ],
+      "level_up_units": [
+        {
+          "unit": "Lucian",
+          "level": 8,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Ezreal",
+          "level": 8,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Alistar",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Rell"
+          ],
+          "board_index": null
+        }
+      ],
       "alt_builds": [
         {
           "unit": "Vayne",
@@ -2044,6 +2493,33 @@
           "board_index": 26
         }
       ],
+      "level_up_units": [],
+      "max_cap": [
+        {
+          "unit": "Alistar",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Thresh",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Vi",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
       "alt_builds": [],
       "augments": [
         "ClutteredMind",
@@ -2159,6 +2635,69 @@
             "SunfireCape"
           ],
           "board_index": 20
+        }
+      ],
+      "level_up_units": [
+        {
+          "unit": "Garen",
+          "level": 8,
+          "stars": 1,
+          "items": [
+            "Evenshroud",
+            "SunfireCape"
+          ],
+          "predecessors": [],
+          "board_index": 20
+        },
+        {
+          "unit": "Nidalee",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Rakan",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Nidalee",
+          "level": null,
+          "stars": 1,
+          "items": [
+            "Mosher19_Emblem"
+          ],
+          "predecessors": [
+            "Camille"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Olaf",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Camille"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Yorick",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Yasuo"
+          ],
+          "board_index": null
         }
       ],
       "alt_builds": [
@@ -2294,6 +2833,38 @@
           "board_index": 27
         }
       ],
+      "level_up_units": [
+        {
+          "unit": "Ahri",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Ahri",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Kaisa"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Garen",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "TwistedFate"
+          ],
+          "board_index": null
+        }
+      ],
       "alt_builds": [
         {
           "unit": "Viego",
@@ -2425,6 +2996,52 @@
           "board_index": 16
         }
       ],
+      "level_up_units": [
+        {
+          "unit": "Yuumi",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "BaronNashor",
+          "level": null,
+          "stars": 1,
+          "items": [
+            "InfinityEdge",
+            "SteraksGage",
+            "Bloodthirster"
+          ],
+          "predecessors": [
+            "DrMundo"
+          ],
+          "board_index": 11
+        },
+        {
+          "unit": "Leona",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "DrMundo"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Leona",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Lux"
+          ],
+          "board_index": null
+        }
+      ],
       "alt_builds": [
         {
           "unit": "Amumu",
@@ -2548,6 +3165,36 @@
           "stars": 1,
           "items": [],
           "board_index": 5
+        }
+      ],
+      "level_up_units": [
+        {
+          "unit": "Vi",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Zeri",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Vi",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Garen"
+          ],
+          "board_index": null
         }
       ],
       "alt_builds": [
@@ -2681,6 +3328,56 @@
           "board_index": 27
         }
       ],
+      "level_up_units": [
+        {
+          "unit": "MissFortune",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Rell",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Neeko",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Yuumi"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Varus",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Yuumi"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Taliyah",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Yuumi"
+          ],
+          "board_index": null
+        }
+      ],
       "alt_builds": [
         {
           "unit": "Ezreal",
@@ -2810,6 +3507,33 @@
           "board_index": 11
         }
       ],
+      "level_up_units": [],
+      "max_cap": [
+        {
+          "unit": "Alistar",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Thresh",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Vi",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
       "alt_builds": [],
       "augments": [
         "FlowingTears",
@@ -2932,6 +3656,36 @@
             "LastWhisper"
           ],
           "board_index": 14
+        }
+      ],
+      "level_up_units": [
+        {
+          "unit": "Alune",
+          "level": 10,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "DrMundo",
+          "level": 10,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "TwistedFate",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Neeko"
+          ],
+          "board_index": null
         }
       ],
       "alt_builds": [
@@ -3064,6 +3818,38 @@
           "board_index": 18
         }
       ],
+      "level_up_units": [
+        {
+          "unit": "Vladimir",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Mel",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Yuumi"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Vi",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Ekko"
+          ],
+          "board_index": null
+        }
+      ],
       "alt_builds": [
         {
           "unit": "Yuumi",
@@ -3190,6 +3976,46 @@
             "Morellonomicon"
           ],
           "board_index": 25
+        }
+      ],
+      "level_up_units": [
+        {
+          "unit": "KSante",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Rell",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Qiyana",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Akali_TrueDamage"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "MissFortune",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Xayah"
+          ],
+          "board_index": null
         }
       ],
       "alt_builds": [
@@ -3322,6 +4148,48 @@
           "board_index": 4
         }
       ],
+      "level_up_units": [],
+      "max_cap": [
+        {
+          "unit": "Janna",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "LeeSin",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Jhin",
+          "level": null,
+          "stars": 2,
+          "items": [
+            "InfinityEdge",
+            "Deathblade"
+          ],
+          "predecessors": [
+            "Yuumi"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Thresh",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Illaoi"
+          ],
+          "board_index": null
+        }
+      ],
       "alt_builds": [],
       "augments": [
         "AllThatShimmers",
@@ -3432,6 +4300,40 @@
           "stars": 2,
           "items": [],
           "board_index": 3
+        }
+      ],
+      "level_up_units": [
+        {
+          "unit": "Zeri",
+          "level": 9,
+          "stars": 2,
+          "items": [
+            "SpearOfShojin",
+            "LastWhisper",
+            "InfinityEdge"
+          ],
+          "predecessors": [],
+          "board_index": 25
+        },
+        {
+          "unit": "Vladimir",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Mel",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Kayle"
+          ],
+          "board_index": null
         }
       ],
       "alt_builds": [
@@ -3561,6 +4463,8 @@
           "board_index": 16
         }
       ],
+      "level_up_units": [],
+      "max_cap": [],
       "alt_builds": [],
       "augments": [],
       "augment_types": [],
@@ -3660,6 +4564,46 @@
           "stars": 1,
           "items": [],
           "board_index": 27
+        }
+      ],
+      "level_up_units": [
+        {
+          "unit": "DrMundo",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Alune",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Amumu",
+          "level": null,
+          "stars": 1,
+          "items": [],
+          "predecessors": [
+            "Lillia"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Alistar",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Leona"
+          ],
+          "board_index": null
         }
       ],
       "alt_builds": [],
@@ -3785,6 +4729,36 @@
           "board_index": 2
         }
       ],
+      "level_up_units": [
+        {
+          "unit": "Nidalee",
+          "level": 10,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Syndra",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Rakan",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Viego"
+          ],
+          "board_index": null
+        }
+      ],
       "alt_builds": [],
       "augments": [
         "GlassCannon_Gold",
@@ -3906,6 +4880,29 @@
             "SteraksGage"
           ],
           "board_index": 2
+        }
+      ],
+      "level_up_units": [],
+      "max_cap": [
+        {
+          "unit": "Mel",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Rell"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Thresh",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Swain"
+          ],
+          "board_index": null
         }
       ],
       "alt_builds": [
@@ -4043,6 +5040,56 @@
             "ThiefsGloves"
           ],
           "board_index": 16
+        }
+      ],
+      "level_up_units": [
+        {
+          "unit": "Qiyana",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Evelynn",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": 25
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Braum",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Vi"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Kayle",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Evelynn"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Locke",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Samira"
+          ],
+          "board_index": null
         }
       ],
       "alt_builds": [
@@ -4190,6 +5237,39 @@
           "board_index": 18
         }
       ],
+      "level_up_units": [],
+      "max_cap": [
+        {
+          "unit": "Elise",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Shyvana"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Syndra",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Zoe"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Pyke",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Ezreal"
+          ],
+          "board_index": null
+        }
+      ],
       "alt_builds": [],
       "augments": [
         "EpicRolldown",
@@ -4308,6 +5388,46 @@
             "Bloodthirster"
           ],
           "board_index": 8
+        }
+      ],
+      "level_up_units": [
+        {
+          "unit": "Mel",
+          "level": 10,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "DrMundo",
+          "level": 10,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Rell",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Leona"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Vi",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Leona"
+          ],
+          "board_index": null
         }
       ],
       "alt_builds": [],
@@ -4438,6 +5558,35 @@
           "board_index": 14
         }
       ],
+      "level_up_units": [
+        {
+          "unit": "Garen",
+          "level": 9,
+          "stars": 1,
+          "items": [
+            "KDA19_Emblem"
+          ],
+          "predecessors": [],
+          "board_index": 11
+        },
+        {
+          "unit": "Nidalee",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Rakan",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [],
       "alt_builds": [],
       "augments": [
         "KDACrown",
@@ -4556,6 +5705,8 @@
           "board_index": 3
         }
       ],
+      "level_up_units": [],
+      "max_cap": [],
       "alt_builds": [],
       "augments": [
         "BundleOShroomsSilver",
@@ -4682,6 +5833,52 @@
             "SteraksGage"
           ],
           "board_index": 14
+        }
+      ],
+      "level_up_units": [
+        {
+          "unit": "Nunu",
+          "level": 9,
+          "stars": 2,
+          "items": [
+            "DemonVision19_Emblem"
+          ],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Gnar",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "TwistedFate"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Shyvana",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Yorick"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Kayle",
+          "level": null,
+          "stars": 2,
+          "items": [
+            "DemonVision19_Emblem"
+          ],
+          "predecessors": [
+            "Varus"
+          ],
+          "board_index": null
         }
       ],
       "alt_builds": [
@@ -4817,6 +6014,28 @@
           "board_index": 25
         }
       ],
+      "level_up_units": [
+        {
+          "unit": "DrMundo",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": 24
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Ezreal",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Aphelios"
+          ],
+          "board_index": null
+        }
+      ],
       "alt_builds": [
         {
           "unit": "Aphelios",
@@ -4932,6 +6151,36 @@
           "board_index": 23
         }
       ],
+      "level_up_units": [
+        {
+          "unit": "Zeri",
+          "level": 8,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Rell",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Vi",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Amumu"
+          ],
+          "board_index": null
+        }
+      ],
       "alt_builds": [],
       "augments": [
         "LegionOfThrees",
@@ -5038,6 +6287,42 @@
           "stars": 2,
           "items": [],
           "board_index": 14
+        }
+      ],
+      "level_up_units": [
+        {
+          "unit": "Yorick",
+          "level": 8,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Zac",
+          "level": 7,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Taliyah",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Braum",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
         }
       ],
       "alt_builds": [
@@ -5169,6 +6454,38 @@
           "stars": 1,
           "items": [],
           "board_index": 19
+        }
+      ],
+      "level_up_units": [
+        {
+          "unit": "Aphelios",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Shyvana",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Elise"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Yone",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Camille"
+          ],
+          "board_index": null
         }
       ],
       "alt_builds": [
@@ -5304,6 +6621,34 @@
           "board_index": 2
         }
       ],
+      "level_up_units": [
+        {
+          "unit": "Graves",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Mel",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Vladimir",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
       "alt_builds": [
         {
           "unit": "Karthus",
@@ -5434,6 +6779,38 @@
           "board_index": 18
         }
       ],
+      "level_up_units": [
+        {
+          "unit": "Zeri",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Braum",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Vi"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Yorick",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Vi"
+          ],
+          "board_index": null
+        }
+      ],
       "alt_builds": [
         {
           "unit": "Ashe",
@@ -5561,6 +6938,29 @@
           "board_index": 20
         }
       ],
+      "level_up_units": [],
+      "max_cap": [
+        {
+          "unit": "Braum",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "KSante"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Ekko",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Kennen"
+          ],
+          "board_index": null
+        }
+      ],
       "alt_builds": [],
       "augments": [
         "TrueDamage19_PainIntoPassion",
@@ -5678,6 +7078,44 @@
           "stars": 2,
           "items": [],
           "board_index": 25
+        }
+      ],
+      "level_up_units": [
+        {
+          "unit": "DrMundo",
+          "level": 10,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Nidalee",
+          "level": 10,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Rakan",
+          "level": 10,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "DrMundo",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Smeech"
+          ],
+          "board_index": null
         }
       ],
       "alt_builds": [],
@@ -5828,6 +7266,19 @@
           "board_index": 27
         }
       ],
+      "level_up_units": [],
+      "max_cap": [
+        {
+          "unit": "Nidalee",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Rakan"
+          ],
+          "board_index": null
+        }
+      ],
       "alt_builds": [],
       "augments": [
         "MaxBuild",
@@ -5948,6 +7399,19 @@
           "board_index": 15
         }
       ],
+      "level_up_units": [],
+      "max_cap": [
+        {
+          "unit": "Zac",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Taric"
+          ],
+          "board_index": null
+        }
+      ],
       "alt_builds": [],
       "augments": [
         "Renekton19_HeroAugment",
@@ -6050,6 +7514,20 @@
           "stars": 2,
           "items": [],
           "board_index": 1
+        }
+      ],
+      "level_up_units": [],
+      "max_cap": [
+        {
+          "unit": "Graves",
+          "level": null,
+          "stars": 2,
+          "items": [
+            "SteraksGage",
+            "InfinityEdge"
+          ],
+          "predecessors": [],
+          "board_index": 25
         }
       ],
       "alt_builds": [],
@@ -6175,6 +7653,37 @@
           "board_index": 3
         }
       ],
+      "level_up_units": [],
+      "max_cap": [
+        {
+          "unit": "Rell",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Malzahar",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Alune"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Alistar",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Leona"
+          ],
+          "board_index": null
+        }
+      ],
       "alt_builds": [],
       "augments": [
         "Heavenscale19_TheImmortalJourney",
@@ -6292,6 +7801,20 @@
           "board_index": 23
         }
       ],
+      "level_up_units": [],
+      "max_cap": [
+        {
+          "unit": "AkaliKDA",
+          "level": null,
+          "stars": 1,
+          "items": [
+            "InfinityEdge",
+            "EdgeOfNight"
+          ],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
       "alt_builds": [],
       "augments": [
         "Lillia19_HeroAugment",
@@ -6404,6 +7927,27 @@
           "stars": 2,
           "items": [],
           "board_index": 18
+        }
+      ],
+      "level_up_units": [],
+      "max_cap": [
+        {
+          "unit": "Vi",
+          "level": null,
+          "stars": 1,
+          "items": [],
+          "predecessors": [],
+          "board_index": 16
+        },
+        {
+          "unit": "Yasuo",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Akali_TrueDamage"
+          ],
+          "board_index": null
         }
       ],
       "alt_builds": [
@@ -6528,6 +8072,17 @@
             "RedBuff"
           ],
           "board_index": 26
+        }
+      ],
+      "level_up_units": [],
+      "max_cap": [
+        {
+          "unit": "DrMundo",
+          "level": null,
+          "stars": 1,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
         }
       ],
       "alt_builds": [
@@ -6660,6 +8215,17 @@
           "board_index": 12
         }
       ],
+      "level_up_units": [],
+      "max_cap": [
+        {
+          "unit": "Nunu",
+          "level": null,
+          "stars": 1,
+          "items": [],
+          "predecessors": [],
+          "board_index": 13
+        }
+      ],
       "alt_builds": [],
       "augments": [
         "Elise19_HeroAugment",
@@ -6777,6 +8343,17 @@
           "stars": 2,
           "items": [],
           "board_index": 26
+        }
+      ],
+      "level_up_units": [],
+      "max_cap": [
+        {
+          "unit": "Ekko",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
         }
       ],
       "alt_builds": [
