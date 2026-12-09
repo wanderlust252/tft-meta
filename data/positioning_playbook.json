@@ -1,6 +1,6 @@
 {
   "version": "19.1",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-09",
   "patterns": [
     {
       "id": "counter-solo-tank",
@@ -463,39 +463,41 @@
       "icon_unit": "Taliyah",
       "board_mode": "ally_4x7",
       "en": {
-        "title": "Beach Pop Instruments (Maracas / Ukelele) & Taliyah Unlock",
-        "subtitle": "Maximize 6-hex adjacency for AS/Mana/Heal and execute the 1-2-3-4G Taliyah unlock cleanly",
-        "when": "Playing Beach Pop (3/5/7) with placeable Maracas/Ukelele props or unlocking Taliyah.",
+        "title": "Beach Pop Instruments & Taliyah Unlock (1–5G)",
+        "subtitle": "Place instruments in Row 2/3 to touch 4–5 allies and unlock Taliyah cleanly on a PvE round",
+        "when": "Playing Beach Pop (3/5/7) with placeable instruments (Maracas, Ukelele, etc.) or unlocking Taliyah.",
         "do_list": [
-          "FRONT INSTRUMENT (Row 1–2): Tuck Maracas on Row 2 behind Zac/Renekton so both your Main Tank AND Row-2 Graves stay inside its adjacent healing + AS/Mana aura.",
-          "BACK INSTRUMENT (Row 4): Place Ukelele between backline casters (Zoe / Yuumi / Taliyah) so 2–3 units share Mana regen without clumping all 5 units together.",
-          "TALIYAH UNLOCK ROUND: Place a 1G (Taric/Zoe), 2G (Renekton/Ashe), 3G (Syndra), and 4G (Graves/Zac) all touching Beach Pop instrument hexes for 1 combat to trigger Next-Shop Guarantee."
+          "ALL BEACH POP INSTRUMENTS SHARE ONE AURA: Every instrument grants the same trait bonus (Health regen every 3s for adjacent allies; Attack Speed + Mana regen every 3s for Beach Pop units) — place them in Row 2 or Row 3 center hexes, never in corners.",
+          "ROW 2 & ROW 3 CLUSTERS: Tuck 1 instrument on Row 2 behind 2 frontliners (Zac / Renekton) and beside Row-2 Graves/Taric (touches 4 units); place the 2nd instrument on Row 3 above your backline carries (Syndra / Zoe / Yuumi / Taliyah).",
+          "TALIYAH UNLOCK (1–5G): Requires 1 champion of EACH cost (1G, 2G, 3G, 4G, AND 5G) starting combat adjacent to Beach Pop instruments. Hold any early 5-cost from Stage 3–4 and complete the 5-cost spread on a PvE round so you don't grief PvP!"
         ],
-        "avoid": "Dropping Maracas/Ukelele in Row 1 corner where only 1 unit touches it, wasting 4–5 aura hexes."
+        "avoid": "Placing instruments in Row 1/4 corners (touches only 1–2 units) or forgetting the 5-cost unit when trying to unlock Taliyah."
       },
       "vi": {
-        "title": "Đặt Nhạc Cụ Beach Pop (Maracas / Ukelele) & Mở Khóa Taliyah",
-        "subtitle": "Tối ưu vòng hào quang 6 ô kề cạnh hồi Máu/Mana và xếp 1 round mở khóa Taliyah chuẩn xác",
+        "title": "Đặt Nhạc Cụ Beach Pop & Mở Khóa Taliyah (Đủ 1–5G)",
+        "subtitle": "Đặt nhạc cụ ở Hàng 2/Hàng 3 để chạm 4–5 tướng và tận dụng vòng PvE mở Taliyah không mất máu",
         "when": "Đánh khung Beach Pop (3/5/7) có nhạc cụ đặt trên sân hoặc cần mở khóa Taliyah 5 vàng.",
         "do_list": [
-          "NHẠC CỤ TUYẾN ĐẦU (Hàng 2): Đặt Maracas ở Hàng 2 ngay sau lưng Zac / Renekton để vừa hồi % Máu cho dàn Tank Hàng 1, vừa buff Tốc đánh + Mana cho Graves đứng Hàng 2.",
-          "NHẠC CỤ TUYẾN SAU (Hàng 4): Đặt Ukelele kẹp giữa Zoe / Yuumi / Taliyah để 2–3 pháp sư cùng hưởng hồi năng lượng.",
-          "ROUND MỞ TALIYAH: Gom đủ 4 mốc giá 1G (Taric/Zoe), 2G (Renekton/Ashe), 3G (Syndra/tướng 3G), 4G (Graves/Zac) đứng chạm vùng nhạc cụ trong đúng 1 round để nhận Taliyah ở shop kế tiếp."
+          "CÁC NHẠC CỤ DÙNG CHUNG 1 CƠ CHẾ: Mọi nhạc cụ Beach Pop (Maracas, Ukelele...) đều cho cùng hào quang 6 ô (hồi % Máu mỗi 3s cho đồng minh kề cạnh; tướng Beach Pop thêm Tốc đánh + hồi Mana mỗi 3s) — luôn đặt ở Hàng 2 hoặc Hàng 3, tránh góc tường.",
+          "KẸP CỤM HÀNG 2 & HÀNG 3: Đặt 1 nhạc cụ ở Hàng 2 ngay sau 2 Tank (Zac / Renekton) kẹp thêm Graves / Taric (chạm 4 tướng); đặt nhạc cụ thứ 2 ở Hàng 3 kẹp phía trên dàn sau (Syndra / Zoe / Yuumi / Taliyah).",
+          "ROUND MỞ TALIYAH (1–5G): Cần đủ cả 5 mốc giá 1G, 2G, 3G, 4G VÀ 5G đứng chạm ô nhạc cụ khi bắt đầu giao tranh. Nếu highroll ra 1 tướng 5G bất kỳ ở Stage 3–4, giữ lại và xếp đủ 5 mốc ở vòng Quái PvE để mở Taliyah an toàn!"
         ],
-        "avoid": "Nhét nhạc cụ sát góc tường chỉ chạm được 1 tướng hoặc đặt nhầm lên Hàng 1 chắn mất đường đi của Carry cận chiến."
+        "avoid": "Nhét nhạc cụ sát góc tường Hàng 1/Hàng 4 (chỉ chạm 1–2 tướng) hoặc xếp thiếu tướng 5 vàng khiến không kích được nhiệm vụ Taliyah."
       },
       "tokens": [
         { "side": "ally", "row": 0, "col": 2, "role": "ALLY_TANK", "unit": "Zac", "label_en": "4G Tank", "label_vi": "Tank (4G)" },
         { "side": "ally", "row": 0, "col": 3, "role": "ALLY_TANK", "unit": "Renekton", "label_en": "2G Bruiser", "label_vi": "Đấu Sĩ (2G)" },
-        { "side": "ally", "row": 1, "col": 2, "role": "ALLY_BAIT", "unit": "Maracas", "label_en": "Maracas Aura", "label_vi": "Nhạc Cụ Đầu" },
+        { "side": "ally", "row": 1, "col": 1, "role": "ALLY_TANK", "unit": "Taric", "label_en": "1G Tank", "label_vi": "Tank (1G)" },
+        { "side": "ally", "row": 1, "col": 2, "role": "ALLY_BAIT", "unit": "Maracas", "label_en": "Row-2 Hex", "label_vi": "Nhạc Cụ H2" },
         { "side": "ally", "row": 1, "col": 3, "role": "ALLY_CARRY", "unit": "Graves", "label_en": "4G Carry", "label_vi": "Carry (4G)" },
-        { "side": "ally", "row": 3, "col": 4, "role": "ALLY_SUP", "unit": "Zoe", "label_en": "1G Caster", "label_vi": "Pháp Sư (1G)" },
-        { "side": "ally", "row": 3, "col": 5, "role": "ALLY_BAIT", "unit": "Ukelele", "label_en": "Ukelele Aura", "label_vi": "Nhạc Cụ Sau" },
-        { "side": "ally", "row": 3, "col": 6, "role": "ALLY_CARRY", "unit": "Taliyah", "label_en": "Unlocked 5G", "label_vi": "Taliyah (5G)" }
+        { "side": "ally", "row": 2, "col": 3, "role": "ALLY_SUP", "unit": "Syndra", "label_en": "3G Caster", "label_vi": "Pháp Sư (3G)" },
+        { "side": "ally", "row": 2, "col": 4, "role": "ALLY_BAIT", "unit": "Ukelele", "label_en": "Row-3 Hex", "label_vi": "Nhạc Cụ H3" },
+        { "side": "ally", "row": 3, "col": 3, "role": "ALLY_SUP", "unit": "Zoe", "label_en": "1G Caster", "label_vi": "Pháp Sư (1G)" },
+        { "side": "ally", "row": 3, "col": 4, "role": "ALLY_CARRY", "unit": "Taliyah", "label_en": "5G / Unlock", "label_vi": "Mốc 5G / Taliyah" }
       ],
       "zones": [
         { "row": 1, "col": 2, "kind": "aura" },
-        { "row": 3, "col": 5, "kind": "aura" }
+        { "row": 2, "col": 4, "kind": "aura" }
       ],
       "arrows": [],
       "match_rules": {
@@ -513,36 +515,37 @@
       "board_mode": "dual_8x7",
       "en": {
         "title": "Gwen Mist Sharing (Melodic Heart) & Janna Tornado Line",
-        "subtitle": "Share Gwen's opening Durability Mist with frontliners and aim Janna's knockup gale",
+        "subtitle": "Cover Row-1 tanks with Gwen's 10% Durability Mist from Row 2 and snipe enemy clumps with Janna's knockup",
         "when": "Capping boards at Lv8–9 with Gwen (Melodic Heart) or Janna (Windblessed).",
         "do_list": [
-          "GWEN (Melodic Heart): Start Gwen on Row 1–2 right next to your Main Tank/Bruisers — allies inside her opening Mist gain bonus Durability while Gwen cannot be targeted by ranged attacks outside the Mist!",
-          "JANNA (Windblessed): Align Janna on Row 4 in the exact column of the enemy's main frontline clump (or melee carry) — her combat-start tornado knocks up enemies in its forward path and grants Attack Speed to allies it passes through!",
-          "Put your own frontline or Carry directly in front of Janna's path so your units catch the AS buff while enemies take the knockup."
+          "GWEN (Melodic Heart): For the first 12s, Gwen is untargetable by attacks and allies in her Mist gain 10% Durability. Start Gwen on Row 2 directly behind your 2 Row-1 Tanks so both tanks get Durability without blocking frontline pathing.",
+          "JANNA (Windblessed): Combat Start sends a tornado straight forward, knocking up ENEMIES in its path (1.25/1.75s) — it does NOT buff allies. Align Janna on Row 4 directly in the column of the enemy's main frontline clump or corner carry.",
+          "Keep your own carries off crowded side columns and let Janna aim purely for maximum enemy knockup value."
         ],
-        "avoid": "Isolating Gwen alone on an empty flank (wastes team Durability aura) or forgetting to move Janna from an empty side column."
+        "avoid": "Isolating Gwen alone on an empty flank (wastes 10% team Durability) or forcing your Carry in front of Janna for a nonexistent Attack Speed buff."
       },
       "vi": {
         "title": "Vòng Sương Lam Gwen (Melodic Heart) & Trục Lốc Xoáy Janna",
-        "subtitle": "Chia sẻ Giảm Sát Thương đầu trận từ Sương Lam của Gwen và căn cột phóng lốc Janna",
+        "subtitle": "Đặt Gwen Hàng 2 phủ 10% Chống Chịu cho dàn Tank Hàng 1 và căn cột hất tung lốc Janna vào cụm địch",
         "when": "Khi kẹp tướng 5 vàng mở khóa Gwen (Melodic Heart) hoặc Janna (Windblessed) ở Cấp 8–9.",
         "do_list": [
-          "GWEN (Melodic Heart): Đặt Gwen ở Hàng 1–2 SÁT CẠNH Tank chính / Đấu sĩ — đồng minh đứng trong Sương Lam những giây đầu được hưởng Giảm Sát Thương, còn bản thân Gwen miễn nhiễm đòn đánh từ ngoài vòng!",
-          "JANNA (Windblessed): Căn Janna ở Hàng 4 thẳng cột dọc với cụm Tank / Đấu sĩ chủ lực của địch để lốc xoáy đầu trận hất tung nguyên trục dọc.",
-          "Xếp Carry hoặc Đấu sĩ của mình nằm ngay trên đường bay của lốc Janna để ăn luôn buff Tốc độ đánh."
+          "GWEN (Melodic Heart): Trong 12 giây đầu, Gwen không thể bị chọn làm mục tiêu bởi đòn đánh và đồng minh trong Sương Lam nhận 10% Chống Chịu. Đặt Gwen ở Hàng 2 ngay sau 2 Tank Hàng 1 để vừa chia Chống Chịu cho Tank vừa không kẹt đường Hàng 1.",
+          "JANNA (Windblessed): Đầu trận phóng lốc thẳng trục dọc hất tung KẺ ĐỊCH trên đường bay (1.25/1.75s) — lốc KHÔNG buff đồng minh. Căn Janna ở Hàng 4 thẳng cột dọc với cụm Tank chính hoặc góc Carry địch.",
+          "Không cần ép Carry mình đứng trước mặt Janna; ưu tiên chọn cột nào hất tung được nhiều chủ lực/tank địch nhất."
         ],
-        "avoid": "Bỏ Gwen đứng trơ trọi một góc xa đồng đội (phí hào quang Giảm Sát Thương) hoặc để Janna ở cột trống không trúng ai."
+        "avoid": "Bỏ Gwen đứng trơ trọi một góc xa Tank (phí 10% Chống Chịu) hoặc ép Carry đứng trước mặt Janna vì nhầm tưởng lốc có buff Tốc đánh."
       },
       "tokens": [
         { "side": "enemy", "row": 3, "col": 4, "role": "ENEMY_TANK", "unit": "Leona", "label_en": "Enemy Clump", "label_vi": "Cụm Địch" },
-        { "side": "ally", "row": 4, "col": 2, "role": "ALLY_TANK", "unit": "Shyvana", "label_en": "In Mist DR", "label_vi": "Hưởng Sương" },
-        { "side": "ally", "row": 4, "col": 3, "role": "ALLY_CARRY", "unit": "Gwen", "label_en": "Mist Source", "label_vi": "Gwen (Sương)" },
-        { "side": "ally", "row": 4, "col": 4, "role": "ALLY_FLANK", "unit": "Wukong", "label_en": "Gale AS Buff", "label_vi": "Ăn Gió +AS" },
+        { "side": "ally", "row": 4, "col": 2, "role": "ALLY_TANK", "unit": "Shyvana", "label_en": "In Mist (10% DR)", "label_vi": "Hưởng Sương" },
+        { "side": "ally", "row": 4, "col": 3, "role": "ALLY_TANK", "unit": "Wukong", "label_en": "In Mist (10% DR)", "label_vi": "Hưởng Sương" },
+        { "side": "ally", "row": 5, "col": 2, "role": "ALLY_CARRY", "unit": "Gwen", "label_en": "Row-2 Mist", "label_vi": "Gwen (Hàng 2)" },
         { "side": "ally", "row": 7, "col": 4, "role": "ALLY_SUP", "unit": "Janna", "label_en": "Tornado Line", "label_vi": "Phóng Lốc" }
       ],
       "zones": [
         { "row": 4, "col": 2, "kind": "aura" },
         { "row": 4, "col": 3, "kind": "aura" },
+        { "row": 5, "col": 2, "kind": "aura" },
         { "row": 3, "col": 4, "kind": "danger" }
       ],
       "arrows": [
@@ -565,40 +568,95 @@
         "subtitle": "Use free summon bodies to anchor weak flanks, copy tank items, or bait farthest-unit dives",
         "when": "Playing Rock (Infernal Idol summon) or Lv9 Max-Cap with 7-Cost Rakan (Boy Band clones).",
         "do_list": [
-          "INFERNAL IDOL (Rock): Normally anchor it on Row 1 outer wing next to Yorick/Locke/Swain to widen your frontline; against backline divers (Pyke/Akali), drop the Idol into Row 4 corner as a free high-HP Corner Bait!",
-          "RAKAN CLONES (Boy Band): Clones copy Rakan's completed/Radiant/Artifact items with scaled HP — spread Rakan + his 2 clones across left, center, and right Row 1 so enemy team gets hit by triple item auras/disruption.",
+          "INFERNAL IDOL (Rock): Normally anchor it on Row 1 outer wing next to Yorick/Swain to widen your frontline; against backline divers (Pyke/Akali/Smeech), move the Idol into the SAME Row 4 corner as your Carry (Col 6) while sliding Carry 1 hex inward (Col 5) as Corner Bait!",
+          "RAKAN CLONES (Boy Band): Clones copy Rakan's completed, Radiant, and Emblem items (50% max HP, 30% damage) — spread Rakan + his 2 clones across left, center, and right Row 1 to cover the whole board with item auras & disruption.",
           "Remember Rakan & clones also benefit from Choreographer's 2× Shield when starting in Rows 1–2."
         ],
-        "avoid": "Bunching Rakan and both clones on 3 adjacent hexes where a single Shred/Anti-heal spell hits all three at once."
+        "avoid": "Placing Corner Bait on the opposite corner from your Carry, or bunching Rakan and both clones on 3 adjacent hexes."
       },
       "vi": {
         "title": "Tượng Rock (Infernal Idol) & Phân Thân Rakan (Boy Band)",
-        "subtitle": "Tận dụng thêm xác triệu hồi miễn phí để bịt sườn yếu, nhân bản đồ Tank hoặc làm mồi góc",
+        "subtitle": "Tận dụng thêm xác triệu hồi miễn phí để bịt sườn yếu, nhân bản đồ Tank hoặc làm mồi góc cùng phía Carry",
         "when": "Đánh khung Rock (có Tượng Infernal Idol) hoặc bài Fast 9 kẹp Rakan 7 vàng (có 2 phân thân Boy Band).",
         "do_list": [
-          "TƯỢNG ROCK (Infernal Idol): Mặc định đặt ở rìa Hàng 1 cạnh Yorick/Locke/Swain để nối dài hàng rào chắn; nhưng khi gặp lobby có Pyke/Akali nhảy góc, hãy kéo thẳng Tượng xuống Ô Góc Hàng 4 làm mồi nhử siêu trâu!",
-          "PHÂN THÂN RAKAN (Boy Band): Các phân thân sao chép trang bị hoàn chỉnh/Ánh sáng/Tạo tác của Rakan — hãy rải đều Rakan và 2 phân thân ở Trái - Giữa - Phải Hàng 1 để phủ hiệu ứng trang bị và khống chế toàn sân.",
+          "TƯỢNG ROCK (Infernal Idol): Mặc định đặt ở rìa Hàng 1 cạnh Yorick/Swain để nối dài hàng chắn; khi gặp Pyke/Akali/Smeech nhảy góc, kéo thẳng Tượng xuống Ô Góc Hàng 4 CÙNG CÁNH với Carry (Cột 6) và dịch Carry vào 1 ô (Cột 5) để hút mục tiêu!",
+          "PHÂN THÂN RAKAN (Boy Band): Phân thân sao chép đồ hoàn chỉnh, Đồ Ánh Sáng và Ấn của Rakan (50% Máu tối đa, 30% sát thương) — rải đều Rakan và 2 phân thân ở Trái - Giữa - Phải Hàng 1 để phủ hiệu ứng trang bị và khống chế toàn sân.",
           "Đặt cả Rakan lẫn phân thân ở Hàng 1–2 để nhận nhân đôi Lá chắn từ hệ Choreographer."
         ],
-        "avoid": "Xếp Rakan và 2 phân thân chụm dính 1 chỗ khiến dính chung 1 vùng Xuyên giáp/Giảm hồi máu."
+        "avoid": "Đặt mồi góc khác cánh với Carry (không hút được sát thủ), hoặc xếp Rakan và 2 phân thân chụm dính 1 chỗ."
       },
       "tokens": [
         { "side": "ally", "row": 0, "col": 1, "role": "ALLY_TANK", "unit": "Rakan", "label_en": "Clone (Left)", "label_vi": "Phân Thân Trái" },
         { "side": "ally", "row": 0, "col": 3, "role": "ALLY_TANK", "unit": "Rakan", "label_en": "Main Rakan", "label_vi": "Rakan Chính" },
         { "side": "ally", "row": 0, "col": 5, "role": "ALLY_TANK", "unit": "Rakan", "label_en": "Clone (Right)", "label_vi": "Phân Thân Phải" },
-        { "side": "ally", "row": 3, "col": 0, "role": "ALLY_BAIT", "unit": "Olaf", "label_en": "Idol Anti-Dive", "label_vi": "Tượng Nhử Góc" },
-        { "side": "ally", "row": 3, "col": 6, "role": "ALLY_CARRY", "unit": "Sona", "label_en": "Safe Carry", "label_vi": "Carry Chính" }
+        { "side": "ally", "row": 3, "col": 5, "role": "ALLY_CARRY", "unit": "Sona", "label_en": "Safe Carry", "label_vi": "Carry (Ô Trong)" },
+        { "side": "ally", "row": 3, "col": 6, "role": "ALLY_BAIT", "unit": "Demonvision_InfernalIdol", "label_en": "Idol Anti-Dive", "label_vi": "Tượng Mồi Góc" }
       ],
       "zones": [
         { "row": 0, "col": 1, "kind": "spotlight" },
         { "row": 0, "col": 3, "kind": "spotlight" },
         { "row": 0, "col": 5, "kind": "spotlight" },
-        { "row": 3, "col": 0, "kind": "danger" }
+        { "row": 3, "col": 6, "kind": "danger" }
       ],
       "arrows": [],
       "match_rules": {
         "any_traits": ["Rock"],
         "any_units": ["Rakan", "Demonvision_InfernalIdol"]
+      },
+      "counter_target_rules": {}
+    },
+    {
+      "id": "set19-qiyana-evelynn-flank",
+      "category": "set19_mechanic",
+      "timing": "all_stages",
+      "badge": "FLANK WRAP",
+      "icon_unit": "Qiyana",
+      "board_mode": "dual_8x7",
+      "en": {
+        "title": "Qiyana & Evelynn (Renegade Reroll): Split Wings & Open-Mid Flank",
+        "subtitle": "Leave the center open to stretch enemy tanks and slip Qiyana + Evelynn straight into the backline",
+        "when": "Playing Renegade Reroll (Qiyana 3* + Evelynn 3*) or True Damage / K/DA melee flankers.",
+        "do_list": [
+          "EMPTY CENTER, SPLIT WINGS: Leave columns 2–5 empty on Row 1–2. Stack your Main Tank (Gragas) at Row 1 Col 1 beside Qiyana at the outer edge (Row 1 Col 0), and anchor an off-tank pair (K'Sante / Kennen) on the opposite corner (Col 6) to pull enemy frontliners apart.",
+          "QIYANA EDGE SLIP (Row 1 Col 0): With the enemy frontline pulled inward/split, Qiyana (with Edge of Night) wraps around the open flank and dashes in a straight line directly into enemy carries.",
+          "EVELYNN ROW 3 FLANK (Row 3 Col 0): Evelynn teleports behind her target, turns untargetable for 15s, and gains 50% Durability while 3+ allies live — placing her behind the open wing with split-wing survivors lets her dive past the stretched frontline."
+        ],
+        "avoid": "Walling off Row 1 shoulder-to-shoulder across the center (traps Qiyana behind tanks and forces Evelynn to teleport behind a clump of frontliners)."
+      },
+      "vi": {
+        "title": "Reroll Qiyana & Evelynn: Bỏ Trống Giữa Bàn, Chia 2 Rìa Vòng Tuyến Sau",
+        "subtitle": "Kéo dãn dàn Tank địch để mở khe sườn ngoài cho Qiyana lướt và Evelynn nhảy thẳng ra hàng sau",
+        "when": "Đánh bài Renegade Reroll (Qiyana 3* + Evelynn 3*) hoặc đội hình sát thủ/đấu sĩ lách hông.",
+        "do_list": [
+          "TRỐNG GIỮA BÀN, CHIA 2 RÌA: Bỏ trống các cột giữa (cột 2–5) ở Hàng 1–2. Xếp Qiyana sát mép ngoài Hàng 1 (Cột 0) ngay cạnh Tank chính Gragas (Cột 1), đồng thời đặt cụm Tank phụ (K'Sante / Kennen) ở rìa đối diện (Cột 6) để kéo dãn đội hình địch ra hai phía.",
+          "QIYANA MÉP NGOÀI (Hàng 1 Cột 0): Khi tuyến đầu địch bị kéo vào giữa/tách cánh, Qiyana (cầm Áo Choàng Bóng Tối) sẽ lách qua khe sườn hở và dùng chiêu lướt đường thẳng chọc thẳng vào Carry địch.",
+          "EVELYNN HÀNG 3 CÙNG CÁNH (Hàng 3 Cột 0): Evelynn dịch chuyển ra sau lưng mục tiêu, ẩn mình 15s không bị chọn mục tiêu và nhận 50% Chống Chịu khi còn ≥ 3 đồng minh sống — xếp sau cánh hở kết hợp cụm sống dai ở rìa đối diện giúp cô ta nhảy xuyên ra hàng sau dễ dàng."
+        ],
+        "avoid": "Xếp dàn Tank giăng ngang kín giữa Hàng 1 (làm Qiyana kẹt sau lưng đồng đội và khiến Evelynn nhảy ra ngay giữa đám Tank địch)."
+      },
+      "tokens": [
+        { "side": "enemy", "row": 0, "col": 0, "role": "ENEMY_CARRY", "unit": "Jinx", "label_en": "Enemy Carry", "label_vi": "Carry Địch" },
+        { "side": "enemy", "row": 2, "col": 1, "role": "ENEMY_SUP", "unit": "Lux", "label_en": "Backline Sup", "label_vi": "Hỗ Trợ Địch" },
+        { "side": "enemy", "row": 3, "col": 2, "role": "ENEMY_TANK", "unit": "Leona", "label_en": "Pulled Center", "label_vi": "Bị Kéo Giữa" },
+        { "side": "enemy", "row": 3, "col": 5, "role": "ENEMY_TANK", "unit": "Garen", "label_en": "Split Tank", "label_vi": "Tank Bị Tách" },
+        { "side": "ally", "row": 4, "col": 0, "role": "ALLY_CARRY", "unit": "Qiyana", "label_en": "Edge Flank", "label_vi": "Qiyana Lách" },
+        { "side": "ally", "row": 4, "col": 1, "role": "ALLY_TANK", "unit": "Gragas", "label_en": "Main Tank", "label_vi": "Tank Chính" },
+        { "side": "ally", "row": 4, "col": 6, "role": "ALLY_TANK", "unit": "KSante", "label_en": "Anchor Wing", "label_vi": "Ghim Cánh" },
+        { "side": "ally", "row": 5, "col": 6, "role": "ALLY_SUP", "unit": "Kennen", "label_en": "Keep >=3 Alive", "label_vi": "Giữ ≥3 Sống" },
+        { "side": "ally", "row": 6, "col": 0, "role": "ALLY_FLANK", "unit": "Evelynn", "label_en": "R3 Teleport", "label_vi": "Evelynn Nhảy" },
+        { "side": "ally", "row": 7, "col": 0, "role": "ALLY_UTIL", "unit": "Graves", "label_en": "Follow-up", "label_vi": "Phụ Đam" }
+      ],
+      "zones": [
+        { "row": 4, "col": 0, "kind": "aura" },
+        { "row": 6, "col": 0, "kind": "spotlight" }
+      ],
+      "arrows": [
+        { "from": [4, 0], "to": [0, 0], "via": [2, 0], "kind": "flank" },
+        { "from": [6, 0], "to": [2, 1], "via": [3, 0], "kind": "focus" }
+      ],
+      "match_rules": {
+        "any_traits": ["Renegade"],
+        "any_units": ["Qiyana", "Evelynn"]
       },
       "counter_target_rules": {}
     }

@@ -749,7 +749,7 @@
         "Encore"
       ],
       "min_level": 1,
-      "condition": "Have a champion of each cost (1 through 4) start combat in a Beach Pop hex."
+      "condition": "Have a champion of each cost (1 through 5) start combat in a Beach Pop hex."
     },
     {
       "champion": "Teemo",

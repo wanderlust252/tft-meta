@@ -80,7 +80,7 @@ Trong **TFT Mùa 19: Prismatic Tour**, hệ thống Tộc/Hệ được chia th�
   - 2 Vàng: Ashe *(Unlock: Tướng Beach Pop cầm 2 đồ)*, Renekton
   - 3 Vàng: Syndra
   - 4 Vàng: Graves, Zac *(Unlock: Đạt tổng 5 cấp sao duy nhất của Beach Pop hoặc Juggernaut ở Cấp 7+)*
-  - 5 Vàng: Taliyah *(Unlock: Có đủ tướng 1, 2, 3, 4 vàng bắt đầu giao tranh trên ô Beach Pop)*
+  - 5 Vàng: Taliyah *(Unlock: Có đủ tướng 1, 2, 3, 4, 5 vàng bắt đầu giao tranh trên ô Beach Pop)*
 - **Ấn chế tạo:** `Xẻng Vàng (Spatula) + Nước Mắt Nữ Thần (Tear of the Goddess)`
 
 ### 8. Classical *(Hiệu ứng Mê Hoặc / Captivated)*
