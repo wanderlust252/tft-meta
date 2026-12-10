@@ -675,6 +675,17 @@ main{
 .exp-audit-box h3{font-size:14px;font-weight:800;margin:0 0 8px}
 .exp-audit-box ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:12.5px;line-height:1.45;color:#cbd5e1}
 .exp-sources-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:12px;font-size:12px;color:var(--muted)}
+.exp-holder-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+.exp-holder-card{
+  background:rgba(15,23,42,.55);border:1px solid var(--border);border-radius:12px;
+  padding:11px 13px;display:flex;flex-direction:column;gap:9px;
+}
+.exp-holder-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.exp-holder-head strong{font-size:13px;font-weight:800}
+.exp-holder-chain{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:12px;color:#cbd5e1}
+.exp-holder-chain span{display:inline-flex;align-items:center;gap:4px}
+.exp-holder-chain img{width:20px;height:20px;border-radius:5px;object-fit:cover;border:1px solid rgba(148,163,184,.35)}
+.exp-arrow{color:#38bdf8;font-weight:800}
 
 @media(max-width:640px){
   .exp-section{padding:14px 12px}
@@ -1376,7 +1387,8 @@ const EXP_UNITS = {
   Sett: { name: "Sett", cost: 1, icon: "/assets/champions/da_sett19.png" },
   Kayn: { name: "Kayn", cost: 1, icon: "/assets/champions/da_kayn19.png" },
   Ezreal: { name: "Ezreal", cost: 2, icon: "/assets/champions/da_ezreal19.png" },
-  Yunara: { name: "Yunara", cost: 1, icon: "/assets/champions/da_yunara19.png" }
+  Yunara: { name: "Yunara", cost: 1, icon: "/assets/champions/da_yunara19.png" },
+  Senna: { name: "Senna", cost: 3, icon: "/assets/champions/da_senna19.png" }
 };
 
 const EXP_ITEMS = {
@@ -1958,9 +1970,30 @@ const APH_BOARD_PRESETS = [
     ]
   },
   {
+    id: "lv7",
+    tab_en: "3. Lv 7 Def Bridge (Ezreal)",
+    tab_vi: "3. Def Cấp 7 (Ezreal Cầm Đồ)",
+    title_en: "Lv 7 Stabilize — Ezreal 2★ Holds Aphelios Items + Unlock Alune/Alistar",
+    title_vi: "Def Cấp 7 — Ezreal 2★ Cầm Đồ Aphelios & Mở Alune/Alistar",
+    code: "024014124114283EE4163FF000000000TFTSet19",
+    traits_en: "4 Heartsteel • 2 Bodyguard • 2 Manager • 2 Choreographer • 1 Synthwave",
+    traits_vi: "4 Heartsteel • 2 Bodyguard • 2 Manager • 2 Choreographer • 1 Synthwave",
+    note_en: "Before Lv7 Alune, field Kayn + Sett + Ezreal + K'Sante (4 Heartsteel) to unlock Alune with 0g rolled, then swap Kayn -> Alune. Equip 1 Chain Vest on Ezreal/Lulu to unlock Alistar. Do not roll deep at Lv7; Ezreal 2★ + Lulu 2★ + Garen/K'Sante 2★ holds HP to Lv8.",
+    note_vi: "Trước khi có Alune ở Cấp 7, đặt Kayn + Sett + Ezreal + K'Sante (4 Heartsteel) để mở Alune với 0 vàng roll rồi thay Kayn -> Alune. Lắp tạm 1 Giáp Lưới lên Ezreal/Lulu để mở Alistar. Không roll cạn ở Lv7; Ezreal 2★ + Lulu 2★ + Garen/K'Sante 2★ đủ giữ máu lên 8.",
+    slots: [
+      { idx: 1, unit: "Leona", items: [] },
+      { idx: 3, unit: "Garen", items: ["Gargoyle", "Sterak", "Sunfire"] },
+      { idx: 4, unit: "KSante", items: [] },
+      { idx: 5, unit: "Sett", items: [] },
+      { idx: 21, unit: "Alune", items: [] },
+      { idx: 25, unit: "Lulu", items: ["Shojin", "BlueBuff"] },
+      { idx: 27, unit: "Ezreal", items: ["Guinsoo", "IE", "LastWhisper"] }
+    ]
+  },
+  {
     id: "lv8",
-    tab_en: "3. Core Lv 8 Board (Audit)",
-    tab_vi: "3. Khung Chuẩn Cấp 8 (Audit)",
+    tab_en: "4. Core Lv 8 Board (Audit)",
+    tab_vi: "4. Khung Chuẩn Cấp 8 (Audit)",
     title_en: "Core Lv 8 — Transcript Board + Agent Utility Fix",
     title_vi: "Khung Cấp 8 Chuẩn — Transcript + Sửa Tiện Ích",
     code: "024014123FB3EE3F14163ED411000000TFTSet19",
@@ -1981,8 +2014,8 @@ const APH_BOARD_PRESETS = [
   },
   {
     id: "lv9",
-    tab_en: "4. Lv 9 Cap & Anti-Flank",
-    tab_vi: "4. Cấp 9 Cap & Chống Đột Kích",
+    tab_en: "5. Lv 9 Cap & Anti-Flank",
+    tab_vi: "5. Cấp 9 Cap & Chống Đột Kích",
     title_en: "Lv 9 Cap — 4 Heartsteel + Corner-Bait Positioning",
     title_vi: "Cấp 9 Nâng Cap — 4 Heartsteel & Xếp Chống Đột Kích",
     code: "024014123FB3EE3F14163ED41143E000TFTSet19",
@@ -2137,6 +2170,73 @@ function renderApheliosLuluArticleBody(){
         </div>
         <div class="exp-board-panel" id="expAphBoardPanel">
           ${renderExpHexBoard(activePreset)}
+        </div>
+      </section>
+
+      <!-- 2b. Item-Holder Matrix -->
+      <section class="exp-section">
+        <div class="exp-sec-head">
+          <div>
+            <h2>${isVi ? "Chuỗi Chuyển Đồ Thực Chiến (Stage 2 → Cấp 7 → Cấp 8/9)" : "Item-Holder Transition Matrix (Stage 2 → Lv 7 → Lv 8/9)"}</h2>
+            <p class="exp-muted">${isVi ? "Khi đã vẽ sớm đồ Aphelios/Garen/Lulu, dùng đúng tướng giữ đồ cùng hệ để không mất tiền roll và không loãng shop 4G." : "When slamming Aphelios/Garen/Lulu items early, use in-line holders to save HP without diluting your Lv 8 4-cost pool."}</p>
+          </div>
+        </div>
+        <div class="exp-holder-grid">
+          <div class="exp-holder-card">
+            <div class="exp-holder-head">
+              <strong>${isVi ? "Bộ Đồ Aphelios (AD + Cuồng Đao)" : "Aphelios Items (AD + Guinsoo)"}</strong>
+              <div class="exp-it-row">
+                <span class="exp-it"><img src="${EXP_ITEMS.Guinsoo.icon}" alt=""></span>
+                <span class="exp-it"><img src="${EXP_ITEMS.IE.icon}" alt=""></span>
+                <span class="exp-it"><img src="${EXP_ITEMS.LastWhisper.icon}" alt=""></span>
+              </div>
+            </div>
+            <div class="exp-holder-chain">
+              <span>${EXP_UNITS.Yunara ? `<img src="${EXP_UNITS.Yunara.icon}" alt="">` : ""}<b>Yunara</b> (S2–3)</span>
+              <span class="exp-arrow">→</span>
+              <span>${EXP_UNITS.Senna ? `<img src="${EXP_UNITS.Senna.icon}" alt="">` : ""}<b>Senna 2★</b> (${isVi ? "nếu ra sớm" : "if natural"})</span>
+              <span class="exp-arrow">→</span>
+              <span>${EXP_UNITS.Ezreal ? `<img src="${EXP_UNITS.Ezreal.icon}" alt="">` : ""}<b>Ezreal 2★</b> (Lv 7–8)</span>
+              <span class="exp-arrow">→</span>
+              <span>${EXP_UNITS.Aphelios ? `<img src="${EXP_UNITS.Aphelios.icon}" alt="">` : ""}<b>Aphelios</b> (Lv 8–9)</span>
+            </div>
+          </div>
+
+          <div class="exp-holder-card">
+            <div class="exp-holder-head">
+              <strong>${isVi ? "Bộ Đồ Garen (Tank Chính)" : "Garen Items (Main Tank)"}</strong>
+              <div class="exp-it-row">
+                <span class="exp-it"><img src="${EXP_ITEMS.Gargoyle.icon}" alt=""></span>
+                <span class="exp-it"><img src="${EXP_ITEMS.Sterak.icon}" alt=""></span>
+                <span class="exp-it"><img src="${EXP_ITEMS.Sunfire.icon}" alt=""></span>
+              </div>
+            </div>
+            <div class="exp-holder-chain">
+              <span>${EXP_UNITS.Sett ? `<img src="${EXP_UNITS.Sett.icon}" alt="">` : ""}<b>Sett</b> (S2–3)</span>
+              <span class="exp-arrow">→</span>
+              <span>${EXP_UNITS.KSante ? `<img src="${EXP_UNITS.KSante.icon}" alt="">` : ""}<b>K'Sante 2★</b> (Lv 6–7)</span>
+              <span class="exp-arrow">→</span>
+              <span>${EXP_UNITS.Garen ? `<img src="${EXP_UNITS.Garen.icon}" alt="">` : ""}<b>Garen 2★</b> (Lv 8–9)</span>
+            </div>
+          </div>
+
+          <div class="exp-holder-card">
+            <div class="exp-holder-head">
+              <strong>${isVi ? "Bộ Đồ Lulu (Mana / Spam Chiêu)" : "Lulu Items (Mana / Cast Spam)"}</strong>
+              <div class="exp-it-row">
+                <span class="exp-it"><img src="${EXP_ITEMS.Shojin.icon}" alt=""></span>
+                <span class="exp-it"><img src="${EXP_ITEMS.BlueBuff.icon}" alt=""></span>
+                <span class="exp-it"><img src="${EXP_ITEMS.Archangel.icon}" alt=""></span>
+              </div>
+            </div>
+            <div class="exp-holder-chain">
+              <span>${EXP_UNITS.Seraphine ? `<img src="${EXP_UNITS.Seraphine.icon}" alt="">` : ""}<b>Seraphine</b> (S2–3)</span>
+              <span class="exp-arrow">→</span>
+              <span>${EXP_UNITS.Lucian ? `<img src="${EXP_UNITS.Lucian.icon}" alt="">` : ""}<b>Lucian</b> (${isVi ? "nhánh B" : "Branch B"})</span>
+              <span class="exp-arrow">→</span>
+              <span>${EXP_UNITS.Lulu ? `<img src="${EXP_UNITS.Lulu.icon}" alt="">` : ""}<b>Lulu 2★</b> (Lv 7–9)</span>
+            </div>
+          </div>
         </div>
       </section>
 
