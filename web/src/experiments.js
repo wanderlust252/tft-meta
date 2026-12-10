@@ -17,7 +17,7 @@ const EXP_UNITS = {
   Lucian: { name: "Lucian", cost: 3, icon: "/assets/champions/da_lucian19.png" },
   Nunu: { name: "Nunu & Willump", cost: 2, icon: "/assets/champions/da_nunu19.png" },
   Mel: { name: "Mel", cost: 4, icon: "/assets/champions/da_mel19.png" },
-  Rell: { name: "Rell", cost: 1, icon: "/assets/champions/da_rell19.png" },
+  Rell: { name: "Rell", cost: 5, icon: "/assets/champions/da_rell19.png" },
   Taric: { name: "Taric", cost: 1, icon: "/assets/champions/da_taric19.png" },
   Zoe: { name: "Zoe", cost: 1, icon: "/assets/champions/da_zoe19.png" },
   Renekton: { name: "Renekton", cost: 2, icon: "/assets/champions/da_renekton19.png" },
@@ -683,20 +683,20 @@ const APH_BOARD_PRESETS = [
     id: "lv9",
     tab_en: "5. Lv 9 Cap & Anti-Flank",
     tab_vi: "5. Cấp 9 Cap & Chống Đột Kích",
-    title_en: "Lv 9 Cap — 4 Heartsteel + Corner-Bait Positioning",
-    title_vi: "Cấp 9 Nâng Cap — 4 Heartsteel & Xếp Chống Đột Kích",
-    code: "024014123FB3EE3F14163ED41143E000TFTSet19",
-    traits_en: "4 Heartsteel • 3 Manager • 2 Choreographer • 2 Bodyguard",
-    traits_vi: "4 Heartsteel • 3 Manager • 2 Choreographer • 2 Bodyguard",
-    note_en: "Add Yone (or Rell) at Lv9. Tuck Aphelios at hex 26 with Lulu at 25 and Alune at 21 as corner bait against Pyke/assassins, while Alistar + K'Sante anchor the right flank.",
-    note_vi: "Kẹp thêm Yone (hoặc Rell) ở Cấp 9. Kéo Aphelios vào ô 26, Lulu ở 25 và đặt Alune ở góc trái (21) làm mồi nhử Pyke/đột kích, còn Alistar + K'Sante khóa chặt cánh phải.",
+    title_en: "Lv 9 Cap — Add Rell (Clean 3 Heartsteel) & Corner-Bait Positioning",
+    title_vi: "Cấp 9 Nâng Cap — Kẹp Rell (Tránh Lẻ 4 Heartsteel) & Chống Đột Kích",
+    code: "024014123FB3EE3F14163ED411422000TFTSet19",
+    traits_en: "3 Heartsteel • 3 Manager • 2 Choreographer • 2 Bodyguard • 1 R&B • 1 Beat Master",
+    traits_vi: "3 Heartsteel • 3 Manager • 2 Choreographer • 2 Bodyguard • 1 R&B • 1 Beat Master",
+    note_en: "Add Rell (5G) at Lv9 instead of Yone to avoid awkward 4 Heartsteel (breakpoints are 1/3/5/7) and gain 1 R&B + 1 Beat Master. Only play Yone over Rell if you have Heartsteel Emblem (5 Heartsteel). Tuck Aphelios at hex 26 with Alune (21) as corner bait.",
+    note_vi: "Kẹp Rell (5G) ở Cấp 9 thay vì Yone để giữ tròn 3 Heartsteel (mốc 1/3/5/7, tránh lẻ 4) và kích thêm 1 R&B + 1 Beat Master. Chỉ dùng Yone thay Rell khi có Ấn Heartsteel (lên thẳng 5 Heartsteel). Kéo Aphelios vào ô 26, đặt Alune (21) góc trái làm mồi nhử.",
     slots: [
       { idx: 1, unit: "Leona", items: [] },
       { idx: 2, unit: "DrMundo", items: [] },
       { idx: 3, unit: "Garen", items: ["Gargoyle", "Sterak", "Sunfire"] },
       { idx: 4, unit: "Alistar", items: ["Crownguard"] },
       { idx: 5, unit: "KSante", items: [] },
-      { idx: 6, unit: "Yone", items: [] },
+      { idx: 6, unit: "Rell", items: [] },
       { idx: 21, unit: "Alune", items: [] },
       { idx: 25, unit: "Lulu", items: ["Shojin", "BlueBuff", "Archangel"] },
       { idx: 26, unit: "Aphelios", items: ["Guinsoo", "IE", "LastWhisper"] }
@@ -950,6 +950,7 @@ function renderApheliosLuluArticleBody(){
               <li>${isVi ? "Thiếu Burn & Sunder nội tại: Bắt buộc ghép Giáp Lửa (Garen) + Cung Xanh (Aphelios), không lên 3 đồ thủ thuần bỏ qua giảm hồi máu." : "0 innate Burn & Sunder: Sunfire (Garen) + Last Whisper (Aphelios) are mandatory."}</li>
               <li>${isVi ? "Video 1 gợi ý Gnar cầm Cuồng Đao hộ, nhưng Gnar có cơ chế đạn (uses_ammo) — Yunara cầm Cuồng Đao ổn định hơn." : "Video 1 suggests Gnar as Guinsoo holder, but Gnar has an ammo mechanic—Yunara holds Guinsoo cleaner."}</li>
               <li>${isVi ? "Video 2 nhầm Alistar kích Choreographer; thực tế Alistar là Country (cung cấp Hard CC + hồi phục), Choreographer đã có từ Garen + Lulu." : "Video 2 misstates Alistar as Choreographer; Alistar is Country (Hard CC + sustain), while Garen + Lulu provide 2 Choreographer."}</li>
+              <li>${isVi ? "Tránh lẻ 4 Heartsteel ở Cấp 9: Mốc Heartsteel là 1/3/5/7 — nếu không có Ấn Heartsteel, hãy kẹp Rell (5G) ở Cấp 9 thay vì Yone." : "Avoid awkward 4 Heartsteel at Lv9: Heartsteel breakpoints are 1/3/5/7—cap with Rell (5G) unless holding Heartsteel Emblem."}</li>
             </ul>
           </div>
         </div>

@@ -86,7 +86,7 @@
       ],
       "level_up_units": [
         {
-          "unit": "Yone",
+          "unit": "Rell",
           "level": 9,
           "stars": 2,
           "items": [],
@@ -96,7 +96,7 @@
       ],
       "max_cap": [
         {
-          "unit": "Rell",
+          "unit": "Yone",
           "level": 9,
           "stars": 2,
           "items": [],
@@ -151,7 +151,7 @@
         },
         {
           "stage": "Stage 5+",
-          "tip": "Core 8 activates 3 Manager, 3 Heartsteel, 2 Choreographer (Garen+Lulu), 2 Bodyguard, plus Dr. Mundo's Record Contract on Aphelios. Comp lacks innate Burn & Sunder—keep Sunfire + Last Whisper. Push Lv9 for Yone/Rell or cap at Lv8."
+          "tip": "Core 8 activates 3 Manager, 3 Heartsteel, 2 Choreographer (Garen+Lulu), 2 Bodyguard, plus Dr. Mundo's Record Contract on Aphelios. Comp lacks innate Burn & Sunder—keep Sunfire + Last Whisper. At Lv9, add Rell (avoiding awkward 4 Heartsteel); only play Yone with Heartsteel Emblem."
         }
       ],
       "updated": "2026-12-10",
