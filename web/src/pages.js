@@ -11,7 +11,10 @@ function buildCompsGrid(){
           ${c.tier==="X"&&c.sub_tier?`<span class="tier-sub tier-${esc(c.sub_tier)}">${esc(c.sub_tier)}</span>`:""}
         </div>
         <div class="title-wrap">
-          <div class="title">${esc(tc.name)}</div>
+          <div class="title-row">
+            <div class="title">${esc(tc.name)}</div>
+            ${c.is_addon?`<span class="addon-badge" title="${esc(tUI("addonHint"))}">${ICO.addon}<span>${esc(tUI("addonBadge"))}</span></span>`:""}
+          </div>
           <div class="sub">
             ${c.tier==="X"&&c.sub_tier?`<span class="sub-tier-pill tier-${esc(c.sub_tier)}">${esc(tUI("situationalTier")(c.sub_tier))}</span>`:""}
             <span>${esc(tMap("styles", c.style)||"—")}</span>

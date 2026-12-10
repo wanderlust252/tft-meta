@@ -92,6 +92,14 @@ struct RawComp {
     updated: String,
     #[serde(default)]
     url: String,
+    #[serde(default)]
+    is_addon: bool,
+}
+
+#[derive(Debug, Deserialize)]
+struct RawAddonComps {
+    #[serde(default)]
+    comps: Vec<RawComp>,
 }
 
 #[derive(Debug, Deserialize)]
@@ -508,8 +516,14 @@ struct EnrichedComp {
     team_code: String,
     traits: Vec<TraitSummary>,
     positioning_refs: Vec<CompPosRef>,
+    #[serde(default, skip_serializing_if = "is_false")]
+    is_addon: bool,
     #[serde(skip_serializing)]
     search_blob: String,
+}
+
+fn is_false(b: &bool) -> bool {
+    !*b
 }
 
 #[derive(Debug, Serialize)]
@@ -713,8 +727,20 @@ fn build_index(data_dir: &FsPath, assets_dir: &FsPath) -> Result<AppIndex, Strin
     let academy_path = data_dir.join("scraped_tftacademy.json");
     let academy_raw = std::fs::read_to_string(&academy_path)
         .map_err(|e| format!("Failed to read {}: {}", academy_path.display(), e))?;
-    let academy: RawTftAcademy = serde_json::from_str(&academy_raw)
+    let mut academy: RawTftAcademy = serde_json::from_str(&academy_raw)
         .map_err(|e| format!("Failed to parse {}: {}", academy_path.display(), e))?;
+
+    let addon_path = data_dir.join("addon_comps.json");
+    if addon_path.exists() {
+        if let Ok(addon_raw) = std::fs::read_to_string(&addon_path) {
+            if let Ok(addon) = serde_json::from_str::<RawAddonComps>(&addon_raw) {
+                for mut c in addon.comps {
+                    c.is_addon = true;
+                    academy.comps.push(c);
+                }
+            }
+        }
+    }
 
     let manifest: AssetManifest = std::fs::read_to_string(assets_dir.join("manifest.json"))
         .ok()
@@ -1084,6 +1110,7 @@ fn build_index(data_dir: &FsPath, assets_dir: &FsPath) -> Result<AppIndex, Strin
             team_code,
             traits,
             positioning_refs: Vec::new(),
+            is_addon: raw.is_addon,
             search_blob,
         });
     }

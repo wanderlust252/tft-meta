@@ -1,0 +1,162 @@
+{
+  "source": "addon",
+  "comps": [
+    {
+      "id": "addon-aphelios-lulu-cn95",
+      "slug": "addon-aphelios-lulu-cn95",
+      "name": "Aphelios Lulu (CN 95)",
+      "is_addon": true,
+      "tier": "X",
+      "sub_tier": "A",
+      "sticker": 0,
+      "display_index": 900,
+      "rank": null,
+      "style": "Fast 9",
+      "difficulty": "HARD",
+      "main_champion": "Aphelios",
+      "early_comp": [
+        "Seraphine19_Indie",
+        "Ziggs",
+        "Kobuko",
+        "Sett"
+      ],
+      "final_comp": [
+        {
+          "unit": "Leona",
+          "stars": 2,
+          "items": [],
+          "board_index": 1
+        },
+        {
+          "unit": "Alistar",
+          "stars": 2,
+          "items": [
+            "SunfireCape",
+            "GargoyleStoneplate",
+            "WarmogsArmor"
+          ],
+          "board_index": 3
+        },
+        {
+          "unit": "Braum",
+          "stars": 2,
+          "items": [],
+          "board_index": 4
+        },
+        {
+          "unit": "KSante",
+          "stars": 2,
+          "items": [],
+          "board_index": 5
+        },
+        {
+          "unit": "Yone",
+          "stars": 2,
+          "items": [
+            "Bloodthirster",
+            "TitansResolve"
+          ],
+          "board_index": 6
+        },
+        {
+          "unit": "Alune",
+          "stars": 2,
+          "items": [],
+          "board_index": 21
+        },
+        {
+          "unit": "Lulu",
+          "stars": 2,
+          "items": [
+            "SpearOfShojin",
+            "ArchangelsStaff",
+            "BlueBuff"
+          ],
+          "board_index": 25
+        },
+        {
+          "unit": "Aphelios",
+          "stars": 2,
+          "items": [
+            "GuinsoosRageblade",
+            "InfinityEdge",
+            "LastWhisper"
+          ],
+          "board_index": 27
+        }
+      ],
+      "level_up_units": [
+        {
+          "unit": "Ezreal",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Viego",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Sona",
+          "level": 10,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "alt_builds": [
+        {
+          "unit": "Aphelios",
+          "stars": 2,
+          "items": [
+            "GuinsoosRageblade",
+            "KrakensFury",
+            "LastWhisper"
+          ]
+        }
+      ],
+      "augments": [
+        "LevelUp",
+        "UpwardMobility",
+        "LateGameScaling",
+        "HeartsteelCirclet",
+        "TonsOfStatsII"
+      ],
+      "augment_types": [
+        "ECON",
+        "COMBAT",
+        "EMBLEM"
+      ],
+      "augments_tip": "Community CN/KR Fast 9 tech (not from TFTAcademy). Prioritize Econ/XP augments to reach Lv 8-9 healthy and unlock both Lulu and Aphelios.",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Open with Seraphine + 2 Hyperpop (Ziggs, Kobuko) to preserve HP and farm econ. Let Hyperpop champions cast 10 times with the trait active to unlock Lulu permanently in your shop."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Slam Guinsoo's Rageblade on an AD holder and Spear of Shojin on Seraphine/Lulu. Keep economy high for Fast 8/9; equip Chain Vest on a Caster/Marksman at Lv7+ to unlock Alistar."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "At Lv 7-8, field 4 Heartsteel/Prodigy to unlock Alune, then 2-star Alune or Yone to unlock Aphelios. Transition out of cheap 1-cost Hyperpop units while keeping Lulu."
+        },
+        {
+          "stage": "Stage 5+",
+          "tip": "Position Lulu near Aphelios so Whimsy! grants Attack Speed and on-hit magic damage to his 15-Chakram barrage. Push Lv 9 for 5 Heartsteel (Ezreal) or Choreographer/cap units."
+        }
+      ],
+      "updated": "2026-12-10",
+      "url": ""
+    }
+  ]
+}

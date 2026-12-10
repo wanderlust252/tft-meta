@@ -1,9 +1,9 @@
 {
   "source": "coachingtft",
   "source_url": "https://coachingtft.vn",
-  "scraped_at": "2026-12-09T07:17:18.852124+00:00",
+  "scraped_at": "2026-12-10T07:04:57.834828+00:00",
   "set": "TFTSet19",
-  "total_comps": 45,
+  "total_comps": 44,
   "comps": [
     {
       "id": "613",
@@ -57,11 +57,11 @@
           "items": [
             "Thú Tượng Thạch Giáp",
             "Móng Vuốt Sterak",
-            "Móng Vuốt Sterak"
+            "Vương Miện Hộ Vệ"
           ],
           "alt_items": [
             "Giáp Máu Warmog",
-            "Vương Miện Hộ Vệ",
+            "Giáp Tâm Linh",
             "Lời Thề Hộ Vệ"
           ]
         },
@@ -126,6 +126,136 @@
       ],
       "conditions": [],
       "guide": "Đội hình fast 8 xoay quanh Ahri. Cuối game kẹp Mundo/Nidalee để hoàn thiện đội hình.",
+      "rank_avg": 0.0,
+      "pick_rate": 0.0,
+      "win_rate": 0.0,
+      "top4_rate": 0.0
+    },
+    {
+      "id": "623",
+      "name": "Ashe Lulu",
+      "patch": "19.1",
+      "tier": "A",
+      "category": "reroll",
+      "level_plan": "Cấp 6",
+      "difficulty": "Trung bình",
+      "damage_type": "HYBRID",
+      "style": "Yêu cầu: Ziggs 2 sao đầu game để làm nhiệm vụ mở khóa Lulu. Reroll xoay quanh 2 tướng chủ lực Ashe, Lulu và đỡ đòn Annie.",
+      "champions": [
+        "Annie",
+        "Syndra",
+        "Taric",
+        "Ashe",
+        "Lulu",
+        "Ziggs"
+      ],
+      "traits": [
+        "Blossom 1",
+        "EmeraldAspect 1",
+        "Hunter 1",
+        "Replicator 1",
+        "Stargazer 1",
+        "Vanguard 1"
+      ],
+      "item_priorities": [
+        {
+          "champion": "Annie",
+          "role": "Chống chịu",
+          "items": [
+            "Thú Tượng Thạch Giáp",
+            "Thú Tượng Thạch Giáp",
+            "Vương Miện Hộ Vệ"
+          ],
+          "alt_items": [
+            "Giáp Máu Warmog",
+            "Giáp Tâm Linh",
+            "Lời Thề Hộ Vệ"
+          ]
+        },
+        {
+          "champion": "Ashe",
+          "role": "Chủ lực",
+          "items": [
+            "Vô Cực Kiếm",
+            "Cung Xanh",
+            "Gươm Tử Thần"
+          ],
+          "alt_items": [
+            "Thịnh Nộ Thủy Quái",
+            "Diệt Khổng Lồ",
+            "Kiếm Súng Hextech"
+          ]
+        },
+        {
+          "champion": "Lulu",
+          "role": "Phụ sát thương",
+          "items": [
+            "Ngọn Giáo Shojin",
+            "Bùa Xanh",
+            "Quyền Trượng Thiên Thần"
+          ],
+          "alt_items": [
+            "Mũ Thích Nghi",
+            "Mũ Phù Thủy Rabadon",
+            "Nanh Nashor"
+          ]
+        },
+        {
+          "champion": "Ashe",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Đại Bác Hải Tặc|Vô Cực Kiếm|Cung Xanh",
+            "Rìu Đại Mãng Xà|Vô Cực Kiếm|Cung Xanh",
+            "Vô Cực Kiếm Ánh Sáng|Cung Xanh|Gươm Tử Thần"
+          ],
+          "alt_items": [
+            "Đao Chớp|Vô Cực Kiếm|Cung Xanh",
+            "Pháo Xương Cá|Vô Cực Kiếm|Cung Xanh",
+            "Đao Tím|Vô Cực Kiếm|Cung Xanh"
+          ]
+        },
+        {
+          "champion": "Lulu",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [],
+          "alt_items": [
+            "Thánh Kiếm Manazane|Ngọn Giáo Shojin|Quyền Trượng Thiên Thần",
+            "Lõi Bình Minh|Ngọn Giáo Shojin|Quyền Trượng Thiên Thần",
+            "Khế Ước Vĩnh Hằng|Ngọn Giáo Shojin|Quyền Trượng Thiên Thần",
+            "Ấn Beach Pop|Ngọn Giáo Shojin|Quyền Trượng Thiên Thần"
+          ]
+        },
+        {
+          "champion": "Annie",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [],
+          "alt_items": [
+            "Giáp Đại Hãn|Thú Tượng Thạch Giáp|Vương Miện Hộ Vệ"
+          ]
+        }
+      ],
+      "augments": [
+        {
+          "name": "Vé Kim Cương",
+          "tier": "prismatic",
+          "round": "2.1",
+          "rank": "S"
+        },
+        {
+          "name": "Khu Giao Dịch",
+          "tier": "gold",
+          "round": "3.2",
+          "rank": "S"
+        },
+        {
+          "name": "Ngàn Nhát Cắt",
+          "tier": "gold",
+          "round": "4.2",
+          "rank": "S"
+        }
+      ],
+      "conditions": [],
+      "guide": "Yêu cầu: Ziggs 2 sao đầu game để làm nhiệm vụ mở khóa Lulu. Reroll xoay quanh 2 tướng chủ lực Ashe, Lulu và đỡ đòn Annie.",
       "rank_avg": 0.0,
       "pick_rate": 0.0,
       "win_rate": 0.0,
@@ -260,6 +390,135 @@
       ],
       "conditions": [],
       "guide": "Đội hình Fast 8 sử dụng Locke và Aurora là 2 tướng tập trung gây sát thương ra hàng sau đối phương. Mở khóa Alistar để lấy CC diện rộng và Pyke lấy kết liễu. Xếp Locke ở A3 hoặc A5 để bay ra hàng sau.",
+      "rank_avg": 0.0,
+      "pick_rate": 0.0,
+      "win_rate": 0.0,
+      "top4_rate": 0.0
+    },
+    {
+      "id": "576",
+      "name": "Beach Pop",
+      "patch": "19.1",
+      "tier": "A",
+      "category": "fast-8",
+      "level_plan": "Cấp 8",
+      "difficulty": "Trung bình",
+      "damage_type": "HYBRID",
+      "style": "Đội hình triển khai xoay quanh tộc Beach Pop mốc cao. Ưu tiên chơi với ấn Beach Pop.",
+      "champions": [
+        "Zac",
+        "Renekton",
+        "Graves",
+        "Pyke",
+        "Taric",
+        "Illaoi",
+        "Taliyah",
+        "Yuumi",
+        "Syndra"
+      ],
+      "traits": [
+        "Vanguard 2",
+        "Anima 1",
+        "BeachPop 1",
+        "EmeraldAspect 1",
+        "Factory New 1",
+        "Psionic 1",
+        "Shepherd 1",
+        "Voyager 1"
+      ],
+      "item_priorities": [
+        {
+          "champion": "Zac",
+          "role": "Chống chịu",
+          "items": [
+            "Thú Tượng Thạch Giáp",
+            "Giáp Máu Warmog",
+            "Vương Miện Hộ Vệ"
+          ],
+          "alt_items": [
+            "Giáp Tâm Linh",
+            "Lời Thề Hộ Vệ",
+            "Trái Tim Kiên Định"
+          ]
+        },
+        {
+          "champion": "Yuumi",
+          "role": "Phụ sát thương",
+          "items": [
+            "Ấn Beach Pop",
+            "Trượng Hư Vô",
+            "Quỷ Thư Morello"
+          ],
+          "alt_items": [
+            "Bùa Đỏ",
+            "Bùa Xanh",
+            "Găng Bảo Thạch"
+          ]
+        },
+        {
+          "champion": "Taliyah",
+          "role": "Chủ lực",
+          "items": [
+            "Ngọn Giáo Shojin",
+            "Găng Bảo Thạch",
+            "Mũ Phù Thủy Rabadon"
+          ],
+          "alt_items": [
+            "Bùa Xanh",
+            "Quyền Trượng Thiên Thần",
+            "Chùy Phá Vệ"
+          ]
+        },
+        {
+          "champion": "Yuumi",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Ấn Beach Pop|Trượng Hư Vô|Quỷ Thư Morello"
+          ],
+          "alt_items": []
+        },
+        {
+          "champion": "Taliyah",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Ấn Renegade|Ngọn Giáo Shojin|Găng Bảo Thạch"
+          ],
+          "alt_items": []
+        },
+        {
+          "champion": "Graves",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Rìu Đại Mãng Xà|Bàn Tay Công Lý|Móng Vuốt Sterak",
+            "Rìu Hỏa Ngục|Bàn Tay Công Lý|Móng Vuốt Sterak"
+          ],
+          "alt_items": [
+            "Đại Bác Hải Tặc|Bàn Tay Công Lý|Móng Vuốt Sterak"
+          ]
+        }
+      ],
+      "augments": [
+        {
+          "name": "Xúc Xắc Hoành Tráng",
+          "tier": "gold",
+          "round": "2.1",
+          "rank": "S"
+        },
+        {
+          "name": "Vòng Tròn Beach Pop",
+          "tier": "prismatic",
+          "round": "3.2",
+          "rank": "S"
+        },
+        {
+          "name": "Vương Miện Beach Pop",
+          "tier": "prismatic",
+          "round": "4.2",
+          "rank": "S"
+        }
+      ],
+      "conditions": [],
+      "guide": "Đội hình triển khai xoay quanh tộc Beach Pop mốc cao. Ưu tiên chơi với ấn Beach Pop.",
       "rank_avg": 0.0,
       "pick_rate": 0.0,
       "win_rate": 0.0,
@@ -563,7 +822,7 @@
         "KSante",
         "Vi",
         "Lillia",
-        "Tibbers",
+        "Kennen",
         "Jax",
         "Leona",
         "Seraphine"
@@ -573,7 +832,9 @@
         "Arbiter 1",
         "Bastion 1",
         "Defender 1",
+        "Executioner 1",
         "Fae 1",
+        "Inferno 1",
         "Juggernaut 1",
         "Primal 1",
         "Space Groove 1",
@@ -627,7 +888,7 @@
           "role": "Tướng cầm Tạo Tác",
           "items": [
             "Lõi Bình Minh|Huyết Kiếm|Quyền Năng Khổng Lồ",
-            "Kiếm Tai Ương|Ngọn Giáo Shojin|Quyền Năng Khổng Lồ"
+            "Kiếm Tai Ương|Ngọn Giáo Shojin|Huyết Kiếm"
           ],
           "alt_items": [
             "Đao Tím|Ngọn Giáo Shojin|Quyền Năng Khổng Lồ",
@@ -639,6 +900,14 @@
           "role": "Tướng cầm Tạo Tác",
           "items": [
             "Đá Hắc Hóa|Trượng Hư Vô|Quỷ Thư Morello"
+          ],
+          "alt_items": []
+        },
+        {
+          "champion": "Vi",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Ấn Bodyguard"
           ],
           "alt_items": []
         }
@@ -1424,15 +1693,15 @@
       "damage_type": "HYBRID",
       "style": "Đội hình 4 Dũng Sĩ sử dụng 2 chủ lực chính là Vayne và Graves.",
       "champions": [
-        "Zac",
-        "Taric",
-        "Graves",
         "Yorick",
-        "Vayne",
-        "Twisted Fate",
+        "Zac",
+        "Olaf",
+        "Taric",
         "Pyke",
+        "Graves",
         "Gnar",
-        "Olaf"
+        "Twisted Fate",
+        "Vayne"
       ],
       "traits": [
         "Blossom 1",
@@ -1788,389 +2057,6 @@
       ],
       "conditions": [],
       "guide": "Đội hình fast 9 cần chuỗi thắng dài đầu game, giữa máu tốt giữa game và xả tiền và cuối giai đoạn 4 hoặc đầu giai đoạn 5 để nâng cấp đội hình với các tướng 5v, sử dụng Zeri làm chủ lực chính. Mở khóa Smeech ở cấp 9 thay cho Gragas và tìm thêm trang bị.",
-      "rank_avg": 0.0,
-      "pick_rate": 0.0,
-      "win_rate": 0.0,
-      "top4_rate": 0.0
-    },
-    {
-      "id": "623",
-      "name": "Ashe Lulu",
-      "patch": "19.1",
-      "tier": "B",
-      "category": "reroll",
-      "level_plan": "Cấp 6",
-      "difficulty": "Trung bình",
-      "damage_type": "HYBRID",
-      "style": "Yêu cầu: Ziggs 2 sao đầu game để làm nhiệm vụ mở khóa Lulu. Reroll xoay quanh 2 tướng chủ lực Ashe, Lulu và đỡ đòn Annie.",
-      "champions": [
-        "Annie",
-        "Syndra",
-        "Taric",
-        "Ashe",
-        "Lulu",
-        "Ziggs"
-      ],
-      "traits": [
-        "Blossom 1",
-        "EmeraldAspect 1",
-        "Hunter 1",
-        "Replicator 1",
-        "Stargazer 1",
-        "Vanguard 1"
-      ],
-      "item_priorities": [
-        {
-          "champion": "Annie",
-          "role": "Chống chịu",
-          "items": [
-            "Thú Tượng Thạch Giáp",
-            "Thú Tượng Thạch Giáp",
-            "Vương Miện Hộ Vệ"
-          ],
-          "alt_items": [
-            "Giáp Máu Warmog",
-            "Giáp Tâm Linh",
-            "Lời Thề Hộ Vệ"
-          ]
-        },
-        {
-          "champion": "Ashe",
-          "role": "Chủ lực",
-          "items": [
-            "Vô Cực Kiếm",
-            "Cung Xanh",
-            "Gươm Tử Thần"
-          ],
-          "alt_items": [
-            "Thịnh Nộ Thủy Quái",
-            "Diệt Khổng Lồ",
-            "Kiếm Súng Hextech"
-          ]
-        },
-        {
-          "champion": "Lulu",
-          "role": "Phụ sát thương",
-          "items": [
-            "Ngọn Giáo Shojin",
-            "Bùa Xanh",
-            "Quyền Trượng Thiên Thần"
-          ],
-          "alt_items": [
-            "Mũ Thích Nghi",
-            "Mũ Phù Thủy Rabadon",
-            "Nanh Nashor"
-          ]
-        },
-        {
-          "champion": "Ashe",
-          "role": "Tướng cầm Tạo Tác",
-          "items": [
-            "Đại Bác Hải Tặc|Vô Cực Kiếm|Cung Xanh",
-            "Rìu Đại Mãng Xà|Vô Cực Kiếm|Cung Xanh",
-            "Vô Cực Kiếm Ánh Sáng|Cung Xanh|Gươm Tử Thần"
-          ],
-          "alt_items": [
-            "Đao Chớp|Vô Cực Kiếm|Cung Xanh",
-            "Pháo Xương Cá|Vô Cực Kiếm|Cung Xanh",
-            "Đao Tím|Vô Cực Kiếm|Cung Xanh"
-          ]
-        },
-        {
-          "champion": "Lulu",
-          "role": "Tướng cầm Tạo Tác",
-          "items": [],
-          "alt_items": [
-            "Thánh Kiếm Manazane|Ngọn Giáo Shojin|Quyền Trượng Thiên Thần",
-            "Lõi Bình Minh|Ngọn Giáo Shojin|Quyền Trượng Thiên Thần",
-            "Khế Ước Vĩnh Hằng|Ngọn Giáo Shojin|Quyền Trượng Thiên Thần",
-            "Ấn Beach Pop|Ngọn Giáo Shojin|Quyền Trượng Thiên Thần"
-          ]
-        },
-        {
-          "champion": "Annie",
-          "role": "Tướng cầm Tạo Tác",
-          "items": [],
-          "alt_items": [
-            "Giáp Đại Hãn|Thú Tượng Thạch Giáp|Vương Miện Hộ Vệ"
-          ]
-        }
-      ],
-      "augments": [
-        {
-          "name": "Vé Kim Cương",
-          "tier": "prismatic",
-          "round": "2.1",
-          "rank": "S"
-        },
-        {
-          "name": "Khu Giao Dịch",
-          "tier": "gold",
-          "round": "3.2",
-          "rank": "S"
-        },
-        {
-          "name": "Ngàn Nhát Cắt",
-          "tier": "gold",
-          "round": "4.2",
-          "rank": "S"
-        }
-      ],
-      "conditions": [],
-      "guide": "Yêu cầu: Ziggs 2 sao đầu game để làm nhiệm vụ mở khóa Lulu. Reroll xoay quanh 2 tướng chủ lực Ashe, Lulu và đỡ đòn Annie.",
-      "rank_avg": 0.0,
-      "pick_rate": 0.0,
-      "win_rate": 0.0,
-      "top4_rate": 0.0
-    },
-    {
-      "id": "615",
-      "name": "Bard Jazz",
-      "patch": "19.1",
-      "tier": "B",
-      "category": "reroll",
-      "level_plan": "Cấp 7",
-      "difficulty": "Trung bình",
-      "damage_type": "AP",
-      "style": "Đội hình reroll Bard và Amumu 3 sao ở cấp 7.",
-      "champions": [
-        "Amumu",
-        "Galio",
-        "Jax",
-        "Swain",
-        "KSante",
-        "Bard",
-        "Mel"
-      ],
-      "traits": [
-        "Bastion 1",
-        "Conduit 1",
-        "Inferno 1",
-        "Juggernaut 1",
-        "Mecha 1",
-        "Meeple 1",
-        "Stargazer 1",
-        "Voyager 1"
-      ],
-      "item_priorities": [
-        {
-          "champion": "Amumu",
-          "role": "Chống chịu",
-          "items": [
-            "Thú Tượng Thạch Giáp",
-            "Giáp Tâm Linh",
-            "Vương Miện Hộ Vệ"
-          ],
-          "alt_items": [
-            "Giáp Máu Warmog",
-            "Lời Thề Hộ Vệ",
-            "Thú Tượng Thạch Giáp"
-          ]
-        },
-        {
-          "champion": "Bard",
-          "role": "Chủ lực",
-          "items": [
-            "Ngọn Giáo Shojin",
-            "Găng Bảo Thạch",
-            "Chùy Phá Vệ"
-          ],
-          "alt_items": [
-            "Nanh Nashor",
-            "Mũ Phù Thủy Rabadon",
-            "Quyền Trượng Thiên Thần"
-          ]
-        },
-        {
-          "champion": "Mel",
-          "role": "Phụ sát thương",
-          "items": [
-            "Bùa Xanh",
-            "Trượng Hư Vô",
-            "Quỷ Thư Morello"
-          ],
-          "alt_items": [
-            "Bùa Đỏ",
-            "Găng Bảo Thạch",
-            "Quyền Trượng Thiên Thần"
-          ]
-        },
-        {
-          "champion": "Mel",
-          "role": "Tướng cầm Tạo Tác",
-          "items": [
-            "Ấn Swiftstriker|Trượng Hư Vô|Quỷ Thư Morello"
-          ],
-          "alt_items": []
-        },
-        {
-          "champion": "Bard",
-          "role": "Tướng cầm Tạo Tác",
-          "items": [
-            "Bùa Xanh Ánh Sáng|Găng Bảo Thạch|Chùy Phá Vệ"
-          ],
-          "alt_items": []
-        },
-        {
-          "champion": "Amumu",
-          "role": "Tướng cầm Tạo Tác",
-          "items": [
-            "Kính Nhắm Ma Pháp|Thú Tượng Thạch Giáp|Giáp Tâm Linh"
-          ],
-          "alt_items": []
-        }
-      ],
-      "augments": [
-        {
-          "name": "Túi Đồ Siêu Hùng++",
-          "tier": "gold",
-          "round": "2.1",
-          "rank": "S"
-        },
-        {
-          "name": "Tận Hưởng Nào",
-          "tier": "gold",
-          "round": "3.2",
-          "rank": "S"
-        },
-        {
-          "name": "Quân Đoàn 3 Sao",
-          "tier": "gold",
-          "round": "4.2",
-          "rank": "S"
-        }
-      ],
-      "conditions": [],
-      "guide": "Đội hình reroll Bard và Amumu 3 sao ở cấp 7.",
-      "rank_avg": 0.0,
-      "pick_rate": 0.0,
-      "win_rate": 0.0,
-      "top4_rate": 0.0
-    },
-    {
-      "id": "576",
-      "name": "Beach Pop",
-      "patch": "19.1",
-      "tier": "B",
-      "category": "fast-8",
-      "level_plan": "Cấp 8",
-      "difficulty": "Trung bình",
-      "damage_type": "HYBRID",
-      "style": "Đội hình triển khai xoay quanh tộc Beach Pop mốc cao. Ưu tiên chơi với ấn Beach Pop.",
-      "champions": [
-        "Zac",
-        "Renekton",
-        "Graves",
-        "Pyke",
-        "Taric",
-        "Illaoi",
-        "Taliyah",
-        "Yuumi",
-        "Syndra"
-      ],
-      "traits": [
-        "Vanguard 2",
-        "Anima 1",
-        "BeachPop 1",
-        "EmeraldAspect 1",
-        "Factory New 1",
-        "Psionic 1",
-        "Shepherd 1",
-        "Voyager 1"
-      ],
-      "item_priorities": [
-        {
-          "champion": "Zac",
-          "role": "Chống chịu",
-          "items": [
-            "Thú Tượng Thạch Giáp",
-            "Giáp Máu Warmog",
-            "Vương Miện Hộ Vệ"
-          ],
-          "alt_items": [
-            "Giáp Tâm Linh",
-            "Lời Thề Hộ Vệ",
-            "Trái Tim Kiên Định"
-          ]
-        },
-        {
-          "champion": "Yuumi",
-          "role": "Phụ sát thương",
-          "items": [
-            "Ấn Beach Pop",
-            "Trượng Hư Vô",
-            "Quỷ Thư Morello"
-          ],
-          "alt_items": [
-            "Bùa Đỏ",
-            "Bùa Xanh",
-            "Găng Bảo Thạch"
-          ]
-        },
-        {
-          "champion": "Taliyah",
-          "role": "Chủ lực",
-          "items": [
-            "Ngọn Giáo Shojin",
-            "Găng Bảo Thạch",
-            "Mũ Phù Thủy Rabadon"
-          ],
-          "alt_items": [
-            "Bùa Xanh",
-            "Quyền Trượng Thiên Thần",
-            "Chùy Phá Vệ"
-          ]
-        },
-        {
-          "champion": "Yuumi",
-          "role": "Tướng cầm Tạo Tác",
-          "items": [
-            "Ấn Beach Pop|Trượng Hư Vô|Quỷ Thư Morello"
-          ],
-          "alt_items": []
-        },
-        {
-          "champion": "Taliyah",
-          "role": "Tướng cầm Tạo Tác",
-          "items": [
-            "Ấn Renegade|Ngọn Giáo Shojin|Găng Bảo Thạch"
-          ],
-          "alt_items": []
-        },
-        {
-          "champion": "Graves",
-          "role": "Tướng cầm Tạo Tác",
-          "items": [
-            "Rìu Đại Mãng Xà|Bàn Tay Công Lý|Móng Vuốt Sterak",
-            "Rìu Hỏa Ngục|Bàn Tay Công Lý|Móng Vuốt Sterak"
-          ],
-          "alt_items": [
-            "Đại Bác Hải Tặc|Bàn Tay Công Lý|Móng Vuốt Sterak"
-          ]
-        }
-      ],
-      "augments": [
-        {
-          "name": "Xúc Xắc Hoành Tráng",
-          "tier": "gold",
-          "round": "2.1",
-          "rank": "S"
-        },
-        {
-          "name": "Vòng Tròn Beach Pop",
-          "tier": "prismatic",
-          "round": "3.2",
-          "rank": "S"
-        },
-        {
-          "name": "Vương Miện Beach Pop",
-          "tier": "prismatic",
-          "round": "4.2",
-          "rank": "S"
-        }
-      ],
-      "conditions": [],
-      "guide": "Đội hình triển khai xoay quanh tộc Beach Pop mốc cao. Ưu tiên chơi với ấn Beach Pop.",
       "rank_avg": 0.0,
       "pick_rate": 0.0,
       "win_rate": 0.0,
@@ -2959,10 +2845,9 @@
         "Galio",
         "Braum",
         "Jinx",
-        "Smeech",
         "Mel",
-        "Lucian",
-        "Yuumi"
+        "Yuumi",
+        "Lucian"
       ],
       "traits": [
         "Anima 1",
@@ -3000,17 +2885,17 @@
           ]
         },
         {
-          "champion": "Mel",
+          "champion": "Yuumi",
           "role": "Phụ sát thương",
           "items": [
             "Bùa Xanh",
-            "Trượng Hư Vô",
-            "Quỷ Thư Morello"
+            "Găng Bảo Thạch",
+            "Chùy Phá Vệ"
           ],
           "alt_items": [
-            "Mũ Thích Nghi",
-            "Mũ Phù Thủy Rabadon",
-            "Bùa Đỏ"
+            "Ngọn Giáo Shojin",
+            "Trượng Hư Vô",
+            "Quỷ Thư Morello"
           ]
         },
         {
@@ -3783,11 +3668,11 @@
       "level_plan": "Cấp 6",
       "difficulty": "Trung bình",
       "damage_type": "AD",
-      "style": "Yêu cầu: Bắt buộc có lõi anh hùng của Renekton và ưu tiên lấy khi trong sàn đã có sẵn 1 bản sao và mảnh trang bị liên quan. Mở khóa Ashe và roll ở 6 đến khi Renekton, Ashe và Jax lên 3 sao thì up cấp.",
+      "style": "Yêu cầu: Bắt buộc có lõi anh hùng của Renekton và ưu tiên lấy khi trong sàn đã có sẵn 1 bản sao và mảnh trang bị liên quan. Mở khóa Ashe và roll ở 6 đến khi Renekton, Ashe lên 3 sao thì up cấp.",
       "champions": [
-        "Zac",
-        "Galio",
         "KSante",
+        "Galio",
+        "Taric",
         "Renekton",
         "Vi",
         "Ashe",
@@ -3798,12 +3683,14 @@
         "Bastion 1",
         "Blossom 1",
         "Conduit 1",
+        "EmeraldAspect 1",
         "Hunter 1",
         "Juggernaut 1",
         "Mecha 1",
         "Meeple 1",
         "Primal 1",
         "Stargazer 1",
+        "Vanguard 1",
         "Voyager 1"
       ],
       "item_priorities": [
@@ -3890,7 +3777,7 @@
         }
       ],
       "conditions": [],
-      "guide": "Yêu cầu: Bắt buộc có lõi anh hùng của Renekton và ưu tiên lấy khi trong sàn đã có sẵn 1 bản sao và mảnh trang bị liên quan. Mở khóa Ashe và roll ở 6 đến khi Renekton, Ashe và Jax lên 3 sao thì up cấp.",
+      "guide": "Yêu cầu: Bắt buộc có lõi anh hùng của Renekton và ưu tiên lấy khi trong sàn đã có sẵn 1 bản sao và mảnh trang bị liên quan. Mở khóa Ashe và roll ở 6 đến khi Renekton, Ashe lên 3 sao thì up cấp.",
       "rank_avg": 0.0,
       "pick_rate": 0.0,
       "win_rate": 0.0,
@@ -4255,123 +4142,6 @@
       "top4_rate": 0.0
     },
     {
-      "id": "611",
-      "name": "Zeri Exo V2",
-      "patch": "19.1",
-      "tier": "B",
-      "category": "fast-9",
-      "level_plan": "Cấp 9",
-      "difficulty": "Khó",
-      "damage_type": "HYBRID",
-      "style": "Đội hình fast 9 cần chuỗi thắng dài đầu game, giữa máu tốt giữa game và xả tiền và cuối giai đoạn 4 hoặc đầu giai đoạn 5 để nâng cấp đội hình với các tướng 5v, sử dụng Zeri/Vladimir làm chủ lực chính. Mở khóa Smeech ở cấp 9 và tìm thêm trang bị.",
-      "champions": [
-        "KSante",
-        "Nasus",
-        "Galio",
-        "Swain",
-        "Smeech",
-        "Rell",
-        "Vladimir",
-        "Bard",
-        "Zeri"
-      ],
-      "traits": [
-        "Conduit 1",
-        "Mecha 1",
-        "Meeple 1",
-        "Space Groove 1",
-        "Vanguard 1",
-        "Voyager 1"
-      ],
-      "item_priorities": [
-        {
-          "champion": "Zeri",
-          "role": "Chủ lực",
-          "items": [
-            "Ngọn Giáo Shojin",
-            "Cung Xanh",
-            "Vô Cực Kiếm"
-          ],
-          "alt_items": [
-            "Chùy Phá Vệ",
-            "Gươm Tử Thần",
-            "Diệt Khổng Lồ"
-          ]
-        },
-        {
-          "champion": "Rell",
-          "role": "Chống chịu",
-          "items": [
-            "Thú Tượng Thạch Giáp",
-            "Vương Miện Hộ Vệ",
-            "Lời Thề Hộ Vệ"
-          ],
-          "alt_items": [
-            "Giáp Máu Warmog",
-            "Giáp Tâm Linh",
-            "Trái Tim Kiên Định"
-          ]
-        },
-        {
-          "champion": "Vladimir",
-          "role": "Phụ sát thương",
-          "items": [
-            "Bùa Xanh",
-            "Găng Bảo Thạch",
-            "Quỷ Thư Morello"
-          ],
-          "alt_items": [
-            "Mũ Thích Nghi",
-            "Quyền Trượng Thiên Thần",
-            "Ngọn Giáo Shojin"
-          ]
-        },
-        {
-          "champion": "Zeri",
-          "role": "Tướng cầm Tạo Tác",
-          "items": [
-            "Đại Bác Hải Tặc|Ngọn Giáo Shojin|Vô Cực Kiếm",
-            "Ấn Slayer|Ngọn Giáo Shojin|Vô Cực Kiếm"
-          ],
-          "alt_items": []
-        },
-        {
-          "champion": "Vladimir",
-          "role": "Tướng cầm Tạo Tác",
-          "items": [
-            "Ấn Slayer|Bùa Xanh|Quỷ Thư Morello"
-          ],
-          "alt_items": []
-        }
-      ],
-      "augments": [
-        {
-          "name": "Thăng Cấp!",
-          "tier": "prismatic",
-          "round": "2.1",
-          "rank": "S"
-        },
-        {
-          "name": "Gói Đăng Ký Hạng Sang",
-          "tier": "prismatic",
-          "round": "3.2",
-          "rank": "S"
-        },
-        {
-          "name": "Gói Tăng Cường++",
-          "tier": "gold",
-          "round": "4.2",
-          "rank": "S"
-        }
-      ],
-      "conditions": [],
-      "guide": "Đội hình fast 9 cần chuỗi thắng dài đầu game, giữa máu tốt giữa game và xả tiền và cuối giai đoạn 4 hoặc đầu giai đoạn 5 để nâng cấp đội hình với các tướng 5v, sử dụng Zeri/Vladimir làm chủ lực chính. Mở khóa Smeech ở cấp 9 và tìm thêm trang bị.",
-      "rank_avg": 0.0,
-      "pick_rate": 0.0,
-      "win_rate": 0.0,
-      "top4_rate": 0.0
-    },
-    {
       "id": "596",
       "name": "Annie Anh Hùng",
       "patch": "19.1",
@@ -4587,6 +4357,130 @@
       ],
       "conditions": [],
       "guide": "Đội hình reroll các tướng 2 vàng 3 sao sử dụng Ashe và Jax làm chủ lực.",
+      "rank_avg": 0.0,
+      "pick_rate": 0.0,
+      "win_rate": 0.0,
+      "top4_rate": 0.0
+    },
+    {
+      "id": "615",
+      "name": "Bard Jazz",
+      "patch": "19.1",
+      "tier": "C",
+      "category": "reroll",
+      "level_plan": "Cấp 7",
+      "difficulty": "Trung bình",
+      "damage_type": "AP",
+      "style": "Đội hình reroll Bard và Amumu 3 sao ở cấp 7.",
+      "champions": [
+        "Amumu",
+        "Galio",
+        "Jax",
+        "Swain",
+        "KSante",
+        "Bard",
+        "Mel"
+      ],
+      "traits": [
+        "Bastion 1",
+        "Conduit 1",
+        "Inferno 1",
+        "Juggernaut 1",
+        "Mecha 1",
+        "Meeple 1",
+        "Stargazer 1",
+        "Voyager 1"
+      ],
+      "item_priorities": [
+        {
+          "champion": "Amumu",
+          "role": "Chống chịu",
+          "items": [
+            "Thú Tượng Thạch Giáp",
+            "Giáp Tâm Linh",
+            "Vương Miện Hộ Vệ"
+          ],
+          "alt_items": [
+            "Giáp Máu Warmog",
+            "Lời Thề Hộ Vệ",
+            "Thú Tượng Thạch Giáp"
+          ]
+        },
+        {
+          "champion": "Bard",
+          "role": "Chủ lực",
+          "items": [
+            "Ngọn Giáo Shojin",
+            "Găng Bảo Thạch",
+            "Chùy Phá Vệ"
+          ],
+          "alt_items": [
+            "Nanh Nashor",
+            "Mũ Phù Thủy Rabadon",
+            "Quyền Trượng Thiên Thần"
+          ]
+        },
+        {
+          "champion": "Mel",
+          "role": "Phụ sát thương",
+          "items": [
+            "Bùa Xanh",
+            "Trượng Hư Vô",
+            "Quỷ Thư Morello"
+          ],
+          "alt_items": [
+            "Bùa Đỏ",
+            "Găng Bảo Thạch",
+            "Quyền Trượng Thiên Thần"
+          ]
+        },
+        {
+          "champion": "Mel",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Ấn Swiftstriker|Trượng Hư Vô|Quỷ Thư Morello"
+          ],
+          "alt_items": []
+        },
+        {
+          "champion": "Bard",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Bùa Xanh Ánh Sáng|Găng Bảo Thạch|Chùy Phá Vệ"
+          ],
+          "alt_items": []
+        },
+        {
+          "champion": "Amumu",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Kính Nhắm Ma Pháp|Thú Tượng Thạch Giáp|Giáp Tâm Linh"
+          ],
+          "alt_items": []
+        }
+      ],
+      "augments": [
+        {
+          "name": "Túi Đồ Siêu Hùng++",
+          "tier": "gold",
+          "round": "2.1",
+          "rank": "S"
+        },
+        {
+          "name": "Tận Hưởng Nào",
+          "tier": "gold",
+          "round": "3.2",
+          "rank": "S"
+        },
+        {
+          "name": "Quân Đoàn 3 Sao",
+          "tier": "gold",
+          "round": "4.2",
+          "rank": "S"
+        }
+      ],
+      "conditions": [],
+      "guide": "Đội hình reroll Bard và Amumu 3 sao ở cấp 7.",
       "rank_avg": 0.0,
       "pick_rate": 0.0,
       "win_rate": 0.0,
@@ -6107,7 +6001,6 @@
         "tier": "A",
         "label": "A",
         "augments": [
-          "Cứu Hộ Đang Trực",
           "Tự Do Bứt Phá",
           "reroll.exe",
           "Ngàn Nhát Cắt",
@@ -6196,10 +6089,6 @@
           "Vũ Trang & Hào Phóng"
         ],
         "augmentEntries": [
-          {
-            "id": "Cứu Hộ Đang Trực",
-            "compIds": []
-          },
           {
             "id": "Tự Do Bứt Phá",
             "compIds": []
@@ -6550,6 +6439,7 @@
         "tier": "B",
         "label": "B",
         "augments": [
+          "Cứu Hộ Đang Trực",
           "Tận Hưởng Nào",
           "Rock Thâu Đêm",
           "Lưu Danh Nhà Hát",
@@ -6589,6 +6479,10 @@
           "Chiến Hoặc Chạy II"
         ],
         "augmentEntries": [
+          {
+            "id": "Cứu Hộ Đang Trực",
+            "compIds": []
+          },
           {
             "id": "Tận Hưởng Nào",
             "compIds": []

@@ -268,6 +268,7 @@ function renderCompModal(slug){
             ${c.tier==="X"&&c.sub_tier?`<span class="tier-sub tier-${esc(c.sub_tier)}">${esc(c.sub_tier)}</span>`:""}
           </span>
           <h2 style="font-size:19px;font-weight:800">${esc(tc.name)}</h2>
+          ${c.is_addon?`<span class="addon-badge" title="${esc(tUI("addonHint"))}">${ICO.addon}<span>${esc(tUI("addonBadge"))}</span></span>`:""}
         </div>
         <div class="sub" style="margin-top:5px">${esc(tMap("styles",c.style))} • ${esc(tMap("diffs",c.difficulty))} • <code>${esc(c.team_code)}</code></div>
       </div>

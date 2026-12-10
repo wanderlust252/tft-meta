@@ -277,6 +277,12 @@
     "81b88797e5222c12": "Tạo Tác Pháo Xương Cá (Fishbones) đã được cập nhật hiệu ứng, hiện cộng thêm +2 Tầm đánh (thay vì nhân đôi tầm đánh).\nChỉ số hiện tại: +35% SMCK, +25% Tốc độ đánh, +2 Tầm đánh, mỗi đòn đánh nhắm vào một kẻ địch ngẫu nhiên trong tầm.",
     "5437d464ac6afe1b": "Đầu Tư+ (Invested+): Bạn phải có sẵn mốc 80 vàng tại thời điểm chốt vòng đấu (trước khi cộng tiền lợi tức) mới nhận đủ 3 lượt đổi lại miễn phí, chứ không tính số vàng sau khi đã cộng lợi tức đầu vòng chuẩn bị.\n\nĐầu Tư+: Đầu mỗi vòng, với mỗi 10 vàng bạn có trên mốc 50 (tối đa tới 80 vàng), nhận 1 lượt đổi lại cửa hàng miễn phí.",
     "04e81219b2f5814a": "Khác biệt ĐTCL vs Golden Spatula:\nTrong ĐTCL, Tạo Tác Đá Hắc Hóa (Blighting Jewel) tương tác cực mạnh với hiệu ứng Giảm Kháng Phép theo %: hệ thống tính % Giảm Kháng Phép (từ Trượng Hư Vô hoặc Nỏ Sét) trước, rồi mới trừ Kháng Phép phẳng của Đá Hắc Hóa sau — giúp kéo Kháng Phép địch về 0 cực nhanh.\nTrên Golden Spatula, trừ phẳng lại bị tính trước % giảm kháng nên thường không ghép chung hai hiệu ứng này.",
-    "af2c257d0f441e4a": "Tin đồn: Giáp Tâm Linh không hồi máu ở đầu giao tranh khi mới mất ít máu.\n\nSự thật: Trong ĐTCL, các nhịp hồi máu dưới 20 Máu sẽ không hiện con số xanh trên màn hình. Khi tướng mới mất ít máu, Giáp Tâm Linh vẫn hồi máu bình thường nhưng con số hiển thị bị ẩn đi."
+    "af2c257d0f441e4a": "Tin đồn: Giáp Tâm Linh không hồi máu ở đầu giao tranh khi mới mất ít máu.\n\nSự thật: Trong ĐTCL, các nhịp hồi máu dưới 20 Máu sẽ không hiện con số xanh trên màn hình. Khi tướng mới mất ít máu, Giáp Tâm Linh vẫn hồi máu bình thường nhưng con số hiển thị bị ẩn đi.",
+    "f09f747f353291b2": "Aphelios Lulu (CN 95)",
+    "6c38b84b0883bc31": "Bài Add-on cộng đồng CN/KR (không thuộc TFTAcademy). Ưu tiên lõi Kinh Tế/XP để lên Cấp 8–9 đủ máu và mở khóa cả Lulu lẫn Aphelios.",
+    "595af98d8aee863d": "Mở bài bằng Seraphine + 2 Hyperpop (Ziggs, Kobuko) để giữ máu và tích tiền. Để tướng Hyperpop tung chiêu 10 lần khi đang kích hệ nhằm mở khóa vĩnh viễn Lulu vào cửa hàng.",
+    "4eec615e0387c805": "Ghép sớm Cuồng Đao Guinsoo cho tướng cầm đồ AD và Shojin cho Seraphine/Lulu. Giữ kinh tế lên Cấp 8/9; lắp Giáp Lưới lên tướng Phép/Xạ Thủ ở Cấp 7+ để mở khóa Alistar.",
+    "33eeb91a7eed3bf8": "Ở Cấp 7–8, kích 4 Heartsteel/Prodigy để mở Alune, rồi nâng Alune 2★ hoặc Yone 2★ để mở khóa Aphelios. Bỏ dần các tướng Hyperpop 1 vàng nhưng giữ lại Lulu.",
+    "3759fb630ed8df0d": "Xếp Lulu gần Aphelios để Biến Hóa! buff Tốc Độ Đánh và sát thương phép trên đòn đánh cho loạt 15 Thăng Hoa Luân. Đẩy Cấp 9 kẹp Ezreal (5 Heartsteel) hoặc tướng 5G nâng cap."
   }
 }

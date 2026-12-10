@@ -190,7 +190,15 @@ main{
 .tier-C,.tier-D{background:rgba(100,116,139,.16);color:var(--tc);border:1px solid rgba(100,116,139,.4)}
 .tier-X{background:rgba(244,114,182,.16);color:var(--tx);border:1px solid rgba(244,114,182,.45)}
 .title-wrap{flex:1;min-width:0}
+.title-row{display:flex;align-items:center;gap:7px;min-width:0}
 .title{font-weight:700;font-size:15.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.addon-badge{
+  display:inline-flex;align-items:center;gap:4px;flex-shrink:0;
+  padding:2px 7px;border-radius:999px;font-size:10.5px;font-weight:700;line-height:1.2;
+  background:rgba(20,184,166,.14);color:#2dd4bf;border:1px solid rgba(45,212,191,.42);
+  letter-spacing:.02em;
+}
+.addon-badge .ico-addon{width:11px;height:11px;stroke:currentColor;flex-shrink:0}
 .sub{font-size:12px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;margin-top:1px}
 .actions{display:flex;gap:6px;flex-shrink:0}
 
