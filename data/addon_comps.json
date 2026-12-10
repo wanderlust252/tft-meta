@@ -18,7 +18,7 @@
         "Seraphine19_Indie",
         "Ziggs",
         "Kobuko",
-        "Sett"
+        "Yunara"
       ],
       "final_comp": [
         {
@@ -28,19 +28,27 @@
           "board_index": 1
         },
         {
-          "unit": "Alistar",
+          "unit": "DrMundo",
+          "stars": 2,
+          "items": [],
+          "board_index": 2
+        },
+        {
+          "unit": "Garen",
           "stars": 2,
           "items": [
-            "SunfireCape",
             "GargoyleStoneplate",
-            "WarmogsArmor"
+            "SteraksGage",
+            "SunfireCape"
           ],
           "board_index": 3
         },
         {
-          "unit": "Braum",
+          "unit": "Alistar",
           "stars": 2,
-          "items": [],
+          "items": [
+            "Crownguard"
+          ],
           "board_index": 4
         },
         {
@@ -48,15 +56,6 @@
           "stars": 2,
           "items": [],
           "board_index": 5
-        },
-        {
-          "unit": "Yone",
-          "stars": 2,
-          "items": [
-            "Bloodthirster",
-            "TitansResolve"
-          ],
-          "board_index": 6
         },
         {
           "unit": "Alune",
@@ -69,8 +68,8 @@
           "stars": 2,
           "items": [
             "SpearOfShojin",
-            "ArchangelsStaff",
-            "BlueBuff"
+            "BlueBuff",
+            "ArchangelsStaff"
           ],
           "board_index": 25
         },
@@ -87,7 +86,7 @@
       ],
       "level_up_units": [
         {
-          "unit": "Ezreal",
+          "unit": "Yone",
           "level": 9,
           "stars": 2,
           "items": [],
@@ -97,7 +96,7 @@
       ],
       "max_cap": [
         {
-          "unit": "Viego",
+          "unit": "Rell",
           "level": 9,
           "stars": 2,
           "items": [],
@@ -136,23 +135,23 @@
         "COMBAT",
         "EMBLEM"
       ],
-      "augments_tip": "Community CN/KR Fast 9 tech (not from TFTAcademy). Prioritize Econ/XP augments to reach Lv 8-9 healthy and unlock both Lulu and Aphelios.",
+      "augments_tip": "CN/KR Add-on (Not official TFTAcademy). Prioritize Econ/XP augments to offset early Seraphine rolls and reach Lv 8-9 for the 4-step unlock chain (Lulu -> Alune -> Alistar -> Aphelios).",
       "tips": [
         {
           "stage": "Stage 2",
-          "tip": "Open with Seraphine + 2 Hyperpop (Ziggs, Kobuko) to preserve HP and farm econ. Let Hyperpop champions cast 10 times with the trait active to unlock Lulu permanently in your shop."
+          "tip": "Branch A (Seraphine Eco): Roll 4 times before Stage 2 Carousel to unlock Seraphine, hold Guinsoo on Yunara, and pair Ziggs + Kobuko (Hyperpop). Branch B (Heartsteel): If missing Seraphine, open Kayn + Sett + Ezreal (3 Heartsteel) + Lucian/Neeko."
         },
         {
           "stage": "Stage 3",
-          "tip": "Slam Guinsoo's Rageblade on an AD holder and Spear of Shojin on Seraphine/Lulu. Keep economy high for Fast 8/9; equip Chain Vest on a Caster/Marksman at Lv7+ to unlock Alistar."
+          "tip": "Finish 10 Hyperpop casts to unlock Lulu permanently, then drop 1-cost Hyperpop units later without losing her. Slam Garen tank items (Gargoyle + Sterak's + Sunfire) and Shojin on Seraphine/Lulu."
         },
         {
           "stage": "Stage 4",
-          "tip": "At Lv 7-8, field 4 Heartsteel/Prodigy to unlock Alune, then 2-star Alune or Yone to unlock Aphelios. Transition out of cheap 1-cost Hyperpop units while keeping Lulu."
+          "tip": "At Lv7+, field 4 Heartsteel/Prodigy to unlock Alune and equip Chain Vest on a backline Caster/Marksman to unlock Alistar. At Lv8, hit Alune 2★ or Yone 2★ to unlock Aphelios; stabilize with Lulu 2★ + Aphelios 1★ + 2★ frontline."
         },
         {
           "stage": "Stage 5+",
-          "tip": "Position Lulu near Aphelios so Whimsy! grants Attack Speed and on-hit magic damage to his 15-Chakram barrage. Push Lv 9 for 5 Heartsteel (Ezreal) or Choreographer/cap units."
+          "tip": "Core 8 activates 3 Manager, 3 Heartsteel, 2 Choreographer (Garen+Lulu), 2 Bodyguard, plus Dr. Mundo's Record Contract on Aphelios. Comp lacks innate Burn & Sunder—keep Sunfire + Last Whisper. Push Lv9 for Yone/Rell or cap at Lv8."
         }
       ],
       "updated": "2026-12-10",

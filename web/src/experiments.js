@@ -45,7 +45,16 @@ const EXP_UNITS = {
   Smeech: { name: "Smeech", cost: 7, icon: "/assets/champions/da_smeech19.png" },
   Rakan: { name: "Rakan", cost: 7, icon: "/assets/champions/da_rakan19.png" },
   Xayah: { name: "Xayah", cost: 4, icon: "/assets/champions/da_xayah19.png" },
-  Wukong: { name: "Wukong", cost: 4, icon: "/assets/champions/da_wukong19.png" }
+  Wukong: { name: "Wukong", cost: 4, icon: "/assets/champions/da_wukong19.png" },
+  Aphelios: { name: "Aphelios", cost: 5, icon: "/assets/champions/da_aphelios19.png" },
+  Lulu: { name: "Lulu", cost: 2, icon: "/assets/champions/da_lulu19.png" },
+  Seraphine: { name: "Seraphine", cost: 2, icon: "/assets/champions/da_seraphineindie19.png" },
+  Kobuko: { name: "Kobuko", cost: 1, icon: "/assets/champions/da_kobuko19.png" },
+  Ziggs: { name: "Ziggs", cost: 1, icon: "/assets/champions/da_ziggs19.png" },
+  Sett: { name: "Sett", cost: 1, icon: "/assets/champions/da_sett19.png" },
+  Kayn: { name: "Kayn", cost: 1, icon: "/assets/champions/da_kayn19.png" },
+  Ezreal: { name: "Ezreal", cost: 2, icon: "/assets/champions/da_ezreal19.png" },
+  Yunara: { name: "Yunara", cost: 1, icon: "/assets/champions/da_yunara19.png" }
 };
 
 const EXP_ITEMS = {
@@ -60,7 +69,12 @@ const EXP_ITEMS = {
   VoidStaff: { name: "Void Staff", icon: "/assets/items/da_voidstaff.png" },
   Gargoyle: { name: "Gargoyle Stoneplate", icon: "/assets/items/da_gargoylestoneplate.png" },
   Warmog: { name: "Warmog's Armor", icon: "/assets/items/da_warmogsarmor.png" },
-  SpiritVisage: { name: "Spirit Visage", icon: "/assets/items/da_spiritvisage.png" }
+  SpiritVisage: { name: "Spirit Visage", icon: "/assets/items/da_spiritvisage.png" },
+  IE: { name: "Infinity Edge", icon: "/assets/items/da_infinityedge.png" },
+  BlueBuff: { name: "Blue Buff", icon: "/assets/items/da_bluebuff.png" },
+  Archangel: { name: "Archangel's Staff", icon: "/assets/items/da_archangelsstaff.png" },
+  Sterak: { name: "Sterak's Gage", icon: "/assets/items/da_steraksgage.png" },
+  Crownguard: { name: "Crownguard", icon: "/assets/items/da_crownguard.png" }
 };
 
 const ILLBEATS_DECISION_COMPS = [
@@ -558,5 +572,304 @@ const EXPERIMENT_ARTICLES = [
       summary: "Động cơ in tiền kép từ Illaoi Đĩa Bạch Kim (185 Danh Vọng) + Collab (mở Sona 7G), kèm máy tính Danh Vọng và cây quyết định xoay bài tương tác."
     },
     renderBody: renderIllbeatsArticleBody
+  },
+  {
+    slug: "aphelios-lulu-cn95-audit",
+    tags: ["CN/KR Tech", "Fast 8/9", "Agent Audit"],
+    updated: "2026-12-10",
+    readMinutes: 5,
+    coverIcon: "/assets/champions/da_aphelios19.png",
+    secondaryIcon: "/assets/champions/da_lulu19.png",
+    en: {
+      title: "Aphelios + Lulu (CN 95): Transcript Breakdown & Agent Audit",
+      summary: "Deep-dive into the CN/KR Aphelios + Lulu synergy, interactive 4×7 positioning boards across all 4 stages, 4-tier unlock chain, and Set 19 utility audit."
+    },
+    vi: {
+      title: "Aphelios + Lulu (CN 95): Giải Mã Transcript & Đánh Giá Thực Chiến",
+      summary: "Phân tích chuyên sâu bài CN/KR Aphelios + Lulu: bàn cờ 4×7 tương tác qua 4 giai đoạn, chuỗi mở khóa 4 tầng và kiểm toán tuyến đầu/tiện ích Set 19."
+    },
+    renderBody: renderApheliosLuluArticleBody
   }
 ];
+
+let expAphBoardTab = "lv8";
+
+const APH_BOARD_PRESETS = [
+  {
+    id: "eco",
+    tab_en: "1. Branch A: Seraphine Eco (Lv 6)",
+    tab_vi: "1. Nhánh A: Seraphine Eco (Lv 6)",
+    title_en: "Branch A — Seraphine Eco + 2 Hyperpop Opener",
+    title_vi: "Nhánh A — Mở Bài Seraphine Eco + 2 Hyperpop",
+    code: "02427444410440411428000000000000TFTSet19",
+    traits_en: "2 Hyperpop • 2 Swiftstriker • 2 Frontman • 2 Heartsteel",
+    traits_vi: "2 Hyperpop • 2 Swiftstriker • 2 Frontman • 2 Heartsteel",
+    note_en: "Roll 4× before Stage 2 Carousel to unlock Seraphine, farm free units, and let Ziggs + Kobuko cast 10 times to unlock Lulu. Hold Guinsoo on Yunara (avoid Gnar's ammo trap!).",
+    note_vi: "Roll 4 lần trước đi chợ Stage 2 mở Seraphine lấy tướng thưởng, cho Ziggs + Kobuko tung chiêu 10 lần để mở khóa vĩnh viễn Lulu. Cho Yunara cầm Cuồng Đao hộ (tránh bẫy cơ chế đạn của Gnar!).",
+    slots: [
+      { idx: 2, unit: "KSante", items: ["Sunfire"] },
+      { idx: 4, unit: "Sett", items: [] },
+      { idx: 5, unit: "Kobuko", items: [] },
+      { idx: 21, unit: "Seraphine", items: ["Shojin"] },
+      { idx: 23, unit: "Ziggs", items: [] },
+      { idx: 27, unit: "Yunara", items: ["Guinsoo", "IE"] }
+    ]
+  },
+  {
+    id: "heartsteel",
+    tab_en: "2. Branch B: Heartsteel Early (Lv 6)",
+    tab_vi: "2. Nhánh B: Heartsteel Sớm (Lv 6)",
+    title_en: "Branch B — Early 3 Heartsteel + Hyperpop Fallback",
+    title_vi: "Nhánh B — Khung 3 Heartsteel Sớm + Hyperpop",
+    code: "0240E4283FF444410415000000000000TFTSet19",
+    traits_en: "3 Heartsteel • 2 Frontman • 2 Encore • 2 Hyperpop",
+    traits_vi: "3 Heartsteel • 2 Frontman • 2 Encore • 2 Hyperpop",
+    note_en: "Use this when you miss Seraphine or natural Heartsteel pairs early. Saves the 8g early roll cost while still unlocking Lulu via Ziggs + Kobuko.",
+    note_vi: "Dùng khi không ra Seraphine hoặc lên sẵn Heartsteel đầu trận. Tiết kiệm 8 vàng roll sớm ở Stage 2 mà vẫn kích Ziggs + Kobuko mở khóa Lulu.",
+    slots: [
+      { idx: 2, unit: "Kayn", items: [] },
+      { idx: 3, unit: "Sett", items: ["Sunfire"] },
+      { idx: 5, unit: "Kobuko", items: [] },
+      { idx: 21, unit: "Ziggs", items: [] },
+      { idx: 25, unit: "Lucian", items: ["Shojin"] },
+      { idx: 27, unit: "Ezreal", items: ["Guinsoo"] }
+    ]
+  },
+  {
+    id: "lv8",
+    tab_en: "3. Core Lv 8 Board (Audit)",
+    tab_vi: "3. Khung Chuẩn Cấp 8 (Audit)",
+    title_en: "Core Lv 8 — Transcript Board + Agent Utility Fix",
+    title_vi: "Khung Cấp 8 Chuẩn — Transcript + Sửa Tiện Ích",
+    code: "024014123FB3EE3F14163ED411000000TFTSet19",
+    traits_en: "3 Manager • 3 Heartsteel • 2 Choreographer • 2 Bodyguard • 1 Country • 1 Record Mogul • 1 Synthwave",
+    traits_vi: "3 Manager • 3 Heartsteel • 2 Choreographer • 2 Bodyguard • 1 Country • 1 Record Mogul • 1 Synthwave",
+    note_en: "5 frontline units (3–5G) + 2 defensive traits. Lulu sits next to Aphelios so Whimsy! buffs his 15-Chakram barrage; Dr. Mundo signs Record Contract on Aphelios (+5% Amp). Sunfire + Last Whisper fix the 0-Burn/0-Sunder gap.",
+    note_vi: "5 tướng tuyến đầu (3–5G) + 2 hệ phòng thủ. Lulu đứng cạnh Aphelios để buff Biến Hóa! cho loạt 15 Thăng Hoa Luân; Dr. Mundo ký Hợp Đồng Thu Âm lên Aphelios (+5% Damage Amp). Giáp Lửa + Cung Xanh bù lỗ hổng thiếu Burn/Sunder nội tại.",
+    slots: [
+      { idx: 1, unit: "Leona", items: [] },
+      { idx: 2, unit: "DrMundo", items: [] },
+      { idx: 3, unit: "Garen", items: ["Gargoyle", "Sterak", "Sunfire"] },
+      { idx: 4, unit: "Alistar", items: ["Crownguard"] },
+      { idx: 5, unit: "KSante", items: [] },
+      { idx: 21, unit: "Alune", items: [] },
+      { idx: 25, unit: "Lulu", items: ["Shojin", "BlueBuff", "Archangel"] },
+      { idx: 27, unit: "Aphelios", items: ["Guinsoo", "IE", "LastWhisper"] }
+    ]
+  },
+  {
+    id: "lv9",
+    tab_en: "4. Lv 9 Cap & Anti-Flank",
+    tab_vi: "4. Cấp 9 Cap & Chống Đột Kích",
+    title_en: "Lv 9 Cap — 4 Heartsteel + Corner-Bait Positioning",
+    title_vi: "Cấp 9 Nâng Cap — 4 Heartsteel & Xếp Chống Đột Kích",
+    code: "024014123FB3EE3F14163ED41143E000TFTSet19",
+    traits_en: "4 Heartsteel • 3 Manager • 2 Choreographer • 2 Bodyguard",
+    traits_vi: "4 Heartsteel • 3 Manager • 2 Choreographer • 2 Bodyguard",
+    note_en: "Add Yone (or Rell) at Lv9. Tuck Aphelios at hex 26 with Lulu at 25 and Alune at 21 as corner bait against Pyke/assassins, while Alistar + K'Sante anchor the right flank.",
+    note_vi: "Kẹp thêm Yone (hoặc Rell) ở Cấp 9. Kéo Aphelios vào ô 26, Lulu ở 25 và đặt Alune ở góc trái (21) làm mồi nhử Pyke/đột kích, còn Alistar + K'Sante khóa chặt cánh phải.",
+    slots: [
+      { idx: 1, unit: "Leona", items: [] },
+      { idx: 2, unit: "DrMundo", items: [] },
+      { idx: 3, unit: "Garen", items: ["Gargoyle", "Sterak", "Sunfire"] },
+      { idx: 4, unit: "Alistar", items: ["Crownguard"] },
+      { idx: 5, unit: "KSante", items: [] },
+      { idx: 6, unit: "Yone", items: [] },
+      { idx: 21, unit: "Alune", items: [] },
+      { idx: 25, unit: "Lulu", items: ["Shojin", "BlueBuff", "Archangel"] },
+      { idx: 26, unit: "Aphelios", items: ["Guinsoo", "IE", "LastWhisper"] }
+    ]
+  }
+];
+
+function renderExpHexBoard(preset){
+  const isVi = lang === "vi";
+  const board = Array(28).fill(null);
+  for(const sl of preset.slots){
+    if(sl.idx >= 0 && sl.idx < 28) board[sl.idx] = sl;
+  }
+  let rowsHtml = "";
+  for(let r = 0; r < 4; r++){
+    rowsHtml += `<div class="brow ${r % 2 === 1 ? "odd" : ""}">`;
+    for(let col = 0; col < 7; col++){
+      const sl = board[r * 7 + col];
+      if(sl && EXP_UNITS[sl.unit]){
+        const u = EXP_UNITS[sl.unit];
+        const uName = tEnt("champions", u.name);
+        const itemsHtml = (sl.items || []).map(ik => {
+          const it = EXP_ITEMS[ik];
+          return it ? `<img class="it-ico" src="${esc(it.icon)}" title="${esc(tEnt("items", it.name))}" alt="">` : "";
+        }).join("");
+        rowsHtml += `<div class="hex filled cost-${u.cost}" title="${esc(uName)}">
+          <img class="h-pic" src="${esc(u.icon)}" alt="${esc(uName)}" loading="lazy">
+          <div class="hex-name">${esc(uName)}</div>
+          ${itemsHtml ? `<div class="hex-items">${itemsHtml}</div>` : ""}
+        </div>`;
+      } else {
+        rowsHtml += `<div class="hex"></div>`;
+      }
+    }
+    rowsHtml += `</div>`;
+  }
+  return `
+    <div class="exp-board-meta">
+      <div>
+        <h3>${esc(isVi ? preset.title_vi : preset.title_en)}</h3>
+        <div class="exp-comp-traits">${esc(isVi ? preset.traits_vi : preset.traits_en)}</div>
+      </div>
+      <button type="button" class="btn btn-primary" onclick="copyCode('${esc(preset.code)}', this)">
+        ${ICO.copy}<span>${esc(tUI("copyCode"))}</span>
+      </button>
+    </div>
+    <div class="board exp-hex-board">${rowsHtml}</div>
+    <div class="exp-board-note">${esc(isVi ? preset.note_vi : preset.note_en)}</div>
+  `;
+}
+
+function expSetAphBoardTab(id){
+  if(expAphBoardTab === id) return;
+  expAphBoardTab = id;
+  document.querySelectorAll(".exp-aph-tab").forEach(b => b.classList.toggle("active", b.dataset.aphtab === id));
+  const preset = APH_BOARD_PRESETS.find(p => p.id === id) || APH_BOARD_PRESETS[2];
+  const panel = $("#expAphBoardPanel");
+  if(panel) panel.innerHTML = renderExpHexBoard(preset);
+}
+
+function renderApheliosLuluArticleBody(){
+  const isVi = lang === "vi";
+  const activePreset = APH_BOARD_PRESETS.find(p => p.id === expAphBoardTab) || APH_BOARD_PRESETS[2];
+  const unlocks = isVi ? [
+    { step: "1", unit: "Seraphine", gate: "Tùy chọn • Roll 4 lần trước đi chợ Stage 2 để lấy tướng thưởng eco" },
+    { step: "2", unit: "Lulu", gate: "Bắt buộc • Kích Hyperpop (Ziggs + Kobuko) tung chiêu 10 lần" },
+    { step: "3", unit: "Alune", gate: "Cấp 7+ • Đặt 4 tướng Heartsteel hoặc Prodigy khác nhau" },
+    { step: "4", unit: "Alistar", gate: "Cấp 7+ • Lắp Giáp Lưới lên tướng Phép hoặc Xạ Thủ" },
+    { step: "5", unit: "Aphelios", gate: "Mở chốt • Nâng Alune 2★ hoặc Yone 2★ trên sân" }
+  ] : [
+    { step: "1", unit: "Seraphine", gate: "Optional • Roll 4× before Stage 2 Carousel for eco unit drops" },
+    { step: "2", unit: "Lulu", gate: "Required • Have active Hyperpop (Ziggs + Kobuko) cast 10 times" },
+    { step: "3", unit: "Alune", gate: "Lv 7+ • Field 4 unique Heartsteel or Prodigy champions" },
+    { step: "4", unit: "Alistar", gate: "Lv 7+ • Equip a Chain Vest on a Caster or Marksman" },
+    { step: "5", unit: "Aphelios", gate: "Finisher • Field a 2-star Alune or 2-star Yone" }
+  ];
+
+  return `
+    <div class="exp-article-stack">
+      <!-- 1. Synergy Pillars -->
+      <section class="exp-section">
+        <div class="exp-hero-grid">
+          <div class="exp-pillar-card">
+            <div class="exp-pillar-top">
+              <img class="exp-pillar-ico cost-2" src="${EXP_UNITS.Lulu.icon}" alt="Lulu">
+              <div>
+                <div class="exp-pillar-kicker">${isVi ? "Động cơ On-Hit • 2 Vàng" : "On-Hit Enabler • 2 Cost"}</div>
+                <h2>Lulu <span class="exp-cost-tag">Hyperpop / Choreographer</span></h2>
+              </div>
+            </div>
+            <div class="exp-stat-pills">
+              <span>Mana 0/40</span>
+              <span>+0.8/0.9/1.0 AS</span>
+              <span class="exp-plat-pill">${isVi ? "+20/30/45 Phép trên đòn đánh (5s)" : "+20/30/45 Magic On-Hit (5s)"}</span>
+            </div>
+            <p class="exp-muted">${isVi
+              ? "Theo phân tích transcript video, hiệu ứng sát thương phép trên đòn đánh của Biến Hóa! kích hoạt trên từng Thăng Hoa Luân của Aphelios, giúp Lulu 2★ + Aphelios 1★ đủ sức giữ máu lên Cấp 9."
+              : "Per the video breakdown, Whimsy!'s magic on-hit damage triggers across Aphelios's Chakram barrage, letting Lulu 2★ + Aphelios 1★ stabilize Stage 4 and push Lv 9."}</p>
+          </div>
+
+          <div class="exp-pillar-card">
+            <div class="exp-pillar-top">
+              <img class="exp-pillar-ico cost-5" src="${EXP_UNITS.Aphelios.icon}" alt="Aphelios">
+              <div>
+                <div class="exp-pillar-kicker">${isVi ? "Chủ lực Tuyến sau • 5 Vàng" : "Main Carry • 5 Cost"}</div>
+                <h2>Aphelios <span class="exp-cost-tag">Heartsteel • Range 5</span></h2>
+              </div>
+            </div>
+            <div class="exp-stat-pills">
+              <span>Mana 40/180</span>
+              <span>${isVi ? "15 Thăng Hoa Luân → Tầm vô hạn" : "15 Chakrams → Infinite Range"}</span>
+              <span class="exp-sona-pill">
+                <img src="${EXP_UNITS.DrMundo.icon}" alt="Dr. Mundo">
+                ${isVi ? "Hợp Đồng Thu Âm (+5% Amp)" : "Record Contract (+5% Amp)"}
+              </span>
+            </div>
+            <p class="exp-muted">${isVi
+              ? "Khởi đầu sẵn 5 Thăng Hoa Luân từ Heartsteel, tích đủ 15 cái nhận 30%/500% AD + tầm đánh vô hạn. Khi đi cùng Dr. Mundo, ký Hợp Đồng Thu Âm cho Aphelios để cộng thêm Damage Amp và Máu vĩnh viễn cho Mundo."
+              : "Starts with 5 Chakrams from Heartsteel; at 15 Chakrams gains 30%/500% AD and infinite range. Pair with Dr. Mundo's Record Contract for +5% Damage Amp and permanent Mundo HP."}</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Interactive 4x7 Visual Boards -->
+      <section class="exp-section">
+        <div class="exp-sec-head">
+          <div>
+            <h2>${isVi ? "Bàn Đấu & Xếp Bài Trực Quan Theo Giai Đoạn (4×7 Hex)" : "Interactive Stage-by-Stage 4×7 Hex Boards"}</h2>
+            <p class="exp-muted">${isVi ? "Chọn từng giai đoạn để xem vị trí xếp bài, trang bị chuẩn và chép mã Team Planner." : "Switch stages to inspect exact hex positioning, itemization, and copy Team Planner codes."}</p>
+          </div>
+        </div>
+        <div class="exp-mode-tabs">
+          ${APH_BOARD_PRESETS.map(p => `
+            <button type="button" class="pill exp-aph-tab ${p.id === activePreset.id ? "active" : ""}" data-aphtab="${p.id}" onclick="expSetAphBoardTab('${p.id}')">
+              ${esc(isVi ? p.tab_vi : p.tab_en)}
+            </button>
+          `).join("")}
+        </div>
+        <div class="exp-board-panel" id="expAphBoardPanel">
+          ${renderExpHexBoard(activePreset)}
+        </div>
+      </section>
+
+      <!-- 3. 5-Step Unlock Chain -->
+      <section class="exp-section">
+        <div class="exp-sec-head">
+          <h2>${isVi ? "Chuỗi Mở Khóa 4–5 Tầng (Bắt Buộc Đúng Nhịp)" : "Multi-Layer Unlock Chain (Sequence Matters)"}</h2>
+        </div>
+        <div class="exp-unlock-chain">
+          ${unlocks.map(u => {
+            const meta = EXP_UNITS[u.unit];
+            const nm = meta ? tEnt("champions", meta.name) : u.unit;
+            return `
+              <div class="exp-unlock-node">
+                <div class="exp-unlock-top">
+                  <span class="exp-step-num">${u.step}</span>
+                  ${meta ? `<img class="cost-${meta.cost}" src="${esc(meta.icon)}" alt="${esc(nm)}">` : ""}
+                  <strong>${esc(nm)}</strong>
+                </div>
+                <p>${esc(u.gate)}</p>
+              </div>`;
+          }).join("")}
+        </div>
+      </section>
+
+      <!-- 4. Agent Critical Audit -->
+      <section class="exp-section">
+        <div class="exp-sec-head">
+          <h2>${isVi ? "Đánh Giá Phản Biện Của Agent (Từ Transcript + CLI Inspect)" : "Agent Critical Audit (Transcript vs. Set 19 Engine)"}</h2>
+        </div>
+        <div class="exp-audit-grid">
+          <div class="exp-audit-box good">
+            <h3>${isVi ? "Điểm Mạnh Đã Kiểm Chứng" : "Verified Strengths"}</h3>
+            <ul>
+              <li>${isVi ? "Khung 8 tướng (Garen, Leona, Dr. Mundo, Alune, Aphelios, Lulu, Alistar, K'Sante) đạt chuẩn 5 tướng tuyến đầu 3–5G và 2 hệ phòng thủ (3 Manager + 2 Bodyguard)." : "The 8-unit core hits 5 frontline units (3–5G) and 2 defensive traits (3 Manager + 2 Bodyguard)."}</li>
+              <li>${isVi ? "Kích tự nhiên 2 Choreographer (Garen + Lulu) mà không cần tốn slot kẹp thêm tướng yếu." : "Naturally activates 2 Choreographer (Garen + Lulu) without wasting a slot."}</li>
+              <li>${isVi ? "Lulu mở khóa vĩnh viễn vào shop sau 10 lần cast Hyperpop -> lên Cấp 8 bỏ hết tướng 1G vẫn giữ Lulu." : "Lulu stays in your shop permanently once unlocked -> drop 1-cost Hyperpop units at Lv 8."}</li>
+            </ul>
+          </div>
+          <div class="exp-audit-box warn">
+            <h3>${isVi ? "4 Rủi Ro & Điểm Cần Sửa So Với Video" : "4 Risks & Corrections vs. Video"}</h3>
+            <ul>
+              <li>${isVi ? "Nhánh Seraphine tốn 8 vàng roll ở Stage 2: chỉ đánh khi có lõi Kinh Tế hoặc bài đầu khỏe; nếu thiếu tiền hãy chuyển sang Nhánh B (3 Heartsteel)." : "Seraphine branch burns 8g rolling at Stage 2: skip it without Econ augments and pivot to Branch B (3 Heartsteel)."}</li>
+              <li>${isVi ? "Thiếu Burn & Sunder nội tại: Bắt buộc ghép Giáp Lửa (Garen) + Cung Xanh (Aphelios), không lên 3 đồ thủ thuần bỏ qua giảm hồi máu." : "0 innate Burn & Sunder: Sunfire (Garen) + Last Whisper (Aphelios) are mandatory."}</li>
+              <li>${isVi ? "Video 1 gợi ý Gnar cầm Cuồng Đao hộ, nhưng Gnar có cơ chế đạn (uses_ammo) — Yunara cầm Cuồng Đao ổn định hơn." : "Video 1 suggests Gnar as Guinsoo holder, but Gnar has an ammo mechanic—Yunara holds Guinsoo cleaner."}</li>
+              <li>${isVi ? "Video 2 nhầm Alistar kích Choreographer; thực tế Alistar là Country (cung cấp Hard CC + hồi phục), Choreographer đã có từ Garen + Lulu." : "Video 2 misstates Alistar as Choreographer; Alistar is Country (Hard CC + sustain), while Garen + Lulu provide 2 Choreographer."}</li>
+            </ul>
+          </div>
+        </div>
+        <div class="exp-sources-row">
+          <span>${isVi ? "Video nguồn đã cào transcript:" : "Transcript-analyzed sources:"}</span>
+          <a class="btn" href="https://www.youtube.com/watch?v=Xj_lOVxoC98" target="_blank" rel="noopener">KR Guide (우마애) ${ICO.ext}</a>
+          <a class="btn" href="https://www.youtube.com/watch?v=tVaOd4VXf2c" target="_blank" rel="noopener">Aphelios + Lulu 95 ${ICO.ext}</a>
+        </div>
+      </section>
+    </div>
+  `;
+}
