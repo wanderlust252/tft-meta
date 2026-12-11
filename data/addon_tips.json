@@ -2,69 +2,119 @@
   "authorship": "User-requested editorial add-on; not scraped DataTFT tips. Numeric values resolve from current shared sources at build/runtime.",
   "tips": [
     {
-      "id": "cheat-code-sequence",
-      "kind": "cheat_rules",
-      "ref": "cheat_codes",
-      "title_vi": "Cheat Code — nhập đúng chuỗi, tránh bị reset",
-      "title": "Cheat Code — complete the sequence without resetting",
+      "id": "cheat-code",
+      "kind": "family",
+      "ref": "cheat-code",
+      "title_vi": "Cheat Code — so sánh các bậc & cách nhập chuỗi",
+      "title": "Cheat Code — tier comparison & input rules",
       "keywords": [
         "cheat code",
         "mã gian lận",
         "reset",
         "chuỗi thao tác",
-        "cấp 10"
+        "cấp 10",
+        "Cheat Code II",
+        "phần thưởng",
+        "mốc thưởng",
+        "nổ hũ",
+        "cashout",
+        "loot",
+        "Cheat Code III",
+        "Cheat Code"
       ],
       "types": [
         "augment"
       ],
-      "note_vi": "Thực hiện các bước đúng thứ tự. Thao tác sai sẽ đưa chuỗi về bước đầu, nhưng các thao tác gần nhất vẫn được tính nếu khớp phần đầu chuỗi. Khi đạt cấp 10, bước mua XP được tự động bỏ qua.",
-      "note": "Follow the steps in order. A wrong action resets the sequence, but recent actions still count when they match its beginning. At level 10, Buy XP steps are skipped automatically.",
-      "value_added": "Quy tắc reset và bỏ bước XP giúp tránh thao tác sai, không chỉ nhắc phần thưởng.",
-      "note_kind": "observed"
+      "note_vi": "Đối chiếu phần thưởng của Stage hiện tại trước khi làm chuỗi; các bậc lõi không cho cùng một gói. Căn các bước mua, bán, roll và XP theo thao tác bạn đang cần, thay vì làm rời rạc rồi phải bắt đầu lại.",
+      "note": "Check the current stage reward before entering the sequence; augment tiers do not grant the same package. Align buying, selling, rolling and XP with actions you already need instead of interrupting the sequence.",
+      "value_added": "So sánh các phiên bản trong cùng một mẹo: khác vòng xuất hiện, bậc lõi và gói thưởng; tránh thẻ trùng lặp.",
+      "note_kind": "inference",
+      "versions": [
+        {
+          "ref": "augment:DA_CheatCode",
+          "show_rewards": true
+        },
+        {
+          "ref": "augment:DA_CheatCodeGold",
+          "show_rewards": true
+        },
+        {
+          "ref": "augment:DA_CheatCodePrismatic",
+          "show_rewards": true
+        }
+      ],
+      "rules_vi": "Thực hiện các bước đúng thứ tự. Thao tác sai sẽ đưa chuỗi về bước đầu, nhưng các thao tác gần nhất vẫn được tính nếu khớp phần đầu chuỗi. Khi đạt cấp 10, bước mua XP được tự động bỏ qua.",
+      "rules": "Follow the steps in order. A wrong action resets the sequence, but recent actions still count when they match its beginning. At level 10, Buy XP steps are skipped automatically."
     },
     {
-      "id": "loot-augment-DA_BoosterPackPlus",
-      "kind": "loot",
-      "ref": "augment:DA_BoosterPackPlus",
-      "title_vi": "Booster Pack+ — gói nào có thể giúp nâng bàn hiện tại?",
-      "title": "Booster Pack+ — reward milestones & loot outcomes",
+      "id": "booster-pack",
+      "kind": "family",
+      "ref": "booster-pack",
+      "title_vi": "Booster Pack — so sánh các phiên bản & kịch bản nâng bàn",
+      "title": "Booster Pack — version comparison & upgrade scenarios",
       "keywords": [
         "Booster Pack+",
         "phần thưởng",
         "mốc thưởng",
         "nổ hũ",
         "cashout",
-        "loot"
-      ],
-      "types": [
-        "augment"
-      ],
-      "note_vi": "Các gói có thể nghiêng về nhiều tướng cùng bậc hoặc trải ra nhiều bậc giá. Đối chiếu từng kịch bản với các cặp tướng và đồ đang có; đừng khóa hướng xoay bài vào một tướng cụ thể chỉ vì gói có thể cho tướng bậc đó.",
-      "note": "Packages can concentrate on one cost tier or spread across several tiers. Compare each scenario with your pairs and items; do not commit to one named champion merely because its cost tier can appear.",
-      "value_added": "Cấu trúc gói ẩn trong mô tả ảnh hưởng khả năng nâng bàn ở giữa trận.",
-      "note_kind": "inference"
-    },
-    {
-      "id": "loot-augment-DA_BoosterPack",
-      "kind": "loot",
-      "ref": "augment:DA_BoosterPack",
-      "title_vi": "Booster Pack — xem kịch bản nâng bàn trước khi chọn",
-      "title": "Booster Pack — reward milestones & loot outcomes",
-      "keywords": [
-        "Booster Pack",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
+        "loot",
+        "Booster Pack"
       ],
       "types": [
         "augment"
       ],
       "note_vi": "Có kịch bản cho nhiều tướng rẻ và kịch bản tập trung vào tướng đắt hơn; giá trị của gói với bàn hiện tại khác nhau dù cùng mô tả lõi. Đối chiếu các gói bên dưới với những cặp tướng đang giữ: ưu tiên khả năng nâng bàn ngay, không chọn chỉ vì hy vọng trúng gói hiếm.",
       "note": "Some packages contain more cheap champions while others concentrate value in higher-cost units. Compare the possible packages with pairs you already hold and value immediate upgrades rather than relying on a rare high roll.",
-      "value_added": "Các cấu trúc gói cụ thể giúp phân biệt giá trị lên bàn và giá trị bán lấy vàng.",
-      "note_kind": "inference"
+      "value_added": "So sánh các phiên bản trong cùng một mẹo: khác vòng xuất hiện, bậc lõi và gói thưởng; tránh thẻ trùng lặp.",
+      "note_kind": "inference",
+      "versions": [
+        {
+          "ref": "augment:DA_BoosterPack",
+          "show_rewards": true
+        },
+        {
+          "ref": "augment:DA_BoosterPackPlus",
+          "show_rewards": true
+        },
+        {
+          "ref": "augment:DA_BoosterPackPlusPlus",
+          "show_rewards": false
+        }
+      ]
+    },
+    {
+      "id": "reunion-show",
+      "kind": "family",
+      "ref": "reunion-show",
+      "title_vi": "Reunion Show — so sánh hai bậc & các gói tướng",
+      "title": "Reunion Show — tier comparison & champion packages",
+      "keywords": [
+        "Reunion Show II",
+        "phần thưởng",
+        "mốc thưởng",
+        "nổ hũ",
+        "cashout",
+        "loot",
+        "Reunion Show"
+      ],
+      "types": [
+        "augment"
+      ],
+      "note_vi": "Các gói không có cùng cơ cấu bậc giá. So sánh khả năng tạo nâng cấp với các cặp tướng đang giữ, thay vì coi tổng giá vàng ghi trên lõi là sức mạnh bàn chắc chắn nhận được.",
+      "note": "Packages have different cost-tier distributions. Compare their upgrade potential with pairs you hold instead of treating the stated gold value as guaranteed board strength.",
+      "value_added": "So sánh các phiên bản trong cùng một mẹo: khác vòng xuất hiện, bậc lõi và gói thưởng; tránh thẻ trùng lặp.",
+      "note_kind": "inference",
+      "versions": [
+        {
+          "ref": "augment:DA_ReunionShowI",
+          "show_rewards": true
+        },
+        {
+          "ref": "augment:DA_ReunionShowII",
+          "show_rewards": true
+        }
+      ]
     },
     {
       "id": "loot-augment-DA_CallToChaos",
@@ -86,78 +136,6 @@
       "note_vi": "Phần thưởng có thể là vàng, XP, lượt roll, đồ hoặc một quả trứng phải chờ. Khi cần mạnh ngay, hãy tính cả các nhánh không lập tức nâng được bàn; không đánh giá lõi như thể chắc chắn nhận vàng hoặc đồ dùng ngay.",
       "note": "The reward may be gold, XP, rerolls, items or an egg that takes time to hatch. If you need immediate strength, account for outcomes that do not directly upgrade the board; do not treat gold or ready-to-use items as guaranteed.",
       "value_added": "Các nhánh tài nguyên khác nhau ảnh hưởng rủi ro khi cần cứu máu.",
-      "note_kind": "inference"
-    },
-    {
-      "id": "loot-augment-DA_CheatCodeGold",
-      "kind": "loot",
-      "ref": "augment:DA_CheatCodeGold",
-      "title_vi": "Cheat Code II — quà từng Stage",
-      "title": "Cheat Code II — rewards by stage",
-      "keywords": [
-        "Cheat Code II",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot",
-        "mã gian lận",
-        "cheat code"
-      ],
-      "types": [
-        "augment"
-      ],
-      "note_vi": "Đối chiếu phần thưởng của Stage hiện tại trước khi làm chuỗi; các bậc lõi không cho cùng một gói. Căn các bước mua, bán, roll và XP theo thao tác bạn đang cần, thay vì làm rời rạc rồi phải bắt đầu lại.",
-      "note": "Check the current stage reward before entering the sequence; augment tiers do not grant the same package. Align buying, selling, rolling and XP with actions you already need instead of interrupting the sequence.",
-      "value_added": "Quà từng Stage không được liệt kê trong mô tả lõi; giúp căn thao tác và đánh giá giá trị theo thời điểm.",
-      "note_kind": "inference"
-    },
-    {
-      "id": "loot-augment-DA_CheatCodePrismatic",
-      "kind": "loot",
-      "ref": "augment:DA_CheatCodePrismatic",
-      "title_vi": "Cheat Code III — quà từng Stage",
-      "title": "Cheat Code III — rewards by stage",
-      "keywords": [
-        "Cheat Code III",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot",
-        "mã gian lận",
-        "cheat code"
-      ],
-      "types": [
-        "augment"
-      ],
-      "note_vi": "Đối chiếu phần thưởng của Stage hiện tại trước khi làm chuỗi; các bậc lõi không cho cùng một gói. Căn các bước mua, bán, roll và XP theo thao tác bạn đang cần, thay vì làm rời rạc rồi phải bắt đầu lại.",
-      "note": "Check the current stage reward before entering the sequence; augment tiers do not grant the same package. Align buying, selling, rolling and XP with actions you already need instead of interrupting the sequence.",
-      "value_added": "Quà từng Stage không được liệt kê trong mô tả lõi; giúp căn thao tác và đánh giá giá trị theo thời điểm.",
-      "note_kind": "inference"
-    },
-    {
-      "id": "loot-augment-DA_CheatCode",
-      "kind": "loot",
-      "ref": "augment:DA_CheatCode",
-      "title_vi": "Cheat Code — quà từng Stage",
-      "title": "Cheat Code — rewards by stage",
-      "keywords": [
-        "Cheat Code",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot",
-        "mã gian lận",
-        "cheat code"
-      ],
-      "types": [
-        "augment"
-      ],
-      "note_vi": "Đối chiếu phần thưởng của Stage hiện tại trước khi làm chuỗi; các bậc lõi không cho cùng một gói. Căn các bước mua, bán, roll và XP theo thao tác bạn đang cần, thay vì làm rời rạc rồi phải bắt đầu lại.",
-      "note": "Check the current stage reward before entering the sequence; augment tiers do not grant the same package. Align buying, selling, rolling and XP with actions you already need instead of interrupting the sequence.",
-      "value_added": "Quà từng Stage không được liệt kê trong mô tả lõi; giúp căn thao tác và đánh giá giá trị theo thời điểm.",
       "note_kind": "inference"
     },
     {
@@ -293,50 +271,6 @@
       "note_kind": "inference"
     },
     {
-      "id": "loot-augment-DA_ReunionShowII",
-      "kind": "loot",
-      "ref": "augment:DA_ReunionShowII",
-      "title_vi": "Reunion Show II — mốc thưởng & các gói quà",
-      "title": "Reunion Show II — reward milestones & loot outcomes",
-      "keywords": [
-        "Reunion Show II",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "augment"
-      ],
-      "note_vi": "Các gói không có cùng cơ cấu bậc giá. So sánh khả năng tạo nâng cấp với các cặp tướng đang giữ, thay vì coi tổng giá vàng ghi trên lõi là sức mạnh bàn chắc chắn nhận được.",
-      "note": "Packages have different cost-tier distributions. Compare their upgrade potential with pairs you hold instead of treating the stated gold value as guaranteed board strength.",
-      "value_added": "Cơ cấu gói cùng tộc giúp đánh giá nâng bàn so với chỉ lấy vàng.",
-      "note_kind": "inference"
-    },
-    {
-      "id": "loot-augment-DA_ReunionShowI",
-      "kind": "loot",
-      "ref": "augment:DA_ReunionShowI",
-      "title_vi": "Reunion Show — mốc thưởng & các gói quà",
-      "title": "Reunion Show — reward milestones & loot outcomes",
-      "keywords": [
-        "Reunion Show",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "augment"
-      ],
-      "note_vi": "Các gói không có cùng cơ cấu bậc giá. So sánh khả năng tạo nâng cấp với các cặp tướng đang giữ, thay vì coi tổng giá vàng ghi trên lõi là sức mạnh bàn chắc chắn nhận được.",
-      "note": "Packages have different cost-tier distributions. Compare their upgrade potential with pairs you hold instead of treating the stated gold value as guaranteed board strength.",
-      "value_added": "Cơ cấu gói cùng tộc giúp đánh giá nâng bàn so với chỉ lấy vàng.",
-      "note_kind": "inference"
-    },
-    {
       "id": "loot-augment-DA_SlightlyMagicRoll",
       "kind": "loot",
       "ref": "augment:DA_SlightlyMagicRoll",
@@ -438,8 +372,9 @@
       "Unresolved probabilities or ambiguous table semantics"
     ],
     "reviewed_previous_tips": 146,
-    "kept": 19,
-    "removed": 127
+    "kept": 14,
+    "removed": 132,
+    "grouping": "One card per augment family; compare versions within its detail view. Deferred versions may show catalog facts, never unverified reward odds."
   },
   "deferred": [
     {

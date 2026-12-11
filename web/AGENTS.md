@@ -55,3 +55,5 @@ Hướng dẫn riêng cho `web/` (tách khỏi `AGENTS.md` gốc để tránh t�
 - Không coi danh sách đồ khuyên dùng là bảng quà. Không xuất xác suất từ bảng có tổng bất hợp lý hoặc không rõ các nhánh độc lập/điều kiện. Ghi các ứng viên chưa đủ bằng chứng trong `deferred`, không tự sửa tỷ lệ cho khớp 100%.
 - Phân biệt dữ kiện với suy luận chiến thuật. Thông số tiếp tục đọc động từ nguồn chung; không chép số cân bằng vào lời khuyên tĩnh. Các gói tướng nâng sao chưa rõ cách đếm không được dùng tính số tướng hoặc tổng vàng thực nhận.
 - Khi rà soát, kiểm tra trùng lặp cả với mẹo DataTFT. Không cố giữ số lượng mẹo cũ hoặc phủ đủ mọi thực thể: chỉ thêm khi có giá trị mới có thể giải thích được.
+
+- Các phiên bản cùng một họ lõi (Cheat Code, Booster Pack, Reunion Show…) phải nằm trong một thẻ mẹo; so sánh bậc, vòng và quà trong chi tiết. Không tách thẻ chỉ vì khác bậc hoặc hậu tố +/++.

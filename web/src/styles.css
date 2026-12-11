@@ -693,3 +693,8 @@ main{
 .addon-reward{border-top:1px solid var(--border,#334155);margin-top:10px;padding-top:8px}
 .addon-reward h4{margin:0 0 6px}.addon-reward ul{margin:0;padding-left:18px}
 .addon-tip-source{margin-top:auto;padding-top:12px;font-size:11px;overflow-wrap:anywhere}
+
+.addon-table-wrap{overflow-x:auto;max-width:100%;margin:10px 0}
+.addon-comparison{width:100%;border-collapse:collapse;font-size:12px;line-height:1.5}
+.addon-comparison th,.addon-comparison td{padding:8px;border:1px solid var(--border,#334155);text-align:left;vertical-align:top;min-width:90px}
+.addon-comparison th{font-weight:600}.addon-tip-card{min-width:0}
