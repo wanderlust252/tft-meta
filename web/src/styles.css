@@ -684,3 +684,12 @@ main{
   .exp-section{padding:14px 12px}
   .exp-comp-head{flex-wrap:wrap}
 }
+
+.addon-tip-card h3{margin:4px 0;font-size:16px;line-height:1.4}
+.addon-tip-body{font-size:13.5px;line-height:1.65;color:#e2e8f0}
+.addon-tip-body p{margin:0 0 8px}
+.addon-tip-card details{font-size:13px;line-height:1.6;overflow-wrap:anywhere}
+.addon-tip-card summary{cursor:pointer;font-weight:600}
+.addon-reward{border-top:1px solid var(--border,#334155);margin-top:10px;padding-top:8px}
+.addon-reward h4{margin:0 0 6px}.addon-reward ul{margin:0;padding-left:18px}
+.addon-tip-source{margin-top:auto;padding-top:12px;font-size:11px;overflow-wrap:anywhere}

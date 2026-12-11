@@ -71,7 +71,7 @@ async function loadData(){
     const dpc = $("#ddPosCnt");
     if(dpc) dpc.textContent = (POS_DATA.patterns || []).length;
     const dgc = $("#ddGenCnt");
-    if(dgc) dgc.textContent = (POS_DATA.general_tips || []).length;
+    if(dgc) dgc.textContent = (POS_DATA.general_tips || []).length + (POS_DATA.mechanics_addon?.tips || []).length;
   }
   buildFilters();
   syncPageChrome();

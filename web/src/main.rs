@@ -497,6 +497,7 @@ struct PositioningResponse {
     patterns: Vec<EnrichedPosPattern>,
     live_tips: Vec<EnrichedLivePosTip>,
     general_tips: Vec<EnrichedLivePosTip>,
+    mechanics_addon: serde_json::Value,
 }
 
 #[derive(Debug, Clone, Serialize)]
@@ -1538,7 +1539,38 @@ fn build_positioning(
         general_tips.push(enriched);
     }
 
+    // User-requested reference add-on; never merge into scraped DataTFT tips.
+    let read_reference = |name: &str| -> serde_json::Value {
+        let path = data_dir.join(name);
+        let content = std::fs::read_to_string(&path)
+            .unwrap_or_else(|e| panic!("Cannot read reference {}: {}", path.display(), e));
+        serde_json::from_str(&content)
+            .unwrap_or_else(|e| panic!("Invalid reference {}: {}", path.display(), e))
+    };
+    let catalog = read_reference("live_catalog.json");
+    let schema = read_reference("set19_schema.json");
+    let mechanics = read_reference("live_mechanics.json");
+    let mechanics_addon = serde_json::json!({
+        "tips": read_reference("addon_tips.json")["tips"],
+        "synced_at": catalog["synced_at"],
+        "mechanics_synced_at": mechanics["synced_at"],
+        "patch": catalog["hotfix_patch"],
+        "champions": catalog["champions"],
+        "items": catalog["items"],
+        "traits": catalog["traits"],
+        "augments": catalog["augments"],
+        "unlocks": schema["unlock_quests"],
+        "core": schema["core_mechanics"],
+        "quests": mechanics["prismatic_quests"],
+        "loot": mechanics["loot_owners"],
+        "tables": mechanics["trait_tables"],
+        "cheat_codes": mechanics["cheat_code_family"],
+        "selectors": mechanics["special_slot_choices"],
+        "systems": mechanics["system_mechanics"]
+    });
+
     PositioningResponse {
+        mechanics_addon,
         version: raw_pb.version,
         updated_at: raw_pb.updated_at,
         total_patterns: patterns.len(),

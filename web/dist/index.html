@@ -692,6 +692,15 @@ main{
   .exp-comp-head{flex-wrap:wrap}
 }
 
+.addon-tip-card h3{margin:4px 0;font-size:16px;line-height:1.4}
+.addon-tip-body{font-size:13.5px;line-height:1.65;color:#e2e8f0}
+.addon-tip-body p{margin:0 0 8px}
+.addon-tip-card details{font-size:13px;line-height:1.6;overflow-wrap:anywhere}
+.addon-tip-card summary{cursor:pointer;font-weight:600}
+.addon-reward{border-top:1px solid var(--border,#334155);margin-top:10px;padding-top:8px}
+.addon-reward h4{margin:0 0 6px}.addon-reward ul{margin:0;padding-left:18px}
+.addon-tip-source{margin-top:auto;padding-top:12px;font-size:11px;overflow-wrap:anywhere}
+
 </style>
 </head>
 <body>
@@ -867,7 +876,7 @@ const I18N = {
     expUpdated: "Updated",
     expEmpty: "No matching experiments found.",
     expCount: (n, t) => `${n} / ${t} articles`,
-    genTipsTitle: "General Tips & Set 19 Interactions (DataTFT)",
+    genTipsTitle: "General Tips & Set 19 Reference",
     genTipsSub: "Live mechanics, bugfixes, item/augment interactions & comp synergies",
     searchTipsPh: "Search tips, units, items, augments…",
     searchPosPh: "Search positioning patterns or tricks…",
@@ -956,7 +965,7 @@ const I18N = {
     ddPosTitle: "Mẹo Xếp Bài",
     ddPosSub: "Sơ đồ đối vị 8×7, cơ chế ô & mẹo xếp bài",
     ddGenTitle: "Mẹo Nói Chung",
-    ddGenSub: "Toàn bộ mẹo DataTFT: đồ, lõi, tướng, tộc/hệ…",
+    ddGenSub: "Mẹo DataTFT & add-on cơ chế, mở khóa, phần thưởng",
     backToComps: "Quay lại Đội hình",
     expBtn: "Experiment",
     expHubTitle: "Experiment Lab — Cẩm Nang Chuyên Sâu & Tech",
@@ -967,7 +976,7 @@ const I18N = {
     expUpdated: "Cập nhật",
     expEmpty: "Không tìm thấy bài viết phù hợp.",
     expCount: (n, t) => `${n} / ${t} bài viết`,
-    genTipsTitle: "Mẹo Nói Chung & Tương Tác Mùa 19 (DataTFT)",
+    genTipsTitle: "Mẹo Nói Chung & Tra Cứu Mùa 19",
     genTipsSub: "Tổng hợp mẹo tương tác trang bị, lõi nâng cấp, tướng, tộc/hệ & sửa lỗi thực chiến",
     searchTipsPh: "Tìm mẹo, tướng, trang bị, lõi…",
     searchPosPh: "Tìm mẫu xếp bài hoặc mẹo đối vị…",
@@ -2583,27 +2592,28 @@ function renderPositioningPage(){
 }
 
 function renderGeneralTipsPage(){
-  const allTips = POS_DATA.general_tips || [];
-  const typeOrder = ["augment", "item", "unit", "trait", "position", "other"];
+  const allTips = [...buildAddonTips(), ...(POS_DATA.general_tips || [])];
+  const typeOrder = ["addon", "augment", "item", "unit", "trait", "position", "other"];
   const typeCounts = {};
   for(const tp of typeOrder){
     typeCounts[tp] = allTips.filter(t => (t.types||[]).some(x => x.toLowerCase() === tp)).length;
   }
-  const q = query.trim().toLowerCase();
+  const q = normalizeTipSearch(query);
   const filtered = allTips.filter(lt => {
     if(activeTipType !== "ALL" && !(lt.types||[]).some(x => x.toLowerCase() === activeTipType)) return false;
     if(!q) return true;
     const blob = [
+      lt.title, lt.title_vi, ...(lt.keywords || []), lt.search_text,
       lt.description, lt.description_vi,
       ...(lt.types||[]),
       ...(lt.labels||[]).map(l => `${l.name} ${tEnt("champions", l.name)} ${tEnt("items", l.name)} ${tEnt("augments", l.name)} ${tEnt("traits", l.name)}`),
       ...(lt.matched_comps||[]).map(c => c.name)
-    ].join(" ").toLowerCase();
-    return blob.includes(q);
+    ].join(" ");
+    return q.split(/\s+/).every(word => normalizeTipSearch(blob).includes(word));
   });
 
   $("#status").textContent = tUI("tipsCount")(filtered.length, allTips.length);
-  const typeMap = tUI("tipTypes") || {};
+  const typeMap = {...(tUI("tipTypes") || {}), addon: "Add-on"};
 
   const pv = $("#pageView");
   if(pv.dataset.page !== "tips" || pv.dataset.lang !== lang || !$("#pageBody")){
@@ -2630,7 +2640,7 @@ function renderGeneralTipsPage(){
   }
   pv.querySelectorAll("#tipTabs .pill").forEach(b=>b.classList.toggle("active", b.dataset.tiptype === activeTipType));
   $("#pageBody").innerHTML = filtered.length
-    ? `<div class="tips-grid">${filtered.map(lt => renderTipCardHtml(lt, true)).join("")}</div>`
+    ? `<div class="tips-grid">${filtered.map(lt => lt.is_addon ? renderAddonTipCardHtml(lt) : renderTipCardHtml(lt, true)).join("")}</div>`
     : `<div class="empty">${esc(tUI("emptyTips"))}</div>`;
 }
 
@@ -2726,6 +2736,69 @@ function renderExperimentPage(){
     : `<div class="empty">${esc(tUI("expEmpty"))}</div>`;
 }
 
+
+// Editorial tips are independent of scraped tips; numerical facts stay in shared sources.
+function normalizeTipSearch(value){
+  return String(value || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g,"d").replace(/Đ/g,"D").toLowerCase();
+}
+function buildAddonTips(){
+  const d = POS_DATA.mechanics_addon || {};
+  return (d.tips || []).map(t=>{
+    const e = t.kind === "trait" ? (d.traits || []).find(v=>v.id===t.ref)
+      : t.kind === "unlock" ? (d.unlocks || []).find(v=>v.champion===t.ref)
+      : (d[{quest:"quests",selector:"selectors",loot:"loot"}[t.kind]] || {})[t.ref];
+    const group = {augment:"augments",trait:"traits",champion:"champions",item:"items"}[t.ref.split(":")[0]];
+    const c = (d[group] || []).find(v=>v.id===t.ref.split(":")[1] || v.name===e?.name);
+    return {...t,is_addon:true,types:["addon",...t.types],entity:e,catalog:c,
+      description:c?.description || c?.ability?.desc || e?.description || "",description_vi:c?.description_vi || c?.ability?.desc_vi || e?.description_vi || "",
+      search_text:JSON.stringify([t.note_vi,t.note,e,c,t.kind === "cheat_rules" ? d.cheat_codes?.stages : null,addonRewardText(e)])};
+  });
+}
+function addonName(item){
+  if(lang !== "vi") return item.name;
+  for(const group of ["items","champions","augments","traits"]){const n=tEnt(group,item.name);if(n!==item.name)return n;}
+  const names={"Gold Coin":"Vàng","Random Component":"Mảnh trang bị ngẫu nhiên","Random Components":"Mảnh trang bị ngẫu nhiên","Unique Component":"Mảnh trang bị không trùng","Unique Components":"Mảnh trang bị không trùng","Random Completed Item":"Trang bị hoàn chỉnh ngẫu nhiên","Unique Completed Item":"Trang bị hoàn chỉnh không trùng"};
+  const match=item.name.match(/^(Random|Unique) (\d+)-cost$/);
+  return names[item.name] || (match ? `Tướng ${match[2]} vàng ${match[1]==="Unique"?"không trùng":"ngẫu nhiên"}` : item.name);
+}
+function addonOutcome(o){
+  return o.items?.length ? o.items.map(i=>`${i.quantity ?? 1} × ${addonName(i)}${i.stars?` (${i.stars}★)`:""}`).join(" + ") : o.summary;
+}
+function addonRewardText(e){return (e?.tables || []).flatMap(t=>(t.outcomes || []).map(addonOutcome)).join(" ");}
+function addonRewardHtml(e){
+  return (e?.tables || []).map(t=>{
+    const facts=(t.facts || []).map(f=>`${f.row==="CashoutBreakpoints" ? (lang==="vi"?"Mốc đổi thưởng":"Cashout threshold") : f.label}: ${f.value}`).join(" · ");
+    const stage=t.api_name?.match(/Stage(\d+)/);
+    const title=facts || (stage?`Stage ${stage[1]}${stage[1]==="6"?"+":""}`:t.label);
+    return `<section class="addon-reward"><h4>${esc(title || "Rewards")}</h4><ul>${(t.outcomes || []).map(o=>`<li><b>${esc(o.probability_pct || (lang==="vi"?"Chưa có xác suất":"Probability unavailable"))}</b> — ${esc(addonOutcome(o))}</li>`).join("")}</ul></section>`;
+  }).join("");
+}
+function renderAddonTipCardHtml(t){
+  const d=POS_DATA.mechanics_addon || {}, e=t.entity, vi=lang==="vi";
+  const p=v=>`<p>${esc(v || (vi?"Chưa có mô tả trong dữ liệu hiện tại.":"Description unavailable in current data."))}</p>`;
+  let body="",extra="";
+  if(t.kind==="cheat_rules"){
+    body=p(vi?t.note_vi:t.note);
+    extra=(d.cheat_codes?.stages || []).map(s=>`<section class="addon-reward"><h4>${esc(s.stage)}</h4><ul>${(s.codes || []).map(c=>`<li>${esc(vi?c.sequence_vi:c.sequence_en)} · ${esc(c.odds_pct || "—")}</li>`).join("")}</ul></section>`).join("");
+  }else if(t.kind==="loot"){
+    body=p(vi?t.description_vi || t.description:t.description);
+    if(t.catalog?.rounds?.length)body+=p(`${vi?"Vòng xuất hiện":"Available rounds"}: ${t.catalog.rounds.join(", ")}`);
+    const marks=(e?.tables || []).flatMap(a=>(a.facts || []).filter(f=>f.row==="CashoutBreakpoints").map(f=>f.value));
+    if(e?.tables?.[0]?.outcomes?.[0]) body+=p(`${vi?"Một gói quà có thể nhận":"One possible reward"}: ${addonOutcome(e.tables[0].outcomes[0])}`);
+    body+=p(marks.length?`${vi?"Các mốc đổi thưởng":"Cashout thresholds"}: ${marks.join(" / ")}`:`${vi?"Số bảng thưởng":"Reward tables"}: ${e?.tables?.length || 0}`);
+    extra=addonRewardHtml(e);
+  }else if(t.kind==="unlock"){
+    body=p(e?.condition)+p(`${vi?"Cấp tối thiểu":"Minimum level"}: ${e?.min_level ?? "—"} · ${vi?"Giá":"Cost"}: ${e?.cost ?? "—"}G`);
+  }else if(t.kind==="quest"){
+    body=p(`${vi?"Mốc nhiệm vụ":"Quest gate"}: ${e?.gate?.rule || ""} ${e?.gate?.units ?? "—"} ${e?.trait || ""} · ${e?.gate?.prestige || ""}`);
+    extra=(e?.augments || []).map(a=>`<section class="addon-reward"><h4>${esc(a.name)} · ${esc((a.stages || []).join(", "))}</h4>${p((a.starting_items || []).map(i=>`${i.quantity} × ${addonName(i)}`).join(" + "))}${a.requires?.trait?p(`${vi?"Yêu cầu tộc/hệ":"Trait requirement"}: ${a.requires.trait.min}–${a.requires.trait.max} · ${a.requires.trait.minPrestige}–${a.requires.trait.maxPrestige}`):""}</section>`).join("");
+  }else {
+    body=p(vi?e?.description_vi || e?.description:e?.description);
+    if(t.kind==="trait" && e?.breakpoints?.length)body+=p(`${vi?"Mốc kích hoạt":"Activation thresholds"}: ${e.breakpoints.join(" / ")}`);
+  }
+  const source=t.kind==="unlock"?"set19_schema.json":t.kind==="trait"?"live_catalog.json":"live_mechanics.json";
+  return `<article class="tip-card addon-tip-card"><div class="chips"><span class="addon-badge">Add-on</span>${t.types.filter(x=>x!=="addon").map(x=>`<span class="tip-type-tag">${esc((tUI("tipTypes") || {})[x] || x)}</span>`).join("")}</div><h3>${esc(vi?t.title_vi:t.title)}</h3><div class="addon-tip-body">${body}</div>${extra?`<details><summary>${vi?"Xem chi tiết":"View details"}</summary>${extra}</details>`:""}<div class="sub addon-tip-source">${vi?"Biên soạn bổ sung · Dữ kiện":"Editorial add-on · Facts"}: ${esc(source)} · ${esc(d.patch || "—")} · ${esc(t.kind==="trait"?d.synced_at:d.mechanics_synced_at)}</div></article>`;
+}
 
 function compSlugFromUrl(){
   return new URLSearchParams(location.search).get("comp") || "";
@@ -3203,7 +3276,7 @@ async function loadData(){
     const dpc = $("#ddPosCnt");
     if(dpc) dpc.textContent = (POS_DATA.patterns || []).length;
     const dgc = $("#ddGenCnt");
-    if(dgc) dgc.textContent = (POS_DATA.general_tips || []).length;
+    if(dgc) dgc.textContent = (POS_DATA.general_tips || []).length + (POS_DATA.mechanics_addon?.tips || []).length;
   }
   buildFilters();
   syncPageChrome();
