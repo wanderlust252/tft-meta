@@ -96,7 +96,7 @@ function pageFromHash(){
   const raw = (location.hash || "").replace(/^#/, "");
   const h = raw.toLowerCase();
   if(h === "positioning") return "positioning";
-  if(h === "tips") return "tips";
+  if(h === "tips" || h.startsWith("tips/")) return "tips";
   if(h === "experiment" || h.startsWith("experiment/")) return "experiment";
   return "comps";
 }
@@ -109,23 +109,32 @@ function experimentSlugFromHash(){
   return null;
 }
 
+function tipSlugFromHash(){
+  const match = (location.hash || "").match(/^#tips\/(.+)$/i);
+  return match ? match[1] : null;
+}
+function openTipArticle(slug){ setPage("tips", {slug}); }
 function setPage(page, opts){
   const next = (page === "positioning" || page === "tips" || page === "experiment") ? page : "comps";
   const nextExpSlug = next === "experiment"
     ? ((opts && "slug" in opts) ? opts.slug : (opts && opts.fromHash ? experimentSlugFromHash() : null))
     : null;
-  const changed = activePage !== next || activeExperimentSlug !== nextExpSlug;
+  const nextTipSlug = next === "tips" ? ((opts && "slug" in opts) ? opts.slug : (opts?.fromHash ? tipSlugFromHash() : null)) : null;
+  if(activePage === "tips" && !activeTipSlug) tipsListQuery = query;
+  const changed = activePage !== next || activeExperimentSlug !== nextExpSlug || activeTipSlug !== nextTipSlug;
+  if(activeTipSlug !== nextTipSlug){ addonVersionIndex = 0; addonRewardIndex = 0; }
+  activeTipSlug = nextTipSlug;
   activePage = next;
   activeExperimentSlug = nextExpSlug;
   closeAdvDropdown();
   if(changed){
-    query = "";
+    query = next === "tips" && !nextTipSlug ? tipsListQuery : "";
     const qEl = $("#q");
-    if(qEl) qEl.value = "";
+    if(qEl) qEl.value = query;
   }
   if(!opts || !opts.fromHash){
     const targetHash = next === "comps" ? ""
-      : (next === "experiment" && nextExpSlug ? `#experiment/${nextExpSlug}` : `#${next}`);
+      : (next === "tips" && nextTipSlug ? `#tips/${nextTipSlug}` : next === "experiment" && nextExpSlug ? `#experiment/${nextExpSlug}` : `#${next}`);
     if(location.hash !== targetHash){
       history.pushState(null, "", targetHash || location.pathname + location.search);
     }
@@ -155,7 +164,7 @@ function syncPageChrome(){
       : (activePage === "experiment" ? tUI("searchExpPh") : tUI("searchPh")));
   }
   if(swEl){
-    swEl.style.display = (activePage === "experiment" && activeExperimentSlug) ? "none" : "";
+    swEl.style.display = ((activePage === "experiment" && activeExperimentSlug) || (activePage === "tips" && activeTipSlug)) ? "none" : "";
   }
   const expBtn = $("#expBtn");
   if(expBtn) expBtn.classList.toggle("active", activePage === "experiment");
@@ -284,6 +293,7 @@ function renderPositioningPage(){
 }
 
 function renderGeneralTipsPage(){
+  if(activeTipSlug){ renderAddonArticle(); return; }
   const allTips = [...buildAddonTips(), ...(POS_DATA.general_tips || [])];
   const typeOrder = ["addon", "augment", "item", "unit", "trait", "position", "other"];
   const typeCounts = {};
@@ -295,7 +305,7 @@ function renderGeneralTipsPage(){
     if(activeTipType !== "ALL" && !(lt.types||[]).some(x => x.toLowerCase() === activeTipType)) return false;
     if(!q) return true;
     const blob = [
-      lt.title, lt.title_vi, ...(lt.keywords || []), lt.search_text,
+      lt.title, lt.title_vi, lt.summary, lt.summary_vi, ...(lt.keywords || []), lt.search_text,
       lt.description, lt.description_vi,
       ...(lt.types||[]),
       ...(lt.labels||[]).map(l => `${l.name} ${tEnt("champions", l.name)} ${tEnt("items", l.name)} ${tEnt("augments", l.name)} ${tEnt("traits", l.name)}`),
@@ -478,40 +488,69 @@ function addonRewardHtml(e){
   }).join("");
 }
 function renderAddonTipCardHtml(t){
-  const d=POS_DATA.mechanics_addon || {}, e=t.entity, vi=lang==="vi";
-  const p=v=>`<p>${esc(v || (vi?"Chưa có mô tả trong dữ liệu hiện tại.":"Description unavailable in current data."))}</p>`;
-  let body="",extra="";
-  if(t.kind==="family"){
-    body=p(`${vi ? "Suy luận chiến thuật" : "Tactical inference"}: ${vi ? t.note_vi : t.note}`);
-    body+=addonVersionComparison(t);
-    if(t.rules_vi)extra+=p(vi ? t.rules_vi : t.rules);
-    if(t.ref === "cheat-code"){
-      extra+=addonCheatComparison(t);
-      extra+=(d.cheat_codes?.stages || []).map(s=>`<section class="addon-reward"><h4>${esc(s.stage)}</h4><ul>${(s.codes || []).map(c=>`<li>${esc(vi?c.sequence_vi:c.sequence_en)} · ${esc(c.odds_pct || "—")}</li>`).join("")}</ul></section>`).join("");
-    }else{
-      extra+=(t.versions || []).map(v=>`<section class="addon-reward"><h4>${esc(v.catalog?.name || v.ref)}</h4>${v.show_rewards ? addonRewardHtml(v.entity) : p(vi ? "Bảng xác suất của phiên bản này chưa đủ tin cậy; chưa dùng để so kịch bản thưởng." : "This version’s reward odds are not verified and are excluded from reward comparisons.")}</section>`).join("");
-    }
-  }else if(t.kind==="cheat_rules"){
-    body=p(vi?t.note_vi:t.note);
-    extra=(d.cheat_codes?.stages || []).map(s=>`<section class="addon-reward"><h4>${esc(s.stage)}</h4><ul>${(s.codes || []).map(c=>`<li>${esc(vi?c.sequence_vi:c.sequence_en)} · ${esc(c.odds_pct || "—")}</li>`).join("")}</ul></section>`).join("");
-  }else if(t.kind==="loot"){
-    const note = vi ? t.note_vi : t.note;
-    body=p(`${vi ? "Suy luận chiến thuật" : "Tactical inference"}: ${note}`);
-    if(t.catalog?.rounds?.length)body+=p(`${vi?"Vòng xuất hiện":"Available rounds"}: ${t.catalog.rounds.join(", ")}`);
-    const marks=(e?.tables || []).flatMap(a=>(a.facts || []).filter(f=>f.row==="CashoutBreakpoints").map(f=>f.value));
-    if(marks.length)body+=p(`${vi?"Các mốc đổi thưởng":"Cashout thresholds"}: ${marks.join(" / ")}`);
-    extra=p(`${vi ? "Mô tả trong dữ liệu" : "Catalog description"}: ${vi ? t.description_vi || t.description : t.description}`)+addonRewardHtml(e);
-  }else if(t.kind==="unlock"){
-    body=p(e?.condition)+p(`${vi?"Cấp tối thiểu":"Minimum level"}: ${e?.min_level ?? "—"} · ${vi?"Giá":"Cost"}: ${e?.cost ?? "—"}G`);
-  }else if(t.kind==="quest"){
-    body=p(`${vi?"Mốc nhiệm vụ":"Quest gate"}: ${e?.gate?.rule || ""} ${e?.gate?.units ?? "—"} ${e?.trait || ""} · ${e?.gate?.prestige || ""}`);
-    extra=(e?.augments || []).map(a=>`<section class="addon-reward"><h4>${esc(a.name)} · ${esc((a.stages || []).join(", "))}</h4>${p((a.starting_items || []).map(i=>`${i.quantity} × ${addonName(i)}`).join(" + "))}${a.requires?.trait?p(`${vi?"Yêu cầu tộc/hệ":"Trait requirement"}: ${a.requires.trait.min}–${a.requires.trait.max} · ${a.requires.trait.minPrestige}–${a.requires.trait.maxPrestige}`):""}</section>`).join("");
-  }else {
-    body=p(vi?e?.description_vi || e?.description:e?.description);
-    if(t.kind==="trait" && e?.breakpoints?.length)body+=p(`${vi?"Mốc kích hoạt":"Activation thresholds"}: ${e.breakpoints.join(" / ")}`);
+  const vi=lang==="vi";
+  return `<article class="tip-card addon-tip-card">
+    <div class="chips"><span class="addon-badge">Add-on</span><span class="tip-type-tag">${esc((tUI("tipTypes") || {})[t.types.find(x=>x!=="addon")] || "")}</span></div>
+    <h3>${esc((vi?t.title_vi:t.title).split(" — ")[0])}</h3>
+    <p class="addon-card-summary">${esc(vi?t.summary_vi:t.summary)}</p>
+    <a class="addon-read-link" href="#tips/${esc(t.id)}" onclick="event.preventDefault();openTipArticle('${esc(t.id)}')">${vi?"Xem chi tiết":"Read tip"} <span aria-hidden="true">↗</span></a>
+  </article>`;
+}
+function setAddonArticleView(kind,index){
+  if(kind === "version"){ addonVersionIndex=index;addonRewardIndex=0; }
+  else addonRewardIndex=index;
+  renderAddonArticleBody();
+}
+function renderAddonArticle(){
+  const t=buildAddonTips().find(t=>t.id===activeTipSlug), vi=lang==="vi";
+  const pv=$("#pageView");
+  if(!t){pv.innerHTML=`<div class="empty"><h1>${vi?"Không tìm thấy mẹo":"Tip not found"}</h1><a href="#tips">${vi?"Về danh sách mẹo":"Back to tips"}</a></div>`;return;}
+  const key=`tip:${t.id}`;
+  if(pv.dataset.page!==key || pv.dataset.lang!==lang || !$("#addonArticleBody")){
+    pv.dataset.page=key;pv.dataset.lang=lang;
+    pv.innerHTML=`<article class="addon-article">
+      <nav class="addon-breadcrumb"><a href="#tips" onclick="event.preventDefault();setPage('tips',{slug:null})">← ${vi?"Mẹo nói chung":"General tips"}</a><span>/</span><span>${esc((vi?t.title_vi:t.title).split(" — ")[0])}</span></nav>
+      <header class="addon-hero"><div class="addon-eyebrow"><span class="addon-badge">Add-on</span><span>${esc(POS_DATA.mechanics_addon?.patch || "")}</span></div><h1>${esc((vi?t.title_vi:t.title).split(" — ")[0])}</h1><p>${esc(vi?t.summary_vi:t.summary)}</p></header>
+      <div id="addonArticleBody"></div>
+      <footer class="addon-article-footer"><span>${vi?"Dữ kiện từ catalog & bảng cơ chế":"Facts from catalog & mechanics tables"} · ${esc(POS_DATA.mechanics_addon?.mechanics_synced_at?.slice(0,10) || "")}</span><a href="#tips" onclick="event.preventDefault();setPage('tips',{slug:null})">← ${vi?"Tất cả mẹo":"All tips"}</a></footer>
+    </article>`;
   }
-  const source=t.kind==="unlock"?"set19_schema.json":t.kind==="trait"?"live_catalog.json":"live_mechanics.json";
-  return `<article class="tip-card addon-tip-card"><div class="chips"><span class="addon-badge">Add-on</span>${t.types.filter(x=>x!=="addon").map(x=>`<span class="tip-type-tag">${esc((tUI("tipTypes") || {})[x] || x)}</span>`).join("")}</div><h3>${esc(vi?t.title_vi:t.title)}</h3><div class="addon-tip-body">${body}</div>${extra?`<details><summary>${vi?"Xem chi tiết":"View details"}</summary>${extra}</details>`:""}<div class="sub addon-tip-source">${vi?"Biên soạn bổ sung · Dữ kiện":"Editorial add-on · Facts"}: ${esc(source)} · ${esc(d.patch || "—")} · ${esc(t.kind==="trait"?d.synced_at:d.mechanics_synced_at)}</div></article>`;
+  $("#status").textContent=(vi?"Mẹo":"Tip")+" · "+(vi?t.title_vi:t.title).split(" — ")[0];
+  renderAddonArticleBody();
+}
+function addonMilestoneName(table){
+  const vi=lang==="vi", fact=(table.facts || []).find(f=>f.kind==="threshold" || f.row==="CashoutBreakpoints" || f.label==="Traits");
+  if(fact)return `${fact.label === "Cashout Breakpoints" ? "Bling" : fact.label}: ${fact.value}`;
+  const stage=table.api_name?.match(/Stage(\d+)/);
+  if(stage)return `Stage ${stage[1]}${stage[1]==="6"?"+":""}${/Special/.test(table.label) ? (vi?" · Đặc biệt":" · Special") : ""}`;
+  if(/Booster Pack|Reunion|Reunion Tour/.test(table.label))return vi?"Gói tướng":"Champion packages";
+  return table.label || (vi?"Phần thưởng":"Rewards");
+}
+function renderAddonArticleBody(){
+  const host=$("#addonArticleBody"),t=buildAddonTips().find(t=>t.id===activeTipSlug),vi=lang==="vi";
+  if(!host || !t)return;
+  let content="";
+  if(t.kind==="family"){
+    content+=t.ref === "cheat-code"
+      ? `<div class="addon-tier-strip">${t.versions.map(v=>`<div><b>${esc(v.catalog?.name)}</b><span>${esc(vi ? ({Silver:"Bạc",Gold:"Vàng",Prismatic:"Kim cương"}[v.catalog?.rarity] || v.catalog?.rarity) : v.catalog?.rarity)} · ${esc((v.catalog?.rounds || []).join(", "))}</span></div>`).join("")}</div>`
+      : `<section class="addon-section"><h2>${vi?"Khác nhau ở đâu?":"What changes?"}</h2>${addonVersionComparison(t)}</section>`;
+    if(t.ref==="cheat-code"){
+      content+=`<section class="addon-section"><h2>${vi?"Quà theo Stage":"Rewards by stage"}</h2>${addonCheatComparison(t)}</section>`;
+      content+=`<section class="addon-callout"><b>${vi?"Nhập chuỗi đúng cách":"Enter the sequence"}</b><p>${esc(vi?t.rules_vi:t.rules)}</p></section>`;
+      const stages=POS_DATA.mechanics_addon?.cheat_codes?.stages || [];
+      const i=Math.min(addonRewardIndex,stages.length-1),stage=stages[i];
+      content+=`<section class="addon-section"><h2>${vi?"Chuỗi thao tác":"Action sequences"}</h2><div class="addon-tabs" role="group" aria-label="Stage">${stages.map((s,n)=>`<button class="pill ${n===i?"active":""}" aria-pressed="${n===i}" onclick="setAddonArticleView('reward',${n})">${esc(s.stage)}</button>`).join("")}</div><div class="addon-sequences">${(stage?.codes || []).map(c=>`<div class="addon-sequence"><span class="addon-odds">${esc(c.odds_pct)}</span><p>${esc(vi?c.sequence_vi:c.sequence_en)}</p></div>`).join("")}</div></section>`;
+    }else{
+      const i=Math.min(addonVersionIndex,t.versions.length-1),version=t.versions[i];
+      content+=`<section class="addon-section"><h2>${vi?"Các gói có thể nhận":"Possible packages"}</h2><div class="addon-tabs" role="group" aria-label="${vi?"Phiên bản":"Version"}">${t.versions.map((v,n)=>`<button class="pill ${n===i?"active":""}" aria-pressed="${n===i}" onclick="setAddonArticleView('version',${n})">${esc(v.catalog?.name || v.ref)}</button>`).join("")}</div>${version.show_rewards?addonRewardCards(version.entity):`<div class="addon-callout">${vi?"Chưa hiển thị gói thưởng: xác suất của phiên bản này chưa đủ tin cậy.":"Reward packages withheld: this version’s odds are not verified."}</div>`}</section>`;
+    }
+  }else content+=`<section class="addon-section"><h2>${vi?"Tra phần thưởng":"Explore rewards"}</h2>${addonRewardCards(t.entity)}</section>`;
+  host.innerHTML=`<aside class="addon-callout"><span class="addon-eyebrow">${vi?"Góc nhìn chiến thuật":"Tactical inference"}</span><p>${esc(vi?t.action_vi || t.note_vi:t.action || t.note)}</p></aside>${content}`;
+}
+function addonRewardCards(entity){
+  const tables=entity?.tables || [],vi=lang==="vi",i=Math.min(addonRewardIndex,tables.length-1),table=tables[i];
+  if(!table)return `<p class="sub">${vi?"Chưa có bảng thưởng":"Rewards unavailable"}</p>`;
+  return `${tables.length>1?`<div class="addon-tabs" role="group" aria-label="${vi?"Mốc thưởng":"Reward milestone"}">${tables.map((t,n)=>`<button class="pill ${n===i?"active":""}" aria-pressed="${n===i}" onclick="setAddonArticleView('reward',${n})">${esc(addonMilestoneName(t))}</button>`).join("")}</div>`:""}<div class="addon-reward-heading"><h3>${esc(addonMilestoneName(table))}</h3><span>${table.outcomes?.length || 0} ${vi?"kịch bản":"outcomes"}</span></div><div class="addon-outcomes">${(table.outcomes || []).map(o=>`<div class="addon-outcome"><span class="addon-odds">${esc(o.probability_pct || "—")}</span><ul>${(o.items || []).map(item=>`<li><span class="addon-item-dot" aria-hidden="true">◆</span>${esc(addonOutcome({items:[item]}))}</li>`).join("") || `<li>${esc(o.summary)}</li>`}</ul></div>`).join("")}</div>`;
 }
 
 function addonVersionComparison(t){
@@ -524,5 +563,5 @@ function addonVersionComparison(t){
 function addonCheatComparison(t){
   const vi=lang==="vi";
   const stages=POS_DATA.mechanics_addon?.cheat_codes?.stages || [];
-  return `<div class="addon-table-wrap"><table class="addon-comparison"><thead><tr><th>Stage</th>${t.versions.map(v=>`<th>${esc(v.catalog?.name || v.ref)}</th>`).join("")}</tr></thead><tbody>${stages.map(s=>`<tr><th>${esc(s.stage)}</th>${t.versions.map(v=>`<td>${(v.entity?.tables?.find(table=>table.api_name?.match(/Stage(\d+)/)?.[1] === s.stage.match(/\d+/)?.[0])?.outcomes || []).map(o=>esc(addonOutcome(o))).join("<br>") || (vi?"Chưa có dữ liệu":"Unavailable")}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+  return `<div class="addon-table-wrap"><table class="addon-comparison addon-cheat-table"><thead><tr><th>Stage</th>${t.versions.map(v=>`<th>${esc(v.catalog?.name || v.ref)}</th>`).join("")}</tr></thead><tbody>${stages.map(s=>`<tr><th>${esc(s.stage)}</th>${t.versions.map(v=>`<td>${(v.entity?.tables?.find(table=>table.api_name?.match(/Stage(\d+)/)?.[1] === s.stage.match(/\d+/)?.[0])?.outcomes || []).map(o=>esc(addonOutcome(o))).join("<br>") || (vi?"Chưa có dữ liệu":"Unavailable")}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
 }

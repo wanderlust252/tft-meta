@@ -44,7 +44,11 @@
         }
       ],
       "rules_vi": "Thực hiện các bước đúng thứ tự. Thao tác sai sẽ đưa chuỗi về bước đầu, nhưng các thao tác gần nhất vẫn được tính nếu khớp phần đầu chuỗi. Khi đạt cấp 10, bước mua XP được tự động bỏ qua.",
-      "rules": "Follow the steps in order. A wrong action resets the sequence, but recent actions still count when they match its beginning. At level 10, Buy XP steps are skipped automatically."
+      "rules": "Follow the steps in order. A wrong action resets the sequence, but recent actions still count when they match its beginning. At level 10, Buy XP steps are skipped automatically.",
+      "summary_vi": "So quà từng Stage giữa ba bậc và nhập chuỗi không bị reset.",
+      "summary": "Compare stage rewards across tiers and avoid resetting the sequence.",
+      "action_vi": "Căn chuỗi với thao tác cần làm; so đúng bậc lõi trước khi tính quà.",
+      "action": "Align the sequence with needed actions; compare rewards for the correct tier."
     },
     {
       "id": "booster-pack",
@@ -81,7 +85,11 @@
           "ref": "augment:DA_BoosterPackPlusPlus",
           "show_rewards": false
         }
-      ]
+      ],
+      "summary_vi": "So các gói tướng để chọn giá trị nâng bàn, thay vì chỉ nhìn tổng vàng.",
+      "summary": "Compare champion packages for board upgrades, not just gold value.",
+      "action_vi": "Ưu tiên gói khớp cặp tướng đang giữ; đừng chọn chỉ vì hy vọng trúng gói hiếm.",
+      "action": "Value packages that upgrade your pairs; do not rely on a rare high roll."
     },
     {
       "id": "reunion-show",
@@ -114,7 +122,11 @@
           "ref": "augment:DA_ReunionShowII",
           "show_rewards": true
         }
-      ]
+      ],
+      "summary_vi": "Cùng cơ chế chia sẻ tộc, khác cơ cấu bậc giá và khả năng nâng bàn.",
+      "summary": "Shared-trait packages differ in cost distribution and upgrade potential.",
+      "action_vi": "So khả năng nâng bàn, không coi tổng giá vàng là sức mạnh chắc chắn.",
+      "action": "Compare upgrade potential, not just the stated gold value."
     },
     {
       "id": "loot-augment-DA_CallToChaos",
@@ -136,7 +148,11 @@
       "note_vi": "Phần thưởng có thể là vàng, XP, lượt roll, đồ hoặc một quả trứng phải chờ. Khi cần mạnh ngay, hãy tính cả các nhánh không lập tức nâng được bàn; không đánh giá lõi như thể chắc chắn nhận vàng hoặc đồ dùng ngay.",
       "note": "The reward may be gold, XP, rerolls, items or an egg that takes time to hatch. If you need immediate strength, account for outcomes that do not directly upgrade the board; do not treat gold or ready-to-use items as guaranteed.",
       "value_added": "Các nhánh tài nguyên khác nhau ảnh hưởng rủi ro khi cần cứu máu.",
-      "note_kind": "inference"
+      "note_kind": "inference",
+      "summary_vi": "Vàng, XP, đồ hay trứng: không phải nhánh nào cũng giúp mạnh ngay.",
+      "summary": "Gold, XP, items or an egg: not every outcome provides immediate strength.",
+      "action_vi": "Cần mạnh ngay? Tính cả khả năng nhận nhánh không giúp nâng bàn lập tức.",
+      "action": "Need immediate strength? Account for outcomes that do not upgrade the board right away."
     },
     {
       "id": "loot-augment-DA_GoldenEgg",
@@ -158,7 +174,11 @@
       "note_vi": "Các gói nở trứng cho những tổ hợp vàng, đồ và công cụ nâng trần khác nhau. Chỉ tính sức mạnh đó sau khi trứng nở; nếu có nguy cơ bị loại trước lúc nở, danh sách quà lớn không giải quyết được nhu cầu giữ máu hiện tại.",
       "note": "Hatching packages offer different mixes of gold, items and cap tools. Count that strength only after hatching; a large reward pool does not solve an immediate survival problem if you may be eliminated first.",
       "value_added": "Quà cụ thể giúp đánh giá giá trị nâng trần, phải đặt trong rủi ro chờ nở.",
-      "note_kind": "inference"
+      "note_kind": "inference",
+      "summary_vi": "Xem quà nở và cân nhắc khả năng sống tới lúc nhận.",
+      "summary": "Inspect hatch rewards and whether you can survive to claim them.",
+      "action_vi": "Chỉ tính sức mạnh của quà khi đủ khả năng sống tới lúc trứng nở.",
+      "action": "Count the payout only if you can survive until the egg hatches."
     },
     {
       "id": "loot-augment-DA_ExpectedUnexpectedness",
@@ -180,7 +200,11 @@
       "note_vi": "Bể thưởng thay đổi theo Stage, không phải lặp lại một lần tung thưởng giống nhau. Xem riêng từng đợt để biết phần nào có thể giữ nhịp sớm và phần nào chỉ hỗ trợ về sau; đừng lập kế hoạch dựa trên một nhánh hiếm.",
       "note": "The reward pool changes by stage rather than repeating the same roll. Inspect each delivery separately to distinguish early tempo from later support; do not build a plan around one rare branch.",
       "value_added": "Khác biệt giữa các đợt thưởng không được nêu cụ thể trong tooltip.",
-      "note_kind": "inference"
+      "note_kind": "inference",
+      "summary_vi": "Bể thưởng đổi theo Stage. Xem đúng đợt trước khi tính lợi tức.",
+      "summary": "Reward pools change by stage. Check each delivery separately.",
+      "action_vi": "Tra từng đợt riêng, không lấy quà Stage sau để tính sức mạnh hiện tại.",
+      "action": "Check each delivery separately; later rewards are not current strength."
     },
     {
       "id": "loot-augment-DA_Expedition",
@@ -202,7 +226,11 @@
       "note_vi": "Xem chính xác phần quà hoàn thành trước khi quyết định có thể hy sinh tướng tới hết nhiệm vụ hay không. Chỉ đặt tướng chủ động muốn nộp vào ô ngoài cùng bên phải; phần thưởng cuối đường không bù được việc mất nhầm tướng cần giữ bàn.",
       "note": "Check the completion package before deciding whether you can afford the sacrifices. Put only intended sacrifices in the rightmost bench slot; the final reward does not justify accidentally losing a unit needed for the board.",
       "value_added": "Quà cuối nhiệm vụ không được liệt kê trong tooltip; ảnh hưởng mức hy sinh có thể chấp nhận.",
-      "note_kind": "inference"
+      "note_kind": "inference",
+      "summary_vi": "Biết phần quà cuối trước khi quyết định hy sinh tướng.",
+      "summary": "Know the final reward before committing champion sacrifices.",
+      "action_vi": "Chỉ nộp tướng định hy sinh, tránh mất nhầm tướng đang cần để giữ bàn.",
+      "action": "Sacrifice only intended units, keeping those needed to stabilize."
     },
     {
       "id": "loot-trait-DA_GlitterBomb19",
@@ -224,7 +252,11 @@
       "note_vi": "Không phải mốc Hype nào cũng trả cùng loại tài nguyên. Xem mốc gần nhất cho vàng, công cụ nâng tướng hay đồ để biết phần quà đó có giải quyết được nhu cầu bàn hiện tại không, thay vì chỉ nhìn tổng điểm.",
       "note": "Hype milestones grant different resource types. Check whether the nearest reward supplies gold, upgrade tools or items that address the current board need rather than judging progress by total points alone.",
       "value_added": "Bảng thưởng theo Hype giúp biết lợi ích thực tế của mốc sắp đạt.",
-      "note_kind": "inference"
+      "note_kind": "inference",
+      "summary_vi": "Mốc Hype gần nhất cho vàng, đồ hay công cụ nâng tướng?",
+      "summary": "Does the next Hype milestone grant gold, items or upgrade tools?",
+      "action_vi": "Xem quà mốc gần nhất có giải quyết được nhu cầu của bàn không.",
+      "action": "Check whether the nearest milestone solves a current board need."
     },
     {
       "id": "loot-trait-DA_MissFortune19_UniqueTrait",
@@ -246,7 +278,11 @@
       "note_vi": "Đọc phần quà ở điểm cao kế tiếp để biết bạn đang chờ vàng, đồ hay công cụ nâng tướng. Đừng tính một phần thưởng ở mốc xa như sức mạnh đã có để trì hoãn nâng bàn hiện tại.",
       "note": "Read the next high-score reward to identify whether you are waiting for gold, items or upgrade tools. Do not count a distant milestone as current strength and delay necessary upgrades.",
       "value_added": "Các mốc điểm không tự cho biết loại quà sẽ nhận.",
-      "note_kind": "inference"
+      "note_kind": "inference",
+      "summary_vi": "Tra quà ở điểm cao kế tiếp, tránh chờ phần thưởng còn quá xa.",
+      "summary": "Check the next high-score prize instead of relying on a distant payout.",
+      "action_vi": "Đừng hoãn nâng bàn vì kỳ vọng phần quà ở mốc điểm còn xa.",
+      "action": "Do not delay upgrades for a distant score milestone."
     },
     {
       "id": "loot-augment-DA_Oceansong19_EconAugment",
@@ -268,7 +304,11 @@
       "note_vi": "Bảng thưởng thường và bảng thưởng đặc biệt thay đổi theo Stage. Đối chiếu đúng bảng đang được áp dụng; không cộng xác suất của hai bảng lại hoặc coi gói đặc biệt là quà chắc chắn mỗi giao tranh.",
       "note": "Normal and special reward tables change by stage. Use the applicable table; do not add probabilities across the two tables or treat a special package as guaranteed after every combat.",
       "value_added": "Các nhóm thưởng theo thời điểm giúp tránh đánh giá quá cao lợi tức của lõi.",
-      "note_kind": "inference"
+      "note_kind": "inference",
+      "summary_vi": "Tách thưởng thường, thưởng đặc biệt và thời điểm áp dụng.",
+      "summary": "Separate normal and special reward pools by stage.",
+      "action_vi": "Không cộng xác suất quà thường với quà đặc biệt; tra đúng Stage.",
+      "action": "Keep normal and special odds separate; use the correct stage."
     },
     {
       "id": "loot-augment-DA_SlightlyMagicRoll",
@@ -290,7 +330,11 @@
       "note_vi": "Các mặt xúc xắc cho tài nguyên khác nhau: lượt roll, vàng, đồ, tướng hoặc ấn. Nếu bàn đang cần một loại tài nguyên cụ thể để ổn định, hãy tính cả khả năng ra nhánh không đáp ứng nhu cầu đó trước khi chọn.",
       "note": "Die outcomes grant different resources: rerolls, gold, items, champions or an emblem. If stabilizing requires one specific resource, account for the chance of receiving something else before selecting it.",
       "value_added": "Tooltip không liệt kê các kết quả; giúp đánh giá độ phù hợp của rủi ro.",
-      "note_kind": "inference"
+      "note_kind": "inference",
+      "summary_vi": "Xem các mặt xúc xắc có đáp ứng nhu cầu bàn hiện tại không.",
+      "summary": "See whether the die outcomes meet your current board needs.",
+      "action_vi": "Nếu chỉ một loại tài nguyên cứu được bàn, tính cả rủi ro ra mặt khác.",
+      "action": "If only one resource can stabilize the board, account for other die outcomes."
     },
     {
       "id": "loot-augment-DA_TraitLadder",
@@ -312,7 +356,11 @@
       "note_vi": "Xem phần thưởng của mốc tiếp theo rồi mới quyết định thêm hệ. Không làm yếu bàn chỉ để tăng số hệ nếu phần quà kế tiếp không bù được sức mạnh đã bỏ; đặc biệt khi phải thay một tướng đã nâng cấp bằng tướng yếu.",
       "note": "Check the next milestone reward before adding traits. Do not weaken the board just to increase the count when the next reward does not compensate, especially if doing so replaces an upgraded unit with a weaker one.",
       "value_added": "Mốc thưởng cụ thể giúp quyết định có đáng đổi sức mạnh để kích thêm hệ.",
-      "note_kind": "inference"
+      "note_kind": "inference",
+      "summary_vi": "So quà mốc tiếp theo với sức mạnh phải đổi để thêm hệ.",
+      "summary": "Compare the next prize with the board strength sacrificed for another trait.",
+      "action_vi": "Đừng đổi tướng mạnh lấy thêm hệ nếu quà mốc sau không bù được.",
+      "action": "Do not sacrifice board strength for a trait if the next reward cannot compensate."
     },
     {
       "id": "loot-trait-DA_TrueDamage19",
@@ -337,7 +385,11 @@
       "note_vi": "Đối chiếu Hào Nhoáng đang có với mốc kế tiếp và các gói quà ở hai mốc trước khi chọn lấy quà hay tiếp tục tích. Khi máu không cho phép chờ thêm, không mặc định mốc lớn hơn là lựa chọn tốt hơn.",
       "note": "Compare current Bling with the next threshold and both reward pools before cashing out or continuing. If health does not allow more waiting, a larger threshold is not automatically the better choice.",
       "value_added": "Các gói theo ngưỡng giúp ra quyết định lấy quà hay tiếp tục tích.",
-      "note_kind": "inference"
+      "note_kind": "inference",
+      "summary_vi": "So quà hai mốc trước khi chọn nổ hũ hoặc tích tiếp.",
+      "summary": "Compare milestone rewards before cashing out or continuing.",
+      "action_vi": "So quà mốc hiện tại và mốc kế tiếp; cân nhắc máu trước khi tích tiếp.",
+      "action": "Compare current and next rewards; consider health before continuing."
     },
     {
       "id": "loot-augment-DA_Warpath",
@@ -359,7 +411,11 @@
       "note_vi": "Phân biệt tướng nhận ngay với rương chỉ nhận sau khi hoàn thành yêu cầu gây sát thương người chơi. Xem rương cuối để đánh giá giá trị phần thưởng, nhưng không tính nó là đồ và tướng đã sẵn sàng cứu bàn từ lúc chọn lõi.",
       "note": "Separate the immediate champion from the chest gated behind player damage. Inspect the final package for its value, but do not count it as items and champions ready to stabilize the board when choosing the augment.",
       "value_added": "Nội dung rương cuối bị ẩn sau mô tả khái quát.",
-      "note_kind": "inference"
+      "note_kind": "inference",
+      "summary_vi": "Tướng nhận ngay và rương cuối nhiệm vụ có giá trị ở hai thời điểm.",
+      "summary": "The immediate champion and completion chest help at different times.",
+      "action_vi": "Tách quà nhận ngay với rương cuối, tránh tính sức mạnh chưa nhận được.",
+      "action": "Separate immediate rewards from the final chest; do not count unearned strength."
     }
   ],
   "selection_policy": {

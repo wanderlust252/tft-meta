@@ -57,3 +57,5 @@ Hướng dẫn riêng cho `web/` (tách khỏi `AGENTS.md` gốc để tránh t�
 - Khi rà soát, kiểm tra trùng lặp cả với mẹo DataTFT. Không cố giữ số lượng mẹo cũ hoặc phủ đủ mọi thực thể: chỉ thêm khi có giá trị mới có thể giải thích được.
 
 - Các phiên bản cùng một họ lõi (Cheat Code, Booster Pack, Reunion Show…) phải nằm trong một thẻ mẹo; so sánh bậc, vòng và quà trong chi tiết. Không tách thẻ chỉ vì khác bậc hoặc hậu tố +/++.
+
+- Thẻ add-on chỉ hiện tên, tóm tắt ngắn và link “Xem chi tiết” tới `#tips/<id>`. Bảng so sánh, quà và bộ chọn phiên bản/mốc nằm trong trang bài viết riêng. Giữ tìm kiếm khi quay lại, hỗ trợ mở link trực tiếp và Back/Forward.

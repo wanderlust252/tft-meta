@@ -52,6 +52,7 @@ async function setLang(next){
 async function loadData(){
   const t0 = performance.now();
   activePage = pageFromHash();
+  activeTipSlug = activePage === "tips" ? tipSlugFromHash() : null;
   activeExperimentSlug = activePage === "experiment" ? experimentSlugFromHash() : null;
   syncLangUI();
   if(lang === "vi") await ensureViData();
@@ -97,7 +98,7 @@ window.addEventListener("hashchange", ()=>{
 });
 window.addEventListener("popstate", ()=>{
   const targetPage = pageFromHash();
-  if(targetPage !== activePage) setPage(targetPage, { fromHash: true });
+  if(targetPage !== activePage || (targetPage === "tips" && tipSlugFromHash() !== activeTipSlug) || (targetPage === "experiment" && experimentSlugFromHash() !== activeExperimentSlug)) setPage(targetPage, { fromHash: true });
   const deepSlug = compSlugFromUrl();
   if(deepSlug){
     const targetComp = ALL_COMPS.find(c => c.slug === deepSlug);
