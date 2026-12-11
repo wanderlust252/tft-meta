@@ -321,13 +321,14 @@ function renderCompModal(slug){
 
     ${(c.max_cap && c.max_cap.length) ? `
       <div>
-        <div class="sec-h">${esc(tUI("maxCapUpgrades"))}</div>
+        <div class="sec-h">${esc(tUI("flexUnits"))}</div>
+        <div class="muted" style="margin-bottom:8px">${esc(tUI("flexUnitsNote"))}</div>
         <div class="chips">${c.max_cap.map(mc => `
           <span class="up-chip" style="border-left:3px solid var(--c${mc.cost || 1})">
             ${(mc.predecessors && mc.predecessors.length) ? `
               <span class="up-prev">${mc.predecessors.map(p => `${p.icon?`<img src="${esc(p.icon)}" alt="">`:""}<span>${esc(tEnt("champions", p.name))}</span>`).join(" / ")}</span>
               <span class="up-arrow">${ICO.chev}</span>
-            ` : `<span class="up-plus">${esc(tUI("maxCapAdd"))}</span>`}
+            ` : `<span class="up-plus">${esc(tUI("flexUnitOption"))}</span>`}
             ${renderUpgradeUnitInner(mc)}
           </span>`).join("")}
         </div>

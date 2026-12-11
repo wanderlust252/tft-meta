@@ -154,6 +154,8 @@ def scrape_tftacademy(timeout: int = 20) -> Dict[str, Any]:
             return parsed
 
         level_up_units = _parse_upgrade_slots(g.get("levelUpUnits"))
+        # TFTAcademy labels this API field "Flex Units" in the UI.
+        # Preserve its source key; these options are not necessarily upgrades.
         max_cap = _parse_upgrade_slots(g.get("maxCap"))
 
         alt_builds = []

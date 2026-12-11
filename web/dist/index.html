@@ -1038,8 +1038,9 @@ const I18N = {
     earlyOpener: "Early Opener (Stage 2–3)",
     levelUpAdd: "Level Up Additions (Lv 8 / 9 / 10)",
     levelTag: lv => lv ? `Lv ${lv}` : "Flex",
-    maxCapUpgrades: "Max Cap & Late-Game Upgrades",
-    maxCapAdd: "+ Add",
+    flexUnits: "Flex Units",
+    flexUnitsNote: "Flexible unit options; not necessarily late-game upgrades.",
+    flexUnitOption: "Option",
     altBuilds: "Alt / Artifact Builds",
     augments: "Augments & Priority",
     augNotes: "Augment & Flex Notes",
@@ -1138,8 +1139,9 @@ const I18N = {
     earlyOpener: "Khung đầu trận (Stage 2–3)",
     levelUpAdd: "Bổ sung tướng khi lên cấp (Cấp 8 / 9 / 10)",
     levelTag: lv => lv ? `Cấp ${lv}` : "Linh hoạt",
-    maxCapUpgrades: "Nâng Cap cuối trận (Thay tướng)",
-    maxCapAdd: "+ Kẹp",
+    flexUnits: "Tướng linh hoạt (Flex Units)",
+    flexUnitsNote: "Các lựa chọn tướng linh hoạt, không mặc định là nâng cấp cuối trận.",
+    flexUnitOption: "Tùy chọn",
     altBuilds: "Trang bị thay thế / Tạo Tác",
     augments: "Lõi nâng cấp & Thứ tự ưu tiên",
     augNotes: "Ghi chú Lõi & Xoay bài",
@@ -3321,13 +3323,14 @@ function renderCompModal(slug){
 
     ${(c.max_cap && c.max_cap.length) ? `
       <div>
-        <div class="sec-h">${esc(tUI("maxCapUpgrades"))}</div>
+        <div class="sec-h">${esc(tUI("flexUnits"))}</div>
+        <div class="muted" style="margin-bottom:8px">${esc(tUI("flexUnitsNote"))}</div>
         <div class="chips">${c.max_cap.map(mc => `
           <span class="up-chip" style="border-left:3px solid var(--c${mc.cost || 1})">
             ${(mc.predecessors && mc.predecessors.length) ? `
               <span class="up-prev">${mc.predecessors.map(p => `${p.icon?`<img src="${esc(p.icon)}" alt="">`:""}<span>${esc(tEnt("champions", p.name))}</span>`).join(" / ")}</span>
               <span class="up-arrow">${ICO.chev}</span>
-            ` : `<span class="up-plus">${esc(tUI("maxCapAdd"))}</span>`}
+            ` : `<span class="up-plus">${esc(tUI("flexUnitOption"))}</span>`}
             ${renderUpgradeUnitInner(mc)}
           </span>`).join("")}
         </div>
