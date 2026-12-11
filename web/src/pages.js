@@ -122,7 +122,7 @@ function setPage(page, opts){
   const nextTipSlug = next === "tips" ? ((opts && "slug" in opts) ? opts.slug : (opts?.fromHash ? tipSlugFromHash() : null)) : null;
   if(activePage === "tips" && !activeTipSlug) tipsListQuery = query;
   const changed = activePage !== next || activeExperimentSlug !== nextExpSlug || activeTipSlug !== nextTipSlug;
-  if(activeTipSlug !== nextTipSlug){ addonVersionIndex = 0; addonRewardIndex = 0; addonSequenceProgress = 0; addonCodeIndex = 0; }
+  if(activeTipSlug !== nextTipSlug){ addonVersionIndex = 0; addonRewardIndex = 0; }
   activeTipSlug = nextTipSlug;
   activePage = next;
   activeExperimentSlug = nextExpSlug;
@@ -508,7 +508,6 @@ function renderAddonTipCardHtml(t){
 function setAddonArticleView(kind,index){
   if(kind === "version"){addonVersionIndex=index;if(activeTipSlug!=="cheat-code")addonRewardIndex=0;}
   else addonRewardIndex=index;
-  addonSequenceProgress=0;addonCodeIndex=0;
   renderAddonInteractive();
 }
 function renderAddonArticle(){
@@ -547,7 +546,8 @@ function addonVersionCards(t){
   return `<div class="addon-version-picker" role="group" aria-label="${vi?"Phiên bản":"Version"}">${t.versions.map((v,i)=>{
     const c=v.catalog || {},icon=addonIcon(c.name,c.id),gold=c.description?.match(/(?:Gain|gain) (\d+) gold/),guarantee=c.description?.match(/at least one (\d+)-cost/i);
     const rarity=({Silver:vi?'Bạc':'Silver',Gold:vi?'Vàng':'Gold',Prismatic:vi?'Kim cương':'Prismatic'})[c.rarity] || c.rarity;
-    return `<button class="addon-version ${i===addonVersionIndex?'active':''} rarity-${esc(c.rarity)}" data-version="${i}" aria-pressed="${i===addonVersionIndex}" onclick="setAddonArticleView('version',${i})"><span class="addon-version-art">${icon?`<img src="${esc(icon)}" alt="">`:addonGlyph('gift')}</span><b>${esc(c.name)}</b><span>${esc(rarity)} · ${esc((c.rounds || []).join(' / '))}</span><span class="addon-metrics">${gold?`<strong>${addonGlyph('gold')}${gold[1]}</strong>`:""}${guarantee?`<strong>${addonGlyph('unit')}${guarantee[1]}G ✓</strong>`:""}</span><span class="addon-selected">${addonGlyph('check')}</span></button>`;
+    const readOnly=t.ref==='cheat-code';
+    return `<${readOnly?'div':'button'} class="addon-version ${readOnly?'addon-version-static ':''}${i===addonVersionIndex?'active':''} rarity-${esc(c.rarity)}" data-version="${i}" ${readOnly?'':`aria-pressed="${i===addonVersionIndex}" onclick="setAddonArticleView('version',${i})"`}><span class="addon-version-art">${icon?`<img src="${esc(icon)}" alt="">`:addonGlyph('gift')}</span><b>${esc(c.name)}</b><span>${esc(rarity)} · ${esc((c.rounds || []).join(' / '))}</span><span class="addon-metrics">${gold?`<strong>${addonGlyph('gold')}${gold[1]}</strong>`:""}${guarantee?`<strong>${addonGlyph('unit')}${guarantee[1]}G ✓</strong>`:""}</span><span class="addon-selected">${readOnly?'':addonGlyph('check')}</span></${readOnly?'div':'button'}>`;
   }).join('')}</div>`;
 }
 function renderAddonArticleBody(){
@@ -559,6 +559,7 @@ function renderAddonArticleBody(){
 function renderAddonInteractive(){
   const host=$("#addonInteractive"),t=buildAddonTips().find(t=>t.id===activeTipSlug),vi=lang==="vi";
   if(!host || !t)return;
+  if(t.ref==='cheat-code'){host.innerHTML=addonCheatReadOnly(t);return;}
   document.querySelectorAll('.addon-version').forEach(b=>{const active=Number(b.dataset.version)===addonVersionIndex;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));});
   const version=t.versions?.[addonVersionIndex],entity=version?version.entity:t.entity;
   if(version && !version.show_rewards){host.innerHTML=`<div class="addon-data-pending">${addonGlyph('info')}<span>${vi?'Bảng thưởng đang chờ xác minh':'Reward table awaiting verification'}</span></div>`;return;}
@@ -568,18 +569,14 @@ function renderAddonInteractive(){
   const i=Math.max(0,Math.min(addonRewardIndex,choices.length-1));
   const table=cheat?tables.find(v=>v.api_name?.match(/Stage(\d+)/)?.[1]===stages[i].stage.match(/\d+/)?.[0]):tables[i];
   const title=cheat?stages[i].stage:addonMilestoneName(table || {});
-  host.innerHTML=`<section class="addon-playground"><div class="addon-section-label">${addonGlyph('gift')}<h2>${vi?'Chọn mốc · xem quà':'Pick a milestone · see rewards'}</h2></div>${choices.length>1?`<div class="addon-milestones" role="group" aria-label="${vi?'Mốc thưởng':'Reward milestone'}">${choices.map((v,n)=>`<button class="addon-milestone ${n===i?'active':''}" aria-pressed="${n===i}" onclick="setAddonArticleView('reward',${n})"><span>${cheat?addonGlyph('xp'):addonGlyph('gift')}</span><b>${esc(cheat?v.stage:addonMilestoneName(v))}</b></button>`).join('')}</div>`:''}<div class="addon-reward-heading"><h3>${esc(title)}</h3><span>${table?.outcomes?.length || 0} ${vi?'kịch bản':'outcomes'}</span></div><div class="addon-visual-outcomes" aria-live="polite">${(table?.outcomes || []).map(o=>`<div class="addon-visual-outcome"><span class="addon-chance">${esc(o.probability_pct || '—')}</span>${addonOutcomeVisual(o)}</div>`).join('')}</div>${cheat?`<div class="addon-cheat-peek">${t.versions.filter(v=>v!==version).map(v=>{const reward=v.entity?.tables?.find(tb=>tb.api_name?.match(/Stage(\d+)/)?.[1]===stages[i].stage.match(/\d+/)?.[0]);return `<div><b>${esc(v.catalog?.name)}</b>${(reward?.outcomes || []).map(addonOutcomeVisual).join('')}</div>`;}).join('')}</div><div class="addon-section-label">${addonGlyph('roll')}<h2>${vi?'Thử chuỗi thao tác':'Try the sequence'}</h2></div><div id="addonSequenceTrack"></div>`:''}</section>`;
-  if(cheat)renderAddonSequence();
+  host.innerHTML=`<section class="addon-playground"><div class="addon-section-label">${addonGlyph('gift')}<h2>${vi?'Chọn mốc · xem quà':'Pick a milestone · see rewards'}</h2></div>${choices.length>1?`<div class="addon-milestones" role="group" aria-label="${vi?'Mốc thưởng':'Reward milestone'}">${choices.map((v,n)=>`<button class="addon-milestone ${n===i?'active':''}" aria-pressed="${n===i}" onclick="setAddonArticleView('reward',${n})"><span>${cheat?addonGlyph('xp'):addonGlyph('gift')}</span><b>${esc(cheat?v.stage:addonMilestoneName(v))}</b></button>`).join('')}</div>`:''}<div class="addon-reward-heading"><h3>${esc(title)}</h3><span>${table?.outcomes?.length || 0} ${vi?'kịch bản':'outcomes'}</span></div><div class="addon-visual-outcomes" aria-live="polite">${(table?.outcomes || []).map(o=>`<div class="addon-visual-outcome"><span class="addon-chance">${esc(o.probability_pct || '—')}</span>${addonOutcomeVisual(o)}</div>`).join('')}</div></section>`;
 }
-function markAddonSequence(step){
-  addonSequenceProgress=step===addonSequenceProgress?step+1:0;
-  renderAddonSequence();
-}
-function selectAddonCode(index){ addonCodeIndex=index;addonSequenceProgress=0;renderAddonSequence(); }
-function renderAddonSequence(){
-  const host=$("#addonSequenceTrack"),stage=POS_DATA.mechanics_addon?.cheat_codes?.stages?.[addonRewardIndex],vi=lang==='vi';
-  if(!host || !stage)return;
-  const labels={Buy:vi?'Mua':'Buy',Sell:vi?'Bán':'Sell',XP:'XP',Roll:'Roll'},icons={Buy:'buy',Sell:'sell',XP:'xp',Roll:'roll'};
-  const index=Math.min(addonCodeIndex,stage.codes.length-1),code=stage.codes[index];
-  host.innerHTML=`${stage.codes.length>1?`<div class="addon-tabs" role="group" aria-label="${vi?'Mẫu chuỗi':'Code pattern'}">${stage.codes.map((c,i)=>`<button class="pill ${i===index?'active':''}" aria-pressed="${i===index}" onclick="selectAddonCode(${i})">${vi?'Chuỗi':'Code'} ${i+1} · ${esc(c.odds_pct)}</button>`).join('')}</div>`:''}<div class="addon-code-path"><div class="addon-step-chain">${code.steps.map((step,i)=>`<button class="addon-step ${i<addonSequenceProgress?'done':''} ${i===addonSequenceProgress?'next':''}" onclick="markAddonSequence(${i})" aria-label="${i+1}. ${esc(labels[step])}" title="${esc(labels[step])}">${addonGlyph(i<addonSequenceProgress?'check':icons[step])}<span>${esc(labels[step])}</span><small>${i+1}</small></button>`).join('')}</div><div class="addon-sequence-status">${addonSequenceProgress===code.steps.length?`${addonGlyph('check')}${vi?'Hoàn tất':'Complete'}`:`${addonSequenceProgress} / ${code.steps.length}`}<button onclick="addonSequenceProgress=0;renderAddonSequence()">↺ ${vi?'Thử lại':'Reset'}</button></div></div><p class="addon-simulation-note">${vi?'Bấm lần lượt để thử chuỗi · thao tác sai sẽ reset':'Tap in order to practice · a wrong step resets progress'}</p>`;
+function addonCheatReadOnly(t){
+  const vi=lang==='vi',stages=POS_DATA.mechanics_addon?.cheat_codes?.stages || [];
+  const labels={Buy:vi?'Mua tướng':'Buy champion',Sell:vi?'Bán tướng':'Sell champion',XP:vi?'Mua XP':'Buy XP',Roll:vi?'Đổi cửa hàng':'Refresh shop'},icons={Buy:'buy',Sell:'sell',XP:'xp',Roll:'roll'};
+  return stages.map(stage=>`<section class="addon-cheat-stage"><div class="addon-section-label">${addonGlyph('xp')}<h2>${esc(stage.stage)}</h2></div><div class="addon-cheat-reward-grid">${t.versions.map(v=>{
+    const table=v.entity?.tables?.find(tb=>tb.api_name?.match(/Stage(\d+)/)?.[1]===stage.stage.match(/\d+/)?.[0]);
+    const icon=addonIcon(v.catalog?.name,v.catalog?.id);
+    return `<div class="addon-cheat-reward"><div class="addon-cheat-tier">${icon?`<img src="${esc(icon)}" alt="">`:''}<b>${esc(v.catalog?.name)}</b></div>${(table?.outcomes || []).map(addonOutcomeVisual).join('')}</div>`;
+  }).join('')}</div><div class="addon-read-sequences">${stage.codes.map((code,n)=>`<div class="addon-read-sequence"><div class="addon-sequence-label"><b>${vi?'Chuỗi':'Sequence'} ${n+1}</b><span class="addon-chance">${esc(code.odds_pct)}</span></div><ol class="addon-read-steps">${code.steps.map((step,i)=>`<li><small>${i+1}</small>${addonGlyph(icons[step])}<span>${esc(labels[step] || step)}</span></li>`).join('')}</ol></div>`).join('')}</div></section>`).join('');
 }

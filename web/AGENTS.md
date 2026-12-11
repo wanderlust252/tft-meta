@@ -63,3 +63,5 @@ Hướng dẫn riêng cho `web/` (tách khỏi `AGENTS.md` gốc để tránh t�
 - Trang mẹo ưu tiên ảnh đại diện thật từ manifest, ô thưởng có ảnh/số lượng, bộ chọn phiên bản/mốc và thông tin ngắn. Dùng SVG biểu tượng cho vàng/XP/pool ngẫu nhiên, không lấy ảnh một tướng cụ thể đại diện phần quà ngẫu nhiên.
 - Nội dung giải thích dài đặt trong phần mở rộng. Khi đổi mốc/phiên bản, chỉ cập nhật `#addonInteractive`; giữ nguyên hero và bộ chọn ảnh. Motion nhẹ, hỗ trợ `prefers-reduced-motion`.
 - Ảnh add-on phải được export và kiểm tra cùng asset gate; không chỉ bổ sung đường dẫn vào JSON mà quên copy ảnh.
+
+- Trang blog là tài liệu đọc nhanh: không thêm mini-game, luyện thao tác hoặc bấm hoàn thành từng bước. Cheat Code hiện sẵn mọi chuỗi theo Stage, dùng nhãn đầy đủ “Mua tướng / Mua XP / Đổi cửa hàng / Bán tướng”; icon chỉ hỗ trợ, không thay tên thao tác.
