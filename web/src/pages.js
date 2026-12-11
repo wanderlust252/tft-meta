@@ -435,7 +435,7 @@ function normalizeTipSearch(value){
 }
 function buildAddonTips(){
   const d = POS_DATA.mechanics_addon || {};
-  return (d.tips || []).map(t=>{
+  return (d.tips || []).filter(t=>t.value_added && t.note_vi && t.note).map(t=>{
     const e = t.kind === "trait" ? (d.traits || []).find(v=>v.id===t.ref)
       : t.kind === "unlock" ? (d.unlocks || []).find(v=>v.champion===t.ref)
       : (d[{quest:"quests",selector:"selectors",loot:"loot"}[t.kind]] || {})[t.ref];
@@ -454,7 +454,15 @@ function addonName(item){
   return names[item.name] || (match ? `Tướng ${match[2]} vàng ${match[1]==="Unique"?"không trùng":"ngẫu nhiên"}` : item.name);
 }
 function addonOutcome(o){
-  return o.items?.length ? o.items.map(i=>`${i.quantity ?? 1} × ${addonName(i)}${i.stars?` (${i.stars}★)`:""}`).join(" + ") : o.summary;
+  return o.items?.length ? o.items.map(i=>{
+    // The feed mixes copy counts with already-upgraded pools. Do not present
+    // these as a verified count of completed 2/3-star units.
+    if(i.stars > 1){
+      const base = {...i, name:i.name.replace(/\s+\d+-star/g, "").replace(/\s*\(\d+★\)/g, "")};
+      return `${addonName(base)} (${i.stars}★; ${lang === "vi" ? "số lượng chưa xác minh" : "quantity unverified"})`;
+    }
+    return `${i.quantity ?? 1} × ${addonName(i)}`;
+  }).join(" + ") : o.summary;
 }
 function addonRewardText(e){return (e?.tables || []).flatMap(t=>(t.outcomes || []).map(addonOutcome)).join(" ");}
 function addonRewardHtml(e){
@@ -473,12 +481,12 @@ function renderAddonTipCardHtml(t){
     body=p(vi?t.note_vi:t.note);
     extra=(d.cheat_codes?.stages || []).map(s=>`<section class="addon-reward"><h4>${esc(s.stage)}</h4><ul>${(s.codes || []).map(c=>`<li>${esc(vi?c.sequence_vi:c.sequence_en)} · ${esc(c.odds_pct || "—")}</li>`).join("")}</ul></section>`).join("");
   }else if(t.kind==="loot"){
-    body=p(vi?t.description_vi || t.description:t.description);
+    const note = vi ? t.note_vi : t.note;
+    body=p(`${vi ? "Suy luận chiến thuật" : "Tactical inference"}: ${note}`);
     if(t.catalog?.rounds?.length)body+=p(`${vi?"Vòng xuất hiện":"Available rounds"}: ${t.catalog.rounds.join(", ")}`);
     const marks=(e?.tables || []).flatMap(a=>(a.facts || []).filter(f=>f.row==="CashoutBreakpoints").map(f=>f.value));
-    if(e?.tables?.[0]?.outcomes?.[0]) body+=p(`${vi?"Một gói quà có thể nhận":"One possible reward"}: ${addonOutcome(e.tables[0].outcomes[0])}`);
-    body+=p(marks.length?`${vi?"Các mốc đổi thưởng":"Cashout thresholds"}: ${marks.join(" / ")}`:`${vi?"Số bảng thưởng":"Reward tables"}: ${e?.tables?.length || 0}`);
-    extra=addonRewardHtml(e);
+    if(marks.length)body+=p(`${vi?"Các mốc đổi thưởng":"Cashout thresholds"}: ${marks.join(" / ")}`);
+    extra=p(`${vi ? "Mô tả trong dữ liệu" : "Catalog description"}: ${vi ? t.description_vi || t.description : t.description}`)+addonRewardHtml(e);
   }else if(t.kind==="unlock"){
     body=p(e?.condition)+p(`${vi?"Cấp tối thiểu":"Minimum level"}: ${e?.min_level ?? "—"} · ${vi?"Giá":"Cost"}: ${e?.cost ?? "—"}G`);
   }else if(t.kind==="quest"){

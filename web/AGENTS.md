@@ -45,3 +45,13 @@ Hướng dẫn riêng cho `web/` (tách khỏi `AGENTS.md` gốc để tránh t�
   - Khi đổi trạng thái trong modal (vd: lật bàn cờ, đổi tab nhỏ), chỉ cập nhật đúng vùng DOM và nút bấm liên quan — tuyệt đối không thay toàn bộ `$("#modal").innerHTML`.
 - **Di chuyển DOM node thay vì vẽ lại khi đảo/sắp xếp `<img>`:** Dùng `parent.append(...nodes)` (như `toggleCompMirror`) để trình duyệt giữ nguyên thẻ `<img>` đang có, không hủy và decode lại ảnh.
 - **Tách animation mở màn khỏi thao tác lọc:** Chỉ chạy `cardIn` ở lần tải đầu tiên (giữ `#grid.no-anim` cho các lần lọc/đổi ngôn ngữ/reload sau) để tránh danh sách nháy từ `opacity: 0`.
+
+
+## 6. Add-on “Mẹo Nói Chung”: biên tập theo giá trị ra quyết định
+- `data/addon_tips.json` là nội dung tự biên soạn theo yêu cầu người dùng, tách khỏi mẹo cào DataTFT. Không sinh hàng loạt một mẹo cho mỗi tộc, tướng, lõi hoặc bảng loot.
+- Agent phải tự đánh giá từng ứng viên: người đọc biết thêm điều gì ngoài tooltip, và thông tin đó thay đổi lựa chọn/thao tác/căn mốc nào? Mỗi mẹo giữ lại phải có `value_added` cùng nội dung `note_vi`/`note` cụ thể.
+- Bỏ mẹo chỉ chép mô tả, mốc kích hệ, điều kiện mở tướng, quà khởi đầu đã rõ hoặc “nhận mảnh ngẫu nhiên”. Ví dụ Caretaker’s Favor không cần một mẹo chỉ lặp lại phần quà của lõi.
+- Giữ các cơ cấu thưởng ẩn giúp so kịch bản (Booster Pack), mốc nổ hũ (True Damage), quy tắc thao tác dễ sai (Cheat Code), hoặc tương tác đã kiểm chứng tạo khác biệt khi chơi. Mở đầu bằng ý nghĩa thực chiến; mô tả gốc/bảng thưởng làm bằng chứng trong chi tiết.
+- Không coi danh sách đồ khuyên dùng là bảng quà. Không xuất xác suất từ bảng có tổng bất hợp lý hoặc không rõ các nhánh độc lập/điều kiện. Ghi các ứng viên chưa đủ bằng chứng trong `deferred`, không tự sửa tỷ lệ cho khớp 100%.
+- Phân biệt dữ kiện với suy luận chiến thuật. Thông số tiếp tục đọc động từ nguồn chung; không chép số cân bằng vào lời khuyên tĩnh. Các gói tướng nâng sao chưa rõ cách đếm không được dùng tính số tướng hoặc tổng vàng thực nhận.
+- Khi rà soát, kiểm tra trùng lặp cả với mẹo DataTFT. Không cố giữ số lượng mẹo cũ hoặc phủ đủ mọi thực thể: chỉ thêm khi có giá trị mới có thể giải thích được.

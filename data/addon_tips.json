@@ -18,453 +18,15 @@
         "augment"
       ],
       "note_vi": "Thực hiện các bước đúng thứ tự. Thao tác sai sẽ đưa chuỗi về bước đầu, nhưng các thao tác gần nhất vẫn được tính nếu khớp phần đầu chuỗi. Khi đạt cấp 10, bước mua XP được tự động bỏ qua.",
-      "note": "Follow the steps in order. A wrong action resets the sequence, but recent actions still count when they match its beginning. At level 10, Buy XP steps are skipped automatically."
-    },
-    {
-      "id": "loot-augment-DA_CaretakersFavor",
-      "kind": "loot",
-      "ref": "augment:DA_CaretakersFavor",
-      "title_vi": "Caretaker's Favor — mốc thưởng & các gói quà",
-      "title": "Caretaker's Favor — reward milestones & loot outcomes",
-      "keywords": [
-        "Caretaker's Favor",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "augment"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-augment-DA_WovenMagic",
-      "kind": "loot",
-      "ref": "augment:DA_WovenMagic",
-      "title_vi": "Woven Magic — mốc thưởng & các gói quà",
-      "title": "Woven Magic — reward milestones & loot outcomes",
-      "keywords": [
-        "Woven Magic",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "augment"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-augment-DA_CookingPot",
-      "kind": "loot",
-      "ref": "augment:DA_CookingPot",
-      "title_vi": "Cooking Pot — mốc thưởng & các gói quà",
-      "title": "Cooking Pot — reward milestones & loot outcomes",
-      "keywords": [
-        "Cooking Pot",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "augment"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-champion-DA_Nunu19",
-      "kind": "loot",
-      "ref": "champion:DA_Nunu19",
-      "title_vi": "Nunu & Willump — mốc thưởng & các gói quà",
-      "title": "Nunu & Willump — reward milestones & loot outcomes",
-      "keywords": [
-        "Nunu & Willump",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-item-DA_ThiefsGlovesRadiant",
-      "kind": "loot",
-      "ref": "item:DA_ThiefsGlovesRadiant",
-      "title_vi": "Radiant Thief's Gloves — mốc thưởng & các gói quà",
-      "title": "Radiant Thief's Gloves — reward milestones & loot outcomes",
-      "keywords": [
-        "Radiant Thief's Gloves",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "item"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-champion-DA_Nidalee19",
-      "kind": "loot",
-      "ref": "champion:DA_Nidalee19",
-      "title_vi": "Nidalee — mốc thưởng & các gói quà",
-      "title": "Nidalee — reward milestones & loot outcomes",
-      "keywords": [
-        "Nidalee",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-champion-DA_Renekton19",
-      "kind": "loot",
-      "ref": "champion:DA_Renekton19",
-      "title_vi": "Renekton — mốc thưởng & các gói quà",
-      "title": "Renekton — reward milestones & loot outcomes",
-      "keywords": [
-        "Renekton",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-champion-DA_TwistedFate19",
-      "kind": "loot",
-      "ref": "champion:DA_TwistedFate19",
-      "title_vi": "Twisted Fate — mốc thưởng & các gói quà",
-      "title": "Twisted Fate — reward milestones & loot outcomes",
-      "keywords": [
-        "Twisted Fate",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-champion-DA_Vladimir19",
-      "kind": "loot",
-      "ref": "champion:DA_Vladimir19",
-      "title_vi": "Vladimir — mốc thưởng & các gói quà",
-      "title": "Vladimir — reward milestones & loot outcomes",
-      "keywords": [
-        "Vladimir",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-augment-DA_19_HeartsteelPrismaticTour",
-      "kind": "loot",
-      "ref": "augment:DA_19_HeartsteelPrismaticTour",
-      "title_vi": "Heartsteel Prismatic Tour — mốc thưởng & các gói quà",
-      "title": "Heartsteel Prismatic Tour — reward milestones & loot outcomes",
-      "keywords": [
-        "Heartsteel Prismatic Tour",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "augment"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-augment-DA_19_HeartsteelPrismaticTourPlus",
-      "kind": "loot",
-      "ref": "augment:DA_19_HeartsteelPrismaticTourPlus",
-      "title_vi": "Heartsteel Prismatic Tour+ — mốc thưởng & các gói quà",
-      "title": "Heartsteel Prismatic Tour+ — reward milestones & loot outcomes",
-      "keywords": [
-        "Heartsteel Prismatic Tour+",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "augment"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-augment-DA_19_IonicSparkPrismaticTour",
-      "kind": "loot",
-      "ref": "augment:DA_19_IonicSparkPrismaticTour",
-      "title_vi": "Ionic Spark Prismatic Tour — mốc thưởng & các gói quà",
-      "title": "Ionic Spark Prismatic Tour — reward milestones & loot outcomes",
-      "keywords": [
-        "Ionic Spark Prismatic Tour",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "augment"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-augment-DA_19_IonicSparkPrismaticTourPlus",
-      "kind": "loot",
-      "ref": "augment:DA_19_IonicSparkPrismaticTourPlus",
-      "title_vi": "Ionic Spark Prismatic Tour+ — mốc thưởng & các gói quà",
-      "title": "Ionic Spark Prismatic Tour+ — reward milestones & loot outcomes",
-      "keywords": [
-        "Ionic Spark Prismatic Tour+",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "augment"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-augment-DA_19_KDAPrismaticTour",
-      "kind": "loot",
-      "ref": "augment:DA_19_KDAPrismaticTour",
-      "title_vi": "K/DA Prismatic Tour — mốc thưởng & các gói quà",
-      "title": "K/DA Prismatic Tour — reward milestones & loot outcomes",
-      "keywords": [
-        "K/DA Prismatic Tour",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "augment"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-augment-DA_19_KDAPrismaticTourPlus",
-      "kind": "loot",
-      "ref": "augment:DA_19_KDAPrismaticTourPlus",
-      "title_vi": "K/DA Prismatic Tour+ — mốc thưởng & các gói quà",
-      "title": "K/DA Prismatic Tour+ — reward milestones & loot outcomes",
-      "keywords": [
-        "K/DA Prismatic Tour+",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "augment"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-augment-DA_19_PentakillPrismaticTour",
-      "kind": "loot",
-      "ref": "augment:DA_19_PentakillPrismaticTour",
-      "title_vi": "Pentakill Prismatic Tour — mốc thưởng & các gói quà",
-      "title": "Pentakill Prismatic Tour — reward milestones & loot outcomes",
-      "keywords": [
-        "Pentakill Prismatic Tour",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "augment"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-augment-DA_19_PentakillPrismaticTourPlus",
-      "kind": "loot",
-      "ref": "augment:DA_19_PentakillPrismaticTourPlus",
-      "title_vi": "Pentakill Prismatic Tour+ — mốc thưởng & các gói quà",
-      "title": "Pentakill Prismatic Tour+ — reward milestones & loot outcomes",
-      "keywords": [
-        "Pentakill Prismatic Tour+",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "augment"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-augment-DA_19_TrueDamagePrismaticTour",
-      "kind": "loot",
-      "ref": "augment:DA_19_TrueDamagePrismaticTour",
-      "title_vi": "True Damage Prismatic Tour — mốc thưởng & các gói quà",
-      "title": "True Damage Prismatic Tour — reward milestones & loot outcomes",
-      "keywords": [
-        "True Damage Prismatic Tour",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "augment"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-augment-DA_BaronsLair",
-      "kind": "loot",
-      "ref": "augment:DA_BaronsLair",
-      "title_vi": "Baron's Lair — mốc thưởng & các gói quà",
-      "title": "Baron's Lair — reward milestones & loot outcomes",
-      "keywords": [
-        "Baron's Lair",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "augment"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-augment-DA_BigGrabBag",
-      "kind": "loot",
-      "ref": "augment:DA_BigGrabBag",
-      "title_vi": "Big Grab Bag — mốc thưởng & các gói quà",
-      "title": "Big Grab Bag — reward milestones & loot outcomes",
-      "keywords": [
-        "Big Grab Bag",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "augment"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-augment-DA_BoosterBox",
-      "kind": "loot",
-      "ref": "augment:DA_BoosterBox",
-      "title_vi": "Booster Box — mốc thưởng & các gói quà",
-      "title": "Booster Box — reward milestones & loot outcomes",
-      "keywords": [
-        "Booster Box",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "augment"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-augment-DA_BoosterPackPlusPlus",
-      "kind": "loot",
-      "ref": "augment:DA_BoosterPackPlusPlus",
-      "title_vi": "Booster Pack++ — mốc thưởng & các gói quà",
-      "title": "Booster Pack++ — reward milestones & loot outcomes",
-      "keywords": [
-        "Booster Pack++",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "augment"
-      ],
-      "note_vi": "",
-      "note": ""
+      "note": "Follow the steps in order. A wrong action resets the sequence, but recent actions still count when they match its beginning. At level 10, Buy XP steps are skipped automatically.",
+      "value_added": "Quy tắc reset và bỏ bước XP giúp tránh thao tác sai, không chỉ nhắc phần thưởng.",
+      "note_kind": "observed"
     },
     {
       "id": "loot-augment-DA_BoosterPackPlus",
       "kind": "loot",
       "ref": "augment:DA_BoosterPackPlus",
-      "title_vi": "Booster Pack+ — mốc thưởng & các gói quà",
+      "title_vi": "Booster Pack+ — gói nào có thể giúp nâng bàn hiện tại?",
       "title": "Booster Pack+ — reward milestones & loot outcomes",
       "keywords": [
         "Booster Pack+",
@@ -477,14 +39,16 @@
       "types": [
         "augment"
       ],
-      "note_vi": "",
-      "note": ""
+      "note_vi": "Các gói có thể nghiêng về nhiều tướng cùng bậc hoặc trải ra nhiều bậc giá. Đối chiếu từng kịch bản với các cặp tướng và đồ đang có; đừng khóa hướng xoay bài vào một tướng cụ thể chỉ vì gói có thể cho tướng bậc đó.",
+      "note": "Packages can concentrate on one cost tier or spread across several tiers. Compare each scenario with your pairs and items; do not commit to one named champion merely because its cost tier can appear.",
+      "value_added": "Cấu trúc gói ẩn trong mô tả ảnh hưởng khả năng nâng bàn ở giữa trận.",
+      "note_kind": "inference"
     },
     {
       "id": "loot-augment-DA_BoosterPack",
       "kind": "loot",
       "ref": "augment:DA_BoosterPack",
-      "title_vi": "Booster Pack — mốc thưởng & các gói quà",
+      "title_vi": "Booster Pack — xem kịch bản nâng bàn trước khi chọn",
       "title": "Booster Pack — reward milestones & loot outcomes",
       "keywords": [
         "Booster Pack",
@@ -497,14 +61,16 @@
       "types": [
         "augment"
       ],
-      "note_vi": "",
-      "note": ""
+      "note_vi": "Có kịch bản cho nhiều tướng rẻ và kịch bản tập trung vào tướng đắt hơn; giá trị của gói với bàn hiện tại khác nhau dù cùng mô tả lõi. Đối chiếu các gói bên dưới với những cặp tướng đang giữ: ưu tiên khả năng nâng bàn ngay, không chọn chỉ vì hy vọng trúng gói hiếm.",
+      "note": "Some packages contain more cheap champions while others concentrate value in higher-cost units. Compare the possible packages with pairs you already hold and value immediate upgrades rather than relying on a rare high roll.",
+      "value_added": "Các cấu trúc gói cụ thể giúp phân biệt giá trị lên bàn và giá trị bán lấy vàng.",
+      "note_kind": "inference"
     },
     {
       "id": "loot-augment-DA_CallToChaos",
       "kind": "loot",
       "ref": "augment:DA_CallToChaos",
-      "title_vi": "Call To Chaos — mốc thưởng & các gói quà",
+      "title_vi": "Call To Chaos — không phải gói nào cũng cứu bàn ngay",
       "title": "Call To Chaos — reward milestones & loot outcomes",
       "keywords": [
         "Call To Chaos",
@@ -517,8 +83,10 @@
       "types": [
         "augment"
       ],
-      "note_vi": "",
-      "note": ""
+      "note_vi": "Phần thưởng có thể là vàng, XP, lượt roll, đồ hoặc một quả trứng phải chờ. Khi cần mạnh ngay, hãy tính cả các nhánh không lập tức nâng được bàn; không đánh giá lõi như thể chắc chắn nhận vàng hoặc đồ dùng ngay.",
+      "note": "The reward may be gold, XP, rerolls, items or an egg that takes time to hatch. If you need immediate strength, account for outcomes that do not directly upgrade the board; do not treat gold or ready-to-use items as guaranteed.",
+      "value_added": "Các nhánh tài nguyên khác nhau ảnh hưởng rủi ro khi cần cứu máu.",
+      "note_kind": "inference"
     },
     {
       "id": "loot-augment-DA_CheatCodeGold",
@@ -539,8 +107,10 @@
       "types": [
         "augment"
       ],
-      "note_vi": "",
-      "note": ""
+      "note_vi": "Đối chiếu phần thưởng của Stage hiện tại trước khi làm chuỗi; các bậc lõi không cho cùng một gói. Căn các bước mua, bán, roll và XP theo thao tác bạn đang cần, thay vì làm rời rạc rồi phải bắt đầu lại.",
+      "note": "Check the current stage reward before entering the sequence; augment tiers do not grant the same package. Align buying, selling, rolling and XP with actions you already need instead of interrupting the sequence.",
+      "value_added": "Quà từng Stage không được liệt kê trong mô tả lõi; giúp căn thao tác và đánh giá giá trị theo thời điểm.",
+      "note_kind": "inference"
     },
     {
       "id": "loot-augment-DA_CheatCodePrismatic",
@@ -561,8 +131,10 @@
       "types": [
         "augment"
       ],
-      "note_vi": "",
-      "note": ""
+      "note_vi": "Đối chiếu phần thưởng của Stage hiện tại trước khi làm chuỗi; các bậc lõi không cho cùng một gói. Căn các bước mua, bán, roll và XP theo thao tác bạn đang cần, thay vì làm rời rạc rồi phải bắt đầu lại.",
+      "note": "Check the current stage reward before entering the sequence; augment tiers do not grant the same package. Align buying, selling, rolling and XP with actions you already need instead of interrupting the sequence.",
+      "value_added": "Quà từng Stage không được liệt kê trong mô tả lõi; giúp căn thao tác và đánh giá giá trị theo thời điểm.",
+      "note_kind": "inference"
     },
     {
       "id": "loot-augment-DA_CheatCode",
@@ -583,34 +155,16 @@
       "types": [
         "augment"
       ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-trait-DA_Collab19",
-      "kind": "loot",
-      "ref": "trait:DA_Collab19",
-      "title_vi": "Collab — mốc thưởng & các gói quà",
-      "title": "Collab — reward milestones & loot outcomes",
-      "keywords": [
-        "Collab",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "trait"
-      ],
-      "note_vi": "",
-      "note": ""
+      "note_vi": "Đối chiếu phần thưởng của Stage hiện tại trước khi làm chuỗi; các bậc lõi không cho cùng một gói. Căn các bước mua, bán, roll và XP theo thao tác bạn đang cần, thay vì làm rời rạc rồi phải bắt đầu lại.",
+      "note": "Check the current stage reward before entering the sequence; augment tiers do not grant the same package. Align buying, selling, rolling and XP with actions you already need instead of interrupting the sequence.",
+      "value_added": "Quà từng Stage không được liệt kê trong mô tả lõi; giúp căn thao tác và đánh giá giá trị theo thời điểm.",
+      "note_kind": "inference"
     },
     {
       "id": "loot-augment-DA_GoldenEgg",
       "kind": "loot",
       "ref": "augment:DA_GoldenEgg",
-      "title_vi": "The Golden Egg — mốc thưởng & các gói quà",
+      "title_vi": "The Golden Egg — đánh giá quà nở cùng khả năng sống tới lúc nhận",
       "title": "The Golden Egg — reward milestones & loot outcomes",
       "keywords": [
         "The Golden Egg",
@@ -623,14 +177,16 @@
       "types": [
         "augment"
       ],
-      "note_vi": "",
-      "note": ""
+      "note_vi": "Các gói nở trứng cho những tổ hợp vàng, đồ và công cụ nâng trần khác nhau. Chỉ tính sức mạnh đó sau khi trứng nở; nếu có nguy cơ bị loại trước lúc nở, danh sách quà lớn không giải quyết được nhu cầu giữ máu hiện tại.",
+      "note": "Hatching packages offer different mixes of gold, items and cap tools. Count that strength only after hatching; a large reward pool does not solve an immediate survival problem if you may be eliminated first.",
+      "value_added": "Quà cụ thể giúp đánh giá giá trị nâng trần, phải đặt trong rủi ro chờ nở.",
+      "note_kind": "inference"
     },
     {
       "id": "loot-augment-DA_ExpectedUnexpectedness",
       "kind": "loot",
       "ref": "augment:DA_ExpectedUnexpectedness",
-      "title_vi": "Expected Unexpectedness — mốc thưởng & các gói quà",
+      "title_vi": "Expected Unexpectedness — mỗi Stage có một bể thưởng khác",
       "title": "Expected Unexpectedness — reward milestones & loot outcomes",
       "keywords": [
         "Expected Unexpectedness",
@@ -643,14 +199,16 @@
       "types": [
         "augment"
       ],
-      "note_vi": "",
-      "note": ""
+      "note_vi": "Bể thưởng thay đổi theo Stage, không phải lặp lại một lần tung thưởng giống nhau. Xem riêng từng đợt để biết phần nào có thể giữ nhịp sớm và phần nào chỉ hỗ trợ về sau; đừng lập kế hoạch dựa trên một nhánh hiếm.",
+      "note": "The reward pool changes by stage rather than repeating the same roll. Inspect each delivery separately to distinguish early tempo from later support; do not build a plan around one rare branch.",
+      "value_added": "Khác biệt giữa các đợt thưởng không được nêu cụ thể trong tooltip.",
+      "note_kind": "inference"
     },
     {
       "id": "loot-augment-DA_Expedition",
       "kind": "loot",
       "ref": "augment:DA_Expedition",
-      "title_vi": "Expedition — mốc thưởng & các gói quà",
+      "title_vi": "Expedition — biết quà cuối trước khi nộp tướng",
       "title": "Expedition — reward milestones & loot outcomes",
       "keywords": [
         "Expedition",
@@ -663,14 +221,16 @@
       "types": [
         "augment"
       ],
-      "note_vi": "",
-      "note": ""
+      "note_vi": "Xem chính xác phần quà hoàn thành trước khi quyết định có thể hy sinh tướng tới hết nhiệm vụ hay không. Chỉ đặt tướng chủ động muốn nộp vào ô ngoài cùng bên phải; phần thưởng cuối đường không bù được việc mất nhầm tướng cần giữ bàn.",
+      "note": "Check the completion package before deciding whether you can afford the sacrifices. Put only intended sacrifices in the rightmost bench slot; the final reward does not justify accidentally losing a unit needed for the board.",
+      "value_added": "Quà cuối nhiệm vụ không được liệt kê trong tooltip; ảnh hưởng mức hy sinh có thể chấp nhận.",
+      "note_kind": "inference"
     },
     {
       "id": "loot-trait-DA_GlitterBomb19",
       "kind": "loot",
       "ref": "trait:DA_GlitterBomb19",
-      "title_vi": "Hyperpop — mốc thưởng & các gói quà",
+      "title_vi": "Hyperpop — mốc Hype kế tiếp cho gì để cải thiện bàn?",
       "title": "Hyperpop — reward milestones & loot outcomes",
       "keywords": [
         "Hyperpop",
@@ -683,114 +243,16 @@
       "types": [
         "trait"
       ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-trait-DA_Heavenscale19",
-      "kind": "loot",
-      "ref": "trait:DA_Heavenscale19",
-      "title_vi": "Gu Feng — mốc thưởng & các gói quà",
-      "title": "Gu Feng — reward milestones & loot outcomes",
-      "keywords": [
-        "Gu Feng",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "trait"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-trait-DA_IonicSpark19",
-      "kind": "loot",
-      "ref": "trait:DA_IonicSpark19",
-      "title_vi": "Ionic Spark — mốc thưởng & các gói quà",
-      "title": "Ionic Spark — reward milestones & loot outcomes",
-      "keywords": [
-        "Ionic Spark",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "trait"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-augment-DA_ItemGrabBag",
-      "kind": "loot",
-      "ref": "augment:DA_ItemGrabBag",
-      "title_vi": "Item Grab Bag — mốc thưởng & các gói quà",
-      "title": "Item Grab Bag — reward milestones & loot outcomes",
-      "keywords": [
-        "Item Grab Bag",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "augment"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-augment-DA_MagicRoll",
-      "kind": "loot",
-      "ref": "augment:DA_MagicRoll",
-      "title_vi": "Magic Roll — mốc thưởng & các gói quà",
-      "title": "Magic Roll — reward milestones & loot outcomes",
-      "keywords": [
-        "Magic Roll",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "augment"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-champion-DA_Malzahar19",
-      "kind": "loot",
-      "ref": "champion:DA_Malzahar19",
-      "title_vi": "Malzahar — mốc thưởng & các gói quà",
-      "title": "Malzahar — reward milestones & loot outcomes",
-      "keywords": [
-        "Malzahar",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
+      "note_vi": "Không phải mốc Hype nào cũng trả cùng loại tài nguyên. Xem mốc gần nhất cho vàng, công cụ nâng tướng hay đồ để biết phần quà đó có giải quyết được nhu cầu bàn hiện tại không, thay vì chỉ nhìn tổng điểm.",
+      "note": "Hype milestones grant different resource types. Check whether the nearest reward supplies gold, upgrade tools or items that address the current board need rather than judging progress by total points alone.",
+      "value_added": "Bảng thưởng theo Hype giúp biết lợi ích thực tế của mốc sắp đạt.",
+      "note_kind": "inference"
     },
     {
       "id": "loot-trait-DA_MissFortune19_UniqueTrait",
       "kind": "loot",
       "ref": "trait:DA_MissFortune19_UniqueTrait",
-      "title_vi": "8-Bit — mốc thưởng & các gói quà",
+      "title_vi": "8-Bit — phân biệt quà mốc gần với phần thưởng cuối đường",
       "title": "8-Bit — reward milestones & loot outcomes",
       "keywords": [
         "8-Bit",
@@ -803,14 +265,16 @@
       "types": [
         "trait"
       ],
-      "note_vi": "",
-      "note": ""
+      "note_vi": "Đọc phần quà ở điểm cao kế tiếp để biết bạn đang chờ vàng, đồ hay công cụ nâng tướng. Đừng tính một phần thưởng ở mốc xa như sức mạnh đã có để trì hoãn nâng bàn hiện tại.",
+      "note": "Read the next high-score reward to identify whether you are waiting for gold, items or upgrade tools. Do not count a distant milestone as current strength and delay necessary upgrades.",
+      "value_added": "Các mốc điểm không tự cho biết loại quà sẽ nhận.",
+      "note_kind": "inference"
     },
     {
       "id": "loot-augment-DA_Oceansong19_EconAugment",
       "kind": "loot",
       "ref": "augment:DA_Oceansong19_EconAugment",
-      "title_vi": "Unearthed Treasure — mốc thưởng & các gói quà",
+      "title_vi": "Unearthed Treasure — tách quà thường, quà đặc biệt và từng Stage",
       "title": "Unearthed Treasure — reward milestones & loot outcomes",
       "keywords": [
         "Unearthed Treasure",
@@ -823,48 +287,10 @@
       "types": [
         "augment"
       ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-trait-DA_OceanSong19",
-      "kind": "loot",
-      "ref": "trait:DA_OceanSong19",
-      "title_vi": "Beach Pop — mốc thưởng & các gói quà",
-      "title": "Beach Pop — reward milestones & loot outcomes",
-      "keywords": [
-        "Beach Pop",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "trait"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-augment-DA_Renegade19_HighRolling",
-      "kind": "loot",
-      "ref": "augment:DA_Renegade19_HighRolling",
-      "title_vi": "High Rolling — mốc thưởng & các gói quà",
-      "title": "High Rolling — reward milestones & loot outcomes",
-      "keywords": [
-        "High Rolling",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "augment"
-      ],
-      "note_vi": "",
-      "note": ""
+      "note_vi": "Bảng thưởng thường và bảng thưởng đặc biệt thay đổi theo Stage. Đối chiếu đúng bảng đang được áp dụng; không cộng xác suất của hai bảng lại hoặc coi gói đặc biệt là quà chắc chắn mỗi giao tranh.",
+      "note": "Normal and special reward tables change by stage. Use the applicable table; do not add probabilities across the two tables or treat a special package as guaranteed after every combat.",
+      "value_added": "Các nhóm thưởng theo thời điểm giúp tránh đánh giá quá cao lợi tức của lõi.",
+      "note_kind": "inference"
     },
     {
       "id": "loot-augment-DA_ReunionShowII",
@@ -883,8 +309,10 @@
       "types": [
         "augment"
       ],
-      "note_vi": "",
-      "note": ""
+      "note_vi": "Các gói không có cùng cơ cấu bậc giá. So sánh khả năng tạo nâng cấp với các cặp tướng đang giữ, thay vì coi tổng giá vàng ghi trên lõi là sức mạnh bàn chắc chắn nhận được.",
+      "note": "Packages have different cost-tier distributions. Compare their upgrade potential with pairs you hold instead of treating the stated gold value as guaranteed board strength.",
+      "value_added": "Cơ cấu gói cùng tộc giúp đánh giá nâng bàn so với chỉ lấy vàng.",
+      "note_kind": "inference"
     },
     {
       "id": "loot-augment-DA_ReunionShowI",
@@ -903,34 +331,16 @@
       "types": [
         "augment"
       ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-champion-DA_Seraphine19_Indie",
-      "kind": "loot",
-      "ref": "champion:DA_Seraphine19_Indie",
-      "title_vi": "Seraphine — mốc thưởng & các gói quà",
-      "title": "Seraphine — reward milestones & loot outcomes",
-      "keywords": [
-        "Seraphine",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
+      "note_vi": "Các gói không có cùng cơ cấu bậc giá. So sánh khả năng tạo nâng cấp với các cặp tướng đang giữ, thay vì coi tổng giá vàng ghi trên lõi là sức mạnh bàn chắc chắn nhận được.",
+      "note": "Packages have different cost-tier distributions. Compare their upgrade potential with pairs you hold instead of treating the stated gold value as guaranteed board strength.",
+      "value_added": "Cơ cấu gói cùng tộc giúp đánh giá nâng bàn so với chỉ lấy vàng.",
+      "note_kind": "inference"
     },
     {
       "id": "loot-augment-DA_SlightlyMagicRoll",
       "kind": "loot",
       "ref": "augment:DA_SlightlyMagicRoll",
-      "title_vi": "Slightly Magic Roll — mốc thưởng & các gói quà",
+      "title_vi": "Slightly Magic Roll — kiểm tra các mặt trước khi chọn",
       "title": "Slightly Magic Roll — reward milestones & loot outcomes",
       "keywords": [
         "Slightly Magic Roll",
@@ -943,34 +353,16 @@
       "types": [
         "augment"
       ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "loot-augment-DA_StatsOnStatsII",
-      "kind": "loot",
-      "ref": "augment:DA_StatsOnStatsII",
-      "title_vi": "Stats On Stats II — mốc thưởng & các gói quà",
-      "title": "Stats On Stats II — reward milestones & loot outcomes",
-      "keywords": [
-        "Stats On Stats II",
-        "phần thưởng",
-        "mốc thưởng",
-        "nổ hũ",
-        "cashout",
-        "loot"
-      ],
-      "types": [
-        "augment"
-      ],
-      "note_vi": "",
-      "note": ""
+      "note_vi": "Các mặt xúc xắc cho tài nguyên khác nhau: lượt roll, vàng, đồ, tướng hoặc ấn. Nếu bàn đang cần một loại tài nguyên cụ thể để ổn định, hãy tính cả khả năng ra nhánh không đáp ứng nhu cầu đó trước khi chọn.",
+      "note": "Die outcomes grant different resources: rerolls, gold, items, champions or an emblem. If stabilizing requires one specific resource, account for the chance of receiving something else before selecting it.",
+      "value_added": "Tooltip không liệt kê các kết quả; giúp đánh giá độ phù hợp của rủi ro.",
+      "note_kind": "inference"
     },
     {
       "id": "loot-augment-DA_TraitLadder",
       "kind": "loot",
       "ref": "augment:DA_TraitLadder",
-      "title_vi": "Trait Ladder — mốc thưởng & các gói quà",
+      "title_vi": "Trait Ladder — phần quà kế tiếp có đáng đổi sức mạnh bàn?",
       "title": "Trait Ladder — reward milestones & loot outcomes",
       "keywords": [
         "Trait Ladder",
@@ -983,14 +375,16 @@
       "types": [
         "augment"
       ],
-      "note_vi": "",
-      "note": ""
+      "note_vi": "Xem phần thưởng của mốc tiếp theo rồi mới quyết định thêm hệ. Không làm yếu bàn chỉ để tăng số hệ nếu phần quà kế tiếp không bù được sức mạnh đã bỏ; đặc biệt khi phải thay một tướng đã nâng cấp bằng tướng yếu.",
+      "note": "Check the next milestone reward before adding traits. Do not weaken the board just to increase the count when the next reward does not compensate, especially if doing so replaces an upgraded unit with a weaker one.",
+      "value_added": "Mốc thưởng cụ thể giúp quyết định có đáng đổi sức mạnh để kích thêm hệ.",
+      "note_kind": "inference"
     },
     {
       "id": "loot-trait-DA_TrueDamage19",
       "kind": "loot",
       "ref": "trait:DA_TrueDamage19",
-      "title_vi": "True Damage — mốc thưởng & các gói quà",
+      "title_vi": "True Damage — so quà mốc hiện tại với mốc kế tiếp trước khi nổ hũ",
       "title": "True Damage — reward milestones & loot outcomes",
       "keywords": [
         "True Damage",
@@ -1006,14 +400,16 @@
       "types": [
         "trait"
       ],
-      "note_vi": "",
-      "note": ""
+      "note_vi": "Đối chiếu Hào Nhoáng đang có với mốc kế tiếp và các gói quà ở hai mốc trước khi chọn lấy quà hay tiếp tục tích. Khi máu không cho phép chờ thêm, không mặc định mốc lớn hơn là lựa chọn tốt hơn.",
+      "note": "Compare current Bling with the next threshold and both reward pools before cashing out or continuing. If health does not allow more waiting, a larger threshold is not automatically the better choice.",
+      "value_added": "Các gói theo ngưỡng giúp ra quyết định lấy quà hay tiếp tục tích.",
+      "note_kind": "inference"
     },
     {
       "id": "loot-augment-DA_Warpath",
       "kind": "loot",
       "ref": "augment:DA_Warpath",
-      "title_vi": "Warpath — mốc thưởng & các gói quà",
+      "title_vi": "Warpath — tách sức mạnh nhận ngay khỏi rương cuối nhiệm vụ",
       "title": "Warpath — reward milestones & loot outcomes",
       "keywords": [
         "Warpath",
@@ -1026,1691 +422,49 @@
       "types": [
         "augment"
       ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Kobuko",
-      "kind": "unlock",
-      "ref": "Kobuko",
-      "title_vi": "Kobuko — điều kiện mở khóa trong shop",
-      "title": "Kobuko — shop unlock condition",
-      "keywords": [
-        "Kobuko",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Ashe",
-      "kind": "unlock",
-      "ref": "Ashe",
-      "title_vi": "Ashe — điều kiện mở khóa trong shop",
-      "title": "Ashe — shop unlock condition",
-      "keywords": [
-        "Ashe",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Lulu",
-      "kind": "unlock",
-      "ref": "Lulu",
-      "title_vi": "Lulu — điều kiện mở khóa trong shop",
-      "title": "Lulu — shop unlock condition",
-      "keywords": [
-        "Lulu",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Samira",
-      "kind": "unlock",
-      "ref": "Samira",
-      "title_vi": "Samira — điều kiện mở khóa trong shop",
-      "title": "Samira — shop unlock condition",
-      "keywords": [
-        "Samira",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Seraphine",
-      "kind": "unlock",
-      "ref": "Seraphine",
-      "title_vi": "Seraphine — điều kiện mở khóa trong shop",
-      "title": "Seraphine — shop unlock condition",
-      "keywords": [
-        "Seraphine",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Tristana",
-      "kind": "unlock",
-      "ref": "Tristana",
-      "title_vi": "Tristana — điều kiện mở khóa trong shop",
-      "title": "Tristana — shop unlock condition",
-      "keywords": [
-        "Tristana",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Evelynn",
-      "kind": "unlock",
-      "ref": "Evelynn",
-      "title_vi": "Evelynn — điều kiện mở khóa trong shop",
-      "title": "Evelynn — shop unlock condition",
-      "keywords": [
-        "Evelynn",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Tibbers",
-      "kind": "unlock",
-      "ref": "Tibbers",
-      "title_vi": "Tibbers — điều kiện mở khóa trong shop",
-      "title": "Tibbers — shop unlock condition",
-      "keywords": [
-        "Tibbers",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Alistar",
-      "kind": "unlock",
-      "ref": "Alistar",
-      "title_vi": "Alistar — điều kiện mở khóa trong shop",
-      "title": "Alistar — shop unlock condition",
-      "keywords": [
-        "Alistar",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Alune",
-      "kind": "unlock",
-      "ref": "Alune",
-      "title_vi": "Alune — điều kiện mở khóa trong shop",
-      "title": "Alune — shop unlock condition",
-      "keywords": [
-        "Alune",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Jinx",
-      "kind": "unlock",
-      "ref": "Jinx",
-      "title_vi": "Jinx — điều kiện mở khóa trong shop",
-      "title": "Jinx — shop unlock condition",
-      "keywords": [
-        "Jinx",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Kayle",
-      "kind": "unlock",
-      "ref": "Kayle",
-      "title_vi": "Kayle — điều kiện mở khóa trong shop",
-      "title": "Kayle — shop unlock condition",
-      "keywords": [
-        "Kayle",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Thresh",
-      "kind": "unlock",
-      "ref": "Thresh",
-      "title_vi": "Thresh — điều kiện mở khóa trong shop",
-      "title": "Thresh — shop unlock condition",
-      "keywords": [
-        "Thresh",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Vayne",
-      "kind": "unlock",
-      "ref": "Vayne",
-      "title_vi": "Vayne — điều kiện mở khóa trong shop",
-      "title": "Vayne — shop unlock condition",
-      "keywords": [
-        "Vayne",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Wukong",
-      "kind": "unlock",
-      "ref": "Wukong",
-      "title_vi": "Wukong — điều kiện mở khóa trong shop",
-      "title": "Wukong — shop unlock condition",
-      "keywords": [
-        "Wukong",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Yasuo",
-      "kind": "unlock",
-      "ref": "Yasuo",
-      "title_vi": "Yasuo — điều kiện mở khóa trong shop",
-      "title": "Yasuo — shop unlock condition",
-      "keywords": [
-        "Yasuo",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Zac",
-      "kind": "unlock",
-      "ref": "Zac",
-      "title_vi": "Zac — điều kiện mở khóa trong shop",
-      "title": "Zac — shop unlock condition",
-      "keywords": [
-        "Zac",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Akali (K/DA)",
-      "kind": "unlock",
-      "ref": "Akali (K/DA)",
-      "title_vi": "Akali (K/DA) — điều kiện mở khóa trong shop",
-      "title": "Akali (K/DA) — shop unlock condition",
-      "keywords": [
-        "Akali (K/DA)",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Akali (True Damage)",
-      "kind": "unlock",
-      "ref": "Akali (True Damage)",
-      "title_vi": "Akali (True Damage) — điều kiện mở khóa trong shop",
-      "title": "Akali (True Damage) — shop unlock condition",
-      "keywords": [
-        "Akali (True Damage)",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Aphelios",
-      "kind": "unlock",
-      "ref": "Aphelios",
-      "title_vi": "Aphelios — điều kiện mở khóa trong shop",
-      "title": "Aphelios — shop unlock condition",
-      "keywords": [
-        "Aphelios",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Gwen",
-      "kind": "unlock",
-      "ref": "Gwen",
-      "title_vi": "Gwen — điều kiện mở khóa trong shop",
-      "title": "Gwen — shop unlock condition",
-      "keywords": [
-        "Gwen",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Janna",
-      "kind": "unlock",
-      "ref": "Janna",
-      "title_vi": "Janna — điều kiện mở khóa trong shop",
-      "title": "Janna — shop unlock condition",
-      "keywords": [
-        "Janna",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Lee Sin",
-      "kind": "unlock",
-      "ref": "Lee Sin",
-      "title_vi": "Lee Sin — điều kiện mở khóa trong shop",
-      "title": "Lee Sin — shop unlock condition",
-      "keywords": [
-        "Lee Sin",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Mordekaiser",
-      "kind": "unlock",
-      "ref": "Mordekaiser",
-      "title_vi": "Mordekaiser — điều kiện mở khóa trong shop",
-      "title": "Mordekaiser — shop unlock condition",
-      "keywords": [
-        "Mordekaiser",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Pyke",
-      "kind": "unlock",
-      "ref": "Pyke",
-      "title_vi": "Pyke — điều kiện mở khóa trong shop",
-      "title": "Pyke — shop unlock condition",
-      "keywords": [
-        "Pyke",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Taliyah",
-      "kind": "unlock",
-      "ref": "Taliyah",
-      "title_vi": "Taliyah — điều kiện mở khóa trong shop",
-      "title": "Taliyah — shop unlock condition",
-      "keywords": [
-        "Taliyah",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Teemo",
-      "kind": "unlock",
-      "ref": "Teemo",
-      "title_vi": "Teemo — điều kiện mở khóa trong shop",
-      "title": "Teemo — shop unlock condition",
-      "keywords": [
-        "Teemo",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Vladimir",
-      "kind": "unlock",
-      "ref": "Vladimir",
-      "title_vi": "Vladimir — điều kiện mở khóa trong shop",
-      "title": "Vladimir — shop unlock condition",
-      "keywords": [
-        "Vladimir",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Rakan",
-      "kind": "unlock",
-      "ref": "Rakan",
-      "title_vi": "Rakan — điều kiện mở khóa trong shop",
-      "title": "Rakan — shop unlock condition",
-      "keywords": [
-        "Rakan",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Smeech",
-      "kind": "unlock",
-      "ref": "Smeech",
-      "title_vi": "Smeech — điều kiện mở khóa trong shop",
-      "title": "Smeech — shop unlock condition",
-      "keywords": [
-        "Smeech",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Sona",
-      "kind": "unlock",
-      "ref": "Sona",
-      "title_vi": "Sona — điều kiện mở khóa trong shop",
-      "title": "Sona — shop unlock condition",
-      "keywords": [
-        "Sona",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "unlock-Baron Nashor",
-      "kind": "unlock",
-      "ref": "Baron Nashor",
-      "title_vi": "Baron Nashor — điều kiện mở khóa trong shop",
-      "title": "Baron Nashor — shop unlock condition",
-      "keywords": [
-        "Baron Nashor",
-        "mở khóa",
-        "nhiệm vụ",
-        "unlock"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "quest-DA_Heartsteel19",
-      "kind": "quest",
-      "ref": "DA_Heartsteel19",
-      "title_vi": "Heartsteel — nhiệm vụ Prismatic & quà khởi đầu",
-      "title": "Heartsteel — Prismatic quest & starting rewards",
-      "keywords": [
-        "Heartsteel",
-        "prismatic",
-        "nhạc hội muôn màu",
-        "nhiệm vụ",
-        "kim cương"
-      ],
-      "types": [
-        "trait",
-        "augment"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "quest-DA_IonicSpark19",
-      "kind": "quest",
-      "ref": "DA_IonicSpark19",
-      "title_vi": "Ionic Spark — nhiệm vụ Prismatic & quà khởi đầu",
-      "title": "Ionic Spark — Prismatic quest & starting rewards",
-      "keywords": [
-        "Ionic Spark",
-        "prismatic",
-        "nhạc hội muôn màu",
-        "nhiệm vụ",
-        "kim cương"
-      ],
-      "types": [
-        "trait",
-        "augment"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "quest-DA_KDA19",
-      "kind": "quest",
-      "ref": "DA_KDA19",
-      "title_vi": "K/DA — nhiệm vụ Prismatic & quà khởi đầu",
-      "title": "K/DA — Prismatic quest & starting rewards",
-      "keywords": [
-        "K/DA",
-        "prismatic",
-        "nhạc hội muôn màu",
-        "nhiệm vụ",
-        "kim cương"
-      ],
-      "types": [
-        "trait",
-        "augment"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "quest-DA_Pentakill19",
-      "kind": "quest",
-      "ref": "DA_Pentakill19",
-      "title_vi": "Pentakill — nhiệm vụ Prismatic & quà khởi đầu",
-      "title": "Pentakill — Prismatic quest & starting rewards",
-      "keywords": [
-        "Pentakill",
-        "prismatic",
-        "nhạc hội muôn màu",
-        "nhiệm vụ",
-        "kim cương"
-      ],
-      "types": [
-        "trait",
-        "augment"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "quest-DA_TrueDamage19",
-      "kind": "quest",
-      "ref": "DA_TrueDamage19",
-      "title_vi": "True Damage — nhiệm vụ Prismatic & quà khởi đầu",
-      "title": "True Damage — Prismatic quest & starting rewards",
-      "keywords": [
-        "True Damage",
-        "prismatic",
-        "nhạc hội muôn màu",
-        "nhiệm vụ",
-        "kim cương"
-      ],
-      "types": [
-        "trait",
-        "augment"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "selector-TFT19_MundoUnique_Contract",
-      "kind": "selector",
-      "ref": "TFT19_MundoUnique_Contract",
-      "title_vi": "Dr. Mundo's Record Contract — cách dùng lựa chọn đặc biệt",
-      "title": "Dr. Mundo's Record Contract — special selection",
-      "keywords": [
-        "Dr. Mundo's Record Contract",
-        "",
-        "lựa chọn",
-        "hợp đồng",
-        "selector"
-      ],
-      "types": [
-        "other"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "selector-TFT19_Heartsteel19_Selector1",
-      "kind": "selector",
-      "ref": "TFT19_Heartsteel19_Selector1",
-      "title_vi": "Bias Selector #1 — cách dùng lựa chọn đặc biệt",
-      "title": "Bias Selector #1 — special selection",
-      "keywords": [
-        "Bias Selector #1",
-        "",
-        "lựa chọn",
-        "hợp đồng",
-        "selector"
-      ],
-      "types": [
-        "other"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "selector-TFT19_Heartsteel19_Selector2",
-      "kind": "selector",
-      "ref": "TFT19_Heartsteel19_Selector2",
-      "title_vi": "Bias Selector #2 — cách dùng lựa chọn đặc biệt",
-      "title": "Bias Selector #2 — special selection",
-      "keywords": [
-        "Bias Selector #2",
-        "",
-        "lựa chọn",
-        "hợp đồng",
-        "selector"
-      ],
-      "types": [
-        "other"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "selector-DA_Sona19_KDAFeaturePayloadAbility",
-      "kind": "selector",
-      "ref": "DA_Sona19_KDAFeaturePayloadAbility",
-      "title_vi": "K/DA — cách dùng lựa chọn đặc biệt",
-      "title": "K/DA — special selection",
-      "keywords": [
-        "K/DA",
-        "Sona",
-        "lựa chọn",
-        "hợp đồng",
-        "selector"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "selector-DA_Sona19_PentakillFeaturePayloadAbility",
-      "kind": "selector",
-      "ref": "DA_Sona19_PentakillFeaturePayloadAbility",
-      "title_vi": "Pentakill — cách dùng lựa chọn đặc biệt",
-      "title": "Pentakill — special selection",
-      "keywords": [
-        "Pentakill",
-        "Sona",
-        "lựa chọn",
-        "hợp đồng",
-        "selector"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "selector-DA_Sona19_TrueDamageFeaturePayloadAbility",
-      "kind": "selector",
-      "ref": "DA_Sona19_TrueDamageFeaturePayloadAbility",
-      "title_vi": "True Damage — cách dùng lựa chọn đặc biệt",
-      "title": "True Damage — special selection",
-      "keywords": [
-        "True Damage",
-        "Sona",
-        "lựa chọn",
-        "hợp đồng",
-        "selector"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "selector-DA_Sona19_IonicSparkFeaturePayloadAbility",
-      "kind": "selector",
-      "ref": "DA_Sona19_IonicSparkFeaturePayloadAbility",
-      "title_vi": "Ionic Spark — cách dùng lựa chọn đặc biệt",
-      "title": "Ionic Spark — special selection",
-      "keywords": [
-        "Ionic Spark",
-        "Sona",
-        "lựa chọn",
-        "hợp đồng",
-        "selector"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "selector-DA_Sona19_HeartsteelFeaturePayloadAbility",
-      "kind": "selector",
-      "ref": "DA_Sona19_HeartsteelFeaturePayloadAbility",
-      "title_vi": "Heartsteel — cách dùng lựa chọn đặc biệt",
-      "title": "Heartsteel — special selection",
-      "keywords": [
-        "Heartsteel",
-        "Sona",
-        "lựa chọn",
-        "hợp đồng",
-        "selector"
-      ],
-      "types": [
-        "unit"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "true-damage-cashout-timing",
-      "kind": "trait",
-      "ref": "DA_TrueDamage19",
-      "title_vi": "True Damage — khi nào được đổi Hào Nhoáng lấy quà?",
-      "title": "True Damage — when can Bling be cashed out?",
-      "keywords": [
-        "true damage",
-        "bling",
-        "hào nhoáng",
-        "mặt a",
-        "mặt b",
-        "4 vòng",
-        "cashout",
-        "mốc thưởng"
-      ],
-      "types": [
-        "trait"
-      ],
-      "note_vi": "",
-      "note": ""
-    },
-    {
-      "id": "trait-DA_Akali_TrueDamage19_UniqueTrait",
-      "kind": "trait",
-      "ref": "DA_Akali_TrueDamage19_UniqueTrait",
-      "title_vi": "Freestyle — mốc kích hoạt & cơ chế",
-      "title": "Freestyle — activation thresholds & mechanics",
-      "keywords": [
-        "Freestyle",
-        "Freestyle",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Alistar19_UniqueTrait",
-      "kind": "trait",
-      "ref": "DA_Alistar19_UniqueTrait",
-      "title_vi": "Country — mốc kích hoạt & cơ chế",
-      "title": "Country — activation thresholds & mechanics",
-      "keywords": [
-        "Country",
-        "Đồng Quê",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Amumu19_UniqueTrait",
-      "kind": "trait",
-      "ref": "DA_Amumu19_UniqueTrait",
-      "title_vi": "Emo — mốc kích hoạt & cơ chế",
-      "title": "Emo — activation thresholds & mechanics",
-      "keywords": [
-        "Emo",
-        "Emo",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_BaronNashor19_UniqueTrait",
-      "kind": "trait",
-      "ref": "DA_BaronNashor19_UniqueTrait",
-      "title_vi": "One Monster Band — mốc kích hoạt & cơ chế",
-      "title": "One Monster Band — activation thresholds & mechanics",
-      "keywords": [
-        "One Monster Band",
-        "Quái Vật Solo",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_DrMundo19_UniqueTrait",
-      "kind": "trait",
-      "ref": "DA_DrMundo19_UniqueTrait",
-      "title_vi": "Record Mogul — mốc kích hoạt & cơ chế",
-      "title": "Record Mogul — activation thresholds & mechanics",
-      "keywords": [
-        "Record Mogul",
-        "Hãng Đĩa",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Garen19_UniqueTrait",
-      "kind": "trait",
-      "ref": "DA_Garen19_UniqueTrait",
-      "title_vi": "Synthwave — mốc kích hoạt & cơ chế",
-      "title": "Synthwave — activation thresholds & mechanics",
-      "keywords": [
-        "Synthwave",
-        "Synthwave",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Gwen19_UniqueTrait",
-      "kind": "trait",
-      "ref": "DA_Gwen19_UniqueTrait",
-      "title_vi": "Melodic Heart — mốc kích hoạt & cơ chế",
-      "title": "Melodic Heart — activation thresholds & mechanics",
-      "keywords": [
-        "Melodic Heart",
-        "Du Dương",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Janna19_UniqueTrait",
-      "kind": "trait",
-      "ref": "DA_Janna19_UniqueTrait",
-      "title_vi": "Windblessed — mốc kích hoạt & cơ chế",
-      "title": "Windblessed — activation thresholds & mechanics",
-      "keywords": [
-        "Windblessed",
-        "Ân Phong",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Malzahar19_UniqueTrait",
-      "kind": "trait",
-      "ref": "DA_Malzahar19_UniqueTrait",
-      "title_vi": "Composer — mốc kích hoạt & cơ chế",
-      "title": "Composer — activation thresholds & mechanics",
-      "keywords": [
-        "Composer",
-        "Nhạc Sĩ",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_MissFortune19_UniqueTrait",
-      "kind": "trait",
-      "ref": "DA_MissFortune19_UniqueTrait",
-      "title_vi": "8-Bit — mốc kích hoạt & cơ chế",
-      "title": "8-Bit — activation thresholds & mechanics",
-      "keywords": [
-        "8-Bit",
-        "8-Bit",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Nidalee19_UniqueTrait",
-      "kind": "trait",
-      "ref": "DA_Nidalee19_UniqueTrait",
-      "title_vi": "Mariachi — mốc kích hoạt & cơ chế",
-      "title": "Mariachi — activation thresholds & mechanics",
-      "keywords": [
-        "Mariachi",
-        "Mariachi",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Nunu19_UniqueTrait",
-      "kind": "trait",
-      "ref": "DA_Nunu19_UniqueTrait",
-      "title_vi": "Disco — mốc kích hoạt & cơ chế",
-      "title": "Disco — activation thresholds & mechanics",
-      "keywords": [
-        "Disco",
-        "Disco",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Rakan19_UniqueTrait",
-      "kind": "trait",
-      "ref": "DA_Rakan19_UniqueTrait",
-      "title_vi": "Boy Band — mốc kích hoạt & cơ chế",
-      "title": "Boy Band — activation thresholds & mechanics",
-      "keywords": [
-        "Boy Band",
-        "Boy Band",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Rell19_UniqueTrait",
-      "kind": "trait",
-      "ref": "DA_Rell19_UniqueTrait",
-      "title_vi": "Beat Master — mốc kích hoạt & cơ chế",
-      "title": "Beat Master — activation thresholds & mechanics",
-      "keywords": [
-        "Beat Master",
-        "Phối Nhịp",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Seraphine19_IndieTrait",
-      "kind": "trait",
-      "ref": "DA_Seraphine19_IndieTrait",
-      "title_vi": "Indie — mốc kích hoạt & cơ chế",
-      "title": "Indie — activation thresholds & mechanics",
-      "keywords": [
-        "Indie",
-        "Indie",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Seraphine19_RisingStarTrait",
-      "kind": "trait",
-      "ref": "DA_Seraphine19_RisingStarTrait",
-      "title_vi": "Rising Star — mốc kích hoạt & cơ chế",
-      "title": "Rising Star — activation thresholds & mechanics",
-      "keywords": [
-        "Rising Star",
-        "Tân Binh",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Seraphine19_SuperstarTrait",
-      "kind": "trait",
-      "ref": "DA_Seraphine19_SuperstarTrait",
-      "title_vi": "Superstar — mốc kích hoạt & cơ chế",
-      "title": "Superstar — activation thresholds & mechanics",
-      "keywords": [
-        "Superstar",
-        "Siêu Sao",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Sona19_UniqueTrait",
-      "kind": "trait",
-      "ref": "DA_Sona19_UniqueTrait",
-      "title_vi": "Producer — mốc kích hoạt & cơ chế",
-      "title": "Producer — activation thresholds & mechanics",
-      "keywords": [
-        "Producer",
-        "Nhà Sản Xuất",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Teemo19_UniqueTrait",
-      "kind": "trait",
-      "ref": "DA_Teemo19_UniqueTrait",
-      "title_vi": "Hype Man — mốc kích hoạt & cơ chế",
-      "title": "Hype Man — activation thresholds & mechanics",
-      "keywords": [
-        "Hype Man",
-        "Khuấy Động",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_TwistedFate19_UniqueTrait",
-      "kind": "trait",
-      "ref": "DA_TwistedFate19_UniqueTrait",
-      "title_vi": "Tango — mốc kích hoạt & cơ chế",
-      "title": "Tango — activation thresholds & mechanics",
-      "keywords": [
-        "Tango",
-        "Tango",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Zeri19_UniqueTrait",
-      "kind": "trait",
-      "ref": "DA_Zeri19_UniqueTrait",
-      "title_vi": "Goth — mốc kích hoạt & cơ chế",
-      "title": "Goth — activation thresholds & mechanics",
-      "keywords": [
-        "Goth",
-        "Goth",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Arcanist19",
-      "kind": "trait",
-      "ref": "DA_Arcanist19",
-      "title_vi": "Arcanist — mốc kích hoạt & cơ chế",
-      "title": "Arcanist — activation thresholds & mechanics",
-      "keywords": [
-        "Arcanist",
-        "Pháp Sư",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Bodyguard19",
-      "kind": "trait",
-      "ref": "DA_Bodyguard19",
-      "title_vi": "Bodyguard — mốc kích hoạt & cơ chế",
-      "title": "Bodyguard — activation thresholds & mechanics",
-      "keywords": [
-        "Bodyguard",
-        "Vệ Sĩ",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Choreographer19",
-      "kind": "trait",
-      "ref": "DA_Choreographer19",
-      "title_vi": "Choreographer — mốc kích hoạt & cơ chế",
-      "title": "Choreographer — activation thresholds & mechanics",
-      "keywords": [
-        "Choreographer",
-        "Biên Đạo",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Collab19",
-      "kind": "trait",
-      "ref": "DA_Collab19",
-      "title_vi": "Collab — mốc kích hoạt & cơ chế",
-      "title": "Collab — activation thresholds & mechanics",
-      "keywords": [
-        "Collab",
-        "Collab",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_DemonVision19",
-      "kind": "trait",
-      "ref": "DA_DemonVision19",
-      "title_vi": "Rock — mốc kích hoạt & cơ chế",
-      "title": "Rock — activation thresholds & mechanics",
-      "keywords": [
-        "Rock",
-        "Rock",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_EDM19",
-      "kind": "trait",
-      "ref": "DA_EDM19",
-      "title_vi": "EDM — mốc kích hoạt & cơ chế",
-      "title": "EDM — activation thresholds & mechanics",
-      "keywords": [
-        "EDM",
-        "EDM",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Encore19",
-      "kind": "trait",
-      "ref": "DA_Encore19",
-      "title_vi": "Encore — mốc kích hoạt & cơ chế",
-      "title": "Encore — activation thresholds & mechanics",
-      "keywords": [
-        "Encore",
-        "Encore",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Frontman19",
-      "kind": "trait",
-      "ref": "DA_Frontman19",
-      "title_vi": "Frontman — mốc kích hoạt & cơ chế",
-      "title": "Frontman — activation thresholds & mechanics",
-      "keywords": [
-        "Frontman",
-        "Hát Chính",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_GlitterBomb19",
-      "kind": "trait",
-      "ref": "DA_GlitterBomb19",
-      "title_vi": "Hyperpop — mốc kích hoạt & cơ chế",
-      "title": "Hyperpop — activation thresholds & mechanics",
-      "keywords": [
-        "Hyperpop",
-        "Hyperpop",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Heartsteel19",
-      "kind": "trait",
-      "ref": "DA_Heartsteel19",
-      "title_vi": "Heartsteel — mốc kích hoạt & cơ chế",
-      "title": "Heartsteel — activation thresholds & mechanics",
-      "keywords": [
-        "Heartsteel",
-        "Heartsteel",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Heavenscale19",
-      "kind": "trait",
-      "ref": "DA_Heavenscale19",
-      "title_vi": "Gu Feng — mốc kích hoạt & cơ chế",
-      "title": "Gu Feng — activation thresholds & mechanics",
-      "keywords": [
-        "Gu Feng",
-        "Cổ Phong",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Hitmaker19",
-      "kind": "trait",
-      "ref": "DA_Hitmaker19",
-      "title_vi": "Hitmaker — mốc kích hoạt & cơ chế",
-      "title": "Hitmaker — activation thresholds & mechanics",
-      "keywords": [
-        "Hitmaker",
-        "Hitmaker",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Illbeats19",
-      "kind": "trait",
-      "ref": "DA_Illbeats19",
-      "title_vi": "Illbeats — mốc kích hoạt & cơ chế",
-      "title": "Illbeats — activation thresholds & mechanics",
-      "keywords": [
-        "Illbeats",
-        "Illbeats",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_IonicSpark19",
-      "kind": "trait",
-      "ref": "DA_IonicSpark19",
-      "title_vi": "Ionic Spark — mốc kích hoạt & cơ chế",
-      "title": "Ionic Spark — activation thresholds & mechanics",
-      "keywords": [
-        "Ionic Spark",
-        "Ionic Spark",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Jazz19",
-      "kind": "trait",
-      "ref": "DA_Jazz19",
-      "title_vi": "Jazz — mốc kích hoạt & cơ chế",
-      "title": "Jazz — activation thresholds & mechanics",
-      "keywords": [
-        "Jazz",
-        "Jazz",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Juggernaut19",
-      "kind": "trait",
-      "ref": "DA_Juggernaut19",
-      "title_vi": "Juggernaut — mốc kích hoạt & cơ chế",
-      "title": "Juggernaut — activation thresholds & mechanics",
-      "keywords": [
-        "Juggernaut",
-        "Dũng Sĩ",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_KDA19",
-      "kind": "trait",
-      "ref": "DA_KDA19",
-      "title_vi": "K/DA — mốc kích hoạt & cơ chế",
-      "title": "K/DA — activation thresholds & mechanics",
-      "keywords": [
-        "K/DA",
-        "K/DA",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Manager19",
-      "kind": "trait",
-      "ref": "DA_Manager19",
-      "title_vi": "Manager — mốc kích hoạt & cơ chế",
-      "title": "Manager — activation thresholds & mechanics",
-      "keywords": [
-        "Manager",
-        "Quản Lý",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Mosher19",
-      "kind": "trait",
-      "ref": "DA_Mosher19",
-      "title_vi": "Slayer — mốc kích hoạt & cơ chế",
-      "title": "Slayer — activation thresholds & mechanics",
-      "keywords": [
-        "Slayer",
-        "Đồ Tể",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_MysticInstrument19",
-      "kind": "trait",
-      "ref": "DA_MysticInstrument19",
-      "title_vi": "Mystical Instrument — mốc kích hoạt & cơ chế",
-      "title": "Mystical Instrument — activation thresholds & mechanics",
-      "keywords": [
-        "Mystical Instrument",
-        "Nhạc Cụ",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_OceanSong19",
-      "kind": "trait",
-      "ref": "DA_OceanSong19",
-      "title_vi": "Beach Pop — mốc kích hoạt & cơ chế",
-      "title": "Beach Pop — activation thresholds & mechanics",
-      "keywords": [
-        "Beach Pop",
-        "Beach Pop",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
-    {
-      "id": "trait-DA_Pentakill19",
-      "kind": "trait",
-      "ref": "DA_Pentakill19",
-      "title_vi": "Pentakill — mốc kích hoạt & cơ chế",
-      "title": "Pentakill — activation thresholds & mechanics",
-      "keywords": [
-        "Pentakill",
-        "Pentakill",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
-    },
+      "note_vi": "Phân biệt tướng nhận ngay với rương chỉ nhận sau khi hoàn thành yêu cầu gây sát thương người chơi. Xem rương cuối để đánh giá giá trị phần thưởng, nhưng không tính nó là đồ và tướng đã sẵn sàng cứu bàn từ lúc chọn lõi.",
+      "note": "Separate the immediate champion from the chest gated behind player damage. Inspect the final package for its value, but do not count it as items and champions ready to stabilize the board when choosing the augment.",
+      "value_added": "Nội dung rương cuối bị ẩn sau mô tả khái quát.",
+      "note_kind": "inference"
+    }
+  ],
+  "selection_policy": {
+    "required": "Each tip must add decision-relevant information beyond the tooltip, with a specific value_added and a written practical note. Never auto-publish one tip per entity or loot owner.",
+    "remove": [
+      "Tooltip repeats, generic trait thresholds and unlock lookup entries",
+      "Random component lists without actionable structure",
+      "Recommended-item tables misclassified as rewards",
+      "Duplicate quest starting-gift lists",
+      "Unresolved probabilities or ambiguous table semantics"
+    ],
+    "reviewed_previous_tips": 146,
+    "kept": 19,
+    "removed": 127
+  },
+  "deferred": [
     {
-      "id": "trait-DA_Prodigy19",
-      "kind": "trait",
-      "ref": "DA_Prodigy19",
-      "title_vi": "Prodigy — mốc kích hoạt & cơ chế",
-      "title": "Prodigy — activation thresholds & mechanics",
-      "keywords": [
-        "Prodigy",
-        "Phi Thường",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
+      "ref": "augment:DA_BoosterBox",
+      "reason": "Stage 4 outcome percentages exceed 100%; starred champion quantities require verification."
     },
     {
-      "id": "trait-DA_Renegade19",
-      "kind": "trait",
-      "ref": "DA_Renegade19",
-      "title_vi": "Renegade — mốc kích hoạt & cơ chế",
-      "title": "Renegade — activation thresholds & mechanics",
-      "keywords": [
-        "Renegade",
-        "Ngoại Đạo",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
+      "ref": "augment:DA_BoosterPackPlusPlus",
+      "reason": "Outcome percentages exceed 100%; do not publish a selection tip from these odds."
     },
     {
-      "id": "trait-DA_RnB19",
-      "kind": "trait",
-      "ref": "DA_RnB19",
-      "title_vi": "R&B — mốc kích hoạt & cơ chế",
-      "title": "R&B — activation thresholds & mechanics",
-      "keywords": [
-        "R&B",
-        "R&B",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
+      "ref": "augment:DA_MagicRoll",
+      "reason": "Outcome percentages exceed 100%; secret reward context not verified."
     },
     {
-      "id": "trait-DA_Swiftstriker19",
-      "kind": "trait",
-      "ref": "DA_Swiftstriker19",
-      "title_vi": "Swiftstriker — mốc kích hoạt & cơ chế",
-      "title": "Swiftstriker — activation thresholds & mechanics",
-      "keywords": [
-        "Swiftstriker",
-        "Tốc Kích",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
+      "ref": "champion:DA_TwistedFate19",
+      "reason": "Some hand table labels do not establish activation conditions; verify before advising shop manipulation."
     },
     {
-      "id": "trait-DA_Trickshot19",
-      "kind": "trait",
-      "ref": "DA_Trickshot19",
-      "title_vi": "Trickshot — mốc kích hoạt & cơ chế",
-      "title": "Trickshot — activation thresholds & mechanics",
-      "keywords": [
-        "Trickshot",
-        "Xạ Thuật Sư",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
+      "ref": "trait:DA_Collab19",
+      "reason": "Multiple 100% outcomes do not establish stage-selection probabilities."
     },
     {
-      "id": "trait-DA_Virtuosos19",
-      "kind": "trait",
-      "ref": "DA_Virtuosos19",
-      "title_vi": "Classical — mốc kích hoạt & cơ chế",
-      "title": "Classical — activation thresholds & mechanics",
-      "keywords": [
-        "Classical",
-        "Cổ Điển",
-        "tộc hệ",
-        "mốc kích hoạt",
-        "cơ chế"
-      ],
-      "types": [
-        "trait"
-      ]
+      "ref": "champion:DA_Seraphine19_Indie",
+      "reason": "Superstar reward in the mechanics table differs from the existing DataTFT tip; withhold until cross-checked."
     }
   ]
 }
