@@ -1550,8 +1550,43 @@ fn build_positioning(
     let catalog = read_reference("live_catalog.json");
     let schema = read_reference("set19_schema.json");
     let mechanics = read_reference("live_mechanics.json");
+    let editorial = read_reference("addon_tips.json");
+    let mut icon_keys = std::collections::HashSet::<String>::new();
+    for tip in editorial["tips"].as_array().into_iter().flatten() {
+        let refs = std::iter::once(tip["ref"].as_str()).chain(
+            tip["versions"].as_array().into_iter().flatten().map(|v| v["ref"].as_str()));
+        for reference in refs.flatten() {
+            icon_keys.insert(reference.split(':').next_back().unwrap_or(reference).to_lowercase());
+            let owner = &mechanics["loot_owners"][reference];
+            if let Some(name) = owner["name"].as_str() { icon_keys.insert(name.to_lowercase()); }
+            for table in owner["tables"].as_array().into_iter().flatten() {
+                for outcome in table["outcomes"].as_array().into_iter().flatten() {
+                    for item in outcome["items"].as_array().into_iter().flatten() {
+                        for key in ["name", "api_name"] {
+                            if let Some(name) = item[key].as_str() { icon_keys.insert(name.to_lowercase()); }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    let mut addon_icons = serde_json::Map::new();
+    for (group, assets) in [("champions", &manifest.champions), ("items", &manifest.items),
+                            ("traits", &manifest.traits), ("augments", &manifest.augments)] {
+        for entry in catalog[group].as_array().into_iter().flatten() {
+            let id = entry["id"].as_str().unwrap_or("");
+            let name = entry["name"].as_str().unwrap_or("");
+            if icon_keys.contains(&id.to_lowercase()) || icon_keys.contains(&name.to_lowercase()) {
+                if let Some(icon) = lookup_asset(assets, &[id, name]) {
+                    addon_icons.insert(id.to_lowercase(), serde_json::json!(icon));
+                    addon_icons.insert(name.to_lowercase(), serde_json::json!(icon));
+                }
+            }
+        }
+    }
     let mechanics_addon = serde_json::json!({
-        "tips": read_reference("addon_tips.json")["tips"],
+        "icons": addon_icons,
+        "tips": editorial["tips"],
         "synced_at": catalog["synced_at"],
         "mechanics_synced_at": mechanics["synced_at"],
         "patch": catalog["hotfix_patch"],
@@ -2055,6 +2090,9 @@ fn copy_referenced_assets(
         for lb in &lt.labels {
             collect(&lb.icon);
         }
+    }
+    for icon in positioning.mechanics_addon["icons"].as_object().into_iter().flat_map(|m| m.values()) {
+        collect(&icon.as_str().map(String::from));
     }
     let mut copied = 0;
     for rel in paths {

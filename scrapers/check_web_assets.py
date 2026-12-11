@@ -151,6 +151,8 @@ def check_web_assets(show_all: bool = False) -> int:
     pos_broken_files: List[Tuple[str, str]] = []
     if POS_JSON.exists():
         pos_data = _load_json(POS_JSON)
+        for name, icon in pos_data.get("mechanics_addon", {}).get("icons", {}).items():
+            _verify_file("addon", name, icon)
         for pat in pos_data.get("patterns", []):
             pid = pat.get("id") or "<pattern>"
             p_icon = pat.get("icon")

@@ -59,3 +59,7 @@ Hướng dẫn riêng cho `web/` (tách khỏi `AGENTS.md` gốc để tránh t�
 - Các phiên bản cùng một họ lõi (Cheat Code, Booster Pack, Reunion Show…) phải nằm trong một thẻ mẹo; so sánh bậc, vòng và quà trong chi tiết. Không tách thẻ chỉ vì khác bậc hoặc hậu tố +/++.
 
 - Thẻ add-on chỉ hiện tên, tóm tắt ngắn và link “Xem chi tiết” tới `#tips/<id>`. Bảng so sánh, quà và bộ chọn phiên bản/mốc nằm trong trang bài viết riêng. Giữ tìm kiếm khi quay lại, hỗ trợ mở link trực tiếp và Back/Forward.
+
+- Trang mẹo ưu tiên ảnh đại diện thật từ manifest, ô thưởng có ảnh/số lượng, bộ chọn phiên bản/mốc và thông tin ngắn. Dùng SVG biểu tượng cho vàng/XP/pool ngẫu nhiên, không lấy ảnh một tướng cụ thể đại diện phần quà ngẫu nhiên.
+- Nội dung giải thích dài đặt trong phần mở rộng. Khi đổi mốc/phiên bản, chỉ cập nhật `#addonInteractive`; giữ nguyên hero và bộ chọn ảnh. Motion nhẹ, hỗ trợ `prefers-reduced-motion`.
+- Ảnh add-on phải được export và kiểm tra cùng asset gate; không chỉ bổ sung đường dẫn vào JSON mà quên copy ảnh.
