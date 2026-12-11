@@ -919,7 +919,7 @@
       {
         "augment": "Cheat Code / Cheat Code II / Cheat Code III (Mã Gian Lận I / II / III)",
         "synergy_unlock": "Seraphine (2G), Alune (4G), Aphelios (5G), Pyke (5G), Janna (5G)",
-        "tactical_exploit": "Ngay lập tức và đầu mỗi Stage nhận 1 chuỗi lệnh cố định (Mua tướng / Mua XP / Roll / Bán tướng — làm sai bị reset về bước 1, ở Lv10 tự bỏ qua bước Mua XP). Phần thưởng của Cheat Code III (Kim Cương): Stage 2 [Mua -> XP -> Roll -> Bán] = 1 Mảnh đồ + 6 Vàng; Stage 3 (3 mã 33.3%) = 3 tướng 3-vàng + 6 Vàng; Stage 4 (2 mã 50%) = 5 tướng 4-vàng; Stage 5 (2 mã 50%) = 10 Vàng + 4 tướng 5-vàng; Stage 6+ = 28 Vàng. (Cheat Code I/II cho ít vàng và ít tướng hơn tương ứng)."
+        "tactical_exploit": "Chỉ ra ở 2-1. Ngay khi chọn và đầu mỗi Stage nhận 1 chuỗi thao tác (Mua tướng / Mua XP / Roll / Bán tướng — làm sai reset về bước 1 nhưng thao tác vừa bấm vẫn tính nếu khớp đầu chuỗi; ở Lv10 tự bỏ qua bước Mua XP). Chuỗi giống nhau cho cả 3 bậc: Stage 2 [Mua->XP->Roll->Bán]; Stage 3 (3 mã 33.3%: Roll-Mua-Roll-Mua-Roll-Roll-Bán | XP-Mua-Roll-Bán-XP-Mua-Roll | XP-Roll-5xMua); Stage 4 (2 mã 50%: Mua-Roll-Bán-Mua-Mua-Roll-Bán | Mua-Mua-XP-XP-Bán-Bán-Roll); Stage 5 (2 mã 50%: XP-XP-Roll-Roll-Mua-Bán-Mua-Bán-XP-Roll | 2x[Mua-XP-Bán-Mua-XP-Roll]); Stage 6+ (2 mã 50%, Stage sau nhận mã còn lại: Roll-4xBán-4xMua-XP | Mua-Bán-Mua-Bán-3xXP-Roll-Mua-Bán). Thưởng [Bạc / Vàng / Kim Cương]: Stage 2 = [1 Mảnh đồ / 1 Mảnh + 3G / 1 Mảnh + 6G]; Stage 3 = [2x3G + 4G / 3x3G + 3G / 3x3G + 6G]; Stage 4 = [2x4G + 5G / 3x4G + 4G / 5x4G]; Stage 5 = [2x5G + 12G / 3x5G + 10G / 4x5G + 10G]; Stage 6+ = [20G / 23G / 28G]."
       },
       {
         "augment": "Booster Box (Hộp Tăng Cường - Lõi Kim Cương) / Booster Pack (Gói Tăng Cường - Lõi Vàng)",

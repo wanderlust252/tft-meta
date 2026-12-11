@@ -7,20 +7,25 @@ Hướng dẫn riêng cho `web/` (tách khỏi `AGENTS.md` gốc để tránh t�
 - Deploy trên Cloudflare theo `wrangler.jsonc` (`"directory": "./web/dist"`), tự động cập nhật khi push `web/dist/` lên `main`.
 
 ## 2. Quy trình bắt buộc sau khi Sync / Scrape TFTAcademy hoặc sửa `web/`
-1. Nếu có tướng/đồ/tộc mới: chạy `python3 assistant/tft19_cli.py sync` và `python3 scrapers/sync_assets.py`.
-2. Export lại bản tĩnh:
-   ```bash
-   cd web && cargo run --release -- --export dist
-   ```
-3. Kiểm tra thiếu/hỏng ảnh trước khi commit/push:
-   ```bash
-   python3 scrapers/check_web_assets.py
-   ```
-   - Yêu cầu exit code `0` (`Missing icons: 0 unique champions`, `Broken files: 0`).
+- **Chạy trọn gói tự động (Khuyên dùng):** `python3 assistant/tft19_cli.py pipeline` (tự động chạy đủ 6 bước từ đồng bộ Catalog/Mechanics -> Scrape -> Dịch -> Sync Assets đa nguồn -> Export `web/dist` -> Check Assets & Audit).
+- **Hoặc chạy lẻ từng bước:**
+  1. Nếu có tướng/vật thể/đồ/tộc/lõi mới (hoặc chạy trên worktree mới chưa có `/assets/`): BẮT BUỘC chạy `python3 assistant/tft19_cli.py sync` và `python3 scrapers/sync_assets.py`.
+  2. Export lại bản tĩnh (`main.rs` sẽ từ chối export nếu thiếu `assets/manifest.json`):
+     ```bash
+     cd web && cargo run --release -- --export dist
+     ```
+  3. Kiểm tra **Zero-Missing-Icon Gate** trước khi commit/push:
+     ```bash
+     python3 scrapers/check_web_assets.py --all
+     ```
+     - Yêu cầu exit code `0`: **`0` missing icons ở TẤT CẢ hạng mục** (`unique units & board tokens`, `items`, `traits`, `augments`, `tip labels`) và **`0` broken files** (bao gồm cả mọi đường dẫn `/assets/...` nhúng trực tiếp trong `web/dist/index.html` / `experiments.js`).
 
-## 3. Xử lý khi thiếu ảnh tướng
-- Nếu ảnh đã có trong `assets/champions/` nhưng `comps.json` bị `icon: null`: bổ sung alias tên tướng từ TFTAcademy vào `normalize_unit_key` trong `web/src/main.rs`, rồi export và check lại.
-- Các token vật thể/triệu hồi trên bàn cờ (vd: `Demonvision_InfernalIdol`, `Maracas`, `Ukelele`) không phải tướng Set 19 và được phân loại riêng trong `NON_CHAMPION_TOKENS` của `scrapers/check_web_assets.py`.
+## 3. Xử lý khi thiếu ảnh & Bài học Rút Kinh Nghiệm (`Zero-Missing-Icon Postmortem Rules`)
+- **Tuyệt đối không dùng danh sách miễn trừ (`NON_CHAMPION_TOKENS`) để lờ đi vật thể trên bàn cờ:** Mọi token xuất hiện trong `final_comp` hay `positioning.json` (vd: `Demonvision_InfernalIdol`, `Maracas`, `Ukelele`, nhạc cụ Beach Pop / Composer, vật triệu hồi) đều hiển thị trực tiếp trên thẻ bài và bàn cờ của người dùng -> bắt buộc phải tải icon thật (ưu tiên `assets.tftacademy.com/champions/champion_icons/<apiName>.webp` convert sang PNG qua `sync_assets.py`) và ánh xạ qua `non_shop_units` trong `web/src/main.rs` (với `cost: 0`, không cộng vào mã Team Planner hay đếm Tộc/Hệ).
+- **Ưu tiên nguồn ảnh Live chính thức (`Riot Data Dragon` > `TFTAcademy CDN` > `TFTraits` > `MetaTFT CDN` > `CDragon`):** Không để cache ảnh placeholder PBE cũ đè lên bản Live và không gán nhầm hậu tố bậc lõi (`Silver`/`Gold`/`Prismatic`) sang cùng một icon.
+- **Cấm export `web/dist` trong worktree thiếu `/assets/`:** Vì `/assets/` nằm trong `.gitignore`, mọi subagent/worktree tách nhánh khi sửa `web/` BẮT BUỘC phải có `assets/manifest.json` đầy đủ (chạy `python3 scrapers/sync_assets.py`) trước khi chạy `--export dist`.
+- **Quét cả ảnh nhúng tĩnh trong JS/HTML:** Khi thêm ảnh vào `web/src/experiments.js` hoặc HTML, `copy_referenced_assets` trong `main.rs` và `check_web_assets.py` đều tự động quét `/assets/...` trong `index.html` — luôn chạy `check_web_assets.py` sau mỗi lần sửa bài viết.
+- Nếu ảnh tướng đã có trong `assets/champions/` nhưng `comps.json` bị `icon: null`: bổ sung alias vào `normalize_unit_key` trong `web/src/main.rs`, rồi export và check lại.
 
 ## 4. Kiến Trúc Module & Design Pattern (`web/src/`)
 `web/src/main.rs` dùng `include_str!` gộp các module nguồn thành 1 file `web/dist/index.html` duy nhất (giữ 0 dependency JS và 1 HTTP request HTML duy nhất). Khi thêm tính năng mới, **bắt buộc đặt code đúng module**:

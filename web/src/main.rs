@@ -143,11 +143,22 @@ struct RawCatalog {
     #[serde(default)]
     champions: Vec<RawCatalogChamp>,
     #[serde(default)]
+    non_shop_units: Vec<RawCatalogNonShopUnit>,
+    #[serde(default)]
     traits: Vec<RawCatalogTrait>,
     #[serde(default)]
     items: Vec<RawCatalogItem>,
     #[serde(default)]
     augments: Vec<RawCatalogAugment>,
+}
+
+#[derive(Debug, Deserialize)]
+struct RawCatalogNonShopUnit {
+    id: String,
+    #[serde(default)]
+    name: String,
+    #[serde(default)]
+    name_vi: String,
 }
 
 #[derive(Debug, Deserialize)]
@@ -679,6 +690,11 @@ fn normalize_unit_key(raw: &str) -> String {
         "jarvaniv" => "jarvan iv".to_string(),
         "xinzhao" => "xin zhao".to_string(),
         "masteryi" => "master yi".to_string(),
+        "demonvision_infernalidol"
+        | "tft19_demonvision_infernalidol"
+        | "demonvision_infernal idol" => "infernal idol".to_string(),
+        "tft19_maracas" => "maracas".to_string(),
+        "tft19_ukelele" | "ukulele" | "tft19_ukulele" => "ukelele".to_string(),
         _ => lower,
     }
 }
@@ -748,6 +764,7 @@ fn build_index(data_dir: &FsPath, assets_dir: &FsPath) -> Result<AppIndex, Strin
         .unwrap_or_default();
 
     let mut champ_map: HashMap<String, Arc<ChampMeta>> = HashMap::new();
+    let mut non_shop_map: HashMap<String, (String, String, String)> = HashMap::new();
     let mut trait_map: HashMap<String, RawCatalogTrait> = HashMap::new();
     let mut trait_alias_map: HashMap<String, (String, String, String)> = HashMap::new();
     let mut item_alias_map: HashMap<String, (String, String, String)> = HashMap::new();
@@ -839,6 +856,28 @@ fn build_index(data_dir: &FsPath, assets_dir: &FsPath) -> Result<AppIndex, Strin
                     champ_map.insert(c.id.trim().to_lowercase(), meta.clone());
                     let no_space = c.name.trim().to_lowercase().replace([' ', '\'', '.'], "");
                     champ_map.insert(no_space, meta);
+                }
+                for u in cat.non_shop_units {
+                    if u.name.trim().is_empty() {
+                        continue;
+                    }
+                    let stripped = strip_api_prefix(&u.id);
+                    let no19 = stripped.strip_suffix("19").unwrap_or(stripped);
+                    let triple = (u.id.clone(), u.name.clone(), u.name_vi.clone());
+                    for k in [
+                        u.id.to_lowercase(),
+                        stripped.to_lowercase(),
+                        no19.to_lowercase(),
+                        u.name.to_lowercase(),
+                        slug_key(&u.id),
+                        slug_key(stripped),
+                        slug_key(no19),
+                        slug_key(&u.name),
+                    ] {
+                        if !k.is_empty() && !champ_map.contains_key(&k) {
+                            non_shop_map.entry(k).or_insert_with(|| triple.clone());
+                        }
+                    }
                 }
             }
         }
@@ -932,6 +971,11 @@ fn build_index(data_dir: &FsPath, assets_dir: &FsPath) -> Result<AppIndex, Strin
                     }
                 }
                 (m.name.clone(), m.cost, m.is_unlock)
+            } else if let Some((_, uname, _)) = non_shop_map
+                .get(&key)
+                .or_else(|| non_shop_map.get(&slug_key(&slot.unit)))
+            {
+                (uname.clone(), 0, false)
             } else {
                 (prettify_token(&slot.unit), 0, false)
             };
@@ -942,7 +986,7 @@ fn build_index(data_dir: &FsPath, assets_dir: &FsPath) -> Result<AppIndex, Strin
                 .map(|raw_item| resolve_item(raw_item))
                 .collect();
 
-            let icon = lookup_asset(&manifest.champions, &[&display_name, &slot.unit]);
+            let icon = lookup_asset(&manifest.champions, &[&display_name, &slot.unit, &key]);
 
             final_comp.push(EnrichedUnit {
                 unit: slot.unit,
@@ -1132,6 +1176,7 @@ fn build_index(data_dir: &FsPath, assets_dir: &FsPath) -> Result<AppIndex, Strin
         data_dir,
         &manifest,
         &champ_map,
+        &non_shop_map,
         &trait_alias_map,
         &item_alias_map,
         &aug_alias_map,
@@ -1147,6 +1192,7 @@ fn build_index(data_dir: &FsPath, assets_dir: &FsPath) -> Result<AppIndex, Strin
         data_dir,
         &comps,
         &positioning,
+        &non_shop_map,
         &trait_alias_map,
         &item_alias_map,
         &aug_alias_map,
@@ -1260,6 +1306,7 @@ fn build_positioning(
     data_dir: &FsPath,
     manifest: &AssetManifest,
     champ_map: &HashMap<String, Arc<ChampMeta>>,
+    non_shop_map: &HashMap<String, (String, String, String)>,
     trait_alias_map: &HashMap<String, (String, String, String)>,
     item_alias_map: &HashMap<String, (String, String, String)>,
     aug_alias_map: &HashMap<String, (String, String, String)>,
@@ -1296,13 +1343,20 @@ fn build_positioning(
                 let meta = champ_map
                     .get(&uk)
                     .or_else(|| champ_map.get(&uk.replace([' ', '\'', '.'], "")));
-                let (display_name, cost) = meta
-                    .map(|m| (m.name.clone(), m.cost))
-                    .unwrap_or_else(|| (prettify_token(&tk.unit), 0));
+                let (display_name, cost) = if let Some(m) = meta {
+                    (m.name.clone(), m.cost)
+                } else if let Some((_, uname, _)) = non_shop_map
+                    .get(&uk)
+                    .or_else(|| non_shop_map.get(&slug_key(&tk.unit)))
+                {
+                    (uname.clone(), 0)
+                } else {
+                    (prettify_token(&tk.unit), 0)
+                };
                 let t_icon = if tk.unit.is_empty() {
                     None
                 } else {
-                    lookup_asset(&manifest.champions, &[&display_name, &tk.unit])
+                    lookup_asset(&manifest.champions, &[&display_name, &tk.unit, &uk])
                 };
                 EnrichedPosToken {
                     side: tk.side,
@@ -1604,6 +1658,7 @@ fn build_i18n_vi(
     data_dir: &FsPath,
     comps: &[EnrichedComp],
     positioning: &PositioningResponse,
+    non_shop_map: &HashMap<String, (String, String, String)>,
     trait_alias_map: &HashMap<String, (String, String, String)>,
     item_alias_map: &HashMap<String, (String, String, String)>,
     aug_alias_map: &HashMap<String, (String, String, String)>,
@@ -1642,6 +1697,7 @@ fn build_i18n_vi(
             if !champ_out.contains_key(&u.display_name) {
                 if let Some(vi) = lookup_vi_entity(&entities.champions, &u.display_name)
                     .or_else(|| lookup_vi_entity(&entities.champions, &u.unit))
+                    .or_else(|| resolve_vi(&entities.champions, non_shop_map, &u.display_name))
                 {
                     champ_out.insert(u.display_name.clone(), vi);
                 }
@@ -1752,6 +1808,7 @@ fn build_i18n_vi(
             if !tk.display_name.is_empty() && !champ_out.contains_key(&tk.display_name) {
                 if let Some(vi) = lookup_vi_entity(&entities.champions, &tk.display_name)
                     .or_else(|| lookup_vi_entity(&entities.champions, &tk.unit))
+                    .or_else(|| resolve_vi(&entities.champions, non_shop_map, &tk.display_name))
                 {
                     champ_out.insert(tk.display_name.clone(), vi);
                 }
@@ -1888,13 +1945,35 @@ async fn health(State(state): State<Arc<AppState>>) -> Json<serde_json::Value> {
     }))
 }
 
+fn extract_inline_asset_paths(html: &str) -> Vec<String> {
+    let mut out = Vec::new();
+    let needle = "/assets/";
+    let mut rest = html;
+    while let Some(pos) = rest.find(needle) {
+        let after = &rest[pos + needle.len()..];
+        let end = after
+            .find(|c: char| !(c.is_ascii_alphanumeric() || matches!(c, '_' | '-' | '.' | '/')))
+            .unwrap_or(after.len());
+        let rel = &after[..end];
+        if rel.contains('.') && !rel.ends_with('/') {
+            out.push(rel.to_string());
+        }
+        rest = &after[end..];
+    }
+    out
+}
+
 fn copy_referenced_assets(
     comps: &[EnrichedComp],
     positioning: &PositioningResponse,
+    index_html: &str,
     assets_dir: &FsPath,
     out_assets: &FsPath,
 ) -> usize {
     let mut paths: std::collections::HashSet<String> = std::collections::HashSet::new();
+    for rel in extract_inline_asset_paths(index_html) {
+        paths.insert(rel);
+    }
     let mut collect = |opt: &Option<String>| {
         if let Some(p) = opt {
             if let Some(rel) = p.strip_prefix("/assets/") {
@@ -1962,9 +2041,17 @@ fn copy_referenced_assets(
 }
 
 fn export_static_dist(out_dir: &FsPath, data_dir: &FsPath, assets_dir: &FsPath) {
+    let manifest_file = assets_dir.join("manifest.json");
+    if !manifest_file.exists() {
+        panic!(
+            "Refusing to export Web Lite: missing {}. Run `python3 scrapers/sync_assets.py` first!",
+            manifest_file.display()
+        );
+    }
     let idx = build_index(data_dir, assets_dir).expect("Failed to load TFT data for export");
     std::fs::create_dir_all(out_dir).expect("Failed to create export dir");
-    std::fs::write(out_dir.join("index.html"), build_index_html()).expect("Failed to write index.html");
+    let index_html = build_index_html();
+    std::fs::write(out_dir.join("index.html"), &index_html).expect("Failed to write index.html");
 
     let payload = CompsResponse {
         source: idx.source.clone(),
@@ -1987,6 +2074,7 @@ fn export_static_dist(out_dir: &FsPath, data_dir: &FsPath, assets_dir: &FsPath) 
     let copied = copy_referenced_assets(
         &idx.comps,
         &idx.positioning,
+        &index_html,
         assets_dir,
         &out_dir.join("assets"),
     );

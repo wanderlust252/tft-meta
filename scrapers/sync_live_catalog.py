@@ -13,11 +13,15 @@ from hashlib import sha256
 import json
 from pathlib import Path
 import re
+import sys
 from typing import Any, Dict, List, Optional, Tuple
 import urllib.request
 
 BASE_DIR = Path(__file__).resolve().parent.parent
+if str(BASE_DIR) not in sys.path:
+    sys.path.insert(0, str(BASE_DIR))
 LIVE_CATALOG_PATH = BASE_DIR / "data" / "live_catalog.json"
+HOTFIX_OVERRIDES_PATH = BASE_DIR / "data" / "hotfix_overrides.json"
 I18N_ENTITIES_VI_PATH = BASE_DIR / "data" / "i18n_entities_vi.json"
 SCHEMA_PATH = BASE_DIR / "data" / "set19_schema.json"
 
@@ -622,7 +626,36 @@ def fetch_metatft_lookup_catalog(channel: str = "live", timeout: int = 20) -> Di
             "tags": row.get("tags") or [],
         })
 
-    sources = {
+    roles: Dict[str, Any] = {}
+    for rid, rinfo in (en_data.get("roleData") or {}).items():
+        if not isinstance(rinfo, dict):
+            continue
+        roles[rid] = {
+            "name": rinfo.get("name") or rid,
+            "resource_type": rinfo.get("resourceType"),
+            "tags": rinfo.get("roleTags") or [],
+            "description": render_tft_description(rinfo.get("desc")),
+        }
+
+    armory_items: List[Dict[str, Any]] = []
+    for row in en_data.get("armory_items") or []:
+        if not isinstance(row, dict):
+            continue
+        ai_id = row.get("apiName") or ""
+        armory_items.append({
+            "id": ai_id,
+            "name": row.get("name") or ai_id,
+            "tags": row.get("tags") or [],
+            "curve_values": row.get("curveValues") or {},
+            "description": render_tft_description(
+                row.get("desc"),
+                curve_values=row.get("curveValues"),
+                curve_table=row.get("curveTable"),
+                effects=row.get("effects"),
+            ),
+        })
+
+    sources: Dict[str, Any] = {
         "en_us": {"url": en_url, "sha256": sha256(en_bytes).hexdigest()},
     }
     if vi_bytes:
@@ -641,6 +674,8 @@ def fetch_metatft_lookup_catalog(channel: str = "live", timeout: int = 20) -> Di
         "items": items,
         "augments": augments,
         "encounters": encounters,
+        "roles": roles,
+        "armory_items": armory_items,
     }
 
 
@@ -724,9 +759,9 @@ def fetch_live_catalog(timeout: int = 20, channel: str = "live") -> Dict[str, An
 
 
 def sync_schema_breakpoints(
-    catalog: Dict[str, Any], schema_path: Path = SCHEMA_PATH
+    catalog: Dict[str, Any], schema_path: Path = SCHEMA_PATH, patch_version: str = ""
 ) -> List[Tuple[str, List[int], List[int]]]:
-    """Update non-quest trait breakpoints in set19_schema.json from live catalog."""
+    """Update non-quest trait breakpoints & verified patch meta in set19_schema.json from live catalog."""
     with open(schema_path, "r", encoding="utf-8") as f:
         schema = json.load(f)
 
@@ -750,7 +785,10 @@ def sync_schema_breakpoints(
                     entry["breakpoints"] = new_bp
                     changes.append((name, old_bp, new_bp))
 
-    schema.setdefault("schema_meta", {})["last_verified"] = datetime.date.today().isoformat()
+    meta = schema.setdefault("schema_meta", {})
+    meta["last_verified"] = datetime.date.today().isoformat()
+    if patch_version:
+        meta["patch_version"] = patch_version
     with open(schema_path, "w", encoding="utf-8") as f:
         json.dump(schema, f, indent=2, ensure_ascii=False)
         f.write("\n")
@@ -846,26 +884,290 @@ def sync_ddragon_vi_entities(timeout: int = 20) -> Dict[str, Any]:
     }
 
 
-def run_sync(timeout: int = 20) -> Dict[str, Any]:
-    """Fetch live catalog, write data/live_catalog.json, sync breakpoints, and sync DDragon vi_VN."""
+def _apply_text_replacements(text: str, pairs: List[List[str]]) -> Tuple[str, bool]:
+    """Apply exact [old, new] string replacements and report whether any changed."""
+    changed = False
+    for pair in pairs or []:
+        if len(pair) != 2:
+            continue
+        old, new = pair[0], pair[1]
+        if old and old in text:
+            text = text.replace(old, new)
+            changed = True
+    return text, changed
+
+
+def _apply_hotfix_overrides(catalog: Dict[str, Any]) -> Tuple[str, List[str]]:
+    """Overlay verified micropatch/hotfix adjustments from data/hotfix_overrides.json."""
+    if not HOTFIX_OVERRIDES_PATH.exists():
+        return "", []
+    overrides = json.loads(HOTFIX_OVERRIDES_PATH.read_text(encoding="utf-8"))
+    patch_ver = str(overrides.get("patch_version") or "").strip()
+    applied: List[str] = []
+
+    champ_ov = {k.strip().lower(): v for k, v in (overrides.get("champions") or {}).items()}
+    for c in catalog.get("champions", []):
+        cname = (c.get("name") or "").strip()
+        ov = champ_ov.get(cname.lower())
+        if not ov:
+            continue
+        touched = False
+        if ov.get("stats") and isinstance(c.get("stats"), dict):
+            for sk, sv in ov["stats"].items():
+                if c["stats"].get(sk) != sv:
+                    c["stats"][sk] = sv
+                    touched = True
+        ab = c.get("ability") or {}
+        if ov.get("ability_replacements_en") and ab.get("desc"):
+            new_desc, ch = _apply_text_replacements(ab["desc"], ov["ability_replacements_en"])
+            if ch:
+                ab["desc"] = new_desc
+                touched = True
+        if ov.get("ability_replacements_vi") and ab.get("desc_vi"):
+            new_desc_vi, ch = _apply_text_replacements(ab["desc_vi"], ov["ability_replacements_vi"])
+            if ch:
+                ab["desc_vi"] = new_desc_vi
+                touched = True
+        if touched:
+            c["hotfix_patch"] = patch_ver or "hotfix"
+            if ov.get("note"):
+                c["hotfix_note"] = ov["note"]
+            applied.append(f"Champion {cname}: {ov.get('note') or patch_ver}")
+
+    for section in ("traits", "items", "augments"):
+        sec_ov = {k.strip().lower(): v for k, v in (overrides.get(section) or {}).items()}
+        if not sec_ov:
+            continue
+        for entry in catalog.get(section, []):
+            ename = (entry.get("name") or "").strip()
+            ov = sec_ov.get(ename.lower())
+            if not ov:
+                continue
+            touched = False
+            for field in ("description", "description_vi"):
+                rep_key = f"{field}_replacements"
+                if ov.get(rep_key) and entry.get(field):
+                    new_val, ch = _apply_text_replacements(entry[field], ov[rep_key])
+                    if ch:
+                        entry[field] = new_val
+                        touched = True
+            if touched:
+                entry["hotfix_patch"] = patch_ver or "hotfix"
+                if ov.get("note"):
+                    entry["hotfix_note"] = ov["note"]
+                applied.append(f"{section[:-1].title()} {ename}: {ov.get('note') or patch_ver}")
+
+    if applied and patch_ver:
+        catalog["hotfix_patch"] = patch_ver
+        catalog["hotfix_applied"] = applied
+    return patch_ver, applied
+
+
+def _overlay_tftflow_live_client_data(catalog: Dict[str, Any], timeout: int = 25) -> Dict[str, int]:
+    """Overlay latest Riot Live client-bin numbers & parsed tooltips from TFTFlow onto MetaTFT lookup."""
+    from scrapers.sync_mechanics_data import clean_tftflow_html, fetch_tftflow_bundles
+
+    bundle_keys = [
+        "set19-champion-data-js-js",
+        "set19-trait-data-js-js",
+        "set19-item-data-js-js",
+        "set19-augment-data-js-js",
+        "set19-encounter-data-js-js",
+    ]
+    urls, bundles = fetch_tftflow_bundles(bundle_keys, timeout=timeout)
+    champs_f = bundles.get("set19-champion-data-js-js") or {}
+    traits_f = bundles.get("set19-trait-data-js-js") or {}
+    items_f = bundles.get("set19-item-data-js-js") or {}
+    augs_f = bundles.get("set19-augment-data-js-js") or {}
+    encs_f = bundles.get("set19-encounter-data-js-js") or {}
+
+    counts = {"champions_stats": 0, "champions_abilities": 0, "traits": 0, "items": 0, "augments": 0, "encounters": 0}
+
+    for c in catalog.get("champions", []):
+        fc = champs_f.get(c["id"])
+        if not isinstance(fc, dict):
+            continue
+        st = c.get("stats") or {}
+        stat_changed = False
+        for int_key in ("hp", "mana", "initialMana", "damage", "armor", "magicResist", "range"):
+            raw_v = fc.get(int_key)
+            if raw_v is None or raw_v == "":
+                continue
+            iv = int(round(float(raw_v)))
+            if int_key == "hp" and iv <= 0 and (st.get("hp") or 0) > 0:
+                continue
+            if st.get(int_key) != iv:
+                st[int_key] = iv
+                stat_changed = True
+        raw_as = fc.get("attackSpeed")
+        if raw_as is not None and raw_as != "":
+            fas = round(float(raw_as), 3)
+            if fas > 0 and st.get("attackSpeed") != fas:
+                st["attackSpeed"] = fas
+                stat_changed = True
+        if stat_changed:
+            c["is_manaless"] = "manaless" in (c.get("role_raw") or "").lower() or (st.get("mana") in (0, None))
+            counts["champions_stats"] += 1
+
+        f_abs = fc.get("abilities") or []
+        if f_abs and isinstance(f_abs[0], dict):
+            live_desc = clean_tftflow_html(f_abs[0].get("desc_parsed"))
+            ab = c.get("ability") or {}
+            if live_desc and ab.get("desc") != live_desc:
+                ab["desc"] = live_desc
+                ab["utility_tags"] = extract_utility_tags(f_abs[0].get("desc_parsed"), live_desc)
+                counts["champions_abilities"] += 1
+            if len(f_abs) > 1:
+                new_extras = []
+                for ex in f_abs[1:]:
+                    if not isinstance(ex, dict):
+                        continue
+                    ex_d = clean_tftflow_html(ex.get("desc_parsed"))
+                    if ex_d:
+                        new_extras.append({
+                            "name": ex.get("name") or "",
+                            "desc": ex_d,
+                            "utility_tags": extract_utility_tags(ex.get("desc_parsed"), ex_d),
+                        })
+                if new_extras:
+                    c["extra_abilities"] = new_extras
+
+    for t in catalog.get("traits", []):
+        ft = traits_f.get(t["id"])
+        if not isinstance(ft, dict):
+            continue
+        live_desc = clean_tftflow_html(ft.get("desc_parsed") or ft.get("desc"))
+        if live_desc and t.get("description") != live_desc:
+            t["description"] = live_desc
+            t["utility_tags"] = extract_utility_tags(ft.get("desc_parsed"), live_desc)
+            counts["traits"] += 1
+
+    for it in catalog.get("items", []):
+        fi = items_f.get(it["id"])
+        if not isinstance(fi, dict):
+            continue
+        live_desc = clean_tftflow_html(fi.get("desc_parsed") or fi.get("desc"))
+        stat_line = clean_tftflow_html(fi.get("stat_line") or fi.get("statLine"))
+        if stat_line:
+            it["stat_line"] = stat_line
+        if live_desc and it.get("description") != live_desc:
+            it["description"] = live_desc
+            it["utility_tags"] = extract_utility_tags(fi.get("desc_parsed"), live_desc)
+            counts["items"] += 1
+
+    for aug in catalog.get("augments", []):
+        fa = augs_f.get(aug["id"])
+        if not isinstance(fa, dict):
+            continue
+        f_name = (fa.get("name") or "").strip()
+        if f_name and aug.get("name") != f_name:
+            aug["name"] = f_name
+        live_desc = clean_tftflow_html(fa.get("desc_parsed") or fa.get("desc"))
+        if live_desc and aug.get("description") != live_desc:
+            aug["description"] = live_desc
+            aug["utility_tags"] = extract_utility_tags(fa.get("desc_parsed"), live_desc)
+            counts["augments"] += 1
+
+    for enc in catalog.get("encounters", []):
+        fe = encs_f.get(enc["id"])
+        if not isinstance(fe, dict):
+            continue
+        live_desc = clean_tftflow_html(fe.get("desc_parsed") or fe.get("desc"))
+        if live_desc and enc.get("description") != live_desc:
+            enc["description"] = live_desc
+            counts["encounters"] += 1
+
+    catalog.setdefault("sources", {})["tftflow_live_client_bin"] = {
+        "url": "https://tftflow.com",
+        "bundles": {k: urls.get(k) for k in bundle_keys if urls.get(k)},
+        "overlaid_counts": counts,
+    }
+    catalog["source_build"] = "multi_source_live (tftflow_client_bin + metatft_en_vi + ddragon_vi)"
+    return counts
+
+
+def _overlay_ddragon_vi_names(catalog: Dict[str, Any], i18n_payload: Dict[str, Any]) -> int:
+    """Ensure official Riot Data Dragon vi_VN names are reflected in live_catalog.json."""
+    updated = 0
+    for cat_key, i18n_key in (
+        ("champions", "champions"),
+        ("items", "items"),
+        ("traits", "traits"),
+        ("augments", "augments"),
+    ):
+        vmap = i18n_payload.get(i18n_key) or {}
+        for row in catalog.get(cat_key, []):
+            if row.get("id") in ("DA_AkaliKDA19", "DA_Akali_TrueDamage19"):
+                continue
+            en_name = row.get("name") or ""
+            nk = _norm_i18n_key(en_name)
+            vi = vmap.get(en_name) or (vmap.get(f"{nk}__radiant") if "radiant" in en_name.lower() else vmap.get(nk))
+            if vi and row.get("name_vi") == en_name and vi != en_name:
+                row["name_vi"] = vi
+                updated += 1
+    return updated
+
+
+def _cross_fill_missing_stats_from_tftraits(catalog: Dict[str, Any], timeout: int = 20) -> int:
+    """Fill missing/zero champion base HP from TFTraits Set 19 feed (e.g. Locke, Shyvana, Sona, Tibbers)."""
+    raw = json.loads(_http_get_bytes(TFTRAITS_FEEDS["champions"], timeout=timeout).decode("utf-8"))
+    by_id = {r.get("characterId"): (r.get("stats") or {}) for r in raw if r.get("characterId")}
+    by_name = {(r.get("displayName") or "").strip().lower(): (r.get("stats") or {}) for r in raw}
+    filled = 0
+    for c in catalog.get("champions", []):
+        st = c.get("stats") or {}
+        t_st = by_id.get(c["id"]) or by_name.get((c.get("name") or "").strip().lower()) or {}
+        if not st.get("hp") and (t_st.get("hp") or 0) > 0:
+            st["hp"] = int(t_st["hp"])
+            filled += 1
+    return filled
+
+
+def run_sync(timeout: int = 25) -> Dict[str, Any]:
+    """Fetch live catalog, overlay TFTFlow Live client-bin + TFTraits stats + DDragon vi_VN + hotfixes."""
     catalog = fetch_live_catalog(timeout=timeout)
+    tftflow_overlay = {}
+    try:
+        tftflow_overlay = _overlay_tftflow_live_client_data(catalog, timeout=timeout)
+    except Exception as exc:
+        tftflow_overlay = {"error": str(exc)}
+
+    try:
+        tftflow_overlay["tftraits_hp_filled"] = _cross_fill_missing_stats_from_tftraits(catalog, timeout=timeout)
+    except Exception as exc:
+        tftflow_overlay["tftraits_hp_error"] = str(exc)
+
+    i18n_summary: Dict[str, Any] = {}
+    try:
+        i18n_summary = sync_ddragon_vi_entities(timeout=timeout)
+        if I18N_ENTITIES_VI_PATH.exists():
+            i18n_payload = json.loads(I18N_ENTITIES_VI_PATH.read_text(encoding="utf-8"))
+            i18n_summary["catalog_vi_names_enriched"] = _overlay_ddragon_vi_names(catalog, i18n_payload)
+    except Exception as e:
+        i18n_summary = {"error": str(e)}
+
+    hotfix_patch, hotfix_applied = _apply_hotfix_overrides(catalog)
+    if hotfix_patch:
+        catalog["hotfix_patch"] = hotfix_patch
+
     LIVE_CATALOG_PATH.parent.mkdir(parents=True, exist_ok=True)
     with open(LIVE_CATALOG_PATH, "w", encoding="utf-8") as f:
         json.dump(catalog, f, indent=2, ensure_ascii=False)
         f.write("\n")
-    changes = sync_schema_breakpoints(catalog, SCHEMA_PATH)
-    i18n_summary = {}
-    try:
-        i18n_summary = sync_ddragon_vi_entities(timeout=timeout)
-    except Exception as e:
-        i18n_summary = {"error": str(e)}
+    changes = sync_schema_breakpoints(catalog, SCHEMA_PATH, patch_version=hotfix_patch)
     return {
         "catalog_path": str(LIVE_CATALOG_PATH),
         "champions": len(catalog["champions"]),
+        "non_shop_units": len(catalog.get("non_shop_units", [])),
         "traits": len(catalog["traits"]),
         "items": len(catalog["items"]),
         "augments": len(catalog["augments"]),
         "encounters": len(catalog.get("encounters", [])),
+        "roles": len(catalog.get("roles", {})),
+        "armory_items": len(catalog.get("armory_items", [])),
+        "tftflow_live_overlay": tftflow_overlay,
+        "hotfix_patch": hotfix_patch,
+        "hotfix_applied": hotfix_applied,
         "schema_changes": changes,
         "i18n_vi": i18n_summary,
     }

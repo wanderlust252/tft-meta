@@ -36,6 +36,7 @@ from engine.tactical_engine import TFTSet19Engine
 from scrapers.meta_aggregator import LIVE_META_PATH, sync_live_meta
 from scrapers.source_scrapers import format_scrape_summary, run_scrapers
 from scrapers.sync_live_catalog import LIVE_CATALOG_PATH, run_sync as sync_live_catalog
+from scrapers.sync_mechanics_data import LIVE_MECHANICS_PATH, sync_all_mechanics
 
 
 def cmd_meta(engine: TFTSet19Engine) -> None:
@@ -273,18 +274,70 @@ def cmd_audit(engine: TFTSet19Engine) -> None:
                         f"Trait '{tname}': schema breakpoints={entry.get('breakpoints')} vs live_catalog={live_bps[key]}"
                     )
 
-        # Verify live_catalog enrichment health (abilities, utility tags, encounters, augment rounds)
+        # Check hotfix_overrides.json & patch version consistency
+        ov_path = data_dir / "hotfix_overrides.json"
+        schema_patch = str(schema_meta.get("patch_version") or "").strip()
+        live_hotfix_patch = str(live_cat.get("hotfix_patch") or "").strip()
+        if ov_path.exists():
+            ov_data = json.loads(ov_path.read_text(encoding="utf-8"))
+            ov_patch = str(ov_data.get("patch_version") or "").strip()
+            live_cat_mtime = LIVE_CATALOG_PATH.stat().st_mtime
+            if ov_path.stat().st_mtime > live_cat_mtime or (ov_patch and ov_patch != live_hotfix_patch):
+                issues.append(
+                    f"data/hotfix_overrides.json (patch {ov_patch}) mới hơn live_catalog.json — hãy chạy `python3 assistant/tft19_cli.py sync`."
+                )
+            if ov_patch and schema_patch and ov_patch != schema_patch:
+                print(f"• Hotfix overlay   : {ov_patch} (đã áp lên live_catalog; schema hiện ghi '{schema_patch}')")
+        for sf in scraped_files:
+            try:
+                sd = json.loads(sf.read_text(encoding="utf-8"))
+            except Exception:
+                continue
+            comp_patches = {str(c.get("patch") or "").strip() for c in sd.get("comps", []) if c.get("patch")}
+            top_patch = str(sd.get("patch") or sd.get("patch_version") or "").strip()
+            if top_patch:
+                comp_patches.add(top_patch)
+            def _patch_tuple(p: str) -> tuple:
+                m_p = re.match(r"^(\d+)\.(\d+)([a-z]?)$", p.strip().lower())
+                if not m_p:
+                    return (0, 0, "")
+                return (int(m_p.group(1)), int(m_p.group(2)), m_p.group(3))
+
+            newer = sorted(
+                p for p in comp_patches
+                if schema_patch and _patch_tuple(p) > _patch_tuple(schema_patch)
+            )
+            if newer:
+                issues.append(
+                    f"{sf.name} có dữ liệu patch mới hơn {newer} so với schema ({schema_patch}) — cần đối chiếu hotfix/patch notes mới."
+                )
+
+        # Verify live_catalog enrichment health (abilities, utility tags, encounters, augment rounds, HP)
         champs_cat = live_cat.get("champions", [])
         missing_abilities = [c.get("name") for c in champs_cat if not (c.get("ability") or {}).get("desc")]
+        missing_hp = [c.get("name") for c in champs_cat if not ((c.get("stats") or {}).get("hp"))]
         if len(champs_cat) != 94:
             issues.append(f"live_catalog.json có {len(champs_cat)} tướng shop (chuẩn Set 19 là 94).")
         if missing_abilities:
             issues.append(f"live_catalog.json thiếu mô tả kỹ năng của {len(missing_abilities)} tướng: {missing_abilities[:5]}")
+        if missing_hp:
+            issues.append(f"live_catalog.json có tướng bị thiếu HP cơ bản (0/null): {missing_hp}")
         live_enc_count = len(live_cat.get("encounters", []))
         if live_enc_count < 25:
             issues.append(f"live_catalog.json mới có {live_enc_count}/25 Kỳ Ngộ — hãy chạy `python3 assistant/tft19_cli.py sync`.")
         if len(engine.encounters) < live_enc_count:
             issues.append(f"data/encounters.json mới có {len(engine.encounters)}/{live_enc_count} Kỳ Ngộ chính thức.")
+
+        # Verify live_mechanics.json coverage
+        if not LIVE_MECHANICS_PATH.exists():
+            issues.append("Chưa có data/live_mechanics.json — hãy chạy `python3 assistant/tft19_cli.py sync`.")
+        else:
+            mech_data = json.loads(LIVE_MECHANICS_PATH.read_text(encoding="utf-8"))
+            msum = mech_data.get("summary") or {}
+            if (msum.get("loot_owners_count") or 0) < 45:
+                issues.append(f"data/live_mechanics.json thiếu bảng loot ({msum.get('loot_owners_count')}/50).")
+            if not (mech_data.get("cheat_code_family") or {}).get("tiers", {}).get("silver"):
+                issues.append("data/live_mechanics.json thiếu bảng thưởng Cheat Code (Bạc).")
 
         # Validate all units & Unlock Gate integrity across meta_playbooks.json
         lookup_map = engine._load_team_planner_lookup()
@@ -313,7 +366,10 @@ def cmd_audit(engine: TFTSet19Engine) -> None:
             text=True,
         )
         if proc.returncode != 0:
-            issues.append("Web Lite (`web/dist/comps.json`) bị thiếu hoặc hỏng ảnh tướng — chạy `python3 scrapers/check_web_assets.py` để xem chi tiết.")
+            issues.append(
+                "Web Lite (`web/dist/`) bị thiếu hoặc hỏng icon (Tướng/Vật thể bàn cờ/Đồ/Tộc/Lõi/HTML) — "
+                "chạy `python3 scrapers/check_web_assets.py --all` để xem chi tiết."
+            )
 
     print("-" * 88)
     if issues:
@@ -326,17 +382,30 @@ def cmd_audit(engine: TFTSet19Engine) -> None:
         print("💡 Lưu ý: Có file scraped_*.json mới hơn set19_schema.json — hãy đối chiếu patch nếu vừa đổi phiên bản.")
 
 
-def cmd_sync(timeout: int = 20) -> None:
-    """Đồng bộ danh mục tướng/kỹ năng/tộc/đồ/lõi/kỳ ngộ Live vào data/live_catalog.json và cập nhật schema."""
+def cmd_sync(timeout: int = 25, skip_mechanics: bool = False) -> None:
+    """Đồng bộ đa nguồn live_catalog.json + live_mechanics.json + reward_milestones.json + set19_schema.json."""
     print("=" * 88)
-    print("🔄 ĐỒNG BỘ DỮ LIỆU LIVE CATALOG (MetaTFT Lookup EN/VI + DDragon -> live_catalog.json & schema)")
+    print("🔄 ĐỒNG BỘ ĐA NGUỒN LIVE CATALOG & MECHANICS (TFTFlow Client Bin + MetaTFT EN/VI + DDragon + TFTraits + TFTAcademy)")
     print("=" * 88)
     res = sync_live_catalog(timeout=timeout)
-    print(f"• Đã lưu   : {res['catalog_path']}")
+    print(f"• Catalog  : {res['catalog_path']}")
     print(
-        f"• Số lượng : {res['champions']} tướng | {res['traits']} tộc/hệ | "
-        f"{res['items']} đồ | {res['augments']} lõi | {res.get('encounters', 0)} kỳ ngộ"
+        f"• Thực thể : {res['champions']} tướng (+{res.get('non_shop_units', 0)} summon/prop) | "
+        f"{res['traits']} tộc/hệ | {res['items']} đồ | {res['augments']} lõi | "
+        f"{res.get('encounters', 0)} kỳ ngộ | {res.get('roles', 0)} roles | {res.get('armory_items', 0)} consumables"
     )
+    ov = res.get("tftflow_live_overlay") or {}
+    if ov and "error" not in ov:
+        print(
+            f"• Live 19.x: Overlaid {ov.get('champions_stats', 0)} stats, "
+            f"{ov.get('champions_abilities', 0)} abilities, {ov.get('traits', 0)} traits, "
+            f"{ov.get('items', 0)} items, {ov.get('augments', 0)} augments, "
+            f"+{ov.get('tftraits_hp_filled', 0)} HP cross-filled"
+        )
+    if res.get("hotfix_applied"):
+        print(f"• Hotfix   : {res.get('hotfix_patch')} ({len(res['hotfix_applied'])} mục đã vá đè)")
+        for item in res["hotfix_applied"]:
+            print(f"   - {item}")
     changes = res["schema_changes"]
     if changes:
         print("• Đã tự động cập nhật breakpoints trong set19_schema.json:")
@@ -344,6 +413,65 @@ def cmd_sync(timeout: int = 20) -> None:
             print(f"   - {name}: {old_bp} -> {new_bp}")
     else:
         print("• Breakpoints trong set19_schema.json đã khớp 100% với Live.")
+
+    if not skip_mechanics:
+        mres = sync_all_mechanics(timeout=timeout)
+        print(
+            f"• Mechanics: {mres['loot_owners_count']} bảng Loot client-bin | "
+            f"{mres['prismatic_quests_count']} Prismatic Quests | "
+            f"{mres['special_slot_choices_count']} Special Slots | "
+            f"{mres['tftacademy_ranked_augments']} Lõi & {mres['tftacademy_ranked_items']} Đồ xếp hạng TFTAcademy"
+        )
+
+
+def cmd_pipeline(timeout: int = 25, skip_web: bool = False) -> None:
+    """Quy trình tự động trọn gói 6 bước: Catalog -> Mechanics -> 4 Meta Scrapers -> Translations -> Assets -> Web Export -> Audit."""
+    import subprocess
+    from scrapers.sync_assets import sync_all_assets
+
+    print("=" * 88)
+    print("🚀 CHẠY PIPELINE ĐỒNG BỘ TỰ ĐỘNG TOÀN DIỆN TFT SET 19 (6 GIAI ĐOẠN)")
+    print("=" * 88)
+
+    print("\n[1/6] Cào dữ liệu Meta mới nhất từ 4 nguồn (TFTAcademy, MetaTFT, CoachingTFT, DataTFT)...")
+    results = run_scrapers(["all"], timeout=timeout)
+    for src, payload in results.items():
+        cnt = payload.get("total_comps", payload.get("total_tips", 0))
+        print(f"   ✅ {src:<12}: {cnt} mục -> data/scraped_{src}.json")
+
+    print("\n[2/6] Đồng bộ Multi-Source Live Catalog & Game Mechanics...")
+    cmd_sync(timeout=timeout, skip_mechanics=False)
+
+    translate_script = BASE_DIR / "scrapers" / "translate_comps_vi.py"
+    if translate_script.exists():
+        print("\n[3/6] Đồng bộ bản dịch tiếng Việt cho hướng dẫn/mẹo mới...")
+        subprocess.run([sys.executable, str(translate_script)], check=False)
+
+    print("\n[4/6] Đồng bộ Icon chính thức đa nguồn (Riot Data Dragon -> TFTAcademy CDN -> TFTraits -> MetaTFT -> CDragon)...")
+    ares = sync_all_assets()
+    print(
+        f"   ✅ DDragon {ares.get('ddragon_version')}: {ares['total_jobs']} jobs "
+        f"(downloaded={ares['downloaded']}, upgraded={ares.get('upgraded_to_official', 0)}, "
+        f"cached={ares['cached']}, failed={ares['failed']})"
+    )
+
+    if not skip_web:
+        print("\n[5/6] Build & Export Web Lite tĩnh (`web/dist/`)...")
+        subprocess.run(
+            ["cargo", "run", "--release", "--", "--export", "dist"],
+            cwd=str(BASE_DIR / "web"),
+            check=True,
+        )
+    else:
+        print("\n[5/6] Bỏ qua build Web Lite (--skip-web).")
+
+    print("\n[6/6] Kiểm định Zero-Missing-Icon Gate & Schema Audit...")
+    if not skip_web:
+        proc = subprocess.run([sys.executable, str(BASE_DIR / "scrapers" / "check_web_assets.py")], check=False)
+        if proc.returncode != 0:
+            raise SystemExit(proc.returncode)
+    refreshed_engine = TFTSet19Engine()
+    cmd_audit(refreshed_engine)
 
 
 def cmd_odds(engine: TFTSet19Engine, cost: int, level: int, unlocked: int) -> None:
@@ -443,6 +571,41 @@ def cmd_loot(query: str = "") -> None:
         for tier in bd["tiers"]:
             items_str = " | ".join(f"{r['odds']} {r['reward']}" for r in tier["table"])
             print(f"   • {tier['tier_name']}: {items_str}")
+
+    # Query-driven lookup into all 50 client-bin Loot & Cheat Code tables in data/live_mechanics.json
+    if q and LIVE_MECHANICS_PATH.exists():
+        mech = json.loads(LIVE_MECHANICS_PATH.read_text(encoding="utf-8"))
+        if any(k in q for k in ["cheat", "mã gian lận"]):
+            cc = mech.get("cheat_code_family") or {}
+            print("\n🎮 [CLIENT-BIN] CHI TIẾT MÃ GIAN LẬN (CHEAT CODE I / II / III — ĐỦ CHUỖI & PHẦN THƯỞNG):")
+            for st in cc.get("stages") or []:
+                note_s = f" ({st['note']})" if st.get("note") else ""
+                print(f"   • {st['stage']}{note_s}:")
+                for idx_c, cd in enumerate(st.get("codes") or [], 1):
+                    print(f"     - Mã {idx_c} [{cd['odds_pct']}]: {cd['sequence_vi']}")
+            for tkey in ("silver", "gold", "prismatic"):
+                tobj = (cc.get("tiers") or {}).get(tkey) or {}
+                if not tobj:
+                    continue
+                rw_str = " | ".join(f"{r['stage']}: {r['reward']}" for r in tobj.get("stage_rewards") or [])
+                print(f"   • {tobj.get('label')}: {rw_str}")
+
+        matched_owners = [
+            (ok, ov)
+            for ok, ov in (mech.get("loot_owners") or {}).items()
+            if q in (ov.get("name") or "").lower() or q in (ov.get("api_name") or "").lower() or q in ok.lower()
+        ]
+        for ok, ov in matched_owners[:8]:
+            if "cheatcode" in ok.lower():
+                continue
+            print(f"\n📦 [CLIENT-BIN LOOT — {ov.get('kind', '').upper()}] {ov.get('name')} ({ov.get('api_name')}):")
+            for tb in (ov.get("tables") or [])[:12]:
+                outs = " | ".join(
+                    f"[{o['probability_pct']}] {o['summary']}" if o.get("probability") is not None else o["summary"]
+                    for o in (tb.get("outcomes") or [])[:6]
+                )
+                more = f" (+{len(tb['outcomes']) - 6} nhánh...)" if len(tb.get("outcomes") or []) > 6 else ""
+                print(f"   • {tb.get('label') or tb.get('api_name')}: {outs}{more}")
 
 
 def _print_quick_board_guardrails(engine: TFTSet19Engine, unit_names: list[str]) -> None:
@@ -586,6 +749,24 @@ def cmd_lookup(engine: TFTSet19Engine, query: str, as_json: bool = False) -> Non
         print("❌ Không tìm thấy thực thể nào khớp truy vấn.")
         return
 
+    mech: dict = {}
+    if LIVE_MECHANICS_PATH.exists():
+        try:
+            mech = json.loads(LIVE_MECHANICS_PATH.read_text(encoding="utf-8"))
+        except Exception:
+            mech = {}
+    tfa_tiers = (mech.get("tierlists") or {}).get("tftacademy") or {}
+    aug_ranks = tfa_tiers.get("augment_rank_by_id") or {}
+    item_ranks = tfa_tiers.get("item_rank_by_id") or {}
+    loot_owners = mech.get("loot_owners") or {}
+    cheat_family = mech.get("cheat_code_family") or {}
+    aug_group_map: dict[str, list[str]] = {}
+    for grp in mech.get("augment_archetype_groups") or []:
+        gname = grp.get("name") or ""
+        for aid in grp.get("augments") or []:
+            aug_group_map.setdefault(aid, []).append(gname)
+    roles_cat = (engine._load_live_catalog().get("roles") or {})
+
     for c in res["champions"][:8]:
         st = c.get("stats") or {}
         ab = c.get("ability") or {}
@@ -601,6 +782,11 @@ def cmd_lookup(engine: TFTSet19Engine, query: str, as_json: bool = False) -> Non
             f"\n👤 [TƯỚNG] {c['name']} / {c.get('name_vi', c['name'])} "
             f"({c['cost']}G | {c.get('role')}{flag_str} | Pool: {c.get('pool_count')} | Hex: {c.get('team_planner_hex')})"
         )
+        if c.get("hotfix_patch"):
+            print(f"   • Hotfix : [{c['hotfix_patch']}] {c.get('hotfix_note', '')}")
+        r_info = roles_cat.get(c.get("role_raw") or "")
+        if r_info and r_info.get("description"):
+            print(f"   • Cơ chế Role ({r_info.get('name')}): {r_info['description']}")
         print(f"   • Tộc/Hệ : {', '.join(c.get('trait_names') or [])} | {ul_str}")
         print(
             f"   • Chỉ số : HP={st.get('hp')} | Mana={st.get('initialMana')}/{st.get('mana')} | "
@@ -610,24 +796,60 @@ def cmd_lookup(engine: TFTSet19Engine, query: str, as_json: bool = False) -> Non
         print(f"     - EN: {ab.get('desc')}")
         if ab.get("desc_vi") and ab.get("desc_vi") != ab.get("desc"):
             print(f"     - VI: {ab.get('desc_vi')}")
+        for ex in (c.get("extra_abilities") or [])[:2]:
+            if ex.get("desc") and ex.get("desc") != ab.get("desc"):
+                print(f"     - [Form/HeroAug] {ex.get('name')}: {ex.get('desc')}")
+        champ_loot = loot_owners.get(f"champion:{c['id']}")
+        if champ_loot:
+            print(f"   • Bảng Loot ({len(champ_loot.get('tables', []))} mốc) — chạy `tft19_cli.py loot -q \"{c['name']}\"` để xem chi tiết.")
 
     for t in res["traits"][:6]:
         print(f"\n🎵 [TỘC/HỆ] {t['name']} / {t.get('name_vi', t['name'])} (Mốc: {t.get('breakpoints')} | Quest: {t.get('quest_breakpoints')})")
         print(f"   • Utility: {t.get('utility_tags')} | {t.get('description')}")
+        tr_loot = loot_owners.get(f"trait:{t['id']}")
+        if tr_loot:
+            print(f"   • Bảng Loot ({len(tr_loot.get('tables', []))} mốc) — chạy `tft19_cli.py loot -q \"{t['name']}\"` để xem chi tiết.")
 
     for it in res["items"][:8]:
-        print(f"\n🗡️  [TRANG BỊ - {it.get('category', 'item').upper()}] {it['name']} / {it.get('name_vi', it['name'])}")
-        print(f"   • Ghép từ: {it.get('composition')} | Utility: {it.get('utility_tags')}")
+        ir = item_ranks.get(it["id"])
+        tier_badge = f" | TFTAcademy Tier: {ir['tier']} ({ir['type']})" if ir else ""
+        print(f"\n🗡️  [TRANG BỊ - {it.get('category', 'item').upper()}] {it['name']} / {it.get('name_vi', it['name'])}{tier_badge}")
+        stat_str = f" | Chỉ số: {it['stat_line']}" if it.get("stat_line") else ""
+        print(f"   • Ghép từ: {it.get('composition')}{stat_str} | Utility: {it.get('utility_tags')}")
         print(f"   • Hiệu ứng: {it.get('description')}")
 
     for aug in res["augments"][:10]:
+        ar = aug_ranks.get(aug["id"]) or {}
+        stage_tiers = [f"{stg}:{ar[stg]}" for stg in ("All", "2-1", "3-2", "4-2") if stg in ar]
+        tier_str = f" | TFTAcademy: {', '.join(stage_tiers)}" if stage_tiers else ""
+        arch = aug_group_map.get(aug["id"])
+        arch_str = f" | Nhóm: {', '.join(arch)}" if arch else ""
         print(
             f"\n✨ [LÕI - {aug.get('rarity')}] {aug['name']} / {aug.get('name_vi', aug['name'])} "
-            f"| Vòng xuất hiện: {aug.get('rounds') or 'Mọi vòng'}"
+            f"| Vòng xuất hiện: {aug.get('rounds') or 'Mọi vòng'}{tier_str}{arch_str}"
         )
         if aug.get("associated_traits") or aug.get("incompatible_traits"):
             print(f"   • Ràng buộc tộc: associated={aug.get('associated_traits')} | incompatible={aug.get('incompatible_traits')}")
         print(f"   • Mô tả: {aug.get('description')}")
+        if aug["id"] in ("DA_CheatCode", "DA_CheatCodeGold", "DA_CheatCodePrismatic") and cheat_family:
+            t_key = {"DA_CheatCode": "silver", "DA_CheatCodeGold": "gold", "DA_CheatCodePrismatic": "prismatic"}[aug["id"]]
+            t_obj = (cheat_family.get("tiers") or {}).get(t_key) or {}
+            if t_obj.get("stage_rewards"):
+                rw_line = " | ".join(f"{r['stage']}: {r['reward']}" for r in t_obj["stage_rewards"])
+                print(f"   • Mốc thưởng ({aug.get('rarity')}): {rw_line}")
+            if cheat_family.get("stages"):
+                for st in cheat_family["stages"]:
+                    codes_s = " ; ".join(f"[{cd['odds_pct']}] {cd['sequence_vi']}" for cd in st.get("codes") or [])
+                    print(f"     - {st['stage']}: {codes_s}")
+        else:
+            aug_loot = loot_owners.get(f"augment:{aug['id']}")
+            if aug_loot:
+                for tb in (aug_loot.get("tables") or [])[:4]:
+                    outs = " | ".join(
+                        f"[{o['probability_pct']}] {o['summary']}" if o.get("probability") is not None else o["summary"]
+                        for o in (tb.get("outcomes") or [])[:4]
+                    )
+                    print(f"   • Bảng thưởng ({tb.get('label') or tb.get('api_name')}): {outs}")
 
     for enc in res["encounters"][:6]:
         print(f"\n🗺️  [KỲ NGỘ] {enc['name']} / {enc.get('name_vi', enc['name'])}")
@@ -866,8 +1088,19 @@ def main() -> None:
 
     sub.add_parser("audit", help="Kiểm tra độ mới và sai lệch giữa set19_schema.json, dữ liệu live và tài liệu")
 
-    p_sync = sub.add_parser("sync", help="Đồng bộ live_catalog.json (tướng, tộc/hệ, đồ, lõi) và cập nhật breakpoints vào schema")
-    p_sync.add_argument("--timeout", type=int, default=20, help="HTTP timeout (giây)")
+    p_sync = sub.add_parser(
+        "sync",
+        help="Đồng bộ đa nguồn live_catalog.json + live_mechanics.json + reward_milestones.json + set19_schema.json",
+    )
+    p_sync.add_argument("--timeout", type=int, default=25, help="HTTP timeout (giây)")
+    p_sync.add_argument("--skip-mechanics", action="store_true", help="Chỉ sync live_catalog, bỏ qua live_mechanics")
+
+    p_pipe = sub.add_parser(
+        "pipeline",
+        help="Chạy tự động trọn gói 6 bước: Catalog -> Mechanics -> 4 Scrapers -> Dịch VI -> Sync Assets -> Build Web Lite -> Audit",
+    )
+    p_pipe.add_argument("--timeout", type=int, default=25, help="HTTP timeout (giây)")
+    p_pipe.add_argument("--skip-web", action="store_true", help="Bỏ qua bước build/check Web Lite")
 
     p_insp = sub.add_parser(
         "inspect",
@@ -921,7 +1154,9 @@ def main() -> None:
     elif args.command == "audit":
         cmd_audit(engine)
     elif args.command == "sync":
-        cmd_sync(timeout=args.timeout)
+        cmd_sync(timeout=args.timeout, skip_mechanics=args.skip_mechanics)
+    elif args.command == "pipeline":
+        cmd_pipeline(timeout=args.timeout, skip_web=args.skip_web)
     elif args.command == "dashboard":
         from assistant.build_dashboard import generate_dashboard
         import webbrowser

@@ -162,14 +162,32 @@ Khi chọn các lõi này, bạn nhận ngay **1 Gói Quà Khởi Đầu** và m
 
 ### 2. Nhóm Lõi Trả Quà Theo Mốc Stage (`Cheat Code`, `Booster Box`, `Buried Treasures`)
 
-#### 🎮 A. Lõi `Cheat Code I / II / III` (Mã Gian Lận)
-- **Cơ chế:** Ngay khi chọn và **ở đầu mỗi Stage**, hệ thống giao cho bạn 1 chuỗi thao tác mật mã (*Mua tướng / Mua XP / Roll / Bán tướng*). Hoàn thành đúng thứ tự lần đầu tiên trong Stage sẽ nhận thưởng ngay (làm sai bị reset về bước 1; ở Cấp 10 tự bỏ qua bước Mua XP).
-- **Bảng Mốc Quà của `Cheat Code III` (Kim Cương):**
-  - **Stage 2** (`Mua tướng -> Mua XP -> Roll -> Bán tướng`): **1x Mảnh Trang Bị + 6 Vàng**
-  - **Stage 3** *(1 trong 3 mã ngẫu nhiên - 33.3%)*: **3x Tướng 3 Vàng + 6 Vàng**
-  - **Stage 4** *(1 trong 2 mã ngẫu nhiên - 50%)*: **5x Tướng 4 Vàng**
-  - **Stage 5** *(1 trong 2 mã ngẫu nhiên - 50%)*: **10 Vàng + 4x Tướng 5 Vàng**
-  - **Stage 6+**: **28 Vàng** mỗi đầu Stage!
+#### 🎮 A. Lõi `Cheat Code` / `Cheat Code II` / `Cheat Code III` (Mã Gian Lận — Vòng `2-1`)
+- **Cơ chế:** Ngay khi chọn ở `2-1` và **ở đầu mỗi Stage**, hệ thống giao cho bạn 1 chuỗi thao tác mật mã (*Mua tướng / Mua XP / Roll / Bán tướng*). Hoàn thành đúng thứ tự lần đầu tiên trong Stage sẽ nổ quà ngay (làm sai bị reset về bước 1 nhưng thao tác vừa bấm vẫn tính nếu khớp đầu chuỗi; ở **Cấp 10** tự động bỏ qua mọi bước **Mua XP**).
+- **Toàn bộ Chuỗi Mật Mã theo Stage (dùng chung cho cả 3 bậc Bạc / Vàng / Kim Cương — trích từ Client Bin):**
+  - **Stage 2 (`100%`):** `Mua tướng -> Mua XP -> Roll -> Bán tướng`
+  - **Stage 3 (`3 mã × 33.3%`):**
+    - `3A`: `Roll -> Mua -> Roll -> Mua -> Roll -> Roll -> Bán`
+    - `3B`: `Mua XP -> Mua -> Roll -> Bán -> Mua XP -> Mua -> Roll`
+    - `3C`: `Mua XP -> Roll -> Mua -> Mua -> Mua -> Mua -> Mua`
+  - **Stage 4 (`2 mã × 50%`):**
+    - `4A`: `Mua -> Roll -> Bán -> Mua -> Mua -> Roll -> Bán`
+    - `4B`: `Mua -> Mua -> Mua XP -> Mua XP -> Bán -> Bán -> Roll`
+  - **Stage 5 (`2 mã × 50%`):**
+    - `5A`: `Mua XP -> Mua XP -> Roll -> Roll -> Mua -> Bán -> Mua -> Bán -> Mua XP -> Roll`
+    - `5B`: `Mua -> Mua XP -> Bán -> Mua -> Mua XP -> Roll -> Mua -> Mua XP -> Bán -> Mua -> Mua XP -> Roll`
+  - **Stage 6+ (`2 mã × 50%` — Stage kế tiếp chắc chắn nhận mã còn lại chưa ra):**
+    - `6A`: `Roll -> Bán -> Bán -> Bán -> Bán -> Mua -> Mua -> Mua -> Mua -> Mua XP`
+    - `6B`: `Mua -> Bán -> Mua -> Bán -> Mua XP -> Mua XP -> Mua XP -> Roll -> Mua -> Bán`
+- **Bảng Mốc Thưởng Chính Xác Theo Cả 3 Bậc (Client Bin `DT_CheatCode*Loot`):**
+
+| Stage | `Cheat Code` (Bạc) | `Cheat Code II` (Vàng) | `Cheat Code III` (Kim Cương) |
+| :--- | :--- | :--- | :--- |
+| **Stage 2** | **1x Mảnh Trang Bị** | **1x Mảnh Trang Bị + 3 Vàng** | **1x Mảnh Trang Bị + 6 Vàng** |
+| **Stage 3** | **2x Tướng 3 Vàng + 4 Vàng** | **3x Tướng 3 Vàng + 3 Vàng** | **3x Tướng 3 Vàng + 6 Vàng** |
+| **Stage 4** | **2x Tướng 4 Vàng + 5 Vàng** | **3x Tướng 4 Vàng + 4 Vàng** | **5x Tướng 4 Vàng** |
+| **Stage 5** | **2x Tướng 5 Vàng + 12 Vàng** | **3x Tướng 5 Vàng + 10 Vàng** | **4x Tướng 5 Vàng + 10 Vàng** |
+| **Stage 6+** | **20 Vàng** | **23 Vàng** | **28 Vàng** |
 
 #### 📦 B. Lõi `Booster Box` (Kim Cương) & `Booster Pack / Pack+ / Pack++`
 - **Cơ chế:** `Booster Box` phát 3 gói bài tướng theo **3 mốc Stage** (tổng giá trị **56 Vàng tướng**, mỗi gói bảo hiểm ít nhất 1 tướng *Holographic* lấp lánh):
@@ -182,18 +200,19 @@ Khi chọn các lõi này, bạn nhận ngay **1 Gói Quà Khởi Đầu** và m
 
 ---
 
-### 3. Nhóm 7 Lõi Mốc Chỉ Số Giao Tranh Nhận Mảnh Đồ (`Component Milestone Augments` — Bậc Bạc)
-Tất cả các lõi này đều cho **1 mảnh trang bị ngay lập tức**, và khi đội hình của bạn tích lũy đủ **Mốc chỉ số giao tranh**, bạn sẽ nhận thêm **2 mảnh trang bị cùng loại** (hoặc mảnh ghép cặp):
+### 3. Nhóm 8 Lõi Bạc Mốc Chỉ Số (`2-1`) & Học Việc (`3-2`) Nhận Mảnh Đồ (`Component Milestone & Apprentice Augments`)
+Tất cả các lõi này đều cho **1 mảnh trang bị ngay lập tức**, và khi hoàn thành mốc chỉ số giao tranh (vòng `2-1`) hoặc sau 3 giao tranh người chơi (vòng `3-2`), bạn nhận thêm mảnh trang bị tiếp theo:
 
-| Tên Lõi (Bậc Bạc) | Mảnh Nhận Ngay | Mốc Nhiệm Vụ Giao Tranh Cần Đạt | Phần Thưởng Khi Đạt Mốc |
-| :--- | :--- | :--- | :--- |
-| **Backup Bows** | `1x Cung Gỗ` | Tướng đồng minh đánh thường đủ **1,000 lần** | **+2x Cung Gỗ** |
-| **Carve a Path** | `1x Kiếm B.F.` | Tướng đồng minh gây đủ **65,000 sát thương vật lý** | **+2x Kiếm B.F.** |
-| **Continuous Conjuration** | `1x Gậy Quá Khổ` | Tướng đồng minh gây đủ **~38,000–42,000 sát thương phép** | **+2x Gậy Quá Khổ** |
-| **Flowing Tears** | `1x Nước Mắt` | Tướng đồng minh tiêu hao đủ **~6,500–7,000 Năng lượng (Mana)** | **+2x Nước Mắt** |
-| **Extra Buckles** | `1x Đai Khổng Lồ` | Tướng đồng minh nhận đủ **75,000 sát thương** | **+2x Đai Khổng Lồ** |
-| **Critical Success** | `1x Găng Đấu Tập` | Đòn đánh của đồng minh chí mạng đủ **320 lần** | **+2x Găng Đấu Tập** |
-| **3-Combat Component Augments** | `1x Găng / Đai / Cung` | Hoàn thành **3 vòng giao tranh người chơi** | **+1x Giáp Lưới** hoặc **+1x Áo Choàng Bạc** |
+| Tên Lõi (Bậc Bạc) | Vòng | Mảnh Nhận Ngay | Điều Kiện Hoàn Thành | Phần Thưởng Đạt Mốc |
+| :--- | :---: | :--- | :--- | :--- |
+| **Backup Bows** | `2-1` | `1x Cung Gỗ` | Đồng minh đánh thường đủ **1,000 lần** | **+2x Cung Gỗ** |
+| **Carve a Path** | `2-1` | `1x Kiếm B.F.` | Đồng minh gây đủ **65,000 sát thương vật lý** | **+2x Kiếm B.F.** |
+| **Flowing Tears** | `2-1` | `1x Nước Mắt` | Đồng minh tiêu hao đủ **7,000 Năng lượng (Mana)** | **+2x Nước Mắt** |
+| **Extra Buckles** | `2-1` | `1x Đai Khổng Lồ` | Đồng minh nhận đủ **75,000 sát thương** | **+2x Đai Khổng Lồ** |
+| **Caster Apprentice** | `3-2` | `1x Nước Mắt` | Sau **3 vòng giao tranh người chơi** | **+1x Gậy Quá Khổ** |
+| **Marksman Apprentice** | `3-2` | `1x Cung Gỗ` | Sau **3 vòng giao tranh người chơi** | **+1x Kiếm B.F.** |
+| **Fighter Apprentice** | `3-2` | `1x Găng Đấu Tập` | Sau **3 vòng giao tranh người chơi** | **+1x Giáp Lưới** |
+| **Tank Apprentice** | `3-2` | `1x Đai Khổng Lồ` | Sau **3 vòng giao tranh người chơi** | **+1x Áo Choàng Bạc** |
 
 ---
 

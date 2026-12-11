@@ -1,10 +1,29 @@
 {
   "source": "datatft",
   "source_url": "https://www.datatft.com/tip",
-  "scraped_at": "2026-12-10T07:04:58.279885+00:00",
+  "scraped_at": "2026-12-11T09:04:45.322680+00:00",
   "set": "TFTSet19",
-  "total_tips": 35,
+  "total_tips": 36,
   "tips": [
+    {
+      "id": 2496,
+      "types": [
+        "item"
+      ],
+      "labels": [
+        {
+          "type": "equip",
+          "key": "DA_Artifact_GoldCollector",
+          "name": "Artifact_GoldCollector"
+        }
+      ],
+      "description": "Fix: Fixed an issue where Gold Collector dropped gold incorrectly.\nOriginal bug: Gold Collector text stated it guaranteed a gold drop after a 2500% execute, with a chance to drop multiple gold.",
+      "author": "",
+      "update_time": "2026-12-11T00:25:37",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
     {
       "id": 2495,
       "types": [
@@ -26,7 +45,7 @@
       "description": "If you have The Golden Dragon along with two Mogul's Mail, you'll be down two unit slots.\n\nThe Golden Dragon: Gain 1 Mogul's Mail. Units holding Mogul's Mail occupy +1 unit slot but gain 600 Health and 15% damage reduction.",
       "author": "",
       "update_time": "2026-12-08T15:14:39",
-      "likes": 0,
+      "likes": 5,
       "vip": false,
       "comment": ""
     },
@@ -45,7 +64,7 @@
       "description": "Fix: Battle Fix has resolved the issue where the \"True Damage\" trait's bonus damage was calculated incorrectly\nOriginal bug: TFT used a \"pseudo-True Damage\" algorithm, while Battle Fix uses a \"full True Damage\" algorithm",
       "author": "云顶精神力",
       "update_time": "2026-12-08T14:56:41",
-      "likes": 0,
+      "likes": 1,
       "vip": false,
       "comment": ""
     },
@@ -76,7 +95,7 @@
       "description": "The shield from Sterak's Gage is a large decaying shield, which normally gets wasted.\nGaren's trait Synthwave grants a 6-second shield at 35% health equal to 50% of the healing and shielding effects gained during this combat.\nGaren's trait can preserve the full Sterak's Gage shield, giving double value and synergy payoff, which supports a double Sterak's Gage build.\nhttps://www.datatft.com/explorer?share=AEAAAAAA0FViL2E4|BbE3CVi|F000",
       "author": "爱吃蓝莓",
       "update_time": "2026-12-08T12:54:11",
-      "likes": 0,
+      "likes": 15,
       "vip": false,
       "comment": ""
     },
@@ -107,7 +126,7 @@
       "description": "Cloud vs. Shovel diff:\nTFT's Crownguard can amplify shields, but when triggered by Garen's trait it only counts once\nShovel's Crownguard can amplify on the first shield, and then get amplified again when Garen's trait triggers",
       "author": "云顶风向标",
       "update_time": "2026-12-07T11:41:46",
-      "likes": 0,
+      "likes": 8,
       "vip": false,
       "comment": ""
     },
@@ -126,7 +145,7 @@
       "description": "Rift vs. Soda differences:\nIn TFT, Seraphine grants a champion after each player combat round, 5 times per stage.\nIn Soda, Seraphine doesn't count the round before a Riftbeast, granting 4 times per stage.\n\nSeraphine's trait Indie Musician: After combat, [Seraphine] attracts new fans, granting you 1 random champion.",
       "author": "云顶精神力",
       "update_time": "2026-12-04T14:55:21",
-      "likes": 0,
+      "likes": 9,
       "vip": false,
       "comment": ""
     },
@@ -146,7 +165,7 @@
       "description": "Differences between TFT and Wild Rift:\nIn TFT, Seraphine's per-stage champion distribution is cost-capped.\nIn Wild Rift, Seraphine's champion distribution has no cap, and the average value of each distribution is higher than in TFT.\n\nSeraphine's trait, Independent Musician: After combat, [Seraphine] attracts new fans, granting you 1 random champion.",
       "author": "云顶精神力",
       "update_time": "2026-12-04T14:55:07",
-      "likes": 0,
+      "likes": 8,
       "vip": false,
       "comment": ""
     },
@@ -181,7 +200,7 @@
       "description": "Cloud vs. Sha differences:\nTFT Seraphine grants an Artifact Anvil and 5 gold on the fourth 3-star champion\nWild Rift Seraphine grants a Thief's Gloves on the fourth 3-star champion\n\nSeraphine's trait, Indie Musician: When you upgrade 1 champion to 3-star, she becomes \"Rising Star\", upgrading her ability and bringing you exclusive subscriber rewards.\nAfter upgrading 4 champions to 3-star, she becomes \"Superstar\"!",
       "author": "云顶精神力",
       "update_time": "2026-12-04T14:54:20",
-      "likes": 0,
+      "likes": 2,
       "vip": false,
       "comment": ""
     },
@@ -244,7 +263,7 @@
       "description": "Lee Sin's ability unlocks a third cast of Skyfall Fist on his second cast. The third cast marks his current target; if the target is already marked, it deals massive true damage, and if the damage is enough to kill the enemy, the effect instead removes them from the board.\nSo you can consider building starting items and positioning him against the enemy's main tank—three casts will execute the opposing main tank.",
       "author": "DataTFT-Ruiner",
       "update_time": "2026-12-03T14:22:25",
-      "likes": 0,
+      "likes": 8,
       "vip": true,
       "comment": ""
     },
@@ -269,7 +288,7 @@
       "description": "The white orbs dropped by Ensemble can also trigger Unexpected Power by chance, so when playing an Ensemble comp you can prioritize picking Bonus Gift as extra economy",
       "author": "",
       "update_time": "2026-12-03T12:12:47",
-      "likes": 0,
+      "likes": 2,
       "vip": false,
       "comment": ""
     },
@@ -361,6 +380,25 @@
       "description": "Cloud vs. TFT differences:\nIn TFT, Protector's Vow's unique effect applies to items—each equipped item triggers it once.\nIn Wild Rift, Protector's Vow's unique effect applies to the unit—carrying multiple items still only triggers the health bonus and mana regen bonus once.\n\nPromised Protection: [Protector's Vow] grants its holder 20% bonus mana from all sources and 175 max health.",
       "author": "云顶CPU",
       "update_time": "2026-12-02T17:26:06",
+      "likes": 10,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2467,
+      "types": [
+        "augment"
+      ],
+      "labels": [
+        {
+          "type": "hex",
+          "key": "DA_18_FOURcing",
+          "name": "18_FOURcing"
+        }
+      ],
+      "description": "Rumor: FOURcing unit dying removes team-wide Health bonus\nFact: FOURcing unit dying still keeps team-wide Health bonus\n\nFOURcing: Gain a random 4-cost unit. Your team gains 100 Health for each item that unit holds",
+      "author": "云顶CPU",
+      "update_time": "2026-12-02T17:26:06",
       "likes": 0,
       "vip": false,
       "comment": ""
@@ -385,31 +423,7 @@
       "description": "Bonus Gift and Pilfer can synergize; units pilfered by Pilfer appear as orbs, and picking up an orb with Bonus Gift grants an extra orb\n\nBonus Gift: Whenever you open a loot orb, you have a chance to gain 1 gray loot orb\nPilfer: Each round, gain a 1-star copy of the first unit you killed in the previous combat",
       "author": "小国",
       "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
-      "vip": false,
-      "comment": ""
-    },
-    {
-      "id": 2461,
-      "types": [
-        "augment"
-      ],
-      "labels": [
-        {
-          "type": "hex",
-          "key": "DA_URF",
-          "name": "URF"
-        },
-        {
-          "type": "hex",
-          "key": "DA_CookingPot",
-          "name": "CookingPot"
-        }
-      ],
-      "description": "A Tacticians Crown grants double stats, providing stats to champions based on the number of spatulas they carry.",
-      "author": "叶起舞",
-      "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
+      "likes": 6,
       "vip": false,
       "comment": ""
     },
@@ -476,7 +490,7 @@
       "description": "Rumor: Hitting three Tactician's Crown together will always give three different ones, thus completing the three-Tactician's Crown easter egg\n\nFact: Hitting three Tactician's Crown together doesn't always give three different ones. If you hit three identical Tactician's Crown, you definitely won't complete the three-Tactician's Crown easter egg\n\nThree-Tactician's Crown easter egg: When you give three different Tactician's Crown (Tactician's Crown, Tactician's Shield, Tactician's Cape) to the same unit, it keeps giving you infinite gold",
       "author": "云顶CPU",
       "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
+      "likes": 1,
       "vip": false,
       "comment": ""
     },
@@ -495,7 +509,7 @@
       "description": "Cloud vs Mobile differences:\nOn TFT PC, Statikk Shiv deals 6 hits of 15 + 35% bonus AP; on TFT Mobile, Statikk Shiv deals 6 hits of 15 + 35% total AP, which is equivalent to 6 hits of 50 + 35% bonus AP. The bonus portion is the same, but the base portion is more than tripled.\nSo on TFT PC, Statikk Shiv needs both attack speed and AP scaling; on TFT Mobile, Statikk Shiv only needs attack speed scaling to deal massive damage. It's the strongest item on Mobile — you can grab it without thinking.\n\nBonus AP scaling: the number shown on the tooltip's AP portion.\nTotal AP scaling: bonus AP scaling + base 100%.\nTFT PC Statikk Shiv: Every 3rd attack deals 15 + 35% of the holder's AP as bonus magic damage to 6 enemies.\nTFT Mobile Statikk Shiv: Every 3rd attack deals 15 + 35% of the holder's AP as bonus magic damage to 6 enemies (BUG description).",
       "author": "云顶CPU",
       "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
+      "likes": 1,
       "vip": false,
       "comment": ""
     },
@@ -606,7 +620,7 @@
       "description": "Glass Cannon only takes effect in the back row.\nGlass Cannon: Allied units that start combat in the back rows begin combat with 80% Health but gain increased damage (Silver 16%, Gold 25%).",
       "author": "",
       "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
+      "likes": 3,
       "vip": false,
       "comment": ""
     },
@@ -630,18 +644,23 @@
       "comment": ""
     },
     {
-      "id": 2467,
+      "id": 2438,
       "types": [
-        "augment"
+        "item"
       ],
       "labels": [
         {
-          "type": "hex",
-          "key": "DA_18_FOURcing",
-          "name": "18_FOURcing"
+          "type": "equip",
+          "key": "DA_SpiritVisage",
+          "name": "SpiritVisage"
+        },
+        {
+          "type": "equip",
+          "key": "DA_HextechGunblade",
+          "name": "HextechGunblade"
         }
       ],
-      "description": "Rumor: FOURcing unit dying removes team-wide Health bonus\nFact: FOURcing unit dying still keeps team-wide Health bonus\n\nFOURcing: Gain a random 4-cost unit. Your team gains 100 Health for each item that unit holds",
+      "description": "Rumor: Spirit Visage does not regenerate health at the start\n\nFact: In TFT, Regeneration of less than 20 health is not displayed on screen, so when the health lost is small, Spirit Visage still regenerates health, but the Regeneration number may not be visible on screen",
       "author": "云顶CPU",
       "update_time": "2026-12-02T17:26:06",
       "likes": 0,
@@ -668,7 +687,7 @@
       "description": "Solo Plate this augment only triggers the health bonus effect once, even if the unit wears two or more\n\nSolo Plate: At combat start, allied units holding a [Gargoyle Stoneplate] and standing alone in their row gain 17% max health.",
       "author": "云顶精神力",
       "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
+      "likes": 2,
       "vip": false,
       "comment": ""
     },
@@ -780,31 +799,31 @@
       "description": "Cloud vs Mobile difference:\nOn TFT (Cloud), Blighting Jewel has a bug with percent MR shred - it calculates the percentage MR shred first, then Blighting Jewel's flat MR reduction. Using Void Staff or Ionic Spark can help Blighting Jewel directly reduce a large amount of enemy MR.\nOn Mobile (Tactics), Blighting Jewel interacts normally with MR shred - flat MR reduction is calculated first, then percentage MR shred. Usually you don't run both at the same time.",
       "author": "沈小夏-海克斯评价",
       "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
+      "likes": 2,
       "vip": false,
       "comment": ""
     },
     {
-      "id": 2438,
+      "id": 2461,
       "types": [
-        "item"
+        "augment"
       ],
       "labels": [
         {
-          "type": "equip",
-          "key": "DA_SpiritVisage",
-          "name": "SpiritVisage"
+          "type": "hex",
+          "key": "DA_URF",
+          "name": "URF"
         },
         {
-          "type": "equip",
-          "key": "DA_HextechGunblade",
-          "name": "HextechGunblade"
+          "type": "hex",
+          "key": "DA_CookingPot",
+          "name": "CookingPot"
         }
       ],
-      "description": "Rumor: Spirit Visage does not regenerate health at the start\n\nFact: In TFT, Regeneration of less than 20 health is not displayed on screen, so when the health lost is small, Spirit Visage still regenerates health, but the Regeneration number may not be visible on screen",
-      "author": "云顶CPU",
+      "description": "A Tacticians Crown grants double stats, providing stats to champions based on the number of spatulas they carry.",
+      "author": "叶起舞",
       "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
+      "likes": 1,
       "vip": false,
       "comment": ""
     }

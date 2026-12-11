@@ -1590,8 +1590,8 @@ let expDecisionFilter = "ALL";
 
 function expCalcFame(gold){
   const g = Math.max(0, Math.min(70, Number(gold) || 0));
-  const perCast = 2 + Math.floor(g / 10);
-  const casts = Math.ceil(185 / perCast);
+  const perCast = 3 + Math.floor(g / 10);
+  const casts = Math.ceil(175 / perCast);
   return { gold: g, perCast, casts };
 }
 
@@ -1607,7 +1607,7 @@ function expSetGold(val){
   const cEl = $("#expCastsNeeded");
   if(cEl) cEl.textContent = `${res.casts}`;
   const barEl = $("#expFameBar");
-  if(barEl) barEl.style.width = `${Math.round((res.perCast / 9) * 100)}%`;
+  if(barEl) barEl.style.width = `${Math.round((res.perCast / 10) * 100)}%`;
   document.querySelectorAll(".exp-gold-pill").forEach(b => {
     b.classList.toggle("active", Number(b.dataset.gold) === res.gold);
   });
@@ -1745,12 +1745,12 @@ function renderIllbeatsArticleBody(){
             </div>
             <div class="exp-stat-pills">
               <span>Mana 30/90</span>
-              <span>${isVi ? "Nhiệm vụ: 185 Danh Vọng" : "Quest: 185 Fame"}</span>
+              <span>${isVi ? "Nhiệm vụ: 175 Danh Vọng" : "Quest: 175 Fame"}</span>
               <span class="exp-plat-pill">${isVi ? "Đĩa Bạch Kim: +15% Chống Chịu & +1g/cast" : "Platinum: +15% Durability & +1g/cast"}</span>
             </div>
             <p class="exp-muted">${isVi
-              ? "Mỗi lần tung chiêu trong giao tranh người chơi nhận 2 Danh Vọng + 1 cho mỗi 10g đang ôm (tối đa 70g = 9 Danh Vọng/cast)."
-              : "On cast in player combat, gains 2 Fame + 1 per 10g held (capped at 70g = 9 Fame/cast)."}</p>
+              ? "Mỗi lần tung chiêu trong giao tranh người chơi nhận 3 Danh Vọng + 1 cho mỗi 10g đang ôm (tối đa 70g = 10 Danh Vọng/cast)."
+              : "On cast in player combat, gains 3 Fame + 1 per 10g held (capped at 70g = 10 Fame/cast)."}</p>
           </div>
 
           <div class="exp-pillar-card">
@@ -1779,7 +1779,7 @@ function renderIllbeatsArticleBody(){
           <div class="exp-calc-head">
             <div>
               <div class="exp-calc-title">${isVi ? "Máy Tính Danh Vọng Illaoi (Interactive Fame Calculator)" : "Interactive Illaoi Fame Calculator"}</div>
-              <div class="exp-muted">${isVi ? "Kéo thanh vàng hoặc chọn mốc để xem tốc độ chạm Đĩa Bạch Kim (185 Danh Vọng)" : "Drag the gold slider or pick a threshold to see Platinum (185 Fame) speed"}</div>
+              <div class="exp-muted">${isVi ? "Kéo thanh vàng hoặc chọn mốc để xem tốc độ chạm Đĩa Bạch Kim (175 Danh Vọng — Patch 19.1c)" : "Drag the gold slider or pick a threshold to see Platinum (175 Fame — Patch 19.1c) speed"}</div>
             </div>
             <div class="exp-gold-pills">
               ${[0, 20, 40, 50, 60, 70].map(g => `
@@ -1799,19 +1799,19 @@ function renderIllbeatsArticleBody(){
                 <strong id="expFamePerCast" class="accent">+${calc.perCast}</strong>
               </div>
               <div class="exp-metric">
-                <span>${isVi ? "Số lần Cast cần" : "Casts to 185"}</span>
+                <span>${isVi ? "Số lần Cast cần" : "Casts to 175"}</span>
                 <strong id="expCastsNeeded" class="plat">${calc.casts}</strong>
               </div>
             </div>
           </div>
           <div class="exp-bar-wrap">
             <div class="exp-bar-track">
-              <div class="exp-bar-fill" id="expFameBar" style="width:${Math.round((calc.perCast / 9) * 100)}%"></div>
+              <div class="exp-bar-fill" id="expFameBar" style="width:${Math.round((calc.perCast / 10) * 100)}%"></div>
             </div>
             <div class="exp-bar-labels">
-              <span>0g (+2/cast • 93 casts)</span>
-              <span>50g (+7/cast • 27 casts)</span>
-              <span>70g+ (+9/cast • 21 casts)</span>
+              <span>0g (+3/cast • 59 casts)</span>
+              <span>50g (+8/cast • 22 casts)</span>
+              <span>70g+ (+10/cast • 18 casts)</span>
             </div>
           </div>
         </div>
@@ -1855,7 +1855,7 @@ function renderIllbeatsArticleBody(){
                 <span class="exp-it"><img src="${EXP_ITEMS.SpiritVisage.icon}" alt=""><span>${esc(tEnt("items", EXP_ITEMS.SpiritVisage.name))}</span></span>
                 <span class="exp-it"><img src="${EXP_ITEMS.Sunfire.icon}" alt=""><span>${esc(tEnt("items", EXP_ITEMS.Sunfire.name))}</span></span>
               </div>
-              <p>${isVi ? "Độ trâu + hồi máu giúp Illaoi cast 3–4 lần/round; sau khi đạt Đĩa Bạch Kim (185 Danh Vọng) mỗi lần cast in thêm +1g nuôi thẳng lên Cấp 9." : "Sustain + durability lets Illaoi cast 3–4 times per round; once Platinum (185 Fame), each cast prints +1g to fund Lv 9."}</p>
+              <p>${isVi ? "Độ trâu + hồi máu giúp Illaoi cast 3–4 lần/round; sau khi đạt Đĩa Bạch Kim (175 Danh Vọng) mỗi lần cast in thêm +1g nuôi thẳng lên Cấp 9." : "Sustain + durability lets Illaoi cast 3–4 times per round; once Platinum (175 Fame), each cast prints +1g to fund Lv 9."}</p>
             </div>
             <div class="exp-keep-tip">
               <strong>${isVi ? "Xếp Bài & Tuyến Đầu Cấp 8/9" : "Positioning & Lv 8/9 Frontline"}</strong>
@@ -1892,18 +1892,18 @@ function renderIllbeatsArticleBody(){
 const EXPERIMENT_ARTICLES = [
   {
     slug: "illbeats-illaoi-collab-flex",
-    tags: ["Econ Tech", "Flex Guide", "Patch 19.1"],
-    updated: "2026-12-10",
+    tags: ["Econ Tech", "Flex Guide", "Patch 19.1c"],
+    updated: "2026-12-11",
     readMinutes: 6,
     coverIcon: "/assets/champions/da_illaoi19.png",
     secondaryIcon: "/assets/champions/da_sona19.png",
     en: {
       title: "Illbeats / Illaoi 3★ + Collab Flex Playbook",
-      summary: "Dual gold-and-copy econ engine using Platinum Illaoi (185 Fame) + Collab (Sona 7G gate), complete with Fame Calculator and interactive pivot tree."
+      summary: "Dual gold-and-copy econ engine using Platinum Illaoi (175 Fame) + Collab (Sona 7G gate), complete with Fame Calculator and interactive pivot tree."
     },
     vi: {
       title: "Illbeats / Illaoi 3★ + Collab Flex Playbook",
-      summary: "Động cơ in tiền kép từ Illaoi Đĩa Bạch Kim (185 Danh Vọng) + Collab (mở Sona 7G), kèm máy tính Danh Vọng và cây quyết định xoay bài tương tác."
+      summary: "Động cơ in tiền kép từ Illaoi Đĩa Bạch Kim (175 Danh Vọng) + Collab (mở Sona 7G), kèm máy tính Danh Vọng và cây quyết định xoay bài tương tác."
     },
     renderBody: renderIllbeatsArticleBody
   },
@@ -2139,7 +2139,7 @@ function renderApheliosLuluArticleBody(){
               </div>
             </div>
             <div class="exp-stat-pills">
-              <span>Mana 40/180</span>
+              <span>Mana 50/180</span>
               <span>${isVi ? "15 Thăng Hoa Luân → Tầm vô hạn" : "15 Chakrams → Infinite Range"}</span>
               <span class="exp-sona-pill">
                 <img src="${EXP_UNITS.DrMundo.icon}" alt="Dr. Mundo">

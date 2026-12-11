@@ -1,0 +1,23 @@
+{
+  "patch_version": "19.1c",
+  "verified_date": "2026-12-11",
+  "notes": "Verified live micropatch/hotfix overrides applied on top of MetaTFT lookup during `tft19_cli.py sync` when upstream client/lookup JSON lags behind server hotfixes.",
+  "champions": {
+    "Illaoi": {
+      "note": "Patch 19.1c buff: base Fame per cast 2 -> 3, Platinum threshold 185 -> 175.",
+      "ability_replacements_en": [
+        ["gains 2 Fame", "gains 3 Fame"],
+        ["185 Fame", "175 Fame"],
+        ["/185)", "/175)"]
+      ],
+      "ability_replacements_vi": [
+        ["nhận 2 Danh Vọng", "nhận 3 Danh Vọng"],
+        ["185 Danh Vọng", "175 Danh Vọng"],
+        ["/185)", "/175)"]
+      ]
+    }
+  },
+  "traits": {},
+  "items": {},
+  "augments": {}
+}
