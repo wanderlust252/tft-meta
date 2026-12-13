@@ -979,9 +979,10 @@ main{
 .pn-pick-cap{background:#a855f722;color:#d8b4fe;border:1px solid #a855f755}
 .pn-pick-title{font-size:15px;margin:2px 0 0;color:#f8fafc}
 .pn-pick-reason{font-size:13px;line-height:1.55;color:#cbd5e1;margin:0;flex:1}
-.pn-pick-foot{padding-top:8px;border-top:1px solid #ffffff12}
-.pn-pick-btn{display:inline-flex;align-items:center;gap:4px;padding:0;border:0;background:none;color:#fbbf24;font:inherit;font-size:12px;font-weight:700;cursor:pointer}
-.pn-pick-btn:hover{text-decoration:underline}
+.pn-pick-foot{padding-top:9px;border-top:1px solid #ffffff12}
+.pn-pick-links{display:flex;flex-wrap:wrap;gap:6px}
+.pn-pick-btn{display:inline-flex;align-items:center;gap:4px;padding:4px 9px;border-radius:8px;border:1px solid #fbbf2438;background:#fbbf2414;color:#fbbf24;font:inherit;font-size:12px;font-weight:700;cursor:pointer;transition:background .15s ease,border-color .15s ease}
+.pn-pick-btn:hover{background:#fbbf2426;border-color:#fbbf2488;text-decoration:none}
 
 @media(max-width:780px){.pn-featured-card,.pn-article-hero-grid{grid-template-columns:1fr}.pn-featured-visual{display:none}.pn-article-title{font-size:21px}.pn-band{grid-template-columns:1fr}.pn-band-side{flex-direction:row;justify-content:space-between;padding:9px 14px}.pn-band-grid{grid-template-columns:repeat(auto-fill,minmax(66px,1fr));padding:12px}}
 @media(prefers-reduced-motion:reduce){.pn-featured-glow,.pn-status-pbe,.pn-orbit-ico,.pn-hero-img,.pn-archive-card,.pn-delta-card,.pn-champ-card,.pn-tile,.pn-tooltip,.pn-card-flash,.pn-pick-card{animation:none!important;transition:none!important}}
@@ -2699,7 +2700,7 @@ const PATCH_ARTICLES = [
       "/assets/champions/da_ekko19.png",
       "/assets/traits/da_arcanist19.png"
     ],
-    stats: { traits: 7, champions: "15 verified / ~29 PBE", augments: "50+", items: "~12" },
+    stats: { traits: 7, champions: "16 verified / ~29 PBE", augments: "50+", items: "~12" },
     tags: ["PBE Preview", "Balance", "Set 19"],
     en: {
       title: "Patch 19.2 — First Major Set 19 Balance Pass",
@@ -2815,6 +2816,10 @@ const PATCH_ARTICLES = [
             changes: [{ en: "Base Attack Damage", vi: "Sát thương cơ bản", before: "49 / 74", after: "51 / 77", delta: "+4.1%" }]
           },
           {
+            key: "ch-kayle", unit: "Kayle", impact: "buff",
+            changes: [{ en: "Sword Damage (AP)", vi: "Sát thương mỗi kiếm (SMPT)", before: "45 / 68 / 480", after: "48 / 73 / 480", delta: "+6.7% / +7.4%" }]
+          },
+          {
             key: "ch-thresh", unit: "Thresh", impact: "adjust",
             changes: [{ en: "Ability Heal (AP)", vi: "Hồi máu kỹ năng (SMPT)", before: "320 / 440 / 2000", after: "340 / 475 / 1500", delta: "+6.3% / +8% / -25%" }]
           }
@@ -2895,13 +2900,13 @@ const PATCH_ARTICLES = [
       ],
       metaImpact: {
         en: [
-          { tier: "Light Tuning (< 6–8%)", text: "Varus, Lillia, Neeko, Camille, Jinx, and Seraphine (-5.5% early damage, still solid tempo)." },
+          { tier: "Light Tuning (< 6–8%)", text: "Varus, Lillia, Neeko, Camille, Jinx, Kayle (+6.7–7.4% sword dmg), and Seraphine (-5.5% early damage, still solid tempo)." },
           { tier: "Trait & Frontline Amplification", text: "Alistar, Dr. Mundo (+8.3% Armor/MR), K'Sante, and Ekko (+16.7% reversal) strengthen Stage 4–5 frontlines while Gragas & Braum stun nerfs ease early stall." },
           { tier: "Breakpoint Shifts (≥ 12–15%)", text: "Disco (6 → 5 casts) is a major tempo breakpoint; Twisted Fate (+13.6–15.2%) & Heartsteel (7) (+16.7%) raise Fast 8/9 ceilings." },
           { tier: "Indirect Meta Shift", text: "Slower Superstar encounter (2 → 3 rounds) + Seraphine nerf ease Stage 2–3 HP pressure, giving Fast 8/9 comps more breathing room." }
         ],
         vi: [
-          { tier: "Tinh chỉnh nhẹ (< 6–8%)", text: "Varus, Lillia, Neeko, Camille, Jinx và Seraphine (mất ~5.5% sát thương đầu trận, vẫn giữ nhịp tốt)." },
+          { tier: "Tinh chỉnh nhẹ (< 6–8%)", text: "Varus, Lillia, Neeko, Camille, Jinx, Kayle (+6.7–7.4% ST kiếm) và Seraphine (mất ~5.5% sát thương đầu trận, vẫn giữ nhịp tốt)." },
           { tier: "Khuếch đại Tộc/Hệ & Tuyến đầu", text: "Alistar, Dr. Mundo (+8.3% Giáp/Kháng Phép), K'Sante và Ekko (+16.7% tua ngược) giúp dàn chắn Cấp 8–9 cứng hơn; trong khi Gragas & Braum (choáng 1.5s → 1.0s) bị kìm bớt đầu/giữa trận." },
           { tier: "Đột biến Điểm gãy (≥ 12–15%)", text: "Disco (6 → 5 lần cast) đổi hẳn nhịp kích Cơn Sốt; Twisted Fate (+13.6–15.2%) & Heartsteel (7) (+16.7%) nâng trần Fast 8/9." },
           { tier: "Dịch chuyển gián tiếp", text: "Kỳ ngộ Siêu Sao chậm lại (2 → 3 vòng) + Seraphine giảm sát thương giúp giảm áp lực máu Stage 2–3, mở đường cho bài Fast 8/9." }
@@ -2914,39 +2919,69 @@ const PATCH_ARTICLES = [
           intro: "With early Stage 2–3 pressure eased (Superstar encounter 2 → 3 rounds, Seraphine & Gragas nerfs) and major buffs hitting 4–5 cost AP/AD flex lines, these compositions stand to gain the most ground:",
           picks: [
             {
-              slug: "set-19-r-and-b-arcanist",
+              comps: [
+                { slug: "set-19-r-and-b-arcanist" },
+                { slug: "set-19-rock-idol" },
+                { slug: "set-19-draven-kaisa" }
+              ],
               name: "R&B Arcanist / Twisted Fate Flex",
               badge: "COMEBACK",
               badgeCls: "pn-pick-comeback",
               icons: ["/assets/champions/da_twistedfate19.png", "/assets/champions/da_ahri19.png", "/assets/champions/da_ekko19.png", "/assets/traits/da_arcanist19.png"],
-              reason: "Arcanist (6) jumps to 35%/80% AP, Ekko (+16.7% reversal) & Alistar (+8.3% Armor/MR) reinforce the frontline, and Twisted Fate (+13.6–15.2% dmg) becomes a premier Level 8–9 AP cap. Note: Build Ionic Spark or Void Staff since this shell lacks innate Shred."
+              reason: "Arcanist (6) jumps to 35%/80% AP, Ekko (+16.7% reversal) & Alistar (+8.3% Armor/MR) reinforce the frontline, and Twisted Fate (+13.6–15.2% dmg) becomes a premier Level 8–9 AP cap across R&B Arcanist and TF flex lines. Note: Build Ionic Spark or Void Staff since Arcanist shells lack innate Shred."
             },
             {
-              slug: "set-19-renata-guards",
-              name: "Renata Guards (Classical Reroll)",
+              comps: [
+                { slug: "set-19-renata-guards" },
+                { slug: "set-19-classic-rock" }
+              ],
+              name: "Renata Guards & Classical Reroll",
               badge: "RISING",
               badgeCls: "pn-pick-rising",
               icons: ["/assets/champions/da_renataglasc19.png", "/assets/champions/da_lillia19.png", "/assets/champions/da_ksante19.png", "/assets/traits/da_virtuosos19.png"],
-              reason: "Simultaneous buffs to Renata Glasc (+9.4% Toxin dmg), Lillia (+8.2% heal), K'Sante (+9.1% shield), Thresh 1★/2★ heal, and Classical (4)/(6) push this steady Tier B line into strong Top 4 contention. Needs Burn/Wound (Sunfire/Morello) to close out fights."
+              reason: "Simultaneous buffs to Renata Glasc (+9.4% Toxin dmg), Lillia (+8.2% heal), K'Sante (+9.1% shield), Varus mana (70 → 65), Thresh 1★/2★ heal, and Classical (4)/(6) push both Renata Guards and Classic Rock into steady Top 4 contention. Needs Burn/Wound (Sunfire/Morello) to close out fights."
             },
             {
-              slug: "set-19-ionic-spazz",
-              name: "Jazz Jinx / Hitmaker Flex",
+              comps: [
+                { slug: "set-19-ionic-spazz" },
+                { slug: "set-19-ionic-spark" }
+              ],
+              name: "Jazz Jinx / Hitmaker (4)",
               badge: "RISING",
               badgeCls: "pn-pick-rising",
               icons: ["/assets/champions/da_jinx19.png", "/assets/champions/da_drmundo19.png", "/assets/traits/da_hitmaker19.png"],
-              reason: "Hitmaker (4) climbs from 40% → 45% AD alongside Jinx base AD buffs (49/74 → 51/77) and Dr. Mundo / Alistar frontline buffs, rewarding clean AD item slams into Fast 8."
+              reason: "Hitmaker (4) climbs from 40% → 45% AD alongside Jinx base AD buffs (49/74 → 51/77) and Dr. Mundo / Alistar frontline buffs, rewarding clean AD item slams into Fast 8 across Jinx Hitmaker variants."
             },
             {
-              slug: "set-19-heartsteel",
+              comps: [
+                { slug: "set-19-jazz-pentakill" },
+                { slug: "set-19-ap-juggs-kayle" },
+                { slug: "set-19-pentakayle" }
+              ],
+              name: "Kayle Carry Lines (Pentakill / Swiftstriker)",
+              badge: "RISING",
+              badgeCls: "pn-pick-rising",
+              icons: ["/assets/champions/da_kayle19.png", "/assets/traits/da_pentakill19.png", "/assets/traits/da_swiftstriker19.png", "/assets/champions/da_alistar19.png"],
+              reason: "Kayle gains per-sword magic damage (45/68 → 48/73, +6.7–7.4%), synergizing with the Swiftstriker Crown buff (+Jax), Alistar/Ekko frontline buffs, and 19.1c Pentakill buffs. Lucky Kayle, AP Juggs (Kayle), and PentaKayle all spike harder in Stage 4–5."
+            },
+            {
+              comps: [
+                { slug: "set-19-heartsteel" },
+                { slug: "set-19-gu-damage" },
+                { slug: "set-19-senna-steel" },
+                { slug: "set-19-sad-senna" }
+              ],
               name: "Heartsteel (7) & True Damage Cashout",
               badge: "HIGH CAP",
               badgeCls: "pn-pick-cap",
               icons: ["/assets/traits/da_heartsteel19.png", "/assets/traits/da_truedamage19.png", "/assets/champions/da_ekko19.png"],
-              reason: "Heartsteel (7) reward multiplier (120% → 140%) plus K'Sante shield buff and True Damage Side B (3) (+10% bling on loss, half bling lost on win) make loss-streak cashout lines far less punishing."
+              reason: "Heartsteel (7) reward multiplier (120% → 140%) plus K'Sante shield buff and True Damage Side B (3) (+10% bling on loss, half bling lost on win) make all cashout and True Damage/Heartsteel hybrid lines (Heartsteel, True Damage Cashout, Senna Steel, Sad Senna) far less punishing."
             },
             {
-              slug: "set-19-jhin-flex",
+              comps: [
+                { slug: "set-19-jhin-flex" },
+                { slug: "set-19-sona-max-cap" }
+              ],
               name: "Fast 8/9 Disco & 5-Cost Cap",
               badge: "COMEBACK",
               badgeCls: "pn-pick-comeback",
@@ -2961,39 +2996,69 @@ const PATCH_ARTICLES = [
           intro: "Khi áp lực máu đầu trận giảm nhiệt (Kỳ ngộ Siêu Sao 2 → 3 vòng, Seraphine & Gragas bị nerf) và loạt buff đổ dồn vào các khung 4–5 vàng lẫn tộc/hệ đánh late, dưới đây là những đội hình hưởng lợi rõ rệt nhất:",
           picks: [
             {
-              slug: "set-19-r-and-b-arcanist",
+              comps: [
+                { slug: "set-19-r-and-b-arcanist" },
+                { slug: "set-19-rock-idol" },
+                { slug: "set-19-draven-kaisa" }
+              ],
               name: "Pháp Sư (R&B Arcanist) & Twisted Fate Flex",
               badge: "COMEBACK",
               badgeCls: "pn-pick-comeback",
               icons: ["/assets/champions/da_twistedfate19.png", "/assets/champions/da_ahri19.png", "/assets/champions/da_ekko19.png", "/assets/traits/da_arcanist19.png"],
-              reason: "Pháp Sư (6) nhảy lên 35%/80% SMPT, tuyến đầu Ekko (+16.7% tua ngược) & Alistar (+8.3% Giáp/KP) cứng hơn, còn Twisted Fate (+13.6–15.2% ST) trở thành chủ lực Cấp 8–9 cực uy tín. Lưu ý: Khung này thiếu Shred nội tại nên cần ghép Nỏ Sét hoặc Trượng Hư Vô."
+              reason: "Pháp Sư (6) nhảy lên 35%/80% SMPT, tuyến đầu Ekko (+16.7% tua ngược) & Alistar (+8.3% Giáp/KP) cứng hơn, còn Twisted Fate (+13.6–15.2% ST) trở thành chủ lực Cấp 8–9 cực uy tín cho cả R&B Arcanist lẫn các bài flex TF. Lưu ý: Khung Pháp Sư thiếu Shred nội tại nên cần ghép Nỏ Sét hoặc Trượng Hư Vô."
             },
             {
-              slug: "set-19-renata-guards",
-              name: "Renata Vệ Sĩ (Cổ Điển Reroll)",
+              comps: [
+                { slug: "set-19-renata-guards" },
+                { slug: "set-19-classic-rock" }
+              ],
+              name: "Renata Vệ Sĩ & Cổ Điển Reroll",
               badge: "ĐANG LÊN",
               badgeCls: "pn-pick-rising",
               icons: ["/assets/champions/da_renataglasc19.png", "/assets/champions/da_lillia19.png", "/assets/champions/da_ksante19.png", "/assets/traits/da_virtuosos19.png"],
-              reason: "Cả bộ khung đều được buff đồng loạt: Renata (+9.4% ST độc), Lillia (+8.2% hồi máu), K'Sante (+9.1% lá chắn), Thresh 1★/2★ và Cổ Điển (4)/(6). Dễ giữ Top 4 ổn định nếu ghép đủ Giảm Hồi Máu (Giáp Lửa/Quỷ Thư)."
+              reason: "Cả bộ khung đều được buff đồng loạt: Renata (+9.4% ST độc), Lillia (+8.2% hồi máu), K'Sante (+9.1% lá chắn), Varus giảm mana (70 → 65), Thresh 1★/2★ và Cổ Điển (4)/(6) — kéo mạnh cả Renata Vệ Sĩ lẫn Classic Rock. Dễ giữ Top 4 ổn định nếu ghép đủ Giảm Hồi Máu (Giáp Lửa/Quỷ Thư)."
             },
             {
-              slug: "set-19-ionic-spazz",
+              comps: [
+                { slug: "set-19-ionic-spazz" },
+                { slug: "set-19-ionic-spark" }
+              ],
               name: "Jazz Jinx / Hitmaker (4)",
               badge: "ĐANG LÊN",
               badgeCls: "pn-pick-rising",
               icons: ["/assets/champions/da_jinx19.png", "/assets/champions/da_drmundo19.png", "/assets/traits/da_hitmaker19.png"],
-              reason: "Hitmaker (4) tăng 40% → 45% SMCK đi kèm buff SMCK gốc cho Jinx (49/74 → 51/77) và dàn tank Mundo / Alistar, giúp lối đánh slam đồ AD sớm lên Cấp 8 mượt hơn."
+              reason: "Hitmaker (4) tăng 40% → 45% SMCK đi kèm buff SMCK gốc cho Jinx (49/74 → 51/77) và dàn tank Mundo / Alistar, giúp các biến thể Jinx Hitmaker slam đồ AD sớm lên Cấp 8 mượt hơn."
             },
             {
-              slug: "set-19-heartsteel",
+              comps: [
+                { slug: "set-19-jazz-pentakill" },
+                { slug: "set-19-ap-juggs-kayle" },
+                { slug: "set-19-pentakayle" }
+              ],
+              name: "Khung Kayle (Pentakill / Đấu Sĩ / Tốc Kích)",
+              badge: "ĐANG LÊN",
+              badgeCls: "pn-pick-rising",
+              icons: ["/assets/champions/da_kayle19.png", "/assets/traits/da_pentakill19.png", "/assets/traits/da_swiftstriker19.png", "/assets/champions/da_alistar19.png"],
+              reason: "Kayle được tăng sát thương mỗi thanh kiếm (45/68 → 48/73, +6.7–7.4%), cộng hưởng trực tiếp với buff Vương Miện Tốc Kích (+Jax), Alistar/Ekko tuyến đầu và buff Pentakill từ 19.1c. Cả Lucky Kayle, AP Juggs (Kayle) lẫn PentaKayle đều hưởng lợi rõ ở Stage 4–5."
+            },
+            {
+              comps: [
+                { slug: "set-19-heartsteel" },
+                { slug: "set-19-gu-damage" },
+                { slug: "set-19-senna-steel" },
+                { slug: "set-19-sad-senna" }
+              ],
               name: "Heartsteel (7) & True Damage Nổ Hũ",
               badge: "TRẦN CAO",
               badgeCls: "pn-pick-cap",
               icons: ["/assets/traits/da_heartsteel19.png", "/assets/traits/da_truedamage19.png", "/assets/champions/da_ekko19.png"],
-              reason: "Heartsteel (7) tăng hệ số thưởng 120% → 140% cùng buff K'Sante và True Damage Mặt B (3) (+Hào Nhoáng khi thua, giảm nửa lượng mất khi thắng) giúp các bài đánh chuỗi thua lật kèo ít rủi ro hơn."
+              reason: "Heartsteel (7) tăng hệ số thưởng 120% → 140% cùng buff K'Sante và True Damage Mặt B (3) (+Hào Nhoáng khi thua, giảm nửa lượng mất khi thắng) giúp toàn bộ nhánh đánh chuỗi thua nổ hũ và lai True Damage/Heartsteel (Heartsteel, True Damage Nổ Hũ, Senna Steel, Sad Senna) lật kèo ít rủi ro hơn."
             },
             {
-              slug: "set-19-jhin-flex",
+              comps: [
+                { slug: "set-19-jhin-flex" },
+                { slug: "set-19-sona-max-cap" }
+              ],
               name: "Fast 8/9 Disco & Khung 5 Vàng",
               badge: "COMEBACK",
               badgeCls: "pn-pick-comeback",
@@ -3650,7 +3715,13 @@ function renderPatchArticleBody(article){
         </div>
         <div class="pn-picks-grid">
           ${ed.picks.map((p, idx) => {
-            const hasComp = typeof ALL_COMPS !== "undefined" && ALL_COMPS.some(c => c.slug === p.slug);
+            const rawComps = Array.isArray(p.comps) ? p.comps : (p.slug ? [{ slug: p.slug }] : []);
+            const linkedComps = typeof ALL_COMPS !== "undefined"
+              ? rawComps.map(item => {
+                  const found = ALL_COMPS.find(c => c.slug === item.slug);
+                  return found ? { slug: found.slug, label: item.label || compChipName(found.slug, found.name) } : null;
+                }).filter(Boolean)
+              : [];
             return `
               <article class="pn-pick-card" style="animation-delay:${idx * 45}ms">
                 <div class="pn-pick-top">
@@ -3661,7 +3732,7 @@ function renderPatchArticleBody(article){
                 </div>
                 <h3 class="pn-pick-title">${esc(p.name)}</h3>
                 <p class="pn-pick-reason">${esc(p.reason)}</p>
-                ${hasComp ? `<div class="pn-pick-foot"><button type="button" class="pn-pick-btn" onclick="openModal('${esc(p.slug)}')">${vi ? "Xem đội hình trong Web Lite" : "View comp in Web Lite"} ${ICO.chev}</button></div>` : ""}
+                ${linkedComps.length ? `<div class="pn-pick-foot"><div class="pn-pick-links">${linkedComps.map(c => `<button type="button" class="pn-pick-btn" onclick="openModal('${esc(c.slug)}')"><span>${esc(c.label)}</span>${ICO.chev}</button>`).join("")}</div></div>` : ""}
               </article>`;
           }).join("")}
         </div>

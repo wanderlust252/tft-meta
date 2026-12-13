@@ -48,6 +48,9 @@ Hướng dẫn riêng cho `web/` (tách khỏi `AGENTS.md` gốc để tránh t�
 - **Kiểm chứng Render Thực Tế (`Runtime Render Verification — Cấm Chỉ Kiểm Tra Chuỗi Tĩnh`):**
   - Khi thêm/sửa một mục UI, trang blog (`patchnotes.js`, `experiments.js`, `pages.js`) hoặc thuộc tính tùy chọn trên object dữ liệu (`article.editorial`, `article.sections.*`), **TUYỆT ĐỐI KHÔNG** chỉ kiểm tra sự tồn tại của chuỗi text trong `web/dist/index.html` hay chạy `node --check` (vì code sai tầng object vẫn hợp lệ về cú pháp và vẫn chứa chuỗi trong source JS, nhưng điều kiện `if (obj.field)` sẽ âm thầm trả về `undefined` lúc chạy).
   - Bắt buộc **thực thi hàm render thực tế** (bằng `node -e` nạp script từ `web/dist/index.html` hoặc kiểm tra trên trình duyệt) để xác nhận HTML đầu ra thực sự chứa đủ tab lọc, section và nội dung mong muốn.
+- **Kỷ luật Liên kết Đa Đội hình trong Nhận xét Patch (`1-to-Many Editorial Comp Coverage Gate`):**
+  - Khi viết mục `editorial.picks` trong `web/src/patchnotes.js`, **TUYỆT ĐỐI KHÔNG** chỉ gắn 1 `slug` đại diện nếu buff/nerf đó tác động tới nhiều đội hình trong `data/scraped_tftacademy.json` (vd: buff `Heartsteel (7)` & `True Damage Mặt B (3)` tác động cả `Heartsteel`, `True Damage Cashout`, `Senna Steel`, `Sad Senna`; buff `Kayle` tác động cả `Lucky Kayle`, `AP Juggs (Kayle)`, `PentaKayle`).
+  - Bắt buộc quét toàn bộ danh sách `comps` trong `scraped_tftacademy.json` theo từng tướng/tộc được buff mạnh ở bản mới để: (1) không bỏ sót nhóm bài của carry vừa được buff (như Kayle), và (2) gắn đủ các `comps: [{ slug }]` liên quan trên từng thẻ nhận xét.
 
 
 ## 6. Add-on “Mẹo Nói Chung”: biên tập theo giá trị ra quyết định
