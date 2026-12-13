@@ -45,6 +45,9 @@ Hướng dẫn riêng cho `web/` (tách khỏi `AGENTS.md` gốc để tránh t�
   - Khi đổi trạng thái trong modal (vd: lật bàn cờ, đổi tab nhỏ), chỉ cập nhật đúng vùng DOM và nút bấm liên quan — tuyệt đối không thay toàn bộ `$("#modal").innerHTML`.
 - **Di chuyển DOM node thay vì vẽ lại khi đảo/sắp xếp `<img>`:** Dùng `parent.append(...nodes)` (như `toggleCompMirror`) để trình duyệt giữ nguyên thẻ `<img>` đang có, không hủy và decode lại ảnh.
 - **Tách animation mở màn khỏi thao tác lọc:** Chỉ chạy `cardIn` ở lần tải đầu tiên (giữ `#grid.no-anim` cho các lần lọc/đổi ngôn ngữ/reload sau) để tránh danh sách nháy từ `opacity: 0`.
+- **Kiểm chứng Render Thực Tế (`Runtime Render Verification — Cấm Chỉ Kiểm Tra Chuỗi Tĩnh`):**
+  - Khi thêm/sửa một mục UI, trang blog (`patchnotes.js`, `experiments.js`, `pages.js`) hoặc thuộc tính tùy chọn trên object dữ liệu (`article.editorial`, `article.sections.*`), **TUYỆT ĐỐI KHÔNG** chỉ kiểm tra sự tồn tại của chuỗi text trong `web/dist/index.html` hay chạy `node --check` (vì code sai tầng object vẫn hợp lệ về cú pháp và vẫn chứa chuỗi trong source JS, nhưng điều kiện `if (obj.field)` sẽ âm thầm trả về `undefined` lúc chạy).
+  - Bắt buộc **thực thi hàm render thực tế** (bằng `node -e` nạp script từ `web/dist/index.html` hoặc kiểm tra trên trình duyệt) để xác nhận HTML đầu ra thực sự chứa đủ tab lọc, section và nội dung mong muốn.
 
 
 ## 6. Add-on “Mẹo Nói Chung”: biên tập theo giá trị ra quyết định

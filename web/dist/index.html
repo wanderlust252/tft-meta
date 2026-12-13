@@ -3421,7 +3421,7 @@ function renderPatchArticleHtml(article){
     { id: "items", en: "Items", vi: "Trang bị" },
     { id: "unlocks", en: "Unlocks", vi: "Mở khóa" },
     { id: "bugfixes", en: "Bug Fixes", vi: "Sửa lỗi" },
-    ...(article.editorial ? [{ id: "editorial", en: "Commentary", vi: "Nhận xét" }] : [])
+    ...((article.editorial || article.sections?.editorial) ? [{ id: "editorial", en: "Commentary", vi: "Nhận xét" }] : [])
   ];
   const imps = [
     { id: "all", en: "All Impacts", vi: "Mọi thay đổi" },
@@ -3638,8 +3638,9 @@ function renderPatchArticleBody(article){
       </section>`;
   }
 
-  if(showCat("editorial") && patchImpactFilter === "all" && article.editorial){
-    const ed = vi ? article.editorial.vi : article.editorial.en;
+  const edObj = article.editorial || s.editorial;
+  if(showCat("editorial") && patchImpactFilter === "all" && edObj){
+    const ed = vi ? edObj.vi : edObj.en;
     html += `
       <section class="pn-sec pn-editorial-sec">
         <div class="pn-editorial-head">
