@@ -618,8 +618,9 @@ function addonVersionCards(t){
 function renderAddonArticleBody(){
   const host=$("#addonArticleBody"),t=buildAddonTips().find(t=>t.id===activeTipSlug),vi=lang==="vi";
   if(!host || !t)return;
-  host.innerHTML=`${t.kind==='family'?addonVersionCards(t):''}<div class="addon-quick-tip">${addonGlyph('info')}<span>${esc(vi?t.action_vi:t.action)}</span><small>${vi?'Suy luận':'Inference'}</small></div><div id="addonInteractive"></div><details class="addon-notes"><summary>${addonGlyph('info')}${vi?'Giải thích & quy tắc':'Why & rules'}</summary><p>${esc(vi?t.note_vi:t.note)}</p>${t.rules?`<p>${esc(vi?t.rules_vi:t.rules)}</p>`:''}</details>`;
-  renderAddonInteractive();
+  const isTactic = t.kind==='tactic';
+  host.innerHTML=`${t.kind==='family'?addonVersionCards(t):''}<div class="addon-quick-tip">${addonGlyph('info')}<span>${esc(vi?t.action_vi:t.action)}</span><small>${vi?'Suy luận':'Inference'}</small></div>${isTactic?'':'<div id="addonInteractive"></div>'}<details class="addon-notes"${isTactic?' open':''}><summary>${addonGlyph('info')}${vi?'Giải thích & quy tắc':'Why & rules'}</summary><p>${esc(vi?t.note_vi:t.note)}</p>${t.rules?`<p>${esc(vi?t.rules_vi:t.rules)}</p>`:''}</details>`;
+  if(!isTactic) renderAddonInteractive();
 }
 function renderAddonInteractive(){
   const host=$("#addonInteractive"),t=buildAddonTips().find(t=>t.id===activeTipSlug),vi=lang==="vi";

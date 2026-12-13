@@ -416,6 +416,547 @@
       "summary": "The immediate champion and completion chest help at different times.",
       "action_vi": "Tách quà nhận ngay với rương cuối, tránh tính sức mạnh chưa nhận được.",
       "action": "Separate immediate rewards from the final chest; do not count unearned strength."
+    },
+    {
+      "id": "tactic-sona-no-attack-items",
+      "kind": "tactic",
+      "ref": "champion:DA_Sona19",
+      "title_vi": "Sona — cấm lắp Shojin & Nanh Nashor vì không đánh thường",
+      "title": "Sona — avoid Shojin & Nashor's Tooth (cannot attack)",
+      "keywords": [
+        "Sona",
+        "Shojin",
+        "Nashor",
+        "Nanh Nashor",
+        "Ngọn Giáo Shojin",
+        "lên đồ",
+        "mana"
+      ],
+      "types": [
+        "unit",
+        "item"
+      ],
+      "summary_vi": "Sona không thể đánh thường; dùng đồ sát thương/AP thuần thay cho Shojin và Nanh Nashor.",
+      "summary": "Sona cannot basic attack; build pure damage/AP items instead of Shojin or Nashor's Tooth.",
+      "action_vi": "Bỏ Shojin và Nanh Nashor khỏi Sona; tận dụng đồ sát thương thuần (kể cả Kiếm Tử Thần/Vô Cực) hoặc AP.",
+      "action": "Never equip Shojin or Nashor's Tooth on Sona; use pure AP/AD/crit damage items instead.",
+      "note_vi": "Nội tại của Sona khiến cô không thể đánh thường mà tự hồi 30 Mana mỗi 3 giây. Vì không tung đòn đánh thường, các trang bị kích hoạt theo đòn đánh như Ngọn Giáo Shojin hay Nanh Nashor gần như vô dụng trên Sona, trong khi các món tăng sát thương thuần (AP, chí mạng, thậm chí AD như Kiếm Tử Thần/Vô Cực) đều được tận dụng tốt.",
+      "note": "Sona's passive prevents her from basic attacking and instead grants 30 Mana every 3 seconds. Because she never attacks, on-attack items like Spear of Shojin and Nashor's Tooth are wasted, while pure damage or crit items work well.",
+      "value_added": "Ngăn ghép nhầm đồ hồi mana/tốc đánh theo đòn đánh cho tướng không đánh thường.",
+      "note_kind": "verified"
+    },
+    {
+      "id": "tactic-alistar-unlock-role-trap",
+      "kind": "tactic",
+      "ref": "champion:DA_Alistar19",
+      "title_vi": "Mở khóa Alistar — bẫy vai trò Jhin & Gragas với Giáp Lưới",
+      "title": "Alistar unlock — Jhin & Gragas do not count for Chain Vest",
+      "keywords": [
+        "Alistar",
+        "mở khóa",
+        "unlock",
+        "Giáp Lưới",
+        "Chain Vest",
+        "Jhin",
+        "Gragas"
+      ],
+      "types": [
+        "unit",
+        "item"
+      ],
+      "summary_vi": "Lắp đồ từ Giáp Lưới lên Jhin hoặc Gragas sẽ không mở khóa Alistar dù ở cấp 7+.",
+      "summary": "Equipping a Chain Vest item on Jhin or Gragas will not unlock Alistar at Level 7+.",
+      "action_vi": "Kiểm tra đúng vai trò Thuật Sư (Caster) hoặc Xạ Thủ (Marksman) trước khi lắp Giáp Lưới/Ấn từ Giáp Lưới để mở Alistar.",
+      "action": "Verify the holder has the Caster or Marksman role before slamming Chain Vest items to unlock Alistar.",
+      "note_vi": "Điều kiện mở khóa Alistar yêu cầu ở cấp 7+ lắp trang bị từ Giáp Lưới (kể cả Ấn ghép từ Giáp Lưới) cho tướng có vai trò Thuật Sư (Caster) hoặc Xạ Thủ (Marksman). Trong dữ liệu hệ thống, Jhin thuộc vai trò Chuyên Gia (ADSpecialist) và Gragas thuộc Đỡ Đòn (APTank), nên cả hai đều không kích hoạt mở khóa Alistar.",
+      "note": "Unlocking Alistar requires equipping a Chain Vest item (including Chain Vest emblems) on a Caster or Marksman role champion at Level 7+. In the catalog, Jhin is ADSpecialist and Gragas is APTank, so neither triggers the unlock.",
+      "value_added": "Tránh mất nhịp mở khóa Alistar ở cấp 7 vì nhầm vai trò hiển thị của Jhin và Gragas.",
+      "note_kind": "verified"
+    },
+    {
+      "id": "tactic-rakan-clones-augments-and-items",
+      "kind": "tactic",
+      "ref": "champion:DA_Rakan19",
+      "title_vi": "Rakan — bản sao ăn Lõi giao tranh nhưng không sao chép Găng Đạo Tặc",
+      "title": "Rakan — clones benefit from combat augments but skip Thief's Gloves",
+      "keywords": [
+        "Rakan",
+        "bản sao",
+        "Boy Band",
+        "Găng Đạo Tặc",
+        "Thief's Gloves",
+        "lõi"
+      ],
+      "types": [
+        "unit",
+        "item",
+        "augment"
+      ],
+      "summary_vi": "Hai bản sao của Rakan được tính là đơn vị độc lập cho Lõi giao tranh, nhưng không chép Găng Đạo Tặc.",
+      "summary": "Rakan's 2 clones count as independent units for combat augments, but do not copy Thief's Gloves.",
+      "action_vi": "Lắp đồ hoàn chỉnh, Ánh Sáng hoặc Ấn chuẩn cho Rakan; tránh lắp Găng Đạo Tặc nếu muốn tối đa giá trị 2 bản sao.",
+      "action": "Equip completed, Radiant, or Emblem items on Rakan; avoid Thief's Gloves if maximizing clone value.",
+      "note_vi": "Hai bản sao Boy Band của Rakan được tính là đơn vị độc lập trên bàn nên hưởng đầy đủ các Lõi giao tranh toàn đội. Tuy nhiên, cơ chế sao chép trang bị của Boy Band chỉ áp dụng cho đồ hoàn chỉnh, Đồ Ánh Sáng và Ấn — Găng Đạo Tặc trên Rakan sẽ không được nhân bản cho bản sao.",
+      "note": "Rakan's two Boy Band clones count as independent units for teamwide combat augments. However, Boy Band only copies completed, Radiant, and Emblem items—Thief's Gloves on Rakan will not be duplicated.",
+      "value_added": "Tối ưu đồ nhân bản và định giá đúng Lõi giao tranh khi đánh Rakan.",
+      "note_kind": "verified"
+    },
+    {
+      "id": "tactic-graves-onhit-bullets",
+      "kind": "tactic",
+      "ref": "champion:DA_Graves19",
+      "title_vi": "Graves — 5 viên đạn kỹ năng kích hoạt hiệu ứng trên đòn đánh",
+      "title": "Graves — 5-bullet skill procs on-hit items",
+      "keywords": [
+        "Graves",
+        "on-hit",
+        "Cuồng Cung",
+        "Đại Bác",
+        "Đao Tím",
+        "Cuồng Đao",
+        "Rìu Đại Mãng Xà"
+      ],
+      "types": [
+        "unit",
+        "item"
+      ],
+      "summary_vi": "Đòn cường hóa 5 viên đạn của Graves tương tác tốt với các món trên đòn đánh và tích tốc đánh.",
+      "summary": "Graves' 5-bullet empowered attacks work well with on-hit and attack-speed items.",
+      "action_vi": "Ưu tiên Cuồng Đao Guinsoo, Rìu Đại Mãng Xà, Đao Tím hoặc Cuồng Cung Runaan cho Graves.",
+      "action": "Prioritize Guinsoo's Rageblade, Titanic Hydra, Wit's End, or Runaan's Hurricane on Graves.",
+      "note_vi": "Khi kích hoạt kỹ năng, Graves tăng 125% tốc đánh, lướt tới mục tiêu và thay đòn đánh thường bằng loạt 5 viên đạn hình nón (cộng thêm đòn cường hóa khi hạ gục). Vì tính là đòn đánh cường hóa, các trang bị hiệu ứng đòn đánh như Cuồng Cung, Rìu Đại Mãng Xà, Đao Tím và Cuồng Đao phát huy hiệu quả rất cao.",
+      "note": "Graves' ability empowers his next attacks with 125% Attack Speed and replaces them with a cone of 5 bullets. Because these count as empowered attacks, on-hit items like Runaan's, Titanic Hydra, Wit's End, and Guinsoo's scale strongly.",
+      "value_added": "Mở rộng lựa chọn lên đồ on-hit cho Graves ngoài khung AD thuần.",
+      "note_kind": "verified"
+    },
+    {
+      "id": "tactic-syndra-least-items-bait",
+      "kind": "tactic",
+      "ref": "champion:DA_Syndra19",
+      "title_vi": "Syndra — mồi bóng nảy bằng tướng ít trang bị nhất",
+      "title": "Syndra — bait her bounce with a low-item backline unit",
+      "keywords": [
+        "Syndra",
+        "bóng",
+        "xếp bài",
+        "mồi",
+        "ít đồ",
+        "khắc chế"
+      ],
+      "types": [
+        "unit",
+        "position"
+      ],
+      "summary_vi": "Bóng của Syndra luôn nảy ra phía sau tới tướng ít trang bị nhất; dùng tướng 0–1 mảnh để hút đòn.",
+      "summary": "Syndra's volleyball bounces behind her target to the enemy with the fewest items; use a bait unit.",
+      "action_vi": "Đặt một tướng phụ cầm ít đồ (hoặc 0 đồ) phía sau tank cùng phía Syndra để hút pha nảy bóng thay cho carry 3 đồ.",
+      "action": "Place a 0-item or low-item bait unit behind your frontline on Syndra's side to soak the bounce.",
+      "note_vi": "Kỹ năng của Syndra đập bóng vào mục tiêu rồi nảy tiếp ra một kẻ địch phía sau có ít trang bị nhất. Khi đối đầu Syndra ở Stage 3–4, có thể xếp một tướng phụ ít đồ phía sau dàn chắn để hút sát thương nảy bóng, tránh nảy thẳng vào carry chủ lực.",
+      "note": "Syndra's spike bounces to an enemy behind her target with the fewest items. Positioning a low-item unit behind your frontline on her side redirects the bounce away from your main carry.",
+      "value_added": "Cách xếp bài khắc chế trực tiếp sát thương tuyến sau của Syndra.",
+      "note_kind": "verified"
+    },
+    {
+      "id": "tactic-aurora-anywhere-positioning",
+      "kind": "tactic",
+      "ref": "champion:DA_Aurora19",
+      "title_vi": "Aurora — tầm chiêu phụ thuộc đội hình địch, xếp ở đâu cũng được",
+      "title": "Aurora — cast angle depends on enemies, safe to place anywhere",
+      "keywords": [
+        "Aurora",
+        "xếp bài",
+        "vị trí",
+        "tuyến sau",
+        "góc"
+      ],
+      "types": [
+        "unit",
+        "position"
+      ],
+      "summary_vi": "Aurora tự lướt chọn đường thẳng tối ưu theo vị trí địch, không phụ thuộc ô đứng ban đầu.",
+      "summary": "Aurora blinks to fire through the best line based on enemy positions, regardless of her starting hex.",
+      "action_vi": "Đặt Aurora ở bất kỳ ô an toàn nào tránh sát thủ/khống chế, không cần ép đứng cùng cánh để căn góc tia.",
+      "action": "Place Aurora on whichever safe hex avoids dives and CC—no need to force a specific side for her beam.",
+      "note_vi": "Khi tung chiêu, Aurora biến đi và bắn tia năng lượng xuyên qua đường thẳng tối ưu nhất trên đội hình địch rồi quay lại. Do góc bắn tính theo phân bố quân địch thay vì ô xuất phát của Aurora, bạn có thể ưu tiên hoàn toàn ô an toàn cho cô.",
+      "note": "Aurora blinks away and fires her blast through the best line of enemies before blinking back. Because the beam angle depends on enemy positioning rather than her starting hex, prioritize safety when placing her.",
+      "value_added": "Giải phóng ràng buộc xếp góc cho Aurora để né Sát Thủ/khống chế.",
+      "note_kind": "verified"
+    },
+    {
+      "id": "tactic-taliyah-unlock-5cost-shortcut",
+      "kind": "tactic",
+      "ref": "champion:DA_Taliyah19",
+      "title_vi": "Mở khóa Taliyah — dùng Pyke hoặc Vladimir làm mồi 5 vàng",
+      "title": "Taliyah unlock — use deterministic Pyke or Vladimir for the 5-cost slot",
+      "keywords": [
+        "Taliyah",
+        "mở khóa",
+        "unlock",
+        "Pyke",
+        "Vladimir",
+        "Beach Pop",
+        "5 vàng"
+      ],
+      "types": [
+        "unit"
+      ],
+      "summary_vi": "Không cần chờ roll ra 5 vàng ngẫu nhiên; mở Pyke hoặc Vladimir để điền ô 5 vàng Beach Pop.",
+      "summary": "Instead of waiting for a random 5-cost, unlock deterministic Pyke or Vladimir to fill the 5-cost Beach Pop slot.",
+      "action_vi": "Khi thiếu mảnh 5 vàng để mở Taliyah, ưu tiên mở Pyke (85 vàng ở cấp 7+) hoặc Vladimir (để 1 tướng ở 2 hàng đầu tại cấp 8+).",
+      "action": "When missing a 5-cost to unlock Taliyah, unlock Pyke (85g at Level 7+) or Vladimir (solo front 2 rows at Level 8+) first.",
+      "note_vi": "Mở khóa Taliyah yêu cầu đặt đủ tướng từ 1 đến 5 vàng vào ô Beach Pop khi bắt đầu giao tranh. Thay vì cầu may roll ra tướng 5 vàng trong shop, bạn có thể hoàn thành điều kiện mở khóa chắc chắn của Pyke (kết thúc round giao tranh với >= 85 vàng ở cấp 7+) hoặc Vladimir (chỉ đặt 1 tướng ở 2 hàng đầu ở cấp 8+), lấy bản sao shop kế tiếp rồi đặt vào ô Beach Pop.",
+      "note": "Unlocking Taliyah requires starting combat with champions of costs 1 through 5 in Beach Pop hexes. Rather than rolling blindly for a 5-cost, trigger Pyke (85+ gold at Level 7+) or Vladimir (1 unit in the front 2 rows at Level 8+) for a guaranteed next-shop 5-cost.",
+      "value_added": "Biến điều kiện mở Taliyah từ phụ thuộc RNG shop thành lộ trình chủ động.",
+      "note_kind": "verified"
+    },
+    {
+      "id": "tactic-gamblers-blade-gnar-kaisa",
+      "kind": "tactic",
+      "ref": "item:DA_Artifact_GamblersBlade",
+      "title_vi": "Kiếm Của Tay Bạc — Gnar và Kai'Sa là máy in vàng cực ổn định",
+      "title": "Gambler's Blade — Gnar and Kai'Sa print gold reliably",
+      "keywords": [
+        "Gambler's Blade",
+        "Kiếm Của Tay Bạc",
+        "Gnar",
+        "Kai'Sa",
+        "tạo tác",
+        "hack vàng"
+      ],
+      "types": [
+        "item",
+        "unit"
+      ],
+      "summary_vi": "Tốc đánh cộng dồn tự nhiên của Gnar và Kai'Sa giúp kích xác suất rơi vàng của Kiếm Của Tay Bạc liên tục.",
+      "summary": "Gnar and Kai'Sa's built-in attack speed scaling maximizes Gambler's Blade gold drops.",
+      "action_vi": "Khi mở Đe Tạo Tác ra Kiếm Của Tay Bạc ở đầu/giữa trận, ưu tiên lắp cho Gnar hoặc Kai'Sa và giữ mốc vàng 30+.",
+      "action": "When offered Gambler's Blade early/mid game, prioritize Gnar or Kai'Sa and hold 30+ gold for max attack speed.",
+      "note_vi": "Kiếm Của Tay Bạc cho 1% tốc đánh mỗi vàng (tối đa 30 vàng) và 6% cơ hội rơi 1 vàng mỗi đòn đánh. Gnar (tích tốc đánh mỗi đòn thứ 3) và Kai'Sa (kích hoạt cộng tốc đánh cả giao tranh) đánh rất nhanh, biến món tạo tác này thành nguồn farm vàng ổn định xuyên suốt Stage 2–4.",
+      "note": "Gambler's Blade grants up to 30% AS from banked gold and a 6% chance per attack to drop 1 gold. Gnar and Kai'Sa stack Attack Speed naturally, turning it into a steady gold engine.",
+      "value_added": "Chỉ rõ cặp tướng giá rẻ tối ưu nhất cho Tạo Tác Kiếm Của Tay Bạc.",
+      "note_kind": "verified"
+    },
+    {
+      "id": "tactic-ezreal-lucian-frontrow-dash",
+      "kind": "tactic",
+      "ref": "champion:DA_Ezreal19",
+      "title_vi": "Ezreal & Lucian — có thể đặt hàng đầu khi đánh lõi đội hình rồi tự lướt về",
+      "title": "Ezreal & Lucian — safe to start front row with formation augments",
+      "keywords": [
+        "Ezreal",
+        "Lucian",
+        "hàng đầu",
+        "xếp bài",
+        "lướt",
+        "Stand United"
+      ],
+      "types": [
+        "unit",
+        "position",
+        "augment"
+      ],
+      "summary_vi": "Ezreal và Lucian đều tự lướt lùi về vị trí an toàn sau khi tung chiêu, giúp tận dụng ô hàng trước.",
+      "summary": "Both Ezreal and Lucian dash back to safety on cast, letting you place them in the front row when needed.",
+      "action_vi": "Khi cầm lõi yêu cầu số lượng tướng hàng đầu, đặt Ezreal hoặc Lucian cạnh tank chính để lấy buff rồi để họ tự lướt về.",
+      "action": "When playing augments that reward front-row starters, place Ezreal or Lucian beside your tank so they dash back safely.",
+      "note_vi": "Cả Ezreal và Lucian đều có cơ chế dịch chuyển/lướt lùi về vị trí an toàn khi giao tranh. Nhờ vậy, khi chơi các lõi hoặc thế bài cần kích điều kiện đứng hàng trên, bạn có thể xếp họ ở hàng đầu cạnh chống chịu mà không bị sốc chết ngay như xạ thủ đứng yên.",
+      "note": "Both Ezreal and Lucian reposition backward when casting. This lets you start them in the front row next to a tank to satisfy front-row augment conditions before they dash back to safety.",
+      "value_added": "Khai thác cơ chế lướt lùi để ăn thêm giá trị lõi xếp hàng đầu.",
+      "note_kind": "verified"
+    },
+    {
+      "id": "tactic-kennen-stage1-solo",
+      "kind": "tactic",
+      "ref": "champion:DA_Kennen19",
+      "title_vi": "Kennen 1 vàng — tự cân trọn 3 round quái đầu không cần đồ",
+      "title": "1-cost Kennen — solos all 3 Stage 1 minion rounds with 0 items",
+      "keywords": [
+        "Kennen",
+        "Stage 1",
+        "quái",
+        "PvE",
+        "lãi",
+        "econ"
+      ],
+      "types": [
+        "unit"
+      ],
+      "summary_vi": "Một Kennen 1 sao không đồ đủ sức qua cả 3 round quái Stage 1, giúp bán sạch tướng thừa tích 10 vàng sớm.",
+      "summary": "A 1-star Kennen with no items clears all 3 Stage 1 PvE rounds, letting you sell extra units for early interest.",
+      "action_vi": "Nếu nhặt được Kennen ở Stage 1 và muốn tối đa lãi 10 vàng sớm, cứ bán hết tướng phụ không dùng mà vẫn qua quái an toàn.",
+      "action": "If you hit Kennen in Stage 1 and want early 10-gold interest, safely sell unneeded units while he solos PvE.",
+      "note_vi": "Nhờ nội tại giảm sát thương nhận vào cố định và giật sát thương diện rộng mỗi giây quanh bản thân, Kennen 1 sao dù không có trang bị vẫn tự dọn sạch 3 bãi quái Stage 1. Đây là mẹo giữ chuỗi kinh tế 10 vàng rất mạnh ở 1-3/1-4.",
+      "note": "Thanks to his flat incoming damage reduction and 1-second AoE zap, a naked 1-star Kennen clears all three Stage 1 minion rounds alone, letting you bank 10 gold earlier.",
+      "value_added": "Cho phép bán sạch bài ở Stage 1 để tối đa mốc lãi mà không sợ thua round quái.",
+      "note_kind": "verified"
+    },
+    {
+      "id": "tactic-annie-front-burn-positioning",
+      "kind": "tactic",
+      "ref": "champion:DA_Annie19",
+      "title_vi": "Annie — xếp trước tank chính để lấy Giảm Hồi Máu sớm",
+      "title": "Annie — place in front of your main tank for early Burn",
+      "keywords": [
+        "Annie",
+        "Thiêu Đốt",
+        "Burn",
+        "giảm hồi máu",
+        "xếp bài"
+      ],
+      "types": [
+        "unit",
+        "position"
+      ],
+      "summary_vi": "Kỹ năng của Annie gây Thiêu Đốt; đặt ngay trước mặt tank chính giúp cô hứng sát thương và tung chiêu sớm.",
+      "summary": "Annie's cone applies Burn; placing her slightly ahead/angled to take early chip damage speeds up her first cast.",
+      "action_vi": "Xếp Annie chếch lên trước tank chính ở đầu/giữa trận để cô dính sát thương sớm, bật khiên và rải Thiêu Đốt ngay.",
+      "action": "Angle Annie to take early aggro in front of your main tank so she shields up and applies Burn immediately.",
+      "note_vi": "Chiêu của Annie vừa tạo lá chắn vừa phun lửa hình nón gây 1% Thiêu Đốt và giảm hồi máu lên mục tiêu trúng đòn. Khi thiếu Áo Choàng Lửa hay Quỷ Thư ở đầu/giữa trận, xếp Annie hứng đòn sớm giúp kích hoạt giảm hồi máu tức thì lên dàn chống chịu địch.",
+      "note": "Annie's ability grants a shield and breathes fire in a cone that applies Burn and Wound. Positioning her to take early chip damage triggers anti-heal on the enemy frontline without needing Sunfire or Morello.",
+      "value_added": "Tận dụng nguồn Thiêu Đốt nội tại miễn phí qua cách xếp bài.",
+      "note_kind": "verified"
+    },
+    {
+      "id": "tactic-elise-outer-hex-stun",
+      "kind": "tactic",
+      "ref": "champion:DA_Elise19",
+      "title_vi": "Elise — xếp 2 ô rìa hàng đầu để bắn tơ choáng tuyến sau",
+      "title": "Elise — place on outer front-row hexes to stun the backline carry",
+      "keywords": [
+        "Elise",
+        "choáng",
+        "A1",
+        "A7",
+        "Lời Thề Hộ Vệ",
+        "xếp bài"
+      ],
+      "types": [
+        "unit",
+        "position"
+      ],
+      "summary_vi": "Tơ của Elise nhắm vào kẻ địch gây nhiều sát thương nhất; đứng rìa hàng đầu giúp tránh bị tank giữa chặn đạn.",
+      "summary": "Elise's web targets the highest-damage enemy; outer front-row hexes give a clean angle past center tanks.",
+      "action_vi": "Đặt Elise ở ô ngoài cùng hàng 1 (A1/A7) cùng phía carry địch — đặc biệt hiệu quả khi cầm Lời Thề Hộ Vệ.",
+      "action": "Place Elise in the outermost front hex (A1/A7) on the enemy carry's side, especially with Protector's Vow.",
+      "note_vi": "Elise bắn tơ nhắm vào kẻ địch gây nhiều sát thương nhất trong round và làm choáng mục tiêu đầu tiên trúng phải trong 1.5 giây. Nếu đứng giữa bàn, tơ dễ bị tank địch chắn mất; xếp ở 2 ô rìa hàng đầu (kèm Lời Thề Hộ Vệ để cast sớm) tăng mạnh tỷ lệ khóa thẳng carry tuyến sau.",
+      "note": "Elise fires webbing at the enemy who dealt the most damage this round, stunning the first enemy hit for 1.5s. Placing her on the outer front hexes (ideally with Protector's Vow) avoids center tanks blocking the projectile.",
+      "value_added": "Tối ưu góc bắn khống chế đơn mục tiêu của tướng 1 vàng ở đầu/giữa trận.",
+      "note_kind": "verified"
+    },
+    {
+      "id": "tactic-karthus-burst-over-mana",
+      "kind": "tactic",
+      "ref": "champion:DA_Karthus19",
+      "title_vi": "Karthus — ưu tiên đồ sốc sát thương phép thay cho Shojin/Bùa Xanh",
+      "title": "Karthus — prioritize burst AP over Spear of Shojin or Blue Buff",
+      "keywords": [
+        "Karthus",
+        "Shojin",
+        "Bùa Xanh",
+        "sốc sát thương",
+        "Găng Bảo Thạch",
+        "lên đồ"
+      ],
+      "types": [
+        "unit",
+        "item"
+      ],
+      "summary_vi": "Hoạt ảnh chiêu của Karthus chậm nhưng tự cast lại 70% nếu hạ gục; hãy dồn đồ sốc AP để dứt điểm ngay lần 1.",
+      "summary": "Karthus has a slow cast animation but recasts at 70% power on kill; build burst AP to chain recasts.",
+      "action_vi": "Ghép Găng Bảo Thạch, Mũ Phù Thủy hoặc Chùy Đoản Côn cho Karthus thay vì dồn nhiều đồ hồi mana.",
+      "action": "Build Jeweled Gauntlet, Rabadon's, or Striker's Flail on Karthus instead of Shojin or Blue Buff.",
+      "note_vi": "Chiêu của Karthus có độ trễ hoạt ảnh trước khi nổ sát thương mục tiêu hiện tại, và nếu mục tiêu chết sẽ tự động thi triển lại với 70% hiệu lực. Vì vậy, dồn sát thương phép tối đa để đảm bảo hạ gục ngay cú cast đầu sẽ tạo chuỗi cast lại mạnh hơn nhiều so với việc lắp Shojin hay Bùa Xanh.",
+      "note": "Karthus's spell has a brief delay before hitting his target, and recasts at 70% effectiveness if they die. Maximizing burst AP to guarantee a kill on the first cast yields far more damage than mana-gen items.",
+      "value_added": "Sửa thói quen lắp Shojin/Bùa Xanh cho pháp sư có cơ chế recast khi hạ gục.",
+      "note_kind": "verified"
+    },
+    {
+      "id": "tactic-zoe-split-frontline-snipe",
+      "kind": "tactic",
+      "ref": "champion:DA_Zoe19",
+      "title_vi": "Zoe — tách dàn tank ra hai góc để bóng nảy thẳng vào carry địch",
+      "title": "Zoe — split tanks to both corners so her ball snipes the backline",
+      "keywords": [
+        "Zoe",
+        "bóng",
+        "xếp bài",
+        "tách tank",
+        "carry"
+      ],
+      "types": [
+        "unit",
+        "position"
+      ],
+      "summary_vi": "Bóng của Zoe bay về phía kẻ địch xa nhất và nảy tiếp nếu hạ gục; tách tank hai bên giúp mở đường cho bóng.",
+      "summary": "Zoe's paddle ball targets the farthest enemy and ricochets on kill; splitting tanks opens a path to the carry.",
+      "action_vi": "Khi chơi Zoe carry chính, chia chống chịu sang hai góc hàng đầu thay vì dồn cục giữa sân.",
+      "action": "When running Zoe as main carry, spread tanks across both front corners instead of clumping center.",
+      "note_vi": "Zoe bắn bóng ra sau rồi ném thẳng tới kẻ địch xa nhất, gây sát thương lớn lên mục tiêu đầu tiên trúng đòn và nảy sát thương dư sang mục tiêu kế tiếp nếu hạ gục. Tách dàn tank ra hai cánh kéo giãn đội hình địch, giúp đường bóng của Zoe ít bị tank địch chặn giữa đường.",
+      "note": "Zoe fires a paddle ball toward the farthest enemy and ricochets excess damage on kill. Spreading your frontline toward both corners stretches the enemy formation so Zoe's ball reaches backline targets.",
+      "value_added": "Mẹo xếp tank ngược thói quen (tách cánh thay vì chụm giữa) để tối đa sát thương Zoe.",
+      "note_kind": "verified"
+    },
+    {
+      "id": "tactic-smeech-9traits-combo",
+      "kind": "tactic",
+      "ref": "champion:DA_Smeech19",
+      "title_vi": "Mở khóa Smeech — kẹp Collab, Heartsteel và Indie để đủ 9 hệ dễ dàng",
+      "title": "Smeech unlock — combine Collab, Heartsteel, and Indie to hit 9 traits",
+      "keywords": [
+        "Smeech",
+        "mở khóa",
+        "unlock",
+        "9 hệ",
+        "Collab",
+        "Heartsteel",
+        "Indie"
+      ],
+      "types": [
+        "unit",
+        "trait"
+      ],
+      "summary_vi": "Khung Collab + Heartsteel + Indie có nhiều tướng đa hệ giúp chạm mốc 9 tộc/hệ không độc nhất ở cấp 9+.",
+      "summary": "Pairing Collab, Heartsteel, and Indie units easily reaches 9 non-unique traits at Level 9+.",
+      "action_vi": "Khi lên cấp 9 muốn mở Smeech, tận dụng các tướng 2–3 hệ thuộc nhóm Collab, Heartsteel và Indie thay vì nhồi tướng 1 hệ.",
+      "action": "At Level 9+, use multi-trait Collab, Heartsteel, and Indie champions to hit 9 non-unique traits cleanly.",
+      "note_vi": "Smeech yêu cầu kích hoạt từ 9 tộc/hệ không độc nhất trở lên ở cấp 9+. Kết hợp các trục giàu liên kết như Collab, Heartsteel và Indie giúp lấp nhanh số lượng hệ mà vẫn giữ được chất lượng tướng trên bàn ở giai đoạn cuối trận.",
+      "note": "Smeech requires 9 or more active non-unique traits at Level 9+. Combining trait-dense webs like Collab, Heartsteel, and Indie lets you reach 9 traits without sacrificing board quality.",
+      "value_added": "Lộ trình ghép hệ thực chiến để mở khóa Smeech nhanh ở cấp 9.",
+      "note_kind": "verified"
+    },
+    {
+      "id": "tactic-3star-bench-counts-for-duplicator",
+      "kind": "tactic",
+      "ref": "champion:DA_Seraphine19_Indie",
+      "title_vi": "Tướng 3 sao trên hàng chờ vẫn tính cho mốc Seraphine & Máy Nhân Bản",
+      "title": "3-star units on the bench still count for Seraphine & duplicator milestones",
+      "keywords": [
+        "3 sao",
+        "Seraphine",
+        "hàng chờ",
+        "bench",
+        "duplicator",
+        "Máy Nhân Bản"
+      ],
+      "types": [
+        "unit"
+      ],
+      "summary_vi": "Không cần đưa tướng 3 sao vào sân; chỉ cần nâng lên 3 sao trên hàng chờ là đã tính mốc thưởng.",
+      "summary": "You don't need to field a 3-star unit—upgrading it on your bench already counts toward milestones.",
+      "action_vi": "Khi thiếu ô sân hoặc không muốn phá hệ đang kích, cứ giữ tướng 3 sao trên hàng chờ để ăn mốc 1/4 tướng 3 sao rồi bán nếu cần.",
+      "action": "Keep off-trait 3-star upgrades on your bench to trigger 1/4 3-star milestones without breaking your board.",
+      "note_vi": "Khi roll được tướng 3 sao để kích mốc của Seraphine (1 hoặc 4 tướng 3 sao) hoặc nhận thưởng Máy Nhân Bản theo mốc, hệ thống vẫn ghi nhận ngay cả khi tướng đó nằm trên hàng chờ, không bắt buộc phải kéo vào sân đấu.",
+      "note": "Rolling a 3-star unit still counts for Seraphine's Rising Star / Superstar thresholds and 3-star duplicator triggers even if the unit stays on your bench.",
+      "value_added": "Tránh mất chuỗi hoặc phá hệ trên sân chỉ vì tưởng phải đưa tướng 3 sao vào đánh.",
+      "note_kind": "verified"
+    },
+    {
+      "id": "tactic-senna-double-mana-no-aa",
+      "kind": "tactic",
+      "ref": "champion:DA_Senna19",
+      "title_vi": "Senna — 2 đồ hồi mana giúp tung chiêu liên tục không cần đánh thường",
+      "title": "Senna — two mana-gen items let her chain-cast without basic attacking",
+      "keywords": [
+        "Senna",
+        "mana",
+        "Shojin",
+        "Bùa Xanh",
+        "Mũ Thích Nghi",
+        "kích nổ"
+      ],
+      "types": [
+        "unit",
+        "item"
+      ],
+      "summary_vi": "Lắp 2 món hồi mana giúp Senna kích nổ dấu ấn liên tục để cộng dồn Khuếch Đại Sát Thương.",
+      "summary": "Equipping two mana-regen items lets Senna chain-cast and stack her +8% Damage Amp rapidly.",
+      "action_vi": "Nếu dư nước mắt/đồ mana khi đánh Senna, cân nhắc 2 món hồi mana + 1 đồ sát thương để cộng dồn nội tại nhanh.",
+      "action": "When holding extra mana items on Senna, run double mana-gen + 1 damage item to stack her amp faster.",
+      "note_vi": "Kỹ năng Senna đánh dấu mục tiêu ở lần 1 và kích nổ ở lần 2 (hoặc khi hạ gục) để nhận cộng dồn +8% Khuếch Đại Sát Thương tới hết giao tranh. Với 2 trang bị hồi mana, cô có thể xoay vòng tung chiêu gần như không cần thời gian đánh thường, đẩy stack sát thương lên rất nhanh.",
+      "note": "Senna marks targets on her first cast and detonates on the second, gaining +8% Damage Amp per detonation or marked kill. Two mana-gen items let her cast back-to-back to ramp Damage Amp quickly.",
+      "value_added": "Mở phương án build 2 đồ mana cho Senna khi muốn tối ưu tốc độ tích stack.",
+      "note_kind": "verified"
+    },
+    {
+      "id": "tactic-bard-fix-odd-xp",
+      "kind": "tactic",
+      "ref": "champion:DA_Bard19",
+      "title_vi": "Bard — sửa XP lẻ từ Thinking Fast, Clear Mind hoặc Patient Study",
+      "title": "Bard — fix uneven XP from Thinking Fast, Clear Mind, or Patient Study",
+      "keywords": [
+        "Bard",
+        "XP",
+        "Thinking Fast",
+        "Clear Mind",
+        "Patient Study",
+        "lẻ kinh nghiệm"
+      ],
+      "types": [
+        "unit",
+        "augment"
+      ],
+      "summary_vi": "Dùng Bard để làm tròn lượng XP bị lẻ sau các lõi kinh tế/XP, nhưng cân nhắc tác động lên chuỗi thắng.",
+      "summary": "Field Bard to fix awkward leftover XP from XP augments, weighing the impact on your win streak.",
+      "action_vi": "Khi bị lẻ 2 XP do lõi kinh tế, kẹp Bard tạm thời để tiết kiệm 4 vàng ấn F — miễn là không làm gãy chuỗi thắng.",
+      "action": "Splash Bard temporarily to round off awkward XP breakpoints if doing so won't cost your win streak.",
+      "note_vi": "Các lõi như Thinking Fast, Clear Mind hay Patient Study thường khiến thanh kinh nghiệm bị lẻ so với bội số 4 vàng. Tận dụng Bard để bù phần XP lẻ giúp lên cấp đúng nhịp mà không tốn thêm lượt mua XP thừa, nhưng luôn phải cân nhắc sức mạnh bàn nếu đang giữ chuỗi thắng.",
+      "note": "Augments like Thinking Fast, Clear Mind, and Patient Study often leave uneven XP totals. Fielding Bard can smooth out those breakpoints without wasting 4 gold on excess XP, provided it doesn't break a win streak.",
+      "value_added": "Tiết kiệm vàng lên cấp khi gặp tình huống lệch nhịp XP do Lõi.",
+      "note_kind": "verified"
+    },
+    {
+      "id": "tactic-baron-steals-crit-build-crit",
+      "kind": "tactic",
+      "ref": "champion:DA_BaronNashor19",
+      "title_vi": "Baron Nashor — cướp chí mạng địch, ưu tiên đồ chí mạng chuẩn",
+      "title": "Baron Nashor — steals enemy crit chance, prioritize crit items",
+      "keywords": [
+        "Baron Nashor",
+        "chí mạng",
+        "Vô Cực",
+        "Găng Bảo Thạch",
+        "Hoa Sen",
+        "crit"
+      ],
+      "types": [
+        "unit",
+        "item"
+      ],
+      "summary_vi": "Baron Nashor cướp tỷ lệ chí mạng từ đối thủ; luôn ưu tiên đồ/lõi chí mạng để tối đa hóa sát thương.",
+      "summary": "Baron Nashor steals crit chance from opponents; pair him with crit items or Jeweled Lotus.",
+      "action_vi": "Ưu tiên Kiếm Vô Cực, Găng Bảo Thạch hoặc Lõi Hoa Sen Bảo Thạch cho Baron Nashor (vừa AD vừa AP).",
+      "action": "Prioritize Infinity Edge, Jeweled Gauntlet, or Jeweled Lotus on Baron Nashor to maximize stolen crit.",
+      "note_vi": "Tộc/kỹ năng của Baron Nashor vừa gây sát thương hỗn hợp AD+AP vừa cướp tỷ lệ chí mạng từ đối thủ. Khi chơi Baron ở late game, hướng tới các trang bị hoặc lõi cho phép kỹ năng chí mạng và cộng sát thương chí mạng sẽ khuếch đại lượng crit cướp được lên mức tối đa.",
+      "note": "Baron Nashor deals mixed AD/AP damage and steals Critical Strike Chance from enemies. Equipping crit-enabling items or Jeweled Lotus ensures his spells fully capitalize on the stolen crit.",
+      "value_added": "Định hướng đúng trục trang bị chí mạng cho carry 7 vàng.",
+      "note_kind": "verified"
+    },
+    {
+      "id": "tactic-vladimir-5th-cast-as-mana",
+      "kind": "tactic",
+      "ref": "champion:DA_Vladimir19",
+      "title_vi": "Vladimir — bắt buộc có tốc đánh hoặc hồi mana để chạm lần tung chiêu thứ 5",
+      "title": "Vladimir — needs AS or mana regen to reach his 5th-cast chandelier",
+      "keywords": [
+        "Vladimir",
+        "lần 5",
+        "mana",
+        "tốc đánh",
+        "đèn chùm",
+        "lên đồ"
+      ],
+      "types": [
+        "unit",
+        "item"
+      ],
+      "summary_vi": "Cú thả đèn chùm sát thương diện rộng của Vladimir chỉ kích ở lần cast thứ 5; thiếu tốc đánh/mana sẽ rất yếu.",
+      "summary": "Vladimir's board-wide chandelier only drops on every 5th cast; without AS or mana regen he underperforms.",
+      "action_vi": "Nếu dùng Vladimir làm nguồn sát thương/khống chế phụ ở Stage 5+, lắp ít nhất 1–2 món tốc đánh hoặc hồi mana.",
+      "action": "If relying on Vladimir for damage/utility late game, give him at least 1–2 AS or mana-regen items.",
+      "note_vi": "Vladimir chỉ gây sát thương vừa phải lên 3 kẻ địch gần nhất ở 4 lần cast đầu, và chỉ thả đèn chùm gây sát thương cực lớn toàn bàn ở mỗi lần cast thứ 5. Không có trang bị tốc đánh hoặc hồi mana, anh gần như không kịp chạm ngưỡng cast thứ 5 trước khi giao tranh kết thúc.",
+      "note": "Vladimir's regular casts only hit 3 nearby enemies, while his massive board-wide chandelier triggers every 5th cast. Without attack speed or mana regen, he rarely reaches the 5th cast in time.",
+      "value_added": "Giải thích ngưỡng sức mạnh ẩn ở lần cast thứ 5 quyết định cách lên đồ Vladimir.",
+      "note_kind": "verified"
     }
   ],
   "selection_policy": {
@@ -428,7 +969,7 @@
       "Unresolved probabilities or ambiguous table semantics"
     ],
     "reviewed_previous_tips": 146,
-    "kept": 14,
+    "kept": 34,
     "removed": 132,
     "grouping": "One card per augment family; compare versions within its detail view. Deferred versions may show catalog facts, never unverified reward odds."
   },
