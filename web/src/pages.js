@@ -98,7 +98,16 @@ function pageFromHash(){
   if(h === "positioning") return "positioning";
   if(h === "tips" || h.startsWith("tips/")) return "tips";
   if(h === "experiment" || h.startsWith("experiment/")) return "experiment";
+  if(h === "patch" || h.startsWith("patch/")) return "patch";
   return "comps";
+}
+
+function patchSlugFromHash(){
+  const raw = (location.hash || "").replace(/^#/, "");
+  if(raw.toLowerCase().startsWith("patch/")){
+    return raw.slice("patch/".length).trim() || null;
+  }
+  return null;
 }
 
 function experimentSlugFromHash(){
@@ -115,17 +124,22 @@ function tipSlugFromHash(){
 }
 function openTipArticle(slug){ setPage("tips", {slug}); }
 function setPage(page, opts){
-  const next = (page === "positioning" || page === "tips" || page === "experiment") ? page : "comps";
+  const next = (page === "positioning" || page === "tips" || page === "experiment" || page === "patch") ? page : "comps";
   const nextExpSlug = next === "experiment"
     ? ((opts && "slug" in opts) ? opts.slug : (opts && opts.fromHash ? experimentSlugFromHash() : null))
     : null;
+  const nextPatchSlug = next === "patch"
+    ? ((opts && "slug" in opts) ? opts.slug : (opts && opts.fromHash ? patchSlugFromHash() : null))
+    : null;
   const nextTipSlug = next === "tips" ? ((opts && "slug" in opts) ? opts.slug : (opts?.fromHash ? tipSlugFromHash() : null)) : null;
   if(activePage === "tips" && !activeTipSlug) tipsListQuery = query;
-  const changed = activePage !== next || activeExperimentSlug !== nextExpSlug || activeTipSlug !== nextTipSlug;
+  const changed = activePage !== next || activeExperimentSlug !== nextExpSlug || activePatchSlug !== nextPatchSlug || activeTipSlug !== nextTipSlug;
   if(activeTipSlug !== nextTipSlug){ addonVersionIndex = 0; addonRewardIndex = 0; }
+  if(activePatchSlug !== nextPatchSlug){ patchCategoryFilter = "all"; patchImpactFilter = "all"; }
   activeTipSlug = nextTipSlug;
   activePage = next;
   activeExperimentSlug = nextExpSlug;
+  activePatchSlug = nextPatchSlug;
   closeAdvDropdown();
   if(changed){
     query = next === "tips" && !nextTipSlug ? tipsListQuery : "";
@@ -134,7 +148,7 @@ function setPage(page, opts){
   }
   if(!opts || !opts.fromHash){
     const targetHash = next === "comps" ? ""
-      : (next === "tips" && nextTipSlug ? `#tips/${nextTipSlug}` : next === "experiment" && nextExpSlug ? `#experiment/${nextExpSlug}` : `#${next}`);
+      : (next === "tips" && nextTipSlug ? `#tips/${nextTipSlug}` : next === "experiment" && nextExpSlug ? `#experiment/${nextExpSlug}` : next === "patch" && nextPatchSlug ? `#patch/${nextPatchSlug}` : `#${next}`);
     if(location.hash !== targetHash){
       history.pushState(null, "", targetHash || location.pathname + location.search);
     }
@@ -142,6 +156,12 @@ function setPage(page, opts){
   syncPageChrome();
   renderActivePage();
   if(changed) window.scrollTo({ top: 0, behavior: "instant" });
+}
+
+function openPatchArticle(slug){
+  patchCategoryFilter = "all";
+  patchImpactFilter = "all";
+  setPage("patch", { slug });
 }
 
 function openExperimentArticle(slug){
@@ -161,13 +181,16 @@ function syncPageChrome(){
   if(qEl){
     qEl.placeholder = activePage === "tips" ? tUI("searchTipsPh")
       : (activePage === "positioning" ? tUI("searchPosPh")
-      : (activePage === "experiment" ? tUI("searchExpPh") : tUI("searchPh")));
+      : (activePage === "experiment" ? tUI("searchExpPh")
+      : (activePage === "patch" ? tUI("searchPatchPh") : tUI("searchPh"))));
   }
   if(swEl){
-    swEl.style.display = ((activePage === "experiment" && activeExperimentSlug) || (activePage === "tips" && activeTipSlug)) ? "none" : "";
+    swEl.style.display = ((activePage === "experiment" && activeExperimentSlug) || (activePage === "patch" && activePatchSlug) || (activePage === "tips" && activeTipSlug)) ? "none" : "";
   }
   const expBtn = $("#expBtn");
   if(expBtn) expBtn.classList.toggle("active", activePage === "experiment");
+  const patchBtn = $("#patchBtn");
+  if(patchBtn) patchBtn.classList.toggle("active", activePage === "patch");
   document.querySelectorAll("#advMenu .dd-item").forEach(it => {
     it.classList.toggle("active", it.dataset.page === activePage);
   });
@@ -177,6 +200,7 @@ function renderActivePage(){
   if(activePage === "positioning") renderPositioningPage();
   else if(activePage === "tips") renderGeneralTipsPage();
   else if(activePage === "experiment") renderExperimentPage();
+  else if(activePage === "patch") renderPatchPage();
   else render();
 }
 
@@ -436,6 +460,48 @@ function renderExperimentPage(){
           </article>`;
       }).join("")}</div>`
     : `<div class="empty">${esc(tUI("expEmpty"))}</div>`;
+}
+
+function renderPatchPage(){
+  const articles = typeof PATCH_ARTICLES !== "undefined" ? PATCH_ARTICLES : [];
+  const pv = $("#pageView");
+  const article = activePatchSlug ? articles.find(a => a.id === activePatchSlug) : null;
+  if(article){
+    const loc = lang === "vi" ? article.vi : article.en;
+    $("#status").textContent = `${tUI("patchBtn")} • ${article.version}`;
+    const viewKey = `patch:${article.id}`;
+    if(pv.dataset.page !== viewKey || pv.dataset.lang !== lang || !$("#patchBody")){
+      pv.dataset.page = viewKey;
+      pv.dataset.lang = lang;
+      pv.innerHTML = renderPatchArticleHtml(article);
+    }
+    return;
+  }
+  const q = normalizeTipSearch(query.trim());
+  const filtered = articles.filter(a => {
+    if(!q) return true;
+    const loc = lang === "vi" ? a.vi : a.en;
+    const blob = normalizeTipSearch(JSON.stringify([a.version, a.status, loc, a.tags, a.sections]));
+    return blob.includes(q);
+  });
+  $("#status").textContent = tUI("patchCount")(filtered.length, articles.length);
+  if(pv.dataset.page !== "patch" || pv.dataset.lang !== lang || !$("#pageBody")){
+    pv.dataset.page = "patch";
+    pv.dataset.lang = lang;
+    pv.innerHTML = `
+      <div class="page-head">
+        <div>
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+            <button type="button" class="btn" onclick="setPage('comps')">${ICO.back}<span>${esc(tUI("backToComps"))}</span></button>
+            <h1>${esc(tUI("patchHubTitle"))}</h1>
+          </div>
+          <div class="sub" style="margin-top:6px">${esc(tUI("patchHubSub"))}</div>
+        </div>
+      </div>
+      <div id="pageBody"></div>
+    `;
+  }
+  $("#pageBody").innerHTML = renderPatchHubHtml(articles, filtered);
 }
 
 

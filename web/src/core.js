@@ -3,6 +3,7 @@ let ALL_COMPS = [];
 let POS_DATA = { patterns: [], live_tips: [], general_tips: [] };
 let activePage = "comps";
 let activeExperimentSlug = null;
+let activePatchSlug = null;
 let activeTipSlug = null;
 let tipsListQuery = "";
 let addonVersionIndex = 0;

@@ -1,7 +1,7 @@
 {
   "source": "datatft",
   "source_url": "https://www.datatft.com/tip",
-  "scraped_at": "2026-12-11T09:04:45.322680+00:00",
+  "scraped_at": "2026-12-13T16:50:12.406837+00:00",
   "set": "TFTSet19",
   "total_tips": 36,
   "tips": [
@@ -20,7 +20,7 @@
       "description": "Fix: Fixed an issue where Gold Collector dropped gold incorrectly.\nOriginal bug: Gold Collector text stated it guaranteed a gold drop after a 2500% execute, with a chance to drop multiple gold.",
       "author": "",
       "update_time": "2026-12-11T00:25:37",
-      "likes": 0,
+      "likes": 1,
       "vip": false,
       "comment": ""
     },
@@ -45,7 +45,7 @@
       "description": "If you have The Golden Dragon along with two Mogul's Mail, you'll be down two unit slots.\n\nThe Golden Dragon: Gain 1 Mogul's Mail. Units holding Mogul's Mail occupy +1 unit slot but gain 600 Health and 15% damage reduction.",
       "author": "",
       "update_time": "2026-12-08T15:14:39",
-      "likes": 5,
+      "likes": 7,
       "vip": false,
       "comment": ""
     },
@@ -95,7 +95,7 @@
       "description": "The shield from Sterak's Gage is a large decaying shield, which normally gets wasted.\nGaren's trait Synthwave grants a 6-second shield at 35% health equal to 50% of the healing and shielding effects gained during this combat.\nGaren's trait can preserve the full Sterak's Gage shield, giving double value and synergy payoff, which supports a double Sterak's Gage build.\nhttps://www.datatft.com/explorer?share=AEAAAAAA0FViL2E4|BbE3CVi|F000",
       "author": "爱吃蓝莓",
       "update_time": "2026-12-08T12:54:11",
-      "likes": 15,
+      "likes": 17,
       "vip": false,
       "comment": ""
     },
@@ -126,7 +126,7 @@
       "description": "Cloud vs. Shovel diff:\nTFT's Crownguard can amplify shields, but when triggered by Garen's trait it only counts once\nShovel's Crownguard can amplify on the first shield, and then get amplified again when Garen's trait triggers",
       "author": "云顶风向标",
       "update_time": "2026-12-07T11:41:46",
-      "likes": 8,
+      "likes": 9,
       "vip": false,
       "comment": ""
     },
@@ -799,7 +799,7 @@
       "description": "Cloud vs Mobile difference:\nOn TFT (Cloud), Blighting Jewel has a bug with percent MR shred - it calculates the percentage MR shred first, then Blighting Jewel's flat MR reduction. Using Void Staff or Ionic Spark can help Blighting Jewel directly reduce a large amount of enemy MR.\nOn Mobile (Tactics), Blighting Jewel interacts normally with MR shred - flat MR reduction is calculated first, then percentage MR shred. Usually you don't run both at the same time.",
       "author": "沈小夏-海克斯评价",
       "update_time": "2026-12-02T17:26:06",
-      "likes": 2,
+      "likes": 3,
       "vip": false,
       "comment": ""
     },

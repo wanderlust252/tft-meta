@@ -23,6 +23,10 @@ Mọi câu trả lời tư vấn chiến thuật, đánh giá đội hình/trang
   - Chỉ dùng `--source all` khi người dùng yêu cầu tổng hợp/đối chiếu tất cả các nguồn.
 - **Web Lite (`web/`):** Khi sửa `web/` hoặc cập nhật `scraped_tftacademy.json` cho bản web, đọc và tuân thủ quy trình build/check ảnh tại `web/AGENTS.md`.
 - **Chuẩn báo cáo & Định lượng Patch Notes mới (`Structured Patch Summary & Quantitative Delta`):**
+  - **Kiểm chứng Baseline trước khi Diff PBE / Patch mới (`Patch Baseline Verification — Cấm Trộn Hotfix Cũ vào Patch Mới`):** Feed `TFTSet19_latest_en_us.json` của MetaTFT có thể đóng băng ở bản đầu mùa (vd `19.1`, `rls-19.1.0`) và chậm hơn các micropatch/hotfix giữa kỳ (`19.1b`, `19.1c`). Khi phân tích bản vá sắp ra mắt (`PBE` -> Live), **TUYỆT ĐỐI KHÔNG** lấy nguyên diff thô `latest vs pbe` làm nội dung bản mới:
+    1. Luôn kiểm tra `_metadata.generated` và `_metadata.release` của feed `latest` và `pbe`.
+    2. Nếu `latest` cũ hơn bản Live hiện tại (đối chiếu `set19_schema.json`, `hotfix_overrides.json` và `search_web` tìm Patch Notes micropatch gần nhất), BẮT BUỘC **tách riêng và loại trừ** toàn bộ thay đổi đã lên ở các micropatch trung gian (`19.1b`, `19.1c`) trước khi liệt kê.
+    3. Đối chiếu chéo với nguồn **Patch Rundown / Infographic đã chốt** (Riot official, `doihinhtft.vn`, `metatft.gg`) để xác nhận danh sách cuối cùng; **cấm suy diễn** bài trở lại meta dựa trên buff của bản vá cũ.
   - Khi người dùng hỏi nội dung một bản vá/patch mới (Live, Mid-Patch, Hotfix hay PBE), BẮT BUỘC đối chiếu chỉ số cũ trong `data/live_catalog.json` / `data/set19_schema.json` và trình bày đủ **7 hạng mục chuẩn** theo đúng thứ tự — **hạng mục nào không có thay đổi vẫn phải liệt kê và ghi rõ `Không đổi`**:
     1. **Hệ thống & Kỳ ngộ (`Systems & Encounters`)**
     2. **Tộc / Hệ (`Traits`)**

@@ -25,6 +25,10 @@ function syncLangUI(){
   if(rl) rl.textContent = tUI("reload");
   const el = $("#expBtnLbl");
   if(el) el.textContent = tUI("expBtn");
+  const pl = $("#patchBtnLbl");
+  if(pl) pl.textContent = tUI("patchBtn");
+  const pvb = $("#patchVerBadge");
+  if(pvb && typeof PATCH_ARTICLES !== "undefined" && PATCH_ARTICLES[0]) pvb.textContent = PATCH_ARTICLES[0].version;
   const ec = $("#expCnt");
   if(ec && typeof EXPERIMENT_ARTICLES !== "undefined") ec.textContent = EXPERIMENT_ARTICLES.length;
   const al = $("#advBtnLbl");
@@ -54,6 +58,7 @@ async function loadData(){
   activePage = pageFromHash();
   activeTipSlug = activePage === "tips" ? tipSlugFromHash() : null;
   activeExperimentSlug = activePage === "experiment" ? experimentSlugFromHash() : null;
+  activePatchSlug = activePage === "patch" ? patchSlugFromHash() : null;
   syncLangUI();
   if(lang === "vi") await ensureViData();
   let [res, pRes] = await Promise.all([
@@ -87,6 +92,7 @@ async function loadData(){
 }
 
 $("#brandHome").addEventListener("click", ()=>setPage("comps"));
+$("#patchBtn").addEventListener("click", ()=>setPage("patch", { slug: null }));
 $("#expBtn").addEventListener("click", ()=>setPage("experiment", { slug: null }));
 $("#advBtn").addEventListener("click", toggleAdvDropdown);
 $("#advMenu").addEventListener("click", e=>{
@@ -98,7 +104,7 @@ window.addEventListener("hashchange", ()=>{
 });
 window.addEventListener("popstate", ()=>{
   const targetPage = pageFromHash();
-  if(targetPage !== activePage || (targetPage === "tips" && tipSlugFromHash() !== activeTipSlug) || (targetPage === "experiment" && experimentSlugFromHash() !== activeExperimentSlug)) setPage(targetPage, { fromHash: true });
+  if(targetPage !== activePage || (targetPage === "tips" && tipSlugFromHash() !== activeTipSlug) || (targetPage === "experiment" && experimentSlugFromHash() !== activeExperimentSlug) || (targetPage === "patch" && patchSlugFromHash() !== activePatchSlug)) setPage(targetPage, { fromHash: true });
   const deepSlug = compSlugFromUrl();
   if(deepSlug){
     const targetComp = ALL_COMPS.find(c => c.slug === deepSlug);
