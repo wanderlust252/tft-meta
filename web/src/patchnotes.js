@@ -286,6 +286,102 @@ const PATCH_ARTICLES = [
           { tier: "Đột biến Điểm gãy (≥ 12–15%)", text: "Disco (6 → 5 lần cast) đổi hẳn nhịp kích Cơn Sốt; Twisted Fate (+13.6–15.2%) & Heartsteel (7) (+16.7%) nâng trần Fast 8/9." },
           { tier: "Dịch chuyển gián tiếp", text: "Kỳ ngộ Siêu Sao chậm lại (2 → 3 vòng) + Seraphine giảm sát thương giúp giảm áp lực máu Stage 2–3, mở đường cho bài Fast 8/9." }
         ]
+      },
+      editorial: {
+        en: {
+          kicker: "EDITOR'S META OUTLOOK",
+          title: "Comps Poised to Comeback & Rise in 19.2",
+          intro: "With early Stage 2–3 pressure eased (Superstar encounter 2 → 3 rounds, Seraphine & Gragas nerfs) and major buffs hitting 4–5 cost AP/AD flex lines, these compositions stand to gain the most ground:",
+          picks: [
+            {
+              slug: "set-19-r-and-b-arcanist",
+              name: "R&B Arcanist / Twisted Fate Flex",
+              badge: "COMEBACK",
+              badgeCls: "pn-pick-comeback",
+              icons: ["/assets/champions/da_twistedfate19.png", "/assets/champions/da_ahri19.png", "/assets/champions/da_ekko19.png", "/assets/traits/da_arcanist19.png"],
+              reason: "Arcanist (6) jumps to 35%/80% AP, Ekko (+16.7% reversal) & Alistar (+8.3% Armor/MR) reinforce the frontline, and Twisted Fate (+13.6–15.2% dmg) becomes a premier Level 8–9 AP cap. Note: Build Ionic Spark or Void Staff since this shell lacks innate Shred."
+            },
+            {
+              slug: "set-19-renata-guards",
+              name: "Renata Guards (Classical Reroll)",
+              badge: "RISING",
+              badgeCls: "pn-pick-rising",
+              icons: ["/assets/champions/da_renataglasc19.png", "/assets/champions/da_lillia19.png", "/assets/champions/da_ksante19.png", "/assets/traits/da_virtuosos19.png"],
+              reason: "Simultaneous buffs to Renata Glasc (+9.4% Toxin dmg), Lillia (+8.2% heal), K'Sante (+9.1% shield), Thresh 1★/2★ heal, and Classical (4)/(6) push this steady Tier B line into strong Top 4 contention. Needs Burn/Wound (Sunfire/Morello) to close out fights."
+            },
+            {
+              slug: "set-19-ionic-spazz",
+              name: "Jazz Jinx / Hitmaker Flex",
+              badge: "RISING",
+              badgeCls: "pn-pick-rising",
+              icons: ["/assets/champions/da_jinx19.png", "/assets/champions/da_drmundo19.png", "/assets/traits/da_hitmaker19.png"],
+              reason: "Hitmaker (4) climbs from 40% → 45% AD alongside Jinx base AD buffs (49/74 → 51/77) and Dr. Mundo / Alistar frontline buffs, rewarding clean AD item slams into Fast 8."
+            },
+            {
+              slug: "set-19-heartsteel",
+              name: "Heartsteel (7) & True Damage Cashout",
+              badge: "HIGH CAP",
+              badgeCls: "pn-pick-cap",
+              icons: ["/assets/traits/da_heartsteel19.png", "/assets/traits/da_truedamage19.png", "/assets/champions/da_ekko19.png"],
+              reason: "Heartsteel (7) reward multiplier (120% → 140%) plus K'Sante shield buff and True Damage Side B (3) (+10% bling on loss, half bling lost on win) make loss-streak cashout lines far less punishing."
+            },
+            {
+              slug: "set-19-jhin-flex",
+              name: "Fast 8/9 Disco & 5-Cost Cap",
+              badge: "COMEBACK",
+              badgeCls: "pn-pick-comeback",
+              icons: ["/assets/traits/da_nunu19_uniquetrait.png", "/assets/champions/da_twistedfate19.png", "/assets/champions/da_drmundo19.png"],
+              reason: "Disco dropping from 6 → 5 casts is a massive tempo breakpoint. Combined with slower Superstar tempo and Dr. Mundo / Twisted Fate buffs, greedy Fast 8/9 boards can stabilize reliably."
+            }
+          ]
+        },
+        vi: {
+          kicker: "NHẬN ĐỊNH TỪ BIÊN TẬP VIÊN",
+          title: "Các Đội Hình Sẽ Comeback & Được Ưa Chuộng Ở 19.2",
+          intro: "Khi áp lực máu đầu trận giảm nhiệt (Kỳ ngộ Siêu Sao 2 → 3 vòng, Seraphine & Gragas bị nerf) và loạt buff đổ dồn vào các khung 4–5 vàng lẫn tộc/hệ đánh late, dưới đây là những đội hình hưởng lợi rõ rệt nhất:",
+          picks: [
+            {
+              slug: "set-19-r-and-b-arcanist",
+              name: "Pháp Sư (R&B Arcanist) & Twisted Fate Flex",
+              badge: "COMEBACK",
+              badgeCls: "pn-pick-comeback",
+              icons: ["/assets/champions/da_twistedfate19.png", "/assets/champions/da_ahri19.png", "/assets/champions/da_ekko19.png", "/assets/traits/da_arcanist19.png"],
+              reason: "Pháp Sư (6) nhảy lên 35%/80% SMPT, tuyến đầu Ekko (+16.7% tua ngược) & Alistar (+8.3% Giáp/KP) cứng hơn, còn Twisted Fate (+13.6–15.2% ST) trở thành chủ lực Cấp 8–9 cực uy tín. Lưu ý: Khung này thiếu Shred nội tại nên cần ghép Nỏ Sét hoặc Trượng Hư Vô."
+            },
+            {
+              slug: "set-19-renata-guards",
+              name: "Renata Vệ Sĩ (Cổ Điển Reroll)",
+              badge: "ĐANG LÊN",
+              badgeCls: "pn-pick-rising",
+              icons: ["/assets/champions/da_renataglasc19.png", "/assets/champions/da_lillia19.png", "/assets/champions/da_ksante19.png", "/assets/traits/da_virtuosos19.png"],
+              reason: "Cả bộ khung đều được buff đồng loạt: Renata (+9.4% ST độc), Lillia (+8.2% hồi máu), K'Sante (+9.1% lá chắn), Thresh 1★/2★ và Cổ Điển (4)/(6). Dễ giữ Top 4 ổn định nếu ghép đủ Giảm Hồi Máu (Giáp Lửa/Quỷ Thư)."
+            },
+            {
+              slug: "set-19-ionic-spazz",
+              name: "Jazz Jinx / Hitmaker (4)",
+              badge: "ĐANG LÊN",
+              badgeCls: "pn-pick-rising",
+              icons: ["/assets/champions/da_jinx19.png", "/assets/champions/da_drmundo19.png", "/assets/traits/da_hitmaker19.png"],
+              reason: "Hitmaker (4) tăng 40% → 45% SMCK đi kèm buff SMCK gốc cho Jinx (49/74 → 51/77) và dàn tank Mundo / Alistar, giúp lối đánh slam đồ AD sớm lên Cấp 8 mượt hơn."
+            },
+            {
+              slug: "set-19-heartsteel",
+              name: "Heartsteel (7) & True Damage Nổ Hũ",
+              badge: "TRẦN CAO",
+              badgeCls: "pn-pick-cap",
+              icons: ["/assets/traits/da_heartsteel19.png", "/assets/traits/da_truedamage19.png", "/assets/champions/da_ekko19.png"],
+              reason: "Heartsteel (7) tăng hệ số thưởng 120% → 140% cùng buff K'Sante và True Damage Mặt B (3) (+Hào Nhoáng khi thua, giảm nửa lượng mất khi thắng) giúp các bài đánh chuỗi thua lật kèo ít rủi ro hơn."
+            },
+            {
+              slug: "set-19-jhin-flex",
+              name: "Fast 8/9 Disco & Khung 5 Vàng",
+              badge: "COMEBACK",
+              badgeCls: "pn-pick-comeback",
+              icons: ["/assets/traits/da_nunu19_uniquetrait.png", "/assets/champions/da_twistedfate19.png", "/assets/champions/da_drmundo19.png"],
+              reason: "Disco giảm từ 6 → 5 lần tung chiêu là điểm gãy nhịp độ rất lớn. Cộng hưởng với việc Siêu Sao chậm lại và Mundo / TF được buff, các bài Fast 8/9 tham lam sẽ dễ sống sót tới ngưỡng sức mạnh."
+            }
+          ]
+        }
       }
     }
   },
@@ -697,14 +793,15 @@ function renderPatchHubHtml(articles, filtered){
 function renderPatchArticleHtml(article){
   const loc = lang === "vi" ? article.vi : article.en;
   const cats = [
-    { id: "all", en: "All (7)", vi: "Tất cả (7)" },
+    { id: "all", en: "All", vi: "Tất cả" },
     { id: "systems", en: "Systems", vi: "Hệ thống" },
     { id: "traits", en: "Traits", vi: "Tộc / Hệ" },
     { id: "champions", en: "Champions", vi: "Tướng" },
     { id: "augments", en: "Augments", vi: "Lõi" },
     { id: "items", en: "Items", vi: "Trang bị" },
     { id: "unlocks", en: "Unlocks", vi: "Mở khóa" },
-    { id: "bugfixes", en: "Bug Fixes", vi: "Sửa lỗi" }
+    { id: "bugfixes", en: "Bug Fixes", vi: "Sửa lỗi" },
+    ...(article.editorial ? [{ id: "editorial", en: "Commentary", vi: "Nhận xét" }] : [])
   ];
   const imps = [
     { id: "all", en: "All Impacts", vi: "Mọi thay đổi" },
@@ -917,6 +1014,35 @@ function renderPatchArticleBody(article){
         <div class="pn-sec-head"><span class="pn-sec-num">★</span><h2>${vi ? "Đánh giá Tác động Meta" : "Meta Impact Breakdown"}</h2></div>
         <div class="pn-meta-grid">
           ${mi.map(m => `<div class="pn-meta-item"><h4>${esc(m.tier)}</h4><p>${esc(m.text)}</p></div>`).join("")}
+        </div>
+      </section>`;
+  }
+
+  if(showCat("editorial") && patchImpactFilter === "all" && article.editorial){
+    const ed = vi ? article.editorial.vi : article.editorial.en;
+    html += `
+      <section class="pn-sec pn-editorial-sec">
+        <div class="pn-editorial-head">
+          <span class="pn-editorial-kicker">${esc(ed.kicker)}</span>
+          <h2>${esc(ed.title)}</h2>
+          <p class="pn-editorial-intro">${esc(ed.intro)}</p>
+        </div>
+        <div class="pn-picks-grid">
+          ${ed.picks.map((p, idx) => {
+            const hasComp = typeof ALL_COMPS !== "undefined" && ALL_COMPS.some(c => c.slug === p.slug);
+            return `
+              <article class="pn-pick-card" style="animation-delay:${idx * 45}ms">
+                <div class="pn-pick-top">
+                  <div class="pn-pick-icons">
+                    ${p.icons.map(src => `<img class="${src.includes("/traits/") ? "is-trait" : ""}" src="${esc(src)}" alt="" loading="lazy">`).join("")}
+                  </div>
+                  <span class="pn-pick-badge ${esc(p.badgeCls || "")}">${esc(p.badge)}</span>
+                </div>
+                <h3 class="pn-pick-title">${esc(p.name)}</h3>
+                <p class="pn-pick-reason">${esc(p.reason)}</p>
+                ${hasComp ? `<div class="pn-pick-foot"><button type="button" class="pn-pick-btn" onclick="openModal('${esc(p.slug)}')">${vi ? "Xem đội hình trong Web Lite" : "View comp in Web Lite"} ${ICO.chev}</button></div>` : ""}
+              </article>`;
+          }).join("")}
         </div>
       </section>`;
   }
