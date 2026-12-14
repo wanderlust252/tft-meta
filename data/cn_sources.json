@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "purpose": "Registry of verified Chinese / Korean TFT & JinChanChan (S19) creators, mirrors, and JSON endpoints for zero-token tech extraction.",
+  "endpoints": {
+    "tencent_s19_lineups": "https://game.gtimg.cn/images/lol/act/tftzlkauto/json/lineupJson/s19/6/lineup_detail_total.json",
+    "bilibili_search_api": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&order=pubdate&keyword=<url_encoded_query>",
+    "bilibili_video_html": "https://www.bilibili.com/video/<BVID>/ (parse window.__INITIAL_STATE__ for videoData.desc team codes & related BVIDs)",
+    "youtube_rss": "https://www.youtube.com/feeds/videos.xml?channel_id=<CHANNEL_ID>",
+    "youtube_innertube_player": "https://www.youtube.com/youtubei/v1/player?prettyPrint=false"
+  },
+  "creators": [
+    {
+      "id": "luocheng_yanyulou",
+      "name": "洛城烟雨楼",
+      "platform": "bilibili",
+      "specialty": "Fast 9 Exodia formulas (编舞月卡九五, 编舞月男九五, 编舞大龙九五), includes Base64 JinChanChan lineup codes in video desc",
+      "verified_videos": [
+        {
+          "bvid": "BV17GCSz8Eem",
+          "topic": "编舞月卡公式九五 (Choreographer Aphelios + Twisted Fate, No-Lulu)",
+          "codes": [
+            "MjIwMDAxMzU3Njc2NTcwNDExNzk3MTc0MzkzNTk5",
+            "MjIwMDAxMzU3Njc2NTcwNDExNzk3MDEwNDAwMzc2"
+          ]
+        },
+        {
+          "bvid": "BV1NoyFzgEMs",
+          "topic": "编舞月卡九五 (TF economy -> 4-cost 3-star cap)"
+        },
+        {
+          "bvid": "BV1pxCrzUEQR",
+          "topic": "编舞月男九五 (Early Choreo Aphelios 95)"
+        }
+      ]
+    },
+    {
+      "id": "taozi_biefanwo",
+      "name": "桃子别烦我",
+      "platform": "bilibili",
+      "specialty": "Originator of 经钢月璐 (Aphelios + Lulu) and No-Lulu 编舞拼多多 / 6护卫 variants",
+      "verified_videos": [
+        {
+          "bvid": "BV1wRk4zzECG",
+          "topic": "经钢月璐 (Aphelios + Lulu)"
+        },
+        {
+          "bvid": "BV15UCFzXEm1",
+          "topic": "编舞拼多多 & 6护卫 (Lulu optional / No-Lulu Aphelios)"
+        }
+      ]
+    },
+    {
+      "id": "jcc_jianshen",
+      "name": "金铲铲剑神",
+      "platform": "bilibili",
+      "specialty": "High-tempo 编舞月男 & 7心之钢 guides",
+      "verified_videos": [
+        {
+          "bvid": "BV1DHCszjEAS",
+          "topic": "编舞月男 (1-star Aphelios stabilize)"
+        }
+      ]
+    },
+    {
+      "id": "jcc_daihuo",
+      "name": "金铲铲呆火",
+      "platform": "bilibili",
+      "specialty": "编舞厄斐琉斯小95 & 编舞永恩",
+      "verified_videos": [
+        {
+          "bvid": "BV1MPC2zuEqh",
+          "topic": "编舞厄斐琉斯小95"
+        }
+      ]
+    },
+    {
+      "id": "xiaoxing_chancan",
+      "name": "曉星鏟鏟食堂",
+      "platform": "youtube",
+      "channel_id": null,
+      "specialty": "YouTube mirror of CN challenger Fast 9 formulas (編舞月卡九五, 孫策杯, 小葉杯)",
+      "verified_videos": [
+        {
+          "youtube_id": "RtQChOKMs2U",
+          "topic": "編舞月卡公式九五 (Mirror of BV17GCSz8Eem)"
+        },
+        {
+          "youtube_id": "5izutoNumdI",
+          "topic": "編舞月卡九五 (Mirror of BV1NoyFzgEMs)"
+        }
+      ]
+    },
+    {
+      "id": "gg_lolchess_vn",
+      "name": "GG LOLCHESS",
+      "platform": "youtube",
+      "channel_id": "UCrw-TbVRsI72yI4Za6s01Fg",
+      "specialty": "Vietnamese Shorts translations of CN/KR Tier S comps",
+      "verified_videos": [
+        {
+          "youtube_id": "Awel5zryEwQ",
+          "topic": "Biên Đạo Aphelios Twisted Fate (VI translation of 编舞月卡公式九五)"
+        }
+      ]
+    }
+  ]
+}

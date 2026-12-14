@@ -156,6 +156,164 @@
       ],
       "updated": "2026-12-10",
       "url": ""
+    },
+    {
+      "id": "addon-aphelios-tf-choreo95",
+      "slug": "addon-aphelios-tf-choreo95",
+      "name": "Aphelios TF Choreo (CN 95)",
+      "is_addon": true,
+      "tier": "X",
+      "sub_tier": "S",
+      "sticker": 0,
+      "display_index": 901,
+      "rank": null,
+      "style": "Fast 9",
+      "difficulty": "HARD",
+      "main_champion": "Aphelios",
+      "early_comp": [
+        "Taric",
+        "Renekton",
+        "Ashe",
+        "Elise",
+        "Jax"
+      ],
+      "final_comp": [
+        {
+          "unit": "Garen",
+          "stars": 2,
+          "items": [
+            "GargoyleStoneplate",
+            "SteraksGage",
+            "WarmogsArmor"
+          ],
+          "board_index": 3
+        },
+        {
+          "unit": "Leona",
+          "stars": 2,
+          "items": [
+            "Crownguard"
+          ],
+          "board_index": 9
+        },
+        {
+          "unit": "DrMundo",
+          "stars": 2,
+          "items": [],
+          "board_index": 10
+        },
+        {
+          "unit": "Sett",
+          "stars": 2,
+          "items": [],
+          "board_index": 11
+        },
+        {
+          "unit": "Alune",
+          "stars": 2,
+          "items": [],
+          "board_index": 21
+        },
+        {
+          "unit": "Nunu",
+          "stars": 2,
+          "items": [],
+          "board_index": 22
+        },
+        {
+          "unit": "Ahri",
+          "stars": 2,
+          "items": [],
+          "board_index": 23
+        },
+        {
+          "unit": "TwistedFate",
+          "stars": 2,
+          "items": [
+            "SpearOfShojin",
+            "ArchangelsStaff"
+          ],
+          "board_index": 26
+        },
+        {
+          "unit": "Aphelios",
+          "stars": 2,
+          "items": [
+            "GuinsoosRageblade",
+            "Quicksilver",
+            "LastWhisper"
+          ],
+          "board_index": 27
+        }
+      ],
+      "level_up_units": [
+        {
+          "unit": "Nidalee",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Sett"
+          ],
+          "board_index": 24
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Rell",
+          "level": 10,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Ahri"
+          ],
+          "board_index": 8
+        }
+      ],
+      "alt_builds": [
+        {
+          "unit": "Aphelios",
+          "stars": 2,
+          "items": [
+            "GuinsoosRageblade",
+            "Quicksilver",
+            "InfinityEdge"
+          ]
+        }
+      ],
+      "augments": [
+        "ChoreographerCrown",
+        "ChoreographerCirclet",
+        "LevelUp",
+        "UpwardMobility",
+        "CallToChaos"
+      ],
+      "augment_types": [
+        "ECON",
+        "COMBAT",
+        "EMBLEM"
+      ],
+      "augments_tip": "CN Add-on (编舞月卡公式九五 — No-Lulu Exodia). Take 1 Econ + 1-2 Item/Combat augments to winstreak Stage 2-3 via Beach Pop Ashe and push Lv 9 for the 6x 5-cost Choreographer + Twisted Fate cap.",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Equip 2 items/components on a Beach Pop unit during Stage 1 PvE to guarantee Ashe in your 2-1 shop (0g rolled). Winstreak with 3 Beach Pop (Taric + Renekton + Ashe) + Elise (Frontman stun) while Ashe holds Guinsoo + Quicksilver."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Keep 4 unique Heartsteel/Prodigy units on bench and field them on Stage 3-7 Wolves PvE (Lv 7) to unlock Alune at 4-1 with zero PvP HP lost. Build pure EHP tank items for Garen (TF Tango covers Burn/Wound later)."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Push Lv 8 at 4-1/4-2 and hit Alune 2★ or Yone 2★ to unlock Aphelios (Ashe 2★ bridges smoothly). Lock Aphelios + 3 Choreographers + 2★ Garen/Leona; flex remaining slots into any 5-cost hit (TF, Nunu, Mundo) and econ to Lv 9."
+        },
+        {
+          "stage": "Stage 5+",
+          "tip": "Place Twisted Fate (hex 26) next to Aphelios (hex 27) for Tango (+15% AS + innate Burn/Wound), start Nunu in Row 4 for Choreographer Amp + Disco Fever (+125% AS), and build Last Whisper (0% innate Sunder). Cap with 6x 5-costs (+Nidalee +Rell)."
+        }
+      ],
+      "updated": "2026-12-14",
+      "url": ""
     }
   ]
 }

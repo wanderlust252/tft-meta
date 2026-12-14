@@ -15,7 +15,7 @@ const EXP_UNITS = {
   Swain: { name: "Swain", cost: 3, icon: "/assets/champions/da_swain19.png" },
   Galio: { name: "Galio", cost: 3, icon: "/assets/champions/da_galio19.png" },
   Lucian: { name: "Lucian", cost: 3, icon: "/assets/champions/da_lucian19.png" },
-  Nunu: { name: "Nunu & Willump", cost: 2, icon: "/assets/champions/da_nunu19.png" },
+  Nunu: { name: "Nunu & Willump", cost: 5, icon: "/assets/champions/da_nunu19.png" },
   Mel: { name: "Mel", cost: 4, icon: "/assets/champions/da_mel19.png" },
   Rell: { name: "Rell", cost: 5, icon: "/assets/champions/da_rell19.png" },
   Taric: { name: "Taric", cost: 1, icon: "/assets/champions/da_taric19.png" },
@@ -55,7 +55,11 @@ const EXP_UNITS = {
   Kayn: { name: "Kayn", cost: 1, icon: "/assets/champions/da_kayn19.png" },
   Ezreal: { name: "Ezreal", cost: 2, icon: "/assets/champions/da_ezreal19.png" },
   Yunara: { name: "Yunara", cost: 1, icon: "/assets/champions/da_yunara19.png" },
-  Senna: { name: "Senna", cost: 3, icon: "/assets/champions/da_senna19.png" }
+  Senna: { name: "Senna", cost: 3, icon: "/assets/champions/da_senna19.png" },
+  Ashe: { name: "Ashe", cost: 2, icon: "/assets/champions/da_ashe19.png" },
+  Elise: { name: "Elise", cost: 1, icon: "/assets/champions/da_elise19.png" },
+  Nidalee: { name: "Nidalee", cost: 5, icon: "/assets/champions/da_nidalee19.png" },
+  RenataGlasc: { name: "Renata Glasc", cost: 2, icon: "/assets/champions/da_renataglasc19.png" }
 };
 
 const EXP_ITEMS = {
@@ -75,7 +79,9 @@ const EXP_ITEMS = {
   BlueBuff: { name: "Blue Buff", icon: "/assets/items/da_bluebuff.png" },
   Archangel: { name: "Archangel's Staff", icon: "/assets/items/da_archangelsstaff.png" },
   Sterak: { name: "Sterak's Gage", icon: "/assets/items/da_steraksgage.png" },
-  Crownguard: { name: "Crownguard", icon: "/assets/items/da_crownguard.png" }
+  Crownguard: { name: "Crownguard", icon: "/assets/items/da_crownguard.png" },
+  Quicksilver: { name: "Quicksilver", icon: "/assets/items/da_quicksilver.png" },
+  Morello: { name: "Morellonomicon", icon: "/assets/items/da_morellonomicon.png" }
 };
 
 const ILLBEATS_DECISION_COMPS = [
@@ -576,24 +582,26 @@ const EXPERIMENT_ARTICLES = [
   },
   {
     slug: "aphelios-lulu-cn95-audit",
-    tags: ["CN/KR Tech", "Fast 8/9", "Agent Audit"],
-    updated: "2026-12-10",
-    readMinutes: 5,
+    tags: ["CN/KR Tech", "Dual Route 95", "Agent Audit"],
+    updated: "2026-12-14",
+    readMinutes: 8,
     coverIcon: "/assets/champions/da_aphelios19.png",
-    secondaryIcon: "/assets/champions/da_lulu19.png",
+    secondaryIcon: "/assets/champions/da_twistedfate19.png",
     en: {
-      title: "Aphelios + Lulu (CN 95): Transcript Breakdown & Agent Audit",
-      summary: "Deep-dive into the CN/KR Aphelios + Lulu synergy, interactive 4×7 positioning boards across all 4 stages, 4-tier unlock chain, and Set 19 utility audit."
+      title: "Aphelios CN 95 Playbook: Lulu Hyperpop & Choreographer TF Exodia (No-Lulu)",
+      summary: "Two Challenger CN/KR Aphelios routes in one interactive guide: the Lulu Hyperpop On-Hit build and the No-Lulu Choreographer + Twisted Fate 6×5G Exodia (编舞月卡九五)."
     },
     vi: {
-      title: "Aphelios + Lulu (CN 95): Giải Mã Transcript & Đánh Giá Thực Chiến",
-      summary: "Phân tích chuyên sâu bài CN/KR Aphelios + Lulu: bàn cờ 4×7 tương tác qua 4 giai đoạn, chuỗi mở khóa 4 tầng và kiểm toán tuyến đầu/tiện ích Set 19."
+      title: "Aphelios CN 95 Toàn Tập: Nhánh Lulu & Nhánh Biên Đạo TF Exodia (Không Lulu)",
+      summary: "Hai cách triển khai Aphelios 95 từ cao thủ Trung/Hàn: bản Lulu Hyperpop On-Hit và giáo án Biên Đạo Aphelios + Twisted Fate 6 tướng 5G (编舞月卡九五) khi không có Lulu."
     },
     renderBody: renderApheliosLuluArticleBody
   }
 ];
 
+let expAphRoute = "choreo_tf";
 let expAphBoardTab = "lv8";
+let expAphTfBoardTab = "tf_lv9";
 
 const APH_BOARD_PRESETS = [
   {
@@ -757,7 +765,356 @@ function expSetAphBoardTab(id){
   if(panel) panel.innerHTML = renderExpHexBoard(preset);
 }
 
-function renderApheliosLuluArticleBody(){
+const APH_TF_BOARD_PRESETS = [
+  {
+    id: "tf_s2",
+    tab_en: "1. Stage 2–3: Beach Pop Ashe + Elise",
+    tab_vi: "1. Stage 2–3: Beach Pop Ashe + Elise",
+    title_en: "Stage 2–3 Opener — Unlock Ashe at 2-1 via Beach Pop + Elise Frontman",
+    title_vi: "Giữ Bàn Stage 2–3 — Mở Ashe Ngay 2-1 (Beach Pop 2 Đồ) + Elise Khống Chế",
+    code: "024304243F23FD407428000000000000TFTSet19",
+    traits_en: "3 Beach Pop (1 Instrument) • 3 Frontman • 2 Swiftstriker • 1 Heartsteel",
+    traits_vi: "3 Beach Pop (1 Nhạc Cụ) • 3 Frontman • 2 Swiftstriker • 1 Heartsteel",
+    note_en: "During Stage 1 PvE, place 2 items/components on a Beach Pop unit (Taric/Zoe/Renekton) to trigger Ashe's Next-Shop Guarantee on 2-1 with 0g rolled. Ashe holds Aphelios AD items seamlessly while Elise stuns the enemy top DPS for easy Stage 2–3 winstreaks. Bench Heartsteel units for Stage 3-7.",
+    note_vi: "Ngay vòng quái Stage 1, lắp 2 trang bị/mảnh lên tướng Beach Pop (Taric/Zoe/Renekton) để mở khóa Ashe chắc chắn ở shop 2-1 với 0 vàng roll. Ashe cầm hộ đồ Aphelios cực mạnh, Elise bắn kén choáng chủ lực địch giúp nối chuỗi thắng dài Stage 2–3. Nhớ ôm sẵn tướng Heartsteel trên hàng chờ.",
+    slots: [
+      { idx: 2, unit: "Taric", items: [] },
+      { idx: 3, unit: "Renekton", items: ["Gargoyle", "Sterak"] },
+      { idx: 4, unit: "Elise", items: [] },
+      { idx: 5, unit: "Sett", items: [] },
+      { idx: 11, unit: "Jax", items: [] },
+      { idx: 27, unit: "Ashe", items: ["Guinsoo", "Quicksilver"] }
+    ]
+  },
+  {
+    id: "tf_lv8_pre",
+    tab_en: "2. Lv 8 Pre-Unlock (Ashe Bridge)",
+    tab_vi: "2. Cấp 8 Chờ Mở Aphelios (Ashe)",
+    title_en: "Lv 8 Pre-Unlock — Field 4 Heartsteel at 3-7 Wolves -> Roll Alune 2★",
+    title_vi: "Cấp 8 Tạm Trước Khi Mở Aphelios — Mở Alune Ở Quái 3-7 & Roll Alune/Yone 2★",
+    code: "024014124283EE3E94233F2411000000TFTSet19",
+    traits_en: "3 Choreographer • 3 Heartsteel • 2 Bodyguard • 2 Manager • 1 Synthwave",
+    traits_vi: "3 Choreographer • 3 Heartsteel • 2 Bodyguard • 2 Manager • 1 Synthwave",
+    note_en: "Pro trick: Field 4 Heartsteel/Prodigy during Stage 3-7 PvE (Wolves) at Lv 7 to unlock Alune at 4-1 with zero PvP HP loss. At Lv 8 (4-1/4-2), Ashe 2★ keeps killing enemy units to save HP while you roll for Alune 2★ or Yone 2★ to unlock Aphelios.",
+    note_vi: "Mẹo cao thủ CN: Ra sân 4 tướng Heartsteel/Prodigy ngay vòng quái Sói 3-7 (Cấp 7) để mở Alune ở shop 4-1 mà không tốn 1 giọt máu PvP. Lên Cấp 8 (4-1/4-2), dùng Ashe 2★ giữ đồ hạ bớt tướng địch bảo toàn máu trong lúc roll tìm Alune 2★ hoặc Yone 2★ mở Aphelios.",
+    slots: [
+      { idx: 2, unit: "Leona", items: [] },
+      { idx: 3, unit: "Garen", items: ["Gargoyle", "Sterak", "Warmog"] },
+      { idx: 4, unit: "KSante", items: [] },
+      { idx: 5, unit: "Sett", items: [] },
+      { idx: 21, unit: "Alune", items: [] },
+      { idx: 24, unit: "RenataGlasc", items: [] },
+      { idx: 26, unit: "Ahri", items: ["Morello"] },
+      { idx: 27, unit: "Ashe", items: ["Guinsoo", "Quicksilver", "LastWhisper"] }
+    ]
+  },
+  {
+    id: "tf_lv8_post",
+    tab_en: "3. Lv 8 Stabilize (1★ Aphelios)",
+    tab_vi: "3. Cấp 8 Đổi Bài (Aphelios 1★)",
+    title_en: "Lv 8 Post-Unlock — Lock Aphelios + 3 Choreo, Flex Every Other Slot to 5G",
+    title_vi: "Cấp 8 Sau Khi Mở Aphelios — Khóa Aphelios + 3 Biên Đạo, Slot Dư Linh Hoạt Lên 5G",
+    code: "024014124004283EE3E94393F1000000TFTSet19",
+    traits_en: "3 Choreographer • 3 Heartsteel • 2 Manager • 2 Frontman • 1 Synthwave",
+    traits_vi: "3 Choreographer • 3 Heartsteel • 2 Manager • 2 Frontman • 1 Synthwave",
+    note_en: "Core CN rule: Aphelios + 3 Choreographers stay locked, while every flex slot (Galio, Viego...) immediately upgrades into any 5-cost you hit on Lv 8 (Twisted Fate, Nunu, Dr. Mundo, Nidalee). Aphelios 1★ + Garen/Leona 2★ easily stabilizes Stage 4 to econ to Lv 9.",
+    note_vi: "Quy tắc vàng từ 洛城烟雨楼: Cố định Aphelios + 3 tướng Biên Đạo, mọi slot phụ (Galio, Viego...) bắt được tướng 5G nào ở Cấp 8 (Twisted Fate, Nunu, Dr. Mundo, Nidalee) là thay thẳng vào nâng sức mạnh tức thì. Chỉ cần Garen/Leona 2★ + Aphelios 1★ là đủ giữ máu tích tiền lên 9.",
+    slots: [
+      { idx: 3, unit: "Garen", items: ["Gargoyle", "Sterak", "Warmog"] },
+      { idx: 8, unit: "Galio", items: [] },
+      { idx: 9, unit: "Leona", items: [] },
+      { idx: 10, unit: "Viego", items: [] },
+      { idx: 11, unit: "Sett", items: [] },
+      { idx: 21, unit: "Alune", items: [] },
+      { idx: 23, unit: "Ahri", items: ["Morello"] },
+      { idx: 27, unit: "Aphelios", items: ["Guinsoo", "Quicksilver", "LastWhisper"] }
+    ]
+  },
+  {
+    id: "tf_lv9",
+    tab_en: "4. Lv 9 Standard (编舞月卡九五)",
+    tab_vi: "4. Cấp 9 Chuẩn (编舞月卡九五)",
+    title_en: "Lv 9 Formula — Choreographer Aphelios + Twisted Fate + Disco Nunu",
+    title_vi: "Công Thức Cấp 9 Chuẩn (编舞月卡九五) — Biên Đạo Aphelios + Twisted Fate + Nunu Disco",
+    code: "024014123FB4283EE41E3E94353F1000TFTSet19",
+    traits_en: "3 Manager • 3 Heartsteel • 2 Choreographer • 2 Frontman • 1 Tango • 1 Disco • 1 Record Mogul • 1 Synthwave",
+    traits_vi: "3 Manager • 3 Heartsteel • 2 Choreographer • 2 Frontman • 1 Tango • 1 Disco • 1 Record Mogul • 1 Synthwave",
+    note_en: "Exact pixel-verified CN chart: Garen solo Row 1 (double Choreo Shield); Leona + Mundo + Sett in Row 2 (still inside Front-2-Row Shield zone, skipping K'Sante/2 Bodyguard!); Nunu starts Row 4 to snapshot Choreo Damage Amp while triggering Disco Fever (+125% team AS); TF sits at hex 26 next to Aphelios (hex 27) to grant Tango (+15% AS + innate Burn/Wound!).",
+    note_vi: "Chuẩn sơ đồ gốc 洛城烟雨楼: Garen solo Hàng 1 (x2 Lá Chắn Biên Đạo); Leona + Mundo + Sett đứng Hàng 2 (vẫn ăn Lá Chắn 2 hàng đầu, chủ động bỏ K'Sante / 2 Bodyguard!); Nunu xuất phát Hàng 4 lấy Damage Amp của Biên Đạo và bật Sốt Disco (+125% Tốc Đánh toàn đội); TF đứng ô 26 sát Aphelios (ô 27) cấp Tango (+15% Tốc Đánh + Thiêu Đốt/Giảm Hồi Máu nội tại!).",
+    slots: [
+      { idx: 3, unit: "Garen", items: ["Gargoyle", "Sterak", "Warmog"] },
+      { idx: 9, unit: "Leona", items: ["Crownguard"] },
+      { idx: 10, unit: "DrMundo", items: [] },
+      { idx: 11, unit: "Sett", items: [] },
+      { idx: 21, unit: "Alune", items: [] },
+      { idx: 22, unit: "Nunu", items: [] },
+      { idx: 23, unit: "Ahri", items: [] },
+      { idx: 26, unit: "TwistedFate", items: ["Shojin", "Archangel"] },
+      { idx: 27, unit: "Aphelios", items: ["Guinsoo", "Quicksilver", "LastWhisper"] }
+    ]
+  },
+  {
+    id: "tf_cap",
+    tab_en: "5. Max Cap: 6× 5-Cost Exodia",
+    tab_vi: "5. Max Cap: Exodia 6 Tướng 5G",
+    title_en: "Lv 9/10 Ultra Cap — Full 6× 5-Cost Exodia (Add Nidalee + Rell)",
+    title_vi: "Trần Tối Đa Cấp 9/10 — Exodia 6 Tướng 5 Vàng (Nidalee + Rell Thay Tướng Kích Hệ)",
+    code: "024014123FB42241D41E3E94353F1000TFTSet19",
+    traits_en: "3 Choreographer • 2 Manager • 1 Tango • 1 Disco • 1 R&B • 1 Record Mogul • 1 Mariachi • 1 Heartsteel (6× 5G!)",
+    traits_vi: "3 Choreographer • 2 Manager • 1 Tango • 1 Disco • 1 R&B • 1 Record Mogul • 1 Mariachi • 1 Heartsteel (6 Tướng 5G!)",
+    note_en: "Once your 5-costs hit 2★, Aphelios stays permanently unlocked even without Alune/Sett: upgrade into 6 five-costs (Aphelios, TF, Mundo, Nunu, Nidalee, Rell) for 3 Choreographer + R&B (-6% Ability dmg). At Lv 10 (024014123FB42242841D41E3EE4353F1TFTSet19), drop Ahri for Rell while keeping Alune + Sett for 3 Heartsteel + 3 Manager + 2 Frontman!",
+    note_vi: "Khi dàn 5G đã lên 2★, Aphelios đã mở vĩnh viễn nên có thể thay cặp kích hệ bằng Nidalee (5G) + Rell (5G) để đạt mốc Exodia 6 tướng 5 Vàng (3 Biên Đạo + R&B giảm 6% sát thương kỹ năng). Nếu lên Cấp 10 (mã: 024014123FB42242841D41E3EE4353F1TFTSet19), bỏ Ahri thay bằng Rell và giữ cả Alune + Sett để full 3 Heartsteel + 3 Manager + 2 Frontman!",
+    slots: [
+      { idx: 3, unit: "Garen", items: ["Gargoyle", "Sterak", "Warmog"] },
+      { idx: 8, unit: "Rell", items: ["Crownguard"] },
+      { idx: 9, unit: "Leona", items: [] },
+      { idx: 10, unit: "DrMundo", items: [] },
+      { idx: 22, unit: "Nunu", items: [] },
+      { idx: 23, unit: "Ahri", items: [] },
+      { idx: 24, unit: "Nidalee", items: [] },
+      { idx: 26, unit: "TwistedFate", items: ["Shojin", "Archangel", "Morello"] },
+      { idx: 27, unit: "Aphelios", items: ["Guinsoo", "Quicksilver", "LastWhisper"] }
+    ]
+  }
+];
+
+function expSetAphRoute(route){
+  if(expAphRoute === route) return;
+  expAphRoute = route;
+  document.querySelectorAll(".exp-aph-route-btn").forEach(b => b.classList.toggle("active", b.dataset.aphroute === route));
+  const box = $("#expAphRouteBody");
+  if(box) box.innerHTML = route === "choreo_tf" ? renderApheliosChoreoTfRoute() : renderApheliosLuluRoute();
+}
+
+function expSetAphTfBoardTab(id){
+  if(expAphTfBoardTab === id) return;
+  expAphTfBoardTab = id;
+  document.querySelectorAll(".exp-aphtf-tab").forEach(b => b.classList.toggle("active", b.dataset.aphtftab === id));
+  const preset = APH_TF_BOARD_PRESETS.find(p => p.id === id) || APH_TF_BOARD_PRESETS[3];
+  const panel = $("#expAphTfBoardPanel");
+  if(panel) panel.innerHTML = renderExpHexBoard(preset);
+}
+
+function renderApheliosChoreoTfRoute(){
+  const isVi = lang === "vi";
+  const activePreset = APH_TF_BOARD_PRESETS.find(p => p.id === expAphTfBoardTab) || APH_TF_BOARD_PRESETS[3];
+  const unlocks = isVi ? [
+    { step: "1", unit: "Ashe", gate: "Vòng quái Stage 1 • Cho tướng Beach Pop cầm 2 trang bị -> shop 2-1 ra thẳng Ashe (0g roll)" },
+    { step: "2", unit: "Alune", gate: "Vòng Sói 3-7 (Lv 7) • Đặt 4 tướng Heartsteel/Prodigy vào round quái -> mở ở 4-1 không mất máu" },
+    { step: "3", unit: "Aphelios", gate: "Cấp 8 (4-1/4-2) • Nâng Alune 2★ hoặc Yone 2★ (bỏ qua hoàn toàn nhiệm vụ Lulu & Alistar!)" }
+  ] : [
+    { step: "1", unit: "Ashe", gate: "Stage 1 PvE • Equip 2 items on a Beach Pop unit -> guaranteed Ashe in 2-1 shop (0g rolled)" },
+    { step: "2", unit: "Alune", gate: "Stage 3-7 Wolves (Lv 7) • Field 4 Heartsteel/Prodigy on PvE round -> 4-1 unlock, 0 HP lost" },
+    { step: "3", unit: "Aphelios", gate: "Lv 8 (4-1/4-2) • Hit Alune 2★ or Yone 2★ (skips Lulu 10-cast & Alistar Chain Vest gates!)" }
+  ];
+
+  return `
+    <div class="exp-article-stack">
+      <!-- 1. 3-Pillar Synergy Engine (No Lulu Needed) -->
+      <section class="exp-section">
+        <div class="exp-hero-grid">
+          <div class="exp-pillar-card">
+            <div class="exp-pillar-top">
+              <img class="exp-pillar-ico cost-5" src="${EXP_UNITS.TwistedFate.icon}" alt="Twisted Fate">
+              <div>
+                <div class="exp-pillar-kicker">${isVi ? "Thay Thế Lulu #1 • 5 Vàng Mở Sẵn" : "Lulu Replacement #1 • Base 5-Cost"}</div>
+                <h2>Twisted Fate <span class="exp-cost-tag">Tango • Trickshot</span></h2>
+              </div>
+            </div>
+            <div class="exp-stat-pills">
+              <span>Mana 0/50</span>
+              <span class="exp-plat-pill">${isVi ? "Tango: +15% AS & 1% Burn / 33% Wound" : "Tango: +15% AS & 1% Burn / 33% Wound"}</span>
+              <span>${isVi ? "In Vàng / Hộp Bí Ẩn mỗi lượt roll" : "Gold / Mystery Box on Shop Refresh"}</span>
+            </div>
+            <p class="exp-muted">${isVi
+              ? "Đặt sát Aphelios để đánh dấu Bạn Nhảy Tango: vừa buff Tốc Đánh, vừa gắn sẵn Thiêu Đốt + Giảm Hồi Máu lên toàn bộ đạn của Aphelios (giải phóng Garen khỏi Giáp Lửa!), đồng thời rút bài in tiền/tướng mỗi round có roll."
+              : "Placed next to Aphelios as Tango Partner: grants +15% AS plus innate 1% Burn & 33% Wound on Aphelios's barrage (freeing Garen from Sunfire!), while printing gold/units every round you refresh shop."}</p>
+          </div>
+
+          <div class="exp-pillar-card">
+            <div class="exp-pillar-top">
+              <img class="exp-pillar-ico cost-5" src="${EXP_UNITS.Nunu.icon}" alt="Nunu & Willump">
+              <div>
+                <div class="exp-pillar-kicker">${isVi ? "Thay Thế Lulu #2 • Động Cơ Tốc Đánh" : "Lulu Replacement #2 • Team AS Engine"}</div>
+                <h2>Nunu & Willump <span class="exp-cost-tag">Disco • Frontman</span></h2>
+              </div>
+            </div>
+            <div class="exp-stat-pills">
+              <span class="exp-plat-pill">${isVi ? "Disco Fever: +125% AS Toàn Đội" : "Disco Fever: +125% Team AS"}</span>
+              <span>${isVi ? "Hồi 0.8% Máu/giây" : "0.8% Max HP/s Team Heal"}</span>
+              <span>${isVi ? "+30% Cỡ & Đam cầu mỗi lần cast" : "+30% Ball Size & Dmg per Cast"}</span>
+            </div>
+            <p class="exp-muted">${isVi
+              ? "Sau 6 lần tung chiêu của cả đội, Disco Fever bùng nổ +125% Tốc Đánh toàn sân giúp Aphelios tích thẳng lên 15 Thăng Hoa Luân. Mẹo xếp bài CN: đặt Nunu xuất phát ở Hàng 4 để hưởng vĩnh viễn Khuếch Đại Sát Thương của Biên Đạo trước khi lăn cầu lên tuyến đầu!"
+              : "After 6 team casts, Disco Fever grants +125% teamwide Attack Speed so Aphelios hits 15 Chakrams almost instantly. CN positioning tech: start Nunu in Row 4 to snapshot Choreographer's Damage Amp before rolling forward!"}</p>
+          </div>
+
+          <div class="exp-pillar-card">
+            <div class="exp-pillar-top">
+              <img class="exp-pillar-ico cost-5" src="${EXP_UNITS.Aphelios.icon}" alt="Aphelios">
+              <div>
+                <div class="exp-pillar-kicker">${isVi ? "Chủ Lực Tầm Vô Hạn • 5 Vàng" : "Infinite-Range Carry • 5-Cost"}</div>
+                <h2>Aphelios <span class="exp-cost-tag">Cuồng Đao + Thủy Ngân</span></h2>
+              </div>
+            </div>
+            <div class="exp-stat-pills">
+              <span>${isVi ? "Thủy Ngân: 18s Miễn Khống + 3% AS/giây" : "QSS: 18s Unstoppable + 3% AS/s"}</span>
+              <span class="exp-sona-pill">
+                <img src="${EXP_UNITS.DrMundo.icon}" alt="Dr. Mundo">
+                ${isVi ? "Mundo (+5% Amp) + 3 Manager" : "Mundo (+5% Amp) + 3 Manager"}
+              </span>
+            </div>
+            <p class="exp-muted">${isVi
+              ? "Giáo án 编舞月卡九五 đổi Vô Cực sang Áo Choàng Thủy Ngân (15% AS gốc + 3% AS mỗi giây = +69% AS, 20% Chí mạng, 18s miễn khống chế) để không một chiêu CC lẻ nào ngắt được chuỗi tích 15 Phi Luân đầu giao tranh."
+              : "The CN 编舞月卡九五 formula swaps IE for Quicksilver (15% base AS + 3%/s stacking = +69% AS, 20% Crit, 18s Unstoppable) so mini-CC never interrupts his opening ramp to 15 Chakrams."}</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Interactive 4x7 Visual Boards -->
+      <section class="exp-section">
+        <div class="exp-sec-head">
+          <div>
+            <h2>${isVi ? "Bàn Đấu & Xếp Bài Trực Quan Theo Lộ Trình Không Lulu (4×7 Hex)" : "Interactive 4×7 Hex Boards — No-Lulu Choreographer TF Route"}</h2>
+            <p class="exp-muted">${isVi ? "Giải mã trực tiếp từ sơ đồ gốc của 洛城烟雨楼 (BV17GCSz8Eem) & kiểm định qua tft19_cli.py." : "Decoded directly from 洛城烟雨楼's original CN comp charts (BV17GCSz8Eem) and verified via tft19_cli.py."}</p>
+          </div>
+        </div>
+        <div class="exp-mode-tabs">
+          ${APH_TF_BOARD_PRESETS.map(p => `
+            <button type="button" class="pill exp-aphtf-tab ${p.id === activePreset.id ? "active" : ""}" data-aphtftab="${p.id}" onclick="expSetAphTfBoardTab('${p.id}')">
+              ${esc(isVi ? p.tab_vi : p.tab_en)}
+            </button>
+          `).join("")}
+        </div>
+        <div class="exp-board-panel" id="expAphTfBoardPanel">
+          ${renderExpHexBoard(activePreset)}
+        </div>
+      </section>
+
+      <!-- 2b. Item-Holder Matrix -->
+      <section class="exp-section">
+        <div class="exp-sec-head">
+          <div>
+            <h2>${isVi ? "Chuỗi Cầm Đồ & Chuyển Bài Mượt Không Cần Hyperpop" : "Seamless Item-Holder Chain (Beach Pop Ashe → Aphelios)"}</h2>
+            <p class="exp-muted">${isVi ? "Không tốn 8 vàng roll Seraphine ở Stage 2, không lo thiếu Nước Mắt cho Lulu." : "Zero 8g Stage 2 Seraphine roll tax and zero Tear dependency."}</p>
+          </div>
+        </div>
+        <div class="exp-holder-grid">
+          <div class="exp-holder-card">
+            <div class="exp-holder-head">
+              <strong>${isVi ? "Bộ Đồ Aphelios (Chuẩn CN + Xuyên Giáp)" : "Aphelios Items (CN Core + Sunder)"}</strong>
+              <div class="exp-it-row">
+                <span class="exp-it"><img src="${EXP_ITEMS.Guinsoo.icon}" alt=""></span>
+                <span class="exp-it"><img src="${EXP_ITEMS.Quicksilver.icon}" alt=""></span>
+                <span class="exp-it"><img src="${EXP_ITEMS.LastWhisper.icon}" alt=""></span>
+              </div>
+            </div>
+            <div class="exp-holder-chain">
+              <span>${EXP_UNITS.Taric ? `<img src="${EXP_UNITS.Taric.icon}" alt="">` : ""}<b>Beach Pop</b> (1-3 PvE)</span>
+              <span class="exp-arrow">→</span>
+              <span>${EXP_UNITS.Ashe ? `<img src="${EXP_UNITS.Ashe.icon}" alt="">` : ""}<b>Ashe 2★</b> (2-1 → 4-1)</span>
+              <span class="exp-arrow">→</span>
+              <span>${EXP_UNITS.Aphelios ? `<img src="${EXP_UNITS.Aphelios.icon}" alt="">` : ""}<b>Aphelios</b> (Lv 8–10)</span>
+            </div>
+          </div>
+
+          <div class="exp-holder-card">
+            <div class="exp-holder-head">
+              <strong>${isVi ? "Bộ Đồ Garen (3 Đồ Thủ Thuần EHP)" : "Garen Items (3 Pure EHP Tank)"}</strong>
+              <div class="exp-it-row">
+                <span class="exp-it"><img src="${EXP_ITEMS.Gargoyle.icon}" alt=""></span>
+                <span class="exp-it"><img src="${EXP_ITEMS.Sterak.icon}" alt=""></span>
+                <span class="exp-it"><img src="${EXP_ITEMS.Warmog.icon}" alt=""></span>
+              </div>
+            </div>
+            <div class="exp-holder-chain">
+              <span>${EXP_UNITS.Elise ? `<img src="${EXP_UNITS.Elise.icon}" alt="">` : ""}<b>Elise / Renekton</b> (S2–3)</span>
+              <span class="exp-arrow">→</span>
+              <span>${EXP_UNITS.Garen ? `<img src="${EXP_UNITS.Garen.icon}" alt="">` : ""}<b>Garen 2★</b> (${isVi ? "x2 Lá chắn Biên Đạo" : "2× Choreo Shield"})</span>
+            </div>
+          </div>
+
+          <div class="exp-holder-card">
+            <div class="exp-holder-head">
+              <strong>${isVi ? "Đồ Phụ Đam Phép / Tiện Ích Sớm" : "Secondary AP / Early Utility"}</strong>
+              <div class="exp-it-row">
+                <span class="exp-it"><img src="${EXP_ITEMS.Shojin.icon}" alt=""></span>
+                <span class="exp-it"><img src="${EXP_ITEMS.Archangel.icon}" alt=""></span>
+                <span class="exp-it"><img src="${EXP_ITEMS.Morello.icon}" alt=""></span>
+              </div>
+            </div>
+            <div class="exp-holder-chain">
+              <span>${EXP_UNITS.Zoe ? `<img src="${EXP_UNITS.Zoe.icon}" alt="">` : ""}<b>Zoe</b> (S2–3)</span>
+              <span class="exp-arrow">→</span>
+              <span>${EXP_UNITS.Ahri ? `<img src="${EXP_UNITS.Ahri.icon}" alt="">` : ""}<b>Ahri 2★</b> (Lv 8)</span>
+              <span class="exp-arrow">→</span>
+              <span>${EXP_UNITS.TwistedFate ? `<img src="${EXP_UNITS.TwistedFate.icon}" alt="">` : ""}<b>Twisted Fate 2★</b> (Lv 9)</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. 3-Step Streamlined Unlock Chain -->
+      <section class="exp-section">
+        <div class="exp-sec-head">
+          <h2>${isVi ? "Chuỗi Mở Khóa Rút Gọn Chỉ Còn 3 Bước (0 Vàng Lãng Phí)" : "Streamlined 3-Step Unlock Chain (Zero Wasted Gold)"}</h2>
+        </div>
+        <div class="exp-unlock-chain">
+          ${unlocks.map(u => {
+            const meta = EXP_UNITS[u.unit];
+            const nm = meta ? tEnt("champions", meta.name) : u.unit;
+            return `
+              <div class="exp-unlock-node">
+                <div class="exp-unlock-top">
+                  <span class="exp-step-num">${u.step}</span>
+                  ${meta ? `<img class="cost-${meta.cost}" src="${esc(meta.icon)}" alt="${esc(nm)}">` : ""}
+                  <strong>${esc(nm)}</strong>
+                </div>
+                <p>${esc(u.gate)}</p>
+              </div>`;
+          }).join("")}
+        </div>
+      </section>
+
+      <!-- 4. Agent Critical Audit -->
+      <section class="exp-section">
+        <div class="exp-sec-head">
+          <h2>${isVi ? "Đánh Giá Phản Biện Của Agent (Giáo Án Gốc CN vs. CLI Inspect)" : "Agent Critical Audit (CN Original vs. Set 19 Engine)"}</h2>
+        </div>
+        <div class="exp-audit-grid">
+          <div class="exp-audit-box good">
+            <h3>${isVi ? "Vì Sao Giáo Án Biên Đạo TF Lên Ngôi Ở Máy Chủ CN?" : "Why CN Challengers Pivoted to Choreographer TF"}</h3>
+            <ul>
+              <li>${isVi ? "Giải quyết triệt để trận không có Lulu / Nước Mắt: Beach Pop Ashe + Elise giữ máu Stage 2–3 khỏe hơn hẳn khung Hyperpop 1G và không mất 8 vàng roll Seraphine sớm." : "Solves no-Lulu / zero-Tear openers: Beach Pop Ashe + Elise dominates Stage 2–3 without spending 8g rolling for Seraphine."}</li>
+              <li>${isVi ? "Bù đắp tốc đánh & sát thương bằng combo 5G mở sẵn: Disco Fever (+125% AS) + Tango (+15% AS + 1% Burn + 33% Wound) + Thủy Ngân (+69% AS tối đa & 18s miễn CC) giúp Garen lên thẳng 3 đồ thủ thuần." : "Replaces Lulu via Base-Unlocked 5-costs: Disco (+125% AS) + Tango (+15% AS & innate Burn/Wound) + QSS (+69% max AS & 18s Unstoppable) frees Garen to build 3 pure tank items."}</li>
+              <li>${isVi ? "Lý do CN chủ động bỏ K'Sante (2 Bodyguard): Nội tại giáp/kháng toàn đội của Bodyguard biến mất ngay khi Hộ Vệ nằm xuống; thay bằng Lá Chắn 2 hàng đầu của Biên Đạo + 2 Frontman + R&B (-6% sát thương chiêu) bền vững hơn ở late." : "Why CN drops K'Sante (2 Bodyguard): Bodyguard's team Armor/MR vanishes on death; Choreographer Shields + 2 Frontman + R&B (-6% Ability dmg) scale much better against late AoE."}</li>
+              <li>${isVi ? "Ba động cơ tăng tiến vô hạn: Dr. Mundo cộng vĩnh viễn +25 Máu mỗi mạng của Aphelios, Twisted Fate in vàng/tướng/hộp mỗi lần roll (hỗ trợ lên cả 4G 3★), Nunu cầu tuyết to dần suốt giao tranh." : "Triple infinite scaling: Dr. Mundo stacks permanent +25 HP per Aphelios kill, TF prints gold/units/boxes every roll, and Nunu scales ball size/damage all fight."}</li>
+            </ul>
+          </div>
+          <div class="exp-audit-box warn">
+            <h3>${isVi ? "4 Điểm Bắt Buộc Chỉnh Sửa Khi Áp Dụng Thực Chiến" : "4 Mandatory Tactical Corrections From CLI Audit"}</h3>
+            <ul>
+              <li>${isVi ? "Cảnh báo thiếu Xuyên Giáp (0% Sunder): Video gốc nói món thứ 3 lắp 'đồ sát thương bất kỳ', nhưng khung bài KHÔNG có Sunder nội tại (Garen chỉ giảm 10% đam, Leona chỉ trừ phẳng Kháng Phép). Món thứ 3 của Aphelios BẮT BUỘC ưu tiên Cung Xanh (hoặc lắp Giáp Vai cho Leona/Garen)." : "0% Innate Armor Sunder trap: The CN video says 'any 3rd damage item', but CLI audit confirms 0% Sunder (Garen is Weaken, Leona is Flat MR Shred). Aphelios's 3rd slot MUST be Last Whisper (unless frontline holds Evenshroud)."}</li>
+              <li>${isVi ? "Khoảng trống Giảm Hồi Máu trước khi ra TF: Tango chỉ có từ Cấp 8/9; ở Stage 3–4 nếu gặp nhiều nhà hồi máu, hãy ghép sớm Quỷ Thư cho Zoe/Ahri (tránh ghép Giáp Lửa bị trùng hiệu ứng với Tango ở late)." : "Pre-TF anti-heal gap: Tango only arrives at Lv 8/9; if Stage 3–4 lobbies are heal-heavy, slam Morello on Zoe/Ahri rather than wasting Garen's tank slot on Sunfire."}</li>
+              <li>${isVi ? "Đánh đổi khi hạ 3 Heartsteel xuống 1 Heartsteel (bản 6×5G Cấp 9): Bỏ Alune + Sett để nhét đủ 6 tướng 5G ở Cấp 9 sẽ mất +5 Phi Luân khởi đầu (tốn thêm 20 đòn đánh đầu trận). Chỉ tháo Alune + Sett ở Cấp 9 khi Nidalee 2★ + Rell 2★ đã lên xong; tốt nhất đẩy Cấp 10 để giữ đủ cả hai." : "3 Heartsteel -> 1 Heartsteel tradeoff: Dropping Alune + Sett at Lv 9 for 6×5G loses the +5 starting Chakrams (20 extra attacks needed). Only drop them once Nidalee 2★ + Rell 2★ are upgraded, or push Lv 10 to keep both."}</li>
+              <li>${isVi ? "Kỷ luật xếp ô Tango & Đèn Manager: Twisted Fate (ô 26) phải đứng ngay sát Aphelios (ô 27) và cách xa Ahri ít nhất 2 ô để không bị cướp mất dấu Bạn Nhảy Tango; luôn đặt Aphelios vào ô Đèn Manager + ký Hợp Đồng Mundo." : "Tango & Spotlight hex discipline: Keep TF (hex 26) adjacent to Aphelios (hex 27) with at least a 1-hex gap from Ahri so Tango never misfires; place Aphelios in Manager Spotlight + Mundo Contract."}</li>
+            </ul>
+          </div>
+        </div>
+        <div class="exp-sources-row">
+          <span>${isVi ? "Nguồn giáo án gốc Trung Quốc & bản dịch đã đối chiếu:" : "Verified CN original guides & translated short:"}</span>
+          <a class="btn" href="https://www.bilibili.com/video/BV17GCSz8Eem" target="_blank" rel="noopener">CN Gốc: 洛城烟雨楼 (编舞月卡九五) ${ICO.ext}</a>
+          <a class="btn" href="https://www.youtube.com/watch?v=RtQChOKMs2U" target="_blank" rel="noopener">YT Mirror (編舞月卡九五) ${ICO.ext}</a>
+          <a class="btn" href="https://www.bilibili.com/video/BV15UCFzXEm1" target="_blank" rel="noopener">桃子别烦我 (Không Cần Lulu) ${ICO.ext}</a>
+          <a class="btn" href="https://www.bilibili.com/video/BV1DHCszjEAS" target="_blank" rel="noopener">金铲铲剑神 (编舞月男) ${ICO.ext}</a>
+          <a class="btn" href="https://www.youtube.com/shorts/Awel5zryEwQ" target="_blank" rel="noopener">VN Short (GG LOLCHESS) ${ICO.ext}</a>
+        </div>
+      </section>
+    </div>
+  `;
+}
+
+function renderApheliosLuluRoute(){
   const isVi = lang === "vi";
   const activePreset = APH_BOARD_PRESETS.find(p => p.id === expAphBoardTab) || APH_BOARD_PRESETS[2];
   const unlocks = isVi ? [
@@ -958,8 +1315,55 @@ function renderApheliosLuluArticleBody(){
           <span>${isVi ? "Video nguồn đã cào transcript:" : "Transcript-analyzed sources:"}</span>
           <a class="btn" href="https://www.youtube.com/watch?v=Xj_lOVxoC98" target="_blank" rel="noopener">KR Guide (우마애) ${ICO.ext}</a>
           <a class="btn" href="https://www.youtube.com/watch?v=tVaOd4VXf2c" target="_blank" rel="noopener">Aphelios + Lulu 95 ${ICO.ext}</a>
+          <a class="btn" href="https://www.bilibili.com/video/BV1wRk4zzECG" target="_blank" rel="noopener">CN Gốc: 桃子别烦我 (经钢月璐) ${ICO.ext}</a>
         </div>
       </section>
+    </div>
+  `;
+}
+
+function renderApheliosLuluArticleBody(){
+  const isVi = lang === "vi";
+  return `
+    <div class="exp-article-stack">
+      <section class="exp-section">
+        <div class="exp-sec-head">
+          <div>
+            <h2>${isVi ? "Chọn Nhánh Triển Khai Aphelios 95 Theo Bài Khởi Đầu" : "Choose Your Aphelios 95 Route Based on Opener & Items"}</h2>
+            <p class="exp-muted">${isVi
+              ? "Không có Lulu vẫn đánh Aphelios Exodia cực mượt! Chuyển tab bên dưới để so sánh giáo án Biên Đạo + Twisted Fate (编舞月卡九五 — 6 tướng 5G) và bản Lulu Hyperpop cổ điển."
+              : "Missing Lulu or Tears? Switch routes below between the CN Choreographer + Twisted Fate 6×5G Exodia (编舞月卡九五) and the classic Lulu Hyperpop On-Hit build."}</p>
+          </div>
+        </div>
+        <div class="exp-keep-focus" style="margin-bottom:12px">
+          <div class="exp-keep-focus-title">${isVi ? "Bảng Phân Nhánh Nhanh Stage 2 (Khi Nào Đánh Lulu vs. Khi Nào Đánh Biên Đạo TF?)" : "Stage 2 Fork Decision (When to Play Lulu vs. Choreographer TF Exodia)"}</div>
+          <div class="exp-keep-focus-grid">
+            <div class="exp-keep-tip">
+              <strong>${isVi ? "Nhánh Không Lulu — Biên Đạo + TF Exodia (编舞月卡九五)" : "No-Lulu Route — Choreographer + TF Exodia (编舞月卡九五)"}</strong>
+              <p>${isVi
+                ? "• Khởi đầu có mảnh Cung / Găng / Áo Choàng + khung Beach Pop (mở Ashe ngay 2-1 với 0 vàng roll) + Elise.\n• Bỏ qua 10 lần cast Hyperpop & Alistar; dùng Nunu Disco (+125% AS) + TF Tango (+15% AS & Burn/Wound nội tại) + trần 6 tướng 5G."
+                : "• Open Bow / Gloves / Cloak + Beach Pop (0g Ashe unlock on 2-1) + Elise winstreak.\n• Skips Hyperpop & Alistar gates; uses Disco Nunu (+125% AS) + Tango TF (+15% AS & innate Burn/Wound) + 6×5G ceiling."}</p>
+            </div>
+            <div class="exp-keep-tip">
+              <strong>${isVi ? "Nhánh Có Lulu — Hyperpop On-Hit (经钢月璐)" : "With-Lulu Route — Hyperpop On-Hit (经钢月璐)"}</strong>
+              <p>${isVi
+                ? "• Khởi đầu dư Nước Mắt (Shojin / Bùa Xanh) + ra sớm Ziggs & Kobuko (kích Hyperpop cast đủ 10 lần ở Stage 2–3).\n• Sát thương hỗn hợp AD + Phép trên đòn đánh cực mạnh ở Stage 4 ngay khi Aphelios mới 1★, kẹp Alistar khống chế cứng."
+                : "• Open surplus Tears (Shojin / Blue Buff) + early Ziggs & Kobuko (10 Hyperpop casts in Stage 2–3).\n• Mixed AD + Whimsy! magic on-hit spikes hard on Stage 4 with 1★ Aphelios + Alistar hard CC."}</p>
+            </div>
+          </div>
+        </div>
+        <div class="exp-mode-tabs">
+          <button type="button" class="pill exp-tab-btn exp-aph-route-btn ${expAphRoute === "choreo_tf" ? "active" : ""}" data-aphroute="choreo_tf" onclick="expSetAphRoute('choreo_tf')">
+            ${isVi ? "Nhánh 1 (Mới): Không Lulu — Biên Đạo + TF Exodia (编舞月卡九五)" : "Route 1 (New): No-Lulu — Choreographer + TF Exodia (编舞月卡九五)"}
+          </button>
+          <button type="button" class="pill exp-tab-btn exp-aph-route-btn ${expAphRoute === "lulu" ? "active" : ""}" data-aphroute="lulu" onclick="expSetAphRoute('lulu')">
+            ${isVi ? "Nhánh 2: Có Lulu — Hyperpop On-Hit (经钢月璐)" : "Route 2: With Lulu — Hyperpop On-Hit (经钢月璐)"}
+          </button>
+        </div>
+      </section>
+      <div id="expAphRouteBody">
+        ${expAphRoute === "choreo_tf" ? renderApheliosChoreoTfRoute() : renderApheliosLuluRoute()}
+      </div>
     </div>
   `;
 }
