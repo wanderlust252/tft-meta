@@ -434,10 +434,18 @@ def cmd_pipeline(timeout: int = 25, skip_web: bool = False) -> None:
     print("=" * 88)
 
     print("\n[1/6] Cào dữ liệu Meta mới nhất từ 4 nguồn (TFTAcademy, MetaTFT, CoachingTFT, DataTFT)...")
-    results = run_scrapers(["all"], timeout=timeout)
-    for src, payload in results.items():
-        cnt = payload.get("total_comps", payload.get("total_tips", 0))
-        print(f"   ✅ {src:<12}: {cnt} mục -> data/scraped_{src}.json")
+    scrape_errors = []
+    for src in ("tftacademy", "metatft", "coachingtft", "datatft"):
+        try:
+            res = run_scrapers([src], timeout=timeout)
+            payload = res.get(src, {})
+            cnt = payload.get("total_comps", payload.get("total_tips", 0))
+            print(f"   ✅ {src:<12}: {cnt} mục -> data/scraped_{src}.json")
+        except Exception as exc:
+            scrape_errors.append((src, str(exc)))
+            print(f"   ⚠️  {src:<12}: lỗi API ({exc}) -> giữ nguyên cache cũ data/scraped_{src}.json")
+    if len(scrape_errors) == 4:
+        raise RuntimeError("Tất cả 4 nguồn meta đều lỗi khi cào dữ liệu.")
 
     print("\n[2/6] Đồng bộ Multi-Source Live Catalog & Game Mechanics...")
     cmd_sync(timeout=timeout, skip_mechanics=False)
@@ -467,7 +475,7 @@ def cmd_pipeline(timeout: int = 25, skip_web: bool = False) -> None:
 
     print("\n[6/6] Kiểm định Zero-Missing-Icon Gate & Schema Audit...")
     if not skip_web:
-        proc = subprocess.run([sys.executable, str(BASE_DIR / "scrapers" / "check_web_assets.py")], check=False)
+        proc = subprocess.run([sys.executable, str(BASE_DIR / "scrapers" / "check_web_assets.py"), "--all"], check=False)
         if proc.returncode != 0:
             raise SystemExit(proc.returncode)
     refreshed_engine = TFTSet19Engine()
