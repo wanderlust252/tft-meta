@@ -1,6 +1,6 @@
 {
   "version": "19.1",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-15",
   "patterns": [
     {
       "id": "counter-solo-tank",
@@ -34,24 +34,128 @@
         "avoid": "Tách 2 Carry ra 2 góc trái-phải (chia đôi sát thương không xuyên nổi hồi phục) hoặc chụm đấu sĩ ngay trước mặt ăn trọn choáng diện rộng."
       },
       "tokens": [
-        { "side": "enemy", "row": 0, "col": 0, "role": "ENEMY_CARRY", "unit": "Malzahar", "label_en": "Enemy Carry", "label_vi": "Carry Địch" },
-        { "side": "enemy", "row": 0, "col": 1, "role": "ENEMY_SUP", "unit": "Alune", "label_en": "2nd DPS", "label_vi": "Phụ Đam" },
-        { "side": "enemy", "row": 3, "col": 3, "role": "ENEMY_TANK", "unit": "Amumu", "label_en": "Solo Tank", "label_vi": "Solo Tank" },
-        { "side": "ally", "row": 4, "col": 3, "role": "ALLY_TANK", "unit": "Zac", "label_en": "Main Tank", "label_vi": "Tank Chính" },
-        { "side": "ally", "row": 4, "col": 6, "role": "ALLY_FLANK", "unit": "Pyke", "label_en": "Flank Wrap", "label_vi": "Lách Hông" },
-        { "side": "ally", "row": 7, "col": 4, "role": "ALLY_UTIL", "unit": "Twisted Fate", "label_en": "Shred/Burn", "label_vi": "Xuyên/Đốt" },
-        { "side": "ally", "row": 7, "col": 5, "role": "ALLY_CARRY", "unit": "Vayne", "label_en": "Main Carry", "label_vi": "Carry Chính" }
+        {
+          "side": "enemy",
+          "row": 0,
+          "col": 0,
+          "role": "ENEMY_CARRY",
+          "unit": "Malzahar",
+          "label_en": "Enemy Carry",
+          "label_vi": "Carry Địch"
+        },
+        {
+          "side": "enemy",
+          "row": 0,
+          "col": 1,
+          "role": "ENEMY_SUP",
+          "unit": "Alune",
+          "label_en": "2nd DPS",
+          "label_vi": "Phụ Đam"
+        },
+        {
+          "side": "enemy",
+          "row": 3,
+          "col": 3,
+          "role": "ENEMY_TANK",
+          "unit": "Amumu",
+          "label_en": "Solo Tank",
+          "label_vi": "Solo Tank"
+        },
+        {
+          "side": "ally",
+          "row": 4,
+          "col": 3,
+          "role": "ALLY_TANK",
+          "unit": "Zac",
+          "label_en": "Main Tank",
+          "label_vi": "Tank Chính"
+        },
+        {
+          "side": "ally",
+          "row": 4,
+          "col": 6,
+          "role": "ALLY_FLANK",
+          "unit": "Pyke",
+          "label_en": "Flank Wrap",
+          "label_vi": "Lách Hông"
+        },
+        {
+          "side": "ally",
+          "row": 7,
+          "col": 4,
+          "role": "ALLY_UTIL",
+          "unit": "Twisted Fate",
+          "label_en": "Shred/Burn",
+          "label_vi": "Xuyên/Đốt"
+        },
+        {
+          "side": "ally",
+          "row": 7,
+          "col": 5,
+          "role": "ALLY_CARRY",
+          "unit": "Vayne",
+          "label_en": "Main Carry",
+          "label_vi": "Carry Chính"
+        }
       ],
       "zones": [
-        { "row": 3, "col": 3, "kind": "danger" }
+        {
+          "row": 3,
+          "col": 3,
+          "kind": "danger"
+        }
       ],
       "arrows": [
-        { "from": [7, 5], "to": [3, 3], "kind": "focus" },
-        { "from": [7, 4], "to": [3, 3], "kind": "shred" },
-        { "from": [4, 6], "to": [0, 1], "via": [2, 6], "kind": "flank" }
+        {
+          "from": [
+            7,
+            5
+          ],
+          "to": [
+            3,
+            3
+          ],
+          "kind": "focus"
+        },
+        {
+          "from": [
+            7,
+            4
+          ],
+          "to": [
+            3,
+            3
+          ],
+          "kind": "shred"
+        },
+        {
+          "from": [
+            4,
+            6
+          ],
+          "to": [
+            0,
+            1
+          ],
+          "via": [
+            2,
+            6
+          ],
+          "kind": "flank"
+        }
       ],
       "match_rules": {
-        "any_main_champions": ["Vayne", "Draven", "Xayah", "Zeri", "Kayle", "Jinx", "Kaisa", "Graves", "Sona"]
+        "any_main_champions": [
+          "Vayne",
+          "Draven",
+          "Xayah",
+          "Zeri",
+          "Kayle",
+          "Jinx",
+          "Kaisa",
+          "Graves",
+          "Sona"
+        ]
       },
       "counter_target_rules": {
         "solo_frontline": true
@@ -87,24 +191,111 @@
         "avoid": "Đặt Carry cần tích Cuồng Đao đứng Cùng Cánh với Jhin / Ahri / Miss Fortune địch khiến ăn đạn xuyên tuyến bốc hơi trước khi kịp bắn."
       },
       "tokens": [
-        { "side": "enemy", "row": 0, "col": 6, "role": "ENEMY_CARRY", "unit": "Jinx", "label_en": "Enemy Carry", "label_vi": "Carry Địch" },
-        { "side": "enemy", "row": 3, "col": 5, "role": "ENEMY_SUP", "unit": "Annie", "label_en": "Weak Tank", "label_vi": "Tank Mỏng" },
-        { "side": "enemy", "row": 3, "col": 1, "role": "ENEMY_TANK", "unit": "Shyvana", "label_en": "Heavy Tank", "label_vi": "Tank Trâu" },
-        { "side": "ally", "row": 4, "col": 5, "role": "ALLY_TANK", "unit": "Leona", "label_en": "Tank + Shred", "label_vi": "Tank + Xuyên" },
-        { "side": "ally", "row": 7, "col": 6, "role": "ALLY_CARRY", "unit": "Ahri", "label_en": "Same-Side", "label_vi": "Cùng Cánh" },
-        { "side": "ally", "row": 7, "col": 0, "role": "ALLY_UTIL", "unit": "Kayle", "label_en": "Opp-Side", "label_vi": "Chéo Góc" }
+        {
+          "side": "enemy",
+          "row": 0,
+          "col": 6,
+          "role": "ENEMY_CARRY",
+          "unit": "Jinx",
+          "label_en": "Enemy Carry",
+          "label_vi": "Carry Địch"
+        },
+        {
+          "side": "enemy",
+          "row": 3,
+          "col": 5,
+          "role": "ENEMY_SUP",
+          "unit": "Annie",
+          "label_en": "Weak Tank",
+          "label_vi": "Tank Mỏng"
+        },
+        {
+          "side": "enemy",
+          "row": 3,
+          "col": 1,
+          "role": "ENEMY_TANK",
+          "unit": "Shyvana",
+          "label_en": "Heavy Tank",
+          "label_vi": "Tank Trâu"
+        },
+        {
+          "side": "ally",
+          "row": 4,
+          "col": 5,
+          "role": "ALLY_TANK",
+          "unit": "Leona",
+          "label_en": "Tank + Shred",
+          "label_vi": "Tank + Xuyên"
+        },
+        {
+          "side": "ally",
+          "row": 7,
+          "col": 6,
+          "role": "ALLY_CARRY",
+          "unit": "Ahri",
+          "label_en": "Same-Side",
+          "label_vi": "Cùng Cánh"
+        },
+        {
+          "side": "ally",
+          "row": 7,
+          "col": 0,
+          "role": "ALLY_UTIL",
+          "unit": "Kayle",
+          "label_en": "Opp-Side",
+          "label_vi": "Chéo Góc"
+        }
       ],
       "zones": [
-        { "row": 7, "col": 6, "kind": "aura" },
-        { "row": 7, "col": 0, "kind": "spotlight" }
+        {
+          "row": 7,
+          "col": 6,
+          "kind": "aura"
+        },
+        {
+          "row": 7,
+          "col": 0,
+          "kind": "spotlight"
+        }
       ],
       "arrows": [
-        { "from": [7, 6], "to": [0, 6], "kind": "focus" },
-        { "from": [7, 0], "to": [3, 1], "kind": "flank" }
+        {
+          "from": [
+            7,
+            6
+          ],
+          "to": [
+            0,
+            6
+          ],
+          "kind": "focus"
+        },
+        {
+          "from": [
+            7,
+            0
+          ],
+          "to": [
+            3,
+            1
+          ],
+          "kind": "flank"
+        }
       ],
       "match_rules": {
-        "any_traits": ["Trickshot", "Hitmaker"],
-        "any_main_champions": ["Ahri", "Jhin", "Kayle", "Ezreal", "Ashe", "Ziggs", "Senna"]
+        "any_traits": [
+          "Trickshot",
+          "Hitmaker"
+        ],
+        "any_main_champions": [
+          "Ahri",
+          "Jhin",
+          "Kayle",
+          "Ezreal",
+          "Ashe",
+          "Ziggs",
+          "Senna"
+        ]
       },
       "counter_target_rules": {}
     },
@@ -138,27 +329,126 @@
         "avoid": "Để Carry chính 3 đồ đứng trơ trọi một mình ở ô góc ngoài cùng làm mồi ngon cho Pyke / Akali / Smeech."
       },
       "tokens": [
-        { "side": "enemy", "row": 3, "col": 6, "role": "ENEMY_CARRY", "unit": "Pyke", "label_en": "Diver", "label_vi": "Lướt Góc" },
-        { "side": "enemy", "row": 3, "col": 1, "role": "ENEMY_CARRY", "unit": "Smeech", "label_en": "Diver", "label_vi": "Nhảy Sau" },
-        { "side": "ally", "row": 4, "col": 4, "role": "ALLY_TANK", "unit": "Galio", "label_en": "Main Tank", "label_vi": "Tank Chính" },
-        { "side": "ally", "row": 6, "col": 5, "role": "ALLY_TANK", "unit": "K'Sante", "label_en": "Peel Tank", "label_vi": "Tank Bảo Kê" },
-        { "side": "ally", "row": 7, "col": 5, "role": "ALLY_CARRY", "unit": "Jhin", "label_en": "Safe Carry", "label_vi": "Carry (Ô Trong)" },
-        { "side": "ally", "row": 7, "col": 6, "role": "ALLY_BAIT", "unit": "Lucian", "label_en": "Corner Bait", "label_vi": "Mồi Góc" }
+        {
+          "side": "enemy",
+          "row": 3,
+          "col": 6,
+          "role": "ENEMY_CARRY",
+          "unit": "Pyke",
+          "label_en": "Diver",
+          "label_vi": "Lướt Góc"
+        },
+        {
+          "side": "enemy",
+          "row": 3,
+          "col": 1,
+          "role": "ENEMY_CARRY",
+          "unit": "Smeech",
+          "label_en": "Diver",
+          "label_vi": "Nhảy Sau"
+        },
+        {
+          "side": "ally",
+          "row": 4,
+          "col": 4,
+          "role": "ALLY_TANK",
+          "unit": "Galio",
+          "label_en": "Main Tank",
+          "label_vi": "Tank Chính"
+        },
+        {
+          "side": "ally",
+          "row": 6,
+          "col": 5,
+          "role": "ALLY_TANK",
+          "unit": "K'Sante",
+          "label_en": "Peel Tank",
+          "label_vi": "Tank Bảo Kê"
+        },
+        {
+          "side": "ally",
+          "row": 7,
+          "col": 5,
+          "role": "ALLY_CARRY",
+          "unit": "Jhin",
+          "label_en": "Safe Carry",
+          "label_vi": "Carry (Ô Trong)"
+        },
+        {
+          "side": "ally",
+          "row": 7,
+          "col": 6,
+          "role": "ALLY_BAIT",
+          "unit": "Lucian",
+          "label_en": "Corner Bait",
+          "label_vi": "Mồi Góc"
+        }
       ],
       "zones": [
-        { "row": 7, "col": 6, "kind": "danger" },
-        { "row": 7, "col": 5, "kind": "aura" }
+        {
+          "row": 7,
+          "col": 6,
+          "kind": "danger"
+        },
+        {
+          "row": 7,
+          "col": 5,
+          "kind": "aura"
+        }
       ],
       "arrows": [
-        { "from": [3, 6], "to": [7, 6], "kind": "aoe" },
-        { "from": [6, 5], "to": [7, 6], "kind": "shred" }
+        {
+          "from": [
+            3,
+            6
+          ],
+          "to": [
+            7,
+            6
+          ],
+          "kind": "aoe"
+        },
+        {
+          "from": [
+            6,
+            5
+          ],
+          "to": [
+            7,
+            6
+          ],
+          "kind": "shred"
+        }
       ],
       "match_rules": {
-        "any_main_champions": ["Jhin", "Ahri", "Malzahar", "Mel", "Ziggs", "Senna", "Vayne", "Xayah", "Jinx", "Zeri", "Sona", "Bard", "RenataGlasc"]
+        "any_main_champions": [
+          "Jhin",
+          "Ahri",
+          "Malzahar",
+          "Mel",
+          "Ziggs",
+          "Senna",
+          "Vayne",
+          "Xayah",
+          "Jinx",
+          "Zeri",
+          "Sona",
+          "Bard",
+          "RenataGlasc"
+        ]
       },
       "counter_target_rules": {
-        "any_traits": ["Renegade"],
-        "any_units": ["Akali (K/DA)", "Akali (True Damage)", "K/DA Akali", "True Damage Akali", "Smeech", "Pyke"]
+        "any_traits": [
+          "Renegade"
+        ],
+        "any_units": [
+          "Akali (K/DA)",
+          "Akali (True Damage)",
+          "K/DA Akali",
+          "True Damage Akali",
+          "Smeech",
+          "Pyke"
+        ]
       }
     },
     {
@@ -191,27 +481,114 @@
         "avoid": "Nhồi 3–4 tướng tay dài đứng sát rạt nhau ở một góc (mồi ngon cho nấm Teemo, Rell, Taliyah quét sạch tuyến sau)."
       },
       "tokens": [
-        { "side": "enemy", "row": 0, "col": 4, "role": "ENEMY_SUP", "unit": "Janna", "label_en": "Tornado Line", "label_vi": "Cột Lốc Janna" },
-        { "side": "enemy", "row": 3, "col": 3, "role": "ENEMY_TANK", "unit": "Rell", "label_en": "AoE CC", "label_vi": "CC Diện Rộng" },
-        { "side": "ally", "row": 4, "col": 1, "role": "ALLY_TANK", "unit": "Braum", "label_en": "Off-Tank", "label_vi": "Tank Phụ" },
-        { "side": "ally", "row": 4, "col": 5, "role": "ALLY_TANK", "unit": "Yorick", "label_en": "Main Tank", "label_vi": "Tank Chính" },
-        { "side": "ally", "row": 7, "col": 0, "role": "ALLY_SUP", "unit": "Draven", "label_en": "2nd Carry", "label_vi": "Phụ Đam" },
-        { "side": "ally", "row": 7, "col": 3, "role": "ALLY_UTIL", "unit": "Bard", "label_en": "Support", "label_vi": "Hỗ Trợ" },
-        { "side": "ally", "row": 7, "col": 6, "role": "ALLY_CARRY", "unit": "Zeri", "label_en": "Main Carry", "label_vi": "Carry Chính" }
+        {
+          "side": "enemy",
+          "row": 0,
+          "col": 4,
+          "role": "ENEMY_SUP",
+          "unit": "Janna",
+          "label_en": "Tornado Line",
+          "label_vi": "Cột Lốc Janna"
+        },
+        {
+          "side": "enemy",
+          "row": 3,
+          "col": 3,
+          "role": "ENEMY_TANK",
+          "unit": "Rell",
+          "label_en": "AoE CC",
+          "label_vi": "CC Diện Rộng"
+        },
+        {
+          "side": "ally",
+          "row": 4,
+          "col": 1,
+          "role": "ALLY_TANK",
+          "unit": "Braum",
+          "label_en": "Off-Tank",
+          "label_vi": "Tank Phụ"
+        },
+        {
+          "side": "ally",
+          "row": 4,
+          "col": 5,
+          "role": "ALLY_TANK",
+          "unit": "Yorick",
+          "label_en": "Main Tank",
+          "label_vi": "Tank Chính"
+        },
+        {
+          "side": "ally",
+          "row": 7,
+          "col": 0,
+          "role": "ALLY_SUP",
+          "unit": "Draven",
+          "label_en": "2nd Carry",
+          "label_vi": "Phụ Đam"
+        },
+        {
+          "side": "ally",
+          "row": 7,
+          "col": 3,
+          "role": "ALLY_UTIL",
+          "unit": "Bard",
+          "label_en": "Support",
+          "label_vi": "Hỗ Trợ"
+        },
+        {
+          "side": "ally",
+          "row": 7,
+          "col": 6,
+          "role": "ALLY_CARRY",
+          "unit": "Zeri",
+          "label_en": "Main Carry",
+          "label_vi": "Carry Chính"
+        }
       ],
       "zones": [
-        { "row": 4, "col": 4, "kind": "danger" },
-        { "row": 6, "col": 4, "kind": "danger" },
-        { "row": 7, "col": 4, "kind": "danger" }
+        {
+          "row": 4,
+          "col": 4,
+          "kind": "danger"
+        },
+        {
+          "row": 6,
+          "col": 4,
+          "kind": "danger"
+        },
+        {
+          "row": 7,
+          "col": 4,
+          "kind": "danger"
+        }
       ],
       "arrows": [
-        { "from": [0, 4], "to": [7, 4], "kind": "aoe" }
+        {
+          "from": [
+            0,
+            4
+          ],
+          "to": [
+            7,
+            4
+          ],
+          "kind": "aoe"
+        }
       ],
       "match_rules": {
-        "any_styles": ["4-Cost Fast 8", "Fast 9"]
+        "any_styles": [
+          "4-Cost Fast 8",
+          "Fast 9"
+        ]
       },
       "counter_target_rules": {
-        "any_units": ["Janna", "Rell", "Taliyah", "Teemo", "Alistar"]
+        "any_units": [
+          "Janna",
+          "Rell",
+          "Taliyah",
+          "Teemo",
+          "Alistar"
+        ]
       }
     },
     {
@@ -244,21 +621,105 @@
         "avoid": "Đặt Carry cận chiến 3 đồ sát thương đứng chình ình giữa Hàng 1 ăn trọn 6 tia đạn và khống chế ngay khi bắt đầu."
       },
       "tokens": [
-        { "side": "enemy", "row": 0, "col": 5, "role": "ENEMY_CARRY", "unit": "Vayne", "label_en": "Enemy Carry", "label_vi": "Carry Địch" },
-        { "side": "enemy", "row": 3, "col": 4, "role": "ENEMY_TANK", "unit": "Yorick", "label_en": "Enemy Tank", "label_vi": "Tank Địch" },
-        { "side": "ally", "row": 4, "col": 4, "role": "ALLY_TANK", "unit": "Zac", "label_en": "Takes Aggro", "label_vi": "Hút Aggro Đầu" },
-        { "side": "ally", "row": 4, "col": 3, "role": "ALLY_SUP", "unit": "Renekton", "label_en": "Sunder Tank", "label_vi": "Tank Xuyên Giáp" },
-        { "side": "ally", "row": 5, "col": 5, "role": "ALLY_CARRY", "unit": "Graves", "label_en": "Row-2 Carry", "label_vi": "Carry Hàng 2" }
+        {
+          "side": "enemy",
+          "row": 0,
+          "col": 5,
+          "role": "ENEMY_CARRY",
+          "unit": "Vayne",
+          "label_en": "Enemy Carry",
+          "label_vi": "Carry Địch"
+        },
+        {
+          "side": "enemy",
+          "row": 3,
+          "col": 4,
+          "role": "ENEMY_TANK",
+          "unit": "Yorick",
+          "label_en": "Enemy Tank",
+          "label_vi": "Tank Địch"
+        },
+        {
+          "side": "ally",
+          "row": 4,
+          "col": 4,
+          "role": "ALLY_TANK",
+          "unit": "Zac",
+          "label_en": "Takes Aggro",
+          "label_vi": "Hút Aggro Đầu"
+        },
+        {
+          "side": "ally",
+          "row": 4,
+          "col": 3,
+          "role": "ALLY_SUP",
+          "unit": "Renekton",
+          "label_en": "Sunder Tank",
+          "label_vi": "Tank Xuyên Giáp"
+        },
+        {
+          "side": "ally",
+          "row": 5,
+          "col": 5,
+          "role": "ALLY_CARRY",
+          "unit": "Graves",
+          "label_en": "Row-2 Carry",
+          "label_vi": "Carry Hàng 2"
+        }
       ],
       "zones": [
-        { "row": 5, "col": 5, "kind": "aura" }
+        {
+          "row": 5,
+          "col": 5,
+          "kind": "aura"
+        }
       ],
       "arrows": [
-        { "from": [0, 5], "to": [4, 4], "kind": "aoe" },
-        { "from": [5, 5], "to": [3, 4], "via": [4, 6], "kind": "flank" }
+        {
+          "from": [
+            0,
+            5
+          ],
+          "to": [
+            4,
+            4
+          ],
+          "kind": "aoe"
+        },
+        {
+          "from": [
+            5,
+            5
+          ],
+          "to": [
+            3,
+            4
+          ],
+          "via": [
+            4,
+            6
+          ],
+          "kind": "flank"
+        }
       ],
       "match_rules": {
-        "any_main_champions": ["Graves", "Yone", "Yasuo", "Viego", "Jax", "Qiyana", "Gwen", "Kayn", "Olaf", "Elise", "Lillia", "Renekton", "Sett", "AkaliKDA", "Akali_TrueDamage"]
+        "any_main_champions": [
+          "Graves",
+          "Yone",
+          "Yasuo",
+          "Viego",
+          "Jax",
+          "Qiyana",
+          "Gwen",
+          "Kayn",
+          "Olaf",
+          "Elise",
+          "Lillia",
+          "Renekton",
+          "Sett",
+          "AkaliKDA",
+          "Akali_TrueDamage"
+        ]
       },
       "counter_target_rules": {}
     },
@@ -292,22 +753,85 @@
         "avoid": "Vô tình đặt đấu sĩ phụ, tượng Rock hoặc nhạc cụ ở Hàng 2 sát cạnh Amumu làm mất trắng Giáp/KP Emo lẫn nhiệm vụ mở Vladimir."
       },
       "tokens": [
-        { "side": "ally", "row": 0, "col": 3, "role": "ALLY_TANK", "unit": "Amumu", "label_en": "Isolated Tank", "label_vi": "Đứng Cô Lập" },
-        { "side": "ally", "row": 2, "col": 1, "role": "ALLY_SUP", "unit": "Braum", "label_en": "Row-3 Offtank", "label_vi": "Lùi Hàng 3" },
-        { "side": "ally", "row": 3, "col": 0, "role": "ALLY_SUP", "unit": "Lux", "label_en": "Support", "label_vi": "Hỗ Trợ" },
-        { "side": "ally", "row": 3, "col": 4, "role": "ALLY_UTIL", "unit": "Alune", "label_en": "2nd Carry", "label_vi": "Phụ Đam" },
-        { "side": "ally", "row": 3, "col": 6, "role": "ALLY_CARRY", "unit": "Malzahar", "label_en": "Main Carry", "label_vi": "Carry Chính" }
+        {
+          "side": "ally",
+          "row": 0,
+          "col": 3,
+          "role": "ALLY_TANK",
+          "unit": "Amumu",
+          "label_en": "Isolated Tank",
+          "label_vi": "Đứng Cô Lập"
+        },
+        {
+          "side": "ally",
+          "row": 2,
+          "col": 1,
+          "role": "ALLY_SUP",
+          "unit": "Braum",
+          "label_en": "Row-3 Offtank",
+          "label_vi": "Lùi Hàng 3"
+        },
+        {
+          "side": "ally",
+          "row": 3,
+          "col": 0,
+          "role": "ALLY_SUP",
+          "unit": "Lux",
+          "label_en": "Support",
+          "label_vi": "Hỗ Trợ"
+        },
+        {
+          "side": "ally",
+          "row": 3,
+          "col": 4,
+          "role": "ALLY_UTIL",
+          "unit": "Alune",
+          "label_en": "2nd Carry",
+          "label_vi": "Phụ Đam"
+        },
+        {
+          "side": "ally",
+          "row": 3,
+          "col": 6,
+          "role": "ALLY_CARRY",
+          "unit": "Malzahar",
+          "label_en": "Main Carry",
+          "label_vi": "Carry Chính"
+        }
       ],
       "zones": [
-        { "row": 0, "col": 3, "kind": "isolated" },
-        { "row": 0, "col": 2, "kind": "danger" },
-        { "row": 0, "col": 4, "kind": "danger" },
-        { "row": 1, "col": 2, "kind": "danger" },
-        { "row": 1, "col": 3, "kind": "danger" }
+        {
+          "row": 0,
+          "col": 3,
+          "kind": "isolated"
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "kind": "danger"
+        },
+        {
+          "row": 0,
+          "col": 4,
+          "kind": "danger"
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "kind": "danger"
+        },
+        {
+          "row": 1,
+          "col": 3,
+          "kind": "danger"
+        }
       ],
       "arrows": [],
       "match_rules": {
-        "any_units": ["Amumu", "Vladimir"],
+        "any_units": [
+          "Amumu",
+          "Vladimir"
+        ],
         "solo_frontline": true
       },
       "counter_target_rules": {}
@@ -342,21 +866,79 @@
         "avoid": "Đẩy Ahri hoặc Syndra lên Hàng 2 để bắn sâu hơn (mất trắng gấp đôi Khuếch đại sát thương đổi lấy lớp khiên không cần thiết)."
       },
       "tokens": [
-        { "side": "ally", "row": 0, "col": 3, "role": "ALLY_TANK", "unit": "Garen", "label_en": "2x Shield", "label_vi": "2× Lá Chắn" },
-        { "side": "ally", "row": 0, "col": 4, "role": "ALLY_TANK", "unit": "Leona", "label_en": "1x Shield", "label_vi": "1× Lá Chắn" },
-        { "side": "ally", "row": 1, "col": 2, "role": "ALLY_FLANK", "unit": "Viego", "label_en": "2x Shield", "label_vi": "2× Lá Chắn" },
-        { "side": "ally", "row": 3, "col": 4, "role": "ALLY_UTIL", "unit": "Lulu", "label_en": "2x Dmg Amp", "label_vi": "2× Sát Thương" },
-        { "side": "ally", "row": 3, "col": 6, "role": "ALLY_CARRY", "unit": "Ahri", "label_en": "2x Dmg Amp", "label_vi": "2× Sát Thương" }
+        {
+          "side": "ally",
+          "row": 0,
+          "col": 3,
+          "role": "ALLY_TANK",
+          "unit": "Garen",
+          "label_en": "2x Shield",
+          "label_vi": "2× Lá Chắn"
+        },
+        {
+          "side": "ally",
+          "row": 0,
+          "col": 4,
+          "role": "ALLY_TANK",
+          "unit": "Leona",
+          "label_en": "1x Shield",
+          "label_vi": "1× Lá Chắn"
+        },
+        {
+          "side": "ally",
+          "row": 1,
+          "col": 2,
+          "role": "ALLY_FLANK",
+          "unit": "Viego",
+          "label_en": "2x Shield",
+          "label_vi": "2× Lá Chắn"
+        },
+        {
+          "side": "ally",
+          "row": 3,
+          "col": 4,
+          "role": "ALLY_UTIL",
+          "unit": "Lulu",
+          "label_en": "2x Dmg Amp",
+          "label_vi": "2× Sát Thương"
+        },
+        {
+          "side": "ally",
+          "row": 3,
+          "col": 6,
+          "role": "ALLY_CARRY",
+          "unit": "Ahri",
+          "label_en": "2x Dmg Amp",
+          "label_vi": "2× Sát Thương"
+        }
       ],
       "zones": [
-        { "row": 0, "col": 3, "kind": "spotlight" },
-        { "row": 1, "col": 2, "kind": "spotlight" },
-        { "row": 3, "col": 4, "kind": "aura" },
-        { "row": 3, "col": 6, "kind": "aura" }
+        {
+          "row": 0,
+          "col": 3,
+          "kind": "spotlight"
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "kind": "spotlight"
+        },
+        {
+          "row": 3,
+          "col": 4,
+          "kind": "aura"
+        },
+        {
+          "row": 3,
+          "col": 6,
+          "kind": "aura"
+        }
       ],
       "arrows": [],
       "match_rules": {
-        "any_traits": ["Choreographer"]
+        "any_traits": [
+          "Choreographer"
+        ]
       },
       "counter_target_rules": {}
     },
@@ -368,42 +950,89 @@
       "icon_unit": "Alune",
       "board_mode": "ally_4x7",
       "en": {
-        "title": "Manager Spotlight Hex: Front-Row vs. Back-Row Decision Rule",
-        "subtitle": "Adapt dynamically to where your random Spotlight hex spawns each match",
-        "when": "Manager trait is active (Alune + Dr. Mundo) spawning a random Spotlight hex on your board.",
+        "title": "Manager Spotlight Hex: Fixed Bottom-Right Corner Rule",
+        "subtitle": "The Manager Spotlight hex ALWAYS spawns in the bottom-right corner (Row 4, Col 7) — optimize ranged carries & defend the right flank",
+        "when": "Manager trait is active (2/3/4 — Leona, Alune, Dr. Mundo), creating a FIXED Spotlight hex at the bottom-right corner (Row 4, Col 7) that grants stacking AD/AP (+8 Mana at 3, +1 Gold at 4) at combat start and every 5s.",
         "do_list": [
-          "IF SPOTLIGHT SPAWNS IN ROWS 3–4: Put your Primary Carry (Ahri, Alune, Xayah, Mel, Malzahar, Sona) directly in the Spotlight and shift your Main Tank directly in front of that column.",
-          "IF SPOTLIGHT SPAWNS IN ROWS 1–2: NEVER drag a squishy backline carry into Row 1–2! Give the Spotlight to a scaling frontliner/bruiser (Dr. Mundo, Yone, Lee Sin, Wukong, Garen).",
-          "In late-game vs. Blitz/Janna/Zephyr/Shroud snipers: use the Spotlight as BAIT with a secondary unit if opponents camp that hex!"
+          "FIXED BACK-RIGHT HEX (ROW 4, COL 7): Default the Spotlight to your primary RANGED carry (Ahri, Alune, Aphelios, Malzahar, Sona, Xayah) — they attack immediately while stacking AD/AP and periodic Mana.",
+          "NEVER DRAG MELEE CARRIES TO ROW 4: Do NOT put melee carries (Yone, Viego, Lee Sin, Wukong) on the bottom-right Spotlight — they waste precious seconds walking up and forfeit Row 1–2 shields (e.g. Choreographer).",
+          "PROTECT OR BAIT IN TOP 2–4: Anchor your main tank on the right-center frontline to shield that corner; if opponents camp the fixed bottom-right hex with Janna tornado, Evelynn, or Rakan dive, place a secondary ranged unit as BAIT on the Spotlight and slide your main carry to the left corner."
         ],
-        "avoid": "Forcing a 1-star ranged carry onto a Row-1/Row-2 Spotlight hex where it gets blown up in 3 seconds."
+        "avoid": "Placing a melee carry (like Yone) in the fixed bottom-right Row 4 Spotlight hex, or leaving your primary ranged carry sitting in that predictable corner against late-game Janna/diver snipers."
       },
       "vi": {
-        "title": "Ô Sân Khấu Manager (Spotlight): Quy Tắc Thích Ứng Ô Ngẫu Nhiên",
-        "subtitle": "Xử lý linh hoạt khi ô Spotlight rơi vào Hàng Sau vs Hàng Đầu trong từng ván",
-        "when": "Kích hoạt hệ Manager (Alune + Dr. Mundo) tạo ra 1 ô Spotlight cộng AD/AP định kỳ ở vị trí ngẫu nhiên.",
+        "title": "Ô Tiêu Điểm Quản Lý (Manager Spotlight): Quy Tắc Cố Định Góc Dưới Phải",
+        "subtitle": "Ô Spotlight của Quản Lý LUÔN cố định ở góc dưới cùng bên phải (Hàng 4, Cột 7) — tối ưu cho Carry tay dài & bảo kê cánh phải",
+        "when": "Kích hoạt hệ Quản Lý (2/3/4 — Leona, Alune, Dr. Mundo) tạo ra 1 ô Spotlight CỐ ĐỊNH ở góc dưới cùng bên phải (Hàng 4, Cột 7), cộng dồn AD/AP (+8 Mana ở mốc 3, +1 Vàng ở mốc 4) lúc đầu giao tranh và mỗi 5 giây.",
         "do_list": [
-          "NẾU SPOTLIGHT Ở HÀNG 3–4: Đặt thẳng Carry chính (Ahri, Alune, Xayah, Mel, Malzahar, Sona) vào ô Spotlight, đồng thời kéo dàn Tank che đúng trục dọc phía trước ô đó.",
-          "NẾU SPOTLIGHT Ở HÀNG 1–2: TUYỆT ĐỐI KHÔNG kéo Carry tay dài máu giấy lên ăn! Hãy nhường ô Spotlight cho Đấu sĩ / Tank có sát thương kỹ năng (Dr. Mundo, Yone, Lee Sin, Wukong, Garen).",
-          "Ở Top 2–4 cuối trận: nếu địch canh đúng ô Spotlight để đặt Lốc Janna hoặc dồn sát thương, hãy đặt tướng phụ vào nhử rồi dời Carry sang góc an toàn."
+          "Ô CỐ ĐỊNH HÀNG 4 GÓC PHẢI: Mặc định đặt Carry TAY DÀI (Ahri, Alune, Aphelios, Malzahar, Sona, Xayah) vào ô Spotlight để vừa bắn ngay lập tức, vừa ăn trọn AD/AP và Mana định kỳ.",
+          "KHÔNG KÉO CARRY CẬN CHIẾN XUỐNG HÀNG 4: Tuyệt đối không đặt tướng cận chiến (Yone, Viego, Lee Sin, Wukong) vào ô Spotlight góc dưới phải — sẽ mất thời gian chạy bộ lên và mất lá chắn 2 hàng đầu (như Biên Đạo).",
+          "BẢO KÊ HOẶC NHỬ ĐỊCH Ở TOP 2–4: Kéo Tank chính che trục cánh phải phía trước ô Spotlight; nếu đối thủ canh sẵn góc dưới phải cố định này bằng Lốc Janna / Evelynn / Rakan lao vào, hãy đặt tướng phụ tay dài vào ô Spotlight để nhử và dời Carry chính sang góc trái."
         ],
-        "avoid": "Tham chỉ số Spotlight mà đặt Carry tay dài lên Hàng 1–2 khiến bốc hơi ngay đầu giao tranh."
+        "avoid": "Đặt Carry cận chiến (như Yone) xuống ô Spotlight hàng 4 góc phải, hoặc để Carry chính đứng chết dí ở góc cố định đó khi đối thủ đang canh Lốc Janna / sát thủ."
       },
       "tokens": [
-        { "side": "ally", "row": 0, "col": 4, "role": "ALLY_TANK", "unit": "Dr. Mundo", "label_en": "If Front Hex", "label_vi": "Nếu Ô Hàng Đầu" },
-        { "side": "ally", "row": 0, "col": 2, "role": "ALLY_TANK", "unit": "Leona", "label_en": "Guard Line", "label_vi": "Che Trục Ô" },
-        { "side": "ally", "row": 3, "col": 2, "role": "ALLY_CARRY", "unit": "Alune", "label_en": "If Back Hex", "label_vi": "Nếu Ô Hàng Sau" },
-        { "side": "ally", "row": 3, "col": 5, "role": "ALLY_SUP", "unit": "Ahri", "label_en": "Safe Corner", "label_vi": "Góc An Toàn" }
+        {
+          "side": "ally",
+          "row": 0,
+          "col": 4,
+          "role": "ALLY_TANK",
+          "unit": "Dr. Mundo",
+          "label_en": "Right-Mid Tank",
+          "label_vi": "Tank Cánh Phải"
+        },
+        {
+          "side": "ally",
+          "row": 0,
+          "col": 5,
+          "role": "ALLY_TANK",
+          "unit": "Leona",
+          "label_en": "Corner Guard",
+          "label_vi": "Che Góc Phải"
+        },
+        {
+          "side": "ally",
+          "row": 3,
+          "col": 6,
+          "role": "ALLY_CARRY",
+          "unit": "Alune",
+          "label_en": "Fixed Spotlight",
+          "label_vi": "Ô Quản Lý (Cố Định)"
+        },
+        {
+          "side": "ally",
+          "row": 3,
+          "col": 0,
+          "role": "ALLY_SUP",
+          "unit": "Ahri",
+          "label_en": "Safe Swap Corner",
+          "label_vi": "Góc Né Lốc/Sát Thủ"
+        }
       ],
       "zones": [
-        { "row": 0, "col": 4, "kind": "spotlight" },
-        { "row": 3, "col": 2, "kind": "spotlight" }
+        {
+          "row": 3,
+          "col": 6,
+          "kind": "spotlight"
+        }
       ],
       "arrows": [
-        { "from": [0, 2], "to": [3, 2], "kind": "shred" }
+        {
+          "from": [
+            0,
+            5
+          ],
+          "to": [
+            3,
+            6
+          ],
+          "kind": "shred"
+        }
       ],
       "match_rules": {
-        "any_traits": ["Manager"]
+        "any_traits": [
+          "Manager"
+        ]
       },
       "counter_target_rules": {}
     },
@@ -437,23 +1066,92 @@
         "avoid": "Đặt 2–3 tướng vây sát quanh TF (bị random 50/50 người nhận buff) hoặc ghép chồng Quỷ Thư/Bùa Đỏ lãng phí slot đồ."
       },
       "tokens": [
-        { "side": "ally", "row": 0, "col": 3, "role": "ALLY_TANK", "unit": "Yorick", "label_en": "Main Tank", "label_vi": "Tank Chính" },
-        { "side": "ally", "row": 0, "col": 4, "role": "ALLY_TANK", "unit": "Zac", "label_en": "Off-Tank", "label_vi": "Tank Phụ" },
-        { "side": "ally", "row": 3, "col": 3, "role": "ALLY_SUP", "unit": "Draven", "label_en": "Keep 2 Hexes", "label_vi": "Cách ≥ 2 Ô" },
-        { "side": "ally", "row": 3, "col": 5, "role": "ALLY_CARRY", "unit": "Vayne", "label_en": "Tango Partner", "label_vi": "Bạn Nhảy (1 Ô)" },
-        { "side": "ally", "row": 3, "col": 6, "role": "ALLY_UTIL", "unit": "Twisted Fate", "label_en": "Tango Source", "label_vi": "Nguồn Tango" }
+        {
+          "side": "ally",
+          "row": 0,
+          "col": 3,
+          "role": "ALLY_TANK",
+          "unit": "Yorick",
+          "label_en": "Main Tank",
+          "label_vi": "Tank Chính"
+        },
+        {
+          "side": "ally",
+          "row": 0,
+          "col": 4,
+          "role": "ALLY_TANK",
+          "unit": "Zac",
+          "label_en": "Off-Tank",
+          "label_vi": "Tank Phụ"
+        },
+        {
+          "side": "ally",
+          "row": 3,
+          "col": 3,
+          "role": "ALLY_SUP",
+          "unit": "Draven",
+          "label_en": "Keep 2 Hexes",
+          "label_vi": "Cách ≥ 2 Ô"
+        },
+        {
+          "side": "ally",
+          "row": 3,
+          "col": 5,
+          "role": "ALLY_CARRY",
+          "unit": "Vayne",
+          "label_en": "Tango Partner",
+          "label_vi": "Bạn Nhảy (1 Ô)"
+        },
+        {
+          "side": "ally",
+          "row": 3,
+          "col": 6,
+          "role": "ALLY_UTIL",
+          "unit": "Twisted Fate",
+          "label_en": "Tango Source",
+          "label_vi": "Nguồn Tango"
+        }
       ],
       "zones": [
-        { "row": 2, "col": 5, "kind": "danger" },
-        { "row": 2, "col": 6, "kind": "danger" },
-        { "row": 3, "col": 5, "kind": "aura" },
-        { "row": 3, "col": 6, "kind": "aura" }
+        {
+          "row": 2,
+          "col": 5,
+          "kind": "danger"
+        },
+        {
+          "row": 2,
+          "col": 6,
+          "kind": "danger"
+        },
+        {
+          "row": 3,
+          "col": 5,
+          "kind": "aura"
+        },
+        {
+          "row": 3,
+          "col": 6,
+          "kind": "aura"
+        }
       ],
       "arrows": [
-        { "from": [3, 6], "to": [3, 5], "kind": "link" }
+        {
+          "from": [
+            3,
+            6
+          ],
+          "to": [
+            3,
+            5
+          ],
+          "kind": "link"
+        }
       ],
       "match_rules": {
-        "any_units": ["Twisted Fate", "TwistedFate"]
+        "any_units": [
+          "Twisted Fate",
+          "TwistedFate"
+        ]
       },
       "counter_target_rules": {}
     },
@@ -487,24 +1185,110 @@
         "avoid": "Nhét nhạc cụ sát góc tường Hàng 1/Hàng 4 (chỉ chạm 1–2 tướng) hoặc xếp thiếu tướng 5 vàng khiến không kích được nhiệm vụ Taliyah."
       },
       "tokens": [
-        { "side": "ally", "row": 0, "col": 2, "role": "ALLY_TANK", "unit": "Zac", "label_en": "4G Tank", "label_vi": "Tank (4G)" },
-        { "side": "ally", "row": 0, "col": 3, "role": "ALLY_TANK", "unit": "Renekton", "label_en": "2G Bruiser", "label_vi": "Đấu Sĩ (2G)" },
-        { "side": "ally", "row": 1, "col": 1, "role": "ALLY_TANK", "unit": "Taric", "label_en": "1G Tank", "label_vi": "Tank (1G)" },
-        { "side": "ally", "row": 1, "col": 2, "role": "ALLY_BAIT", "unit": "Maracas", "label_en": "Row-2 Hex", "label_vi": "Nhạc Cụ H2" },
-        { "side": "ally", "row": 1, "col": 3, "role": "ALLY_CARRY", "unit": "Graves", "label_en": "4G Carry", "label_vi": "Carry (4G)" },
-        { "side": "ally", "row": 2, "col": 3, "role": "ALLY_SUP", "unit": "Syndra", "label_en": "3G Caster", "label_vi": "Pháp Sư (3G)" },
-        { "side": "ally", "row": 2, "col": 4, "role": "ALLY_BAIT", "unit": "Ukelele", "label_en": "Row-3 Hex", "label_vi": "Nhạc Cụ H3" },
-        { "side": "ally", "row": 3, "col": 3, "role": "ALLY_SUP", "unit": "Zoe", "label_en": "1G Caster", "label_vi": "Pháp Sư (1G)" },
-        { "side": "ally", "row": 3, "col": 4, "role": "ALLY_CARRY", "unit": "Taliyah", "label_en": "5G / Unlock", "label_vi": "Mốc 5G / Taliyah" }
+        {
+          "side": "ally",
+          "row": 0,
+          "col": 2,
+          "role": "ALLY_TANK",
+          "unit": "Zac",
+          "label_en": "4G Tank",
+          "label_vi": "Tank (4G)"
+        },
+        {
+          "side": "ally",
+          "row": 0,
+          "col": 3,
+          "role": "ALLY_TANK",
+          "unit": "Renekton",
+          "label_en": "2G Bruiser",
+          "label_vi": "Đấu Sĩ (2G)"
+        },
+        {
+          "side": "ally",
+          "row": 1,
+          "col": 1,
+          "role": "ALLY_TANK",
+          "unit": "Taric",
+          "label_en": "1G Tank",
+          "label_vi": "Tank (1G)"
+        },
+        {
+          "side": "ally",
+          "row": 1,
+          "col": 2,
+          "role": "ALLY_BAIT",
+          "unit": "Maracas",
+          "label_en": "Row-2 Hex",
+          "label_vi": "Nhạc Cụ H2"
+        },
+        {
+          "side": "ally",
+          "row": 1,
+          "col": 3,
+          "role": "ALLY_CARRY",
+          "unit": "Graves",
+          "label_en": "4G Carry",
+          "label_vi": "Carry (4G)"
+        },
+        {
+          "side": "ally",
+          "row": 2,
+          "col": 3,
+          "role": "ALLY_SUP",
+          "unit": "Syndra",
+          "label_en": "3G Caster",
+          "label_vi": "Pháp Sư (3G)"
+        },
+        {
+          "side": "ally",
+          "row": 2,
+          "col": 4,
+          "role": "ALLY_BAIT",
+          "unit": "Ukelele",
+          "label_en": "Row-3 Hex",
+          "label_vi": "Nhạc Cụ H3"
+        },
+        {
+          "side": "ally",
+          "row": 3,
+          "col": 3,
+          "role": "ALLY_SUP",
+          "unit": "Zoe",
+          "label_en": "1G Caster",
+          "label_vi": "Pháp Sư (1G)"
+        },
+        {
+          "side": "ally",
+          "row": 3,
+          "col": 4,
+          "role": "ALLY_CARRY",
+          "unit": "Taliyah",
+          "label_en": "5G / Unlock",
+          "label_vi": "Mốc 5G / Taliyah"
+        }
       ],
       "zones": [
-        { "row": 1, "col": 2, "kind": "aura" },
-        { "row": 2, "col": 4, "kind": "aura" }
+        {
+          "row": 1,
+          "col": 2,
+          "kind": "aura"
+        },
+        {
+          "row": 2,
+          "col": 4,
+          "kind": "aura"
+        }
       ],
       "arrows": [],
       "match_rules": {
-        "any_traits": ["Beach Pop"],
-        "any_units": ["Maracas", "Ukelele", "Taliyah"]
+        "any_traits": [
+          "Beach Pop"
+        ],
+        "any_units": [
+          "Maracas",
+          "Ukelele",
+          "Taliyah"
+        ]
       },
       "counter_target_rules": {}
     },
@@ -538,23 +1322,92 @@
         "avoid": "Bỏ Gwen đứng trơ trọi một góc xa Tank (phí 10% Chống Chịu) hoặc ép Carry đứng trước mặt Janna vì nhầm tưởng lốc có buff Tốc đánh."
       },
       "tokens": [
-        { "side": "enemy", "row": 3, "col": 4, "role": "ENEMY_TANK", "unit": "Leona", "label_en": "Enemy Clump", "label_vi": "Cụm Địch" },
-        { "side": "ally", "row": 4, "col": 2, "role": "ALLY_TANK", "unit": "Shyvana", "label_en": "In Mist (10% DR)", "label_vi": "Hưởng Sương" },
-        { "side": "ally", "row": 4, "col": 3, "role": "ALLY_TANK", "unit": "Wukong", "label_en": "In Mist (10% DR)", "label_vi": "Hưởng Sương" },
-        { "side": "ally", "row": 5, "col": 2, "role": "ALLY_CARRY", "unit": "Gwen", "label_en": "Row-2 Mist", "label_vi": "Gwen (Hàng 2)" },
-        { "side": "ally", "row": 7, "col": 4, "role": "ALLY_SUP", "unit": "Janna", "label_en": "Tornado Line", "label_vi": "Phóng Lốc" }
+        {
+          "side": "enemy",
+          "row": 3,
+          "col": 4,
+          "role": "ENEMY_TANK",
+          "unit": "Leona",
+          "label_en": "Enemy Clump",
+          "label_vi": "Cụm Địch"
+        },
+        {
+          "side": "ally",
+          "row": 4,
+          "col": 2,
+          "role": "ALLY_TANK",
+          "unit": "Shyvana",
+          "label_en": "In Mist (10% DR)",
+          "label_vi": "Hưởng Sương"
+        },
+        {
+          "side": "ally",
+          "row": 4,
+          "col": 3,
+          "role": "ALLY_TANK",
+          "unit": "Wukong",
+          "label_en": "In Mist (10% DR)",
+          "label_vi": "Hưởng Sương"
+        },
+        {
+          "side": "ally",
+          "row": 5,
+          "col": 2,
+          "role": "ALLY_CARRY",
+          "unit": "Gwen",
+          "label_en": "Row-2 Mist",
+          "label_vi": "Gwen (Hàng 2)"
+        },
+        {
+          "side": "ally",
+          "row": 7,
+          "col": 4,
+          "role": "ALLY_SUP",
+          "unit": "Janna",
+          "label_en": "Tornado Line",
+          "label_vi": "Phóng Lốc"
+        }
       ],
       "zones": [
-        { "row": 4, "col": 2, "kind": "aura" },
-        { "row": 4, "col": 3, "kind": "aura" },
-        { "row": 5, "col": 2, "kind": "aura" },
-        { "row": 3, "col": 4, "kind": "danger" }
+        {
+          "row": 4,
+          "col": 2,
+          "kind": "aura"
+        },
+        {
+          "row": 4,
+          "col": 3,
+          "kind": "aura"
+        },
+        {
+          "row": 5,
+          "col": 2,
+          "kind": "aura"
+        },
+        {
+          "row": 3,
+          "col": 4,
+          "kind": "danger"
+        }
       ],
       "arrows": [
-        { "from": [7, 4], "to": [3, 4], "kind": "focus" }
+        {
+          "from": [
+            7,
+            4
+          ],
+          "to": [
+            3,
+            4
+          ],
+          "kind": "focus"
+        }
       ],
       "match_rules": {
-        "any_units": ["Gwen", "Janna"]
+        "any_units": [
+          "Gwen",
+          "Janna"
+        ]
       },
       "counter_target_rules": {}
     },
@@ -588,22 +1441,83 @@
         "avoid": "Đặt mồi góc khác cánh với Carry (không hút được sát thủ), hoặc xếp Rakan và 2 phân thân chụm dính 1 chỗ."
       },
       "tokens": [
-        { "side": "ally", "row": 0, "col": 1, "role": "ALLY_TANK", "unit": "Rakan", "label_en": "Clone (Left)", "label_vi": "Phân Thân Trái" },
-        { "side": "ally", "row": 0, "col": 3, "role": "ALLY_TANK", "unit": "Rakan", "label_en": "Main Rakan", "label_vi": "Rakan Chính" },
-        { "side": "ally", "row": 0, "col": 5, "role": "ALLY_TANK", "unit": "Rakan", "label_en": "Clone (Right)", "label_vi": "Phân Thân Phải" },
-        { "side": "ally", "row": 3, "col": 5, "role": "ALLY_CARRY", "unit": "Sona", "label_en": "Safe Carry", "label_vi": "Carry (Ô Trong)" },
-        { "side": "ally", "row": 3, "col": 6, "role": "ALLY_BAIT", "unit": "Demonvision_InfernalIdol", "label_en": "Idol Anti-Dive", "label_vi": "Tượng Mồi Góc" }
+        {
+          "side": "ally",
+          "row": 0,
+          "col": 1,
+          "role": "ALLY_TANK",
+          "unit": "Rakan",
+          "label_en": "Clone (Left)",
+          "label_vi": "Phân Thân Trái"
+        },
+        {
+          "side": "ally",
+          "row": 0,
+          "col": 3,
+          "role": "ALLY_TANK",
+          "unit": "Rakan",
+          "label_en": "Main Rakan",
+          "label_vi": "Rakan Chính"
+        },
+        {
+          "side": "ally",
+          "row": 0,
+          "col": 5,
+          "role": "ALLY_TANK",
+          "unit": "Rakan",
+          "label_en": "Clone (Right)",
+          "label_vi": "Phân Thân Phải"
+        },
+        {
+          "side": "ally",
+          "row": 3,
+          "col": 5,
+          "role": "ALLY_CARRY",
+          "unit": "Sona",
+          "label_en": "Safe Carry",
+          "label_vi": "Carry (Ô Trong)"
+        },
+        {
+          "side": "ally",
+          "row": 3,
+          "col": 6,
+          "role": "ALLY_BAIT",
+          "unit": "Demonvision_InfernalIdol",
+          "label_en": "Idol Anti-Dive",
+          "label_vi": "Tượng Mồi Góc"
+        }
       ],
       "zones": [
-        { "row": 0, "col": 1, "kind": "spotlight" },
-        { "row": 0, "col": 3, "kind": "spotlight" },
-        { "row": 0, "col": 5, "kind": "spotlight" },
-        { "row": 3, "col": 6, "kind": "danger" }
+        {
+          "row": 0,
+          "col": 1,
+          "kind": "spotlight"
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "kind": "spotlight"
+        },
+        {
+          "row": 0,
+          "col": 5,
+          "kind": "spotlight"
+        },
+        {
+          "row": 3,
+          "col": 6,
+          "kind": "danger"
+        }
       ],
       "arrows": [],
       "match_rules": {
-        "any_traits": ["Rock"],
-        "any_units": ["Rakan", "Demonvision_InfernalIdol"]
+        "any_traits": [
+          "Rock"
+        ],
+        "any_units": [
+          "Rakan",
+          "Demonvision_InfernalIdol"
+        ]
       },
       "counter_target_rules": {}
     },
@@ -637,29 +1551,150 @@
         "avoid": "Xếp dàn Tank giăng ngang kín giữa Hàng 1 (làm Qiyana kẹt sau lưng đồng đội và khiến Evelynn nhảy ra ngay giữa đám Tank địch)."
       },
       "tokens": [
-        { "side": "enemy", "row": 0, "col": 0, "role": "ENEMY_CARRY", "unit": "Jinx", "label_en": "Enemy Carry", "label_vi": "Carry Địch" },
-        { "side": "enemy", "row": 1, "col": 1, "role": "ENEMY_SUP", "unit": "Lux", "label_en": "Backline Sup", "label_vi": "Hỗ Trợ Địch" },
-        { "side": "enemy", "row": 3, "col": 2, "role": "ENEMY_TANK", "unit": "Leona", "label_en": "Nearest Target", "label_vi": "Mục Tiêu Gần" },
-        { "side": "enemy", "row": 3, "col": 5, "role": "ENEMY_TANK", "unit": "Garen", "label_en": "Split Tank", "label_vi": "Tank Bị Tách" },
-        { "side": "ally", "row": 4, "col": 0, "role": "ALLY_CARRY", "unit": "Qiyana", "label_en": "Edge Flank", "label_vi": "Qiyana Lách" },
-        { "side": "ally", "row": 4, "col": 1, "role": "ALLY_TANK", "unit": "Gragas", "label_en": "Main Tank", "label_vi": "Tank Chính" },
-        { "side": "ally", "row": 4, "col": 6, "role": "ALLY_TANK", "unit": "KSante", "label_en": "Anchor Wing", "label_vi": "Ghim Cánh" },
-        { "side": "ally", "row": 5, "col": 6, "role": "ALLY_SUP", "unit": "Kennen", "label_en": "Keep >=3 Alive", "label_vi": "Giữ ≥3 Sống" },
-        { "side": "ally", "row": 6, "col": 0, "role": "ALLY_FLANK", "unit": "Evelynn", "label_en": "R3 Teleport", "label_vi": "Evelynn Nhảy" },
-        { "side": "ally", "row": 7, "col": 0, "role": "ALLY_UTIL", "unit": "Graves", "label_en": "Follow-up", "label_vi": "Phụ Đam" }
+        {
+          "side": "enemy",
+          "row": 0,
+          "col": 0,
+          "role": "ENEMY_CARRY",
+          "unit": "Jinx",
+          "label_en": "Enemy Carry",
+          "label_vi": "Carry Địch"
+        },
+        {
+          "side": "enemy",
+          "row": 1,
+          "col": 1,
+          "role": "ENEMY_SUP",
+          "unit": "Lux",
+          "label_en": "Backline Sup",
+          "label_vi": "Hỗ Trợ Địch"
+        },
+        {
+          "side": "enemy",
+          "row": 3,
+          "col": 2,
+          "role": "ENEMY_TANK",
+          "unit": "Leona",
+          "label_en": "Nearest Target",
+          "label_vi": "Mục Tiêu Gần"
+        },
+        {
+          "side": "enemy",
+          "row": 3,
+          "col": 5,
+          "role": "ENEMY_TANK",
+          "unit": "Garen",
+          "label_en": "Split Tank",
+          "label_vi": "Tank Bị Tách"
+        },
+        {
+          "side": "ally",
+          "row": 4,
+          "col": 0,
+          "role": "ALLY_CARRY",
+          "unit": "Qiyana",
+          "label_en": "Edge Flank",
+          "label_vi": "Qiyana Lách"
+        },
+        {
+          "side": "ally",
+          "row": 4,
+          "col": 1,
+          "role": "ALLY_TANK",
+          "unit": "Gragas",
+          "label_en": "Main Tank",
+          "label_vi": "Tank Chính"
+        },
+        {
+          "side": "ally",
+          "row": 4,
+          "col": 6,
+          "role": "ALLY_TANK",
+          "unit": "KSante",
+          "label_en": "Anchor Wing",
+          "label_vi": "Ghim Cánh"
+        },
+        {
+          "side": "ally",
+          "row": 5,
+          "col": 6,
+          "role": "ALLY_SUP",
+          "unit": "Kennen",
+          "label_en": "Keep >=3 Alive",
+          "label_vi": "Giữ ≥3 Sống"
+        },
+        {
+          "side": "ally",
+          "row": 6,
+          "col": 0,
+          "role": "ALLY_FLANK",
+          "unit": "Evelynn",
+          "label_en": "R3 Teleport",
+          "label_vi": "Evelynn Nhảy"
+        },
+        {
+          "side": "ally",
+          "row": 7,
+          "col": 0,
+          "role": "ALLY_UTIL",
+          "unit": "Graves",
+          "label_en": "Follow-up",
+          "label_vi": "Phụ Đam"
+        }
       ],
       "zones": [
-        { "row": 4, "col": 0, "kind": "aura" },
-        { "row": 2, "col": 2, "kind": "spotlight" },
-        { "row": 6, "col": 0, "kind": "spotlight" }
+        {
+          "row": 4,
+          "col": 0,
+          "kind": "aura"
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "kind": "spotlight"
+        },
+        {
+          "row": 6,
+          "col": 0,
+          "kind": "spotlight"
+        }
       ],
       "arrows": [
-        { "from": [4, 0], "to": [0, 0], "via": [2, 0], "kind": "flank" },
-        { "from": [6, 0], "to": [2, 2], "kind": "focus" }
+        {
+          "from": [
+            4,
+            0
+          ],
+          "to": [
+            0,
+            0
+          ],
+          "via": [
+            2,
+            0
+          ],
+          "kind": "flank"
+        },
+        {
+          "from": [
+            6,
+            0
+          ],
+          "to": [
+            2,
+            2
+          ],
+          "kind": "focus"
+        }
       ],
       "match_rules": {
-        "any_traits": ["Renegade"],
-        "any_units": ["Qiyana", "Evelynn"]
+        "any_traits": [
+          "Renegade"
+        ],
+        "any_units": [
+          "Qiyana",
+          "Evelynn"
+        ]
       },
       "counter_target_rules": {}
     },
@@ -699,36 +1734,221 @@
         "avoid": "Để hở ô trống bên phải Qiyana khiến cô nàng đi ngang vào giữa đám tank địch thay vì vòng ra sau lưng."
       },
       "tokens": [
-        { "side": "enemy", "row": 0, "col": 0, "role": "ENEMY_CARRY", "unit": "Kayle", "label_en": "Enemy Carry", "label_vi": "Carry Địch" },
-        { "side": "enemy", "row": 0, "col": 1, "role": "ENEMY_SUP", "unit": "Senna", "label_en": "2nd Carry", "label_vi": "Carry Phụ" },
-        { "side": "enemy", "row": 0, "col": 6, "role": "ENEMY_SUP", "unit": "Lucian", "label_en": "Solo Corner", "label_vi": "Góc Lẻ" },
-        { "side": "enemy", "row": 3, "col": 1, "role": "ENEMY_TANK", "unit": "Twisted Fate", "label_en": "Focus Target", "label_vi": "Mục Tiêu Dồn" },
-        { "side": "enemy", "row": 3, "col": 2, "role": "ENEMY_TANK", "unit": "Nasus", "label_en": "Enemy Front", "label_vi": "Tank Địch" },
-        { "side": "enemy", "row": 3, "col": 3, "role": "ENEMY_TANK", "unit": "K'Sante", "label_en": "Enemy Front", "label_vi": "Tank Địch" },
-        { "side": "enemy", "row": 3, "col": 4, "role": "ENEMY_TANK", "unit": "Yorick", "label_en": "Enemy Front", "label_vi": "Tank Địch" },
-        { "side": "ally", "row": 4, "col": 0, "role": "ALLY_FLANK", "unit": "Qiyana", "label_en": "Edge Wrap", "label_vi": "Qiyana Vòng" },
-        { "side": "ally", "row": 4, "col": 1, "role": "ALLY_TANK", "unit": "Gragas", "label_en": "Block Right", "label_vi": "Chặn Phải" },
-        { "side": "ally", "row": 4, "col": 2, "role": "ALLY_FLANK", "unit": "Evelynn", "label_en": "Evelynn", "label_vi": "Evelynn" },
-        { "side": "ally", "row": 4, "col": 3, "role": "ALLY_TANK", "unit": "Kennen", "label_en": "Wall", "label_vi": "Chắn Đường" },
-        { "side": "ally", "row": 4, "col": 4, "role": "ALLY_TANK", "unit": "K'Sante", "label_en": "Main Tank", "label_vi": "Tank Chính" },
-        { "side": "ally", "row": 4, "col": 6, "role": "ALLY_TANK", "unit": "Ekko", "label_en": "Split Bait", "label_vi": "Hút Góc Phải" },
-        { "side": "ally", "row": 5, "col": 2, "role": "ALLY_CARRY", "unit": "Graves", "label_en": "2nd DPS", "label_vi": "Chủ Lực 2" },
-        { "side": "ally", "row": 7, "col": 0, "role": "ALLY_CARRY", "unit": "Seraphine", "label_en": "Back Carry", "label_vi": "Chủ Lực Sau" }
+        {
+          "side": "enemy",
+          "row": 0,
+          "col": 0,
+          "role": "ENEMY_CARRY",
+          "unit": "Kayle",
+          "label_en": "Enemy Carry",
+          "label_vi": "Carry Địch"
+        },
+        {
+          "side": "enemy",
+          "row": 0,
+          "col": 1,
+          "role": "ENEMY_SUP",
+          "unit": "Senna",
+          "label_en": "2nd Carry",
+          "label_vi": "Carry Phụ"
+        },
+        {
+          "side": "enemy",
+          "row": 0,
+          "col": 6,
+          "role": "ENEMY_SUP",
+          "unit": "Lucian",
+          "label_en": "Solo Corner",
+          "label_vi": "Góc Lẻ"
+        },
+        {
+          "side": "enemy",
+          "row": 3,
+          "col": 1,
+          "role": "ENEMY_TANK",
+          "unit": "Twisted Fate",
+          "label_en": "Focus Target",
+          "label_vi": "Mục Tiêu Dồn"
+        },
+        {
+          "side": "enemy",
+          "row": 3,
+          "col": 2,
+          "role": "ENEMY_TANK",
+          "unit": "Nasus",
+          "label_en": "Enemy Front",
+          "label_vi": "Tank Địch"
+        },
+        {
+          "side": "enemy",
+          "row": 3,
+          "col": 3,
+          "role": "ENEMY_TANK",
+          "unit": "K'Sante",
+          "label_en": "Enemy Front",
+          "label_vi": "Tank Địch"
+        },
+        {
+          "side": "enemy",
+          "row": 3,
+          "col": 4,
+          "role": "ENEMY_TANK",
+          "unit": "Yorick",
+          "label_en": "Enemy Front",
+          "label_vi": "Tank Địch"
+        },
+        {
+          "side": "ally",
+          "row": 4,
+          "col": 0,
+          "role": "ALLY_FLANK",
+          "unit": "Qiyana",
+          "label_en": "Edge Wrap",
+          "label_vi": "Qiyana Vòng"
+        },
+        {
+          "side": "ally",
+          "row": 4,
+          "col": 1,
+          "role": "ALLY_TANK",
+          "unit": "Gragas",
+          "label_en": "Block Right",
+          "label_vi": "Chặn Phải"
+        },
+        {
+          "side": "ally",
+          "row": 4,
+          "col": 2,
+          "role": "ALLY_FLANK",
+          "unit": "Evelynn",
+          "label_en": "Evelynn",
+          "label_vi": "Evelynn"
+        },
+        {
+          "side": "ally",
+          "row": 4,
+          "col": 3,
+          "role": "ALLY_TANK",
+          "unit": "Kennen",
+          "label_en": "Wall",
+          "label_vi": "Chắn Đường"
+        },
+        {
+          "side": "ally",
+          "row": 4,
+          "col": 4,
+          "role": "ALLY_TANK",
+          "unit": "K'Sante",
+          "label_en": "Main Tank",
+          "label_vi": "Tank Chính"
+        },
+        {
+          "side": "ally",
+          "row": 4,
+          "col": 6,
+          "role": "ALLY_TANK",
+          "unit": "Ekko",
+          "label_en": "Split Bait",
+          "label_vi": "Hút Góc Phải"
+        },
+        {
+          "side": "ally",
+          "row": 5,
+          "col": 2,
+          "role": "ALLY_CARRY",
+          "unit": "Graves",
+          "label_en": "2nd DPS",
+          "label_vi": "Chủ Lực 2"
+        },
+        {
+          "side": "ally",
+          "row": 7,
+          "col": 0,
+          "role": "ALLY_CARRY",
+          "unit": "Seraphine",
+          "label_en": "Back Carry",
+          "label_vi": "Chủ Lực Sau"
+        }
       ],
       "zones": [
-        { "row": 3, "col": 0, "kind": "aura" },
-        { "row": 2, "col": 1, "kind": "spotlight" },
-        { "row": 3, "col": 1, "kind": "danger" }
+        {
+          "row": 3,
+          "col": 0,
+          "kind": "aura"
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "kind": "spotlight"
+        },
+        {
+          "row": 3,
+          "col": 1,
+          "kind": "danger"
+        }
       ],
       "arrows": [
-        { "from": [4, 0], "to": [0, 0], "via": [3, 0], "kind": "flank" },
-        { "from": [4, 2], "to": [2, 1], "via": [3, 0], "kind": "flank" },
-        { "from": [5, 2], "to": [3, 1], "kind": "focus" },
-        { "from": [7, 0], "to": [3, 1], "kind": "focus" }
+        {
+          "from": [
+            4,
+            0
+          ],
+          "to": [
+            0,
+            0
+          ],
+          "via": [
+            3,
+            0
+          ],
+          "kind": "flank"
+        },
+        {
+          "from": [
+            4,
+            2
+          ],
+          "to": [
+            2,
+            1
+          ],
+          "via": [
+            3,
+            0
+          ],
+          "kind": "flank"
+        },
+        {
+          "from": [
+            5,
+            2
+          ],
+          "to": [
+            3,
+            1
+          ],
+          "kind": "focus"
+        },
+        {
+          "from": [
+            7,
+            0
+          ],
+          "to": [
+            3,
+            1
+          ],
+          "kind": "focus"
+        }
       ],
       "match_rules": {
-        "any_traits": ["Renegade"],
-        "any_units": ["Qiyana", "Graves"]
+        "any_traits": [
+          "Renegade"
+        ],
+        "any_units": [
+          "Qiyana",
+          "Graves"
+        ]
       },
       "counter_target_rules": {}
     }

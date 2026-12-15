@@ -151,16 +151,16 @@ Trong **TFT Mùa 19: Prismatic Tour**, hệ thống Tộc/Hệ được chia th�
 | 2 | **Bodyguard** | `2 / 4 / 6` | `Chảo + Giáp Lưới` | Khi còn ít nhất 1 Bodyguard sống sót, cả đội nhận Giáp & Kháng Phép; Bodyguard nhận nhiều hơn. *(Kennen, Lillia, Jax, Nasus, K'Sante, Tibbers, Leona)* |
 | 3 | **Choreographer** | `2 / 3 / 4 / 5` | *Không ghép được* | Đồng minh bắt đầu ở 2 hàng đầu nhận Lá Chắn; đồng minh ở 2 hàng sau nhận Khuếch đại Sát thương. Choreographer nhận gấp đôi. *(Lulu, Renata Glasc, Syndra, Viego, Ahri, Garen, Nidalee, Rakan)* |
 | 4 | **Collab** | `3 / 5` | *Không ghép được* | **Xoay tua ngẫu nhiên mỗi trận:** Một nhóm tướng ngẫu nhiên trong trận được gắn thêm tag *Collab*, tạo hiệu ứng *Inspired* liên kết chéo và là chìa khóa mở khóa **Sona 7 vàng** ở Cấp 10. |
-| 5 | **Encore** | `2 / 4` | *Không ghép được* | Kích hoạt lần tung chiêu thứ hai hoặc hiệu ứng cộng hưởng sau khi đạt ngưỡng điều kiện trong giao tranh. *(Neeko, Ezreal, Lucian, Jhin, Yuumi, Aphelios, Taliyah)* |
+| 5 | **Encore** | `2 / 4` | *Không ghép được* | Kích hoạt lần tung chiêu thứ hai hoặc hiệu ứng cộng hưởng sau khi đạt ngưỡng điều kiện trong giao tranh. *(Neeko, Ezreal, Lucian, Jhin, Yuumi, Taliyah)* |
 | 6 | **Frontman** | `2 / 4 / 6` | `Chảo + Đai Khổng Lồ` | Cường hóa mạnh vị trí đứng mũi chịu sào / chủ lực tuyến đầu và hỗ trợ dàn sau. *(Elise, Kobuko, Sett, Illaoi, Renekton, Galio, Swain, Shyvana, Thresh, Nunu)* |
-| 7 | **Hitmaker** | `2 / 4` | `Chảo + Kiếm B.F.` | Theo dõi bảng xếp hạng sát thương/hạ gục, cộng dồn chỉ số chiến đấu lớn khi tham gia hạ gục. *(Lucian, Senna, Jinx, Wukong, Xayah, Miss Fortune)* |
+| 7 | **Hitmaker** | `2 / 4` | `Chảo + Kiếm B.F.` | Theo dõi bảng xếp hạng sát thương/hạ gục, cộng dồn chỉ số chiến đấu lớn khi tham gia hạ gục. *(Lucian, Senna, Tristana, Jinx, Xayah, Miss Fortune)* |
 | 8 | **Juggernaut** | `2 / 4 / 6` | *Không ghép được* | Giảm sát thương nhận vào, lượng giảm sát thương tăng mạnh khi Máu hiện tại xuống thấp. *(Olaf, Taric, Annie, Gragas, Braum, Ekko, Yorick, Zac, Vi)* |
-| 9 | **Manager** | `2 / 3 / 4` | *Không ghép được* | Quản lý vận hành sân khấu, tăng hiệu quả kinh tế, lợi tức hoặc hỗ trợ trang bị/buff cho đội hình. *(Alune, Dr. Mundo)* |
+| 9 | **Manager** | `2 / 3 / 4` | *Không ghép được* | Tạo 1 ô Tiêu Điểm (`Spotlight`) **cố định ở góc dưới cùng bên phải (Hàng 4, Cột 7)**. Đồng minh đứng trên ô đó nhận thưởng lúc bắt đầu giao tranh và mỗi 5 giây: `(2)` +6% AD/AP, `(3)` +8 Mana, `(4)` rơi 1 Vàng. *(Leona, Alune, Dr. Mundo)* |
 | 10 | **Prodigy** | `2 / 3 / 4 / 5` | `Chảo + Nước Mắt` | Tăng tốc độ hồi Năng lượng (Mana Regen) cực mạnh — ở mốc 5 Prodigy, tướng gần như đầy cây năng lượng chỉ sau vài giây đầu trận. *(Neeko, Ekko, Alune, Janna)* |
 | 11 | **Renegade** | `2 / 3 / 4 / 5` | `Chảo + Găng Đấu Tập` | Các sát thủ độc hành gây thêm sát thương, tăng vọt khi đồng minh ngã xuống. *(Qiyana, Samira, Evelynn, Aurora, Graves, Pyke)* |
 | 12 | **Slayer** | `2 / 4 / 6` | `Chảo + Áo Choàng Bạc` | Nhận Hút Máu Toàn Phần (Omnivamp) và gây thêm sát thương lớn lên mục tiêu thấp máu. *(Katarina, Kayn, Camille, Briar, Viego, Yasuo, Yone, Smeech)* |
-| 13 | **Swiftstriker** | `2 / 3 / 4 / 5` | `Chảo + Cung Gỗ` | Đòn đánh thường cộng dồn Tốc Độ Đánh xuyên suốt giao tranh. *(Varus, Yunara, Ziggs, Ashe, Jax, Seraphine, Bard, Kayle, Locke, Zeri)* |
-| 14 | **Trickshot** | `2 / 3 / 4` | *Không ghép được* | Đòn đánh và kỹ năng đạn đạo nảy sang các mục tiêu phụ gây sát thương lan. *(Gnar, Samira, Tristana, Draven, Kai'Sa, Vayne, Twisted Fate)* |
+| 13 | **Swiftstriker** | `2 / 3 / 4 / 5` | `Chảo + Cung Gỗ` | Đòn đánh thường cộng dồn Tốc Độ Đánh xuyên suốt giao tranh. *(Varus, Yunara, Ziggs, Ashe, Jax, Bard, Kayle, Locke, Zeri)* |
+| 14 | **Trickshot** | `2 / 3 / 4` | *Không ghép được* | Đòn đánh và kỹ năng đạn đạo nảy sang các mục tiêu phụ gây sát thương lan. *(Gnar, Samira, Draven, Kai'Sa, Vayne, Twisted Fate)* |
 
 ---
 

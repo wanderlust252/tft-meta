@@ -663,7 +663,7 @@ class TFTSet19Engine:
             }
 
             trait_or_unit_anchors = [
-                ("xayah", lambda: "Xayah" in other_names or "gu feng" in other_traits, "Cần triển khai Xayah trên sân gây sát thương"),
+                ("xayah", lambda: "Xayah" in other_names or "gu feng" in other_traits, "Cần triển khai Xayah trên sân"),
                 ("ziggs", lambda: "Ziggs" in other_names or "hyperpop" in other_traits, "Cần Ziggs 2* cầm đồ"),
                 ("annie", lambda: "Annie" in other_names or "ionic spark" in other_traits, "Cần Annie 2* cầm đồ (có thể bỏ Annie ở late sau khi đã mở)"),
                 ("malzahar", lambda: "Malzahar" in other_names, "Cần thu thập đủ 5 Nhạc cụ Thần bí của Malzahar"),

@@ -203,7 +203,10 @@
           5,
           7
         ],
-        "emblem_recipe": null,
+        "emblem_recipe": [
+          "Spatula",
+          "B.F. Sword"
+        ],
         "mechanic": "Grants AD/AP and executes low-HP enemies, replacing them with allied ghouls."
       },
       {
@@ -223,7 +226,10 @@
           5,
           7
         ],
-        "emblem_recipe": null,
+        "emblem_recipe": [
+          "Spatula",
+          "Sparring Gloves"
+        ],
         "mechanic": "Summons the Infernal Idol that scales with Rock champions (verified Live 19.1)."
       },
       {
@@ -534,8 +540,7 @@
       "champion": "Seraphine",
       "cost": 2,
       "traits": [
-        "Indie",
-        "Swiftstriker"
+        "Indie"
       ],
       "min_level": 1,
       "condition": "Reroll your shop 4 times before the Stage 2 Carousel."
@@ -545,7 +550,7 @@
       "cost": 2,
       "traits": [
         "Hyperpop",
-        "Trickshot"
+        "Hitmaker"
       ],
       "min_level": 1,
       "condition": "Get 5 kills while Hyperpop is active."
@@ -574,8 +579,7 @@
       "champion": "Alistar",
       "cost": 4,
       "traits": [
-        "Country",
-        "Bodyguard"
+        "Country"
       ],
       "min_level": 7,
       "condition": "Equip a Chain Vest on a Caster or Marksman role champion at Level 7+."
@@ -585,8 +589,8 @@
       "cost": 4,
       "traits": [
         "Heartsteel",
-        "Prodigy",
-        "Manager"
+        "Manager",
+        "Prodigy"
       ],
       "min_level": 7,
       "condition": "Field 4 unique Heartsteel or Prodigy champions at Level 7+."
@@ -635,8 +639,7 @@
       "champion": "Wukong",
       "cost": 4,
       "traits": [
-        "Gu Feng",
-        "Hitmaker"
+        "Gu Feng"
       ],
       "min_level": 1,
       "condition": "Have your allies deal 25,000 total damage while fielding Xayah."
@@ -659,14 +662,13 @@
         "Juggernaut"
       ],
       "min_level": 7,
-      "condition": "Reach a combined total of 5 unique star levels among your Beach Pop or Juggernaut champions at Level 7+."
+      "condition": "Field 5 unique Beach Pop or Juggernaut champions at Level 7+."
     },
     {
       "champion": "Akali (K/DA)",
       "cost": 5,
       "traits": [
-        "K/DA",
-        "Choreographer"
+        "K/DA"
       ],
       "min_level": 1,
       "condition": "Reach 12 total star levels of K/DA units without True Damage Akali unlocked."
@@ -685,8 +687,7 @@
       "champion": "Aphelios",
       "cost": 5,
       "traits": [
-        "Heartsteel",
-        "Encore"
+        "Heartsteel"
       ],
       "min_level": 1,
       "condition": "Field a 2-star Alune or a 2-star Yone."
@@ -725,8 +726,7 @@
       "champion": "Mordekaiser",
       "cost": 5,
       "traits": [
-        "Pentakill",
-        "Juggernaut"
+        "Pentakill"
       ],
       "min_level": 1,
       "condition": "Reach 9 unique star levels of Pentakill champions."

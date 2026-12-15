@@ -17,26 +17,26 @@ Tài liệu này tổng hợp đầy đủ **94 tướng** của **TFT Mùa 19: 
 | 2 | **Ashe** | 2G | Beach Pop / Swiftstriker | Không | Triển khai 1 tướng **Beach Pop** cầm **2 trang bị**. | Dùng Taric hoặc Zoe cầm 2 đồ ở đầu Stage 2 để mở khóa Ashe sớm. |
 | 3 | **Lulu** | 2G | Hyperpop / Choreographer | Không | Tướng **Hyperpop** tung chiêu tổng cộng **10 lần** khi đang kích hoạt tộc Hyperpop. | Kết hợp Ziggs + Kobuko cầm đồ năng lượng, mở khóa tự nhiên sau 1-2 round ở Stage 2. |
 | 4 | **Samira** | 2G | Classical / Renegade / Trickshot | Không | Trang bị **2 đồ** lên một tướng thuộc tộc/hệ **Classical, Renegade hoặc Trickshot**. | Lắp 2 đồ lên Katarina, Gnar hoặc Qiyana đầu trận là mở khóa ngay. |
-| 5 | **Seraphine** | 2G | Indie / Swiftstriker | Không | **Reroll cửa hàng 4 lần** trước vòng Đi Chợ Stage 2 (Stage 2-4 Carousel). | Chỉ roll 4 lần ở Stage 2-1/2-3 khi xác định đánh Reroll Hyperpop/Swiftstriker. |
-| 6 | **Tristana** | 2G | Hyperpop / Trickshot | Không | Đạt **5 mạng hạ gục** trong khi đang kích hoạt tộc **Hyperpop**. | Tự động hoàn thành trong Stage 2 khi đánh khung Ziggs + Kobuko + Lulu. |
+| 5 | **Seraphine** | 2G | Indie | Không | **Reroll cửa hàng 4 lần** trước vòng Đi Chợ Stage 2 (Stage 2-4 Carousel). | Chỉ roll 4 lần ở Stage 2-1/2-3 khi xác định đánh Reroll hoặc muốn mở sớm Seraphine. |
+| 6 | **Tristana** | 2G | Hyperpop / Hitmaker | Không | Đạt **5 mạng hạ gục** trong khi đang kích hoạt tộc **Hyperpop**. | Tự động hoàn thành trong Stage 2 khi đánh khung Ziggs + Kobuko + Lulu. |
 | 7 | **Evelynn** | 3G | K/DA / Renegade | Không | Triển khai **3 tướng khác nhau** thuộc tộc **K/DA** hoặc hệ **Renegade**. | Rất dễ mở ở Stage 2 bằng Lillia + Neeko + Gragas (hoặc Qiyana). |
 | 8 | **Tibbers** | 3G | Ionic Spark / Bodyguard | Không | Triển khai **Annie 2-sao** cầm ít nhất **1 trang bị**. | Mảnh ghép chống chịu cực mạnh cho cả khung Ionic Spark lẫn Arcanist/Bodyguard. |
-| 9 | **Alistar** | 4G | Country / Bodyguard | **Cấp 7** | Ở Cấp 7+, lắp **Giáp Lưới (Chain Vest)** (hoặc đồ từ Giáp Lưới) lên 1 tướng đánh xa (**Caster / Marksman**). | Có thể tận dụng Nam Châm Hoàng Kim hoặc lắp tạm Giáp Lưới lên tướng dự bị rồi bán để mở Alistar nếu cần kích hệ. |
+| 9 | **Alistar** | 4G | Country | **Cấp 7** | Ở Cấp 7+, lắp **Giáp Lưới (Chain Vest)** (hoặc đồ từ Giáp Lưới) lên 1 tướng đánh xa (**Caster / Marksman**). | Có thể tận dụng Nam Châm Hoàng Kim hoặc lắp tạm Giáp Lưới lên tướng dự bị rồi bán để mở Alistar nếu cần kích hệ. |
 | 10 | **Alune** | 4G | Heartsteel / Prodigy / Manager | **Cấp 7** | Ở Cấp 7+, triển khai **4 tướng khác nhau** thuộc **Heartsteel** hoặc **Prodigy**. | Bắt buộc phải mở sớm ở 4-1 nếu chơi bài *Prodigy* hoặc *Heartsteel Aphelios* (vì cần Alune 2-sao để mở Aphelios). |
 | 11 | **Jinx** | 4G | Ionic Spark / Hitmaker | **Cấp 7** | Ở Cấp 7+, lắp **3 trang bị** lên một tướng **Ionic Spark** hoặc **Hitmaker**. | Cầm 3 đồ AD trên Varus/Senna/Briar từ đầu trận, vừa lên Cấp 7 qua 1 round là Jinx xuất hiện ngay shop sau. |
 | 12 | **Kayle** | 4G | Pentakill / Swiftstriker | **Cấp 7** | Ở Cấp 7+, triển khai **4 tướng khác nhau** thuộc **Pentakill** hoặc **Swiftstriker**. | Trọng tâm của đội hình Pentakill hoặc Swiftstriker ở Stage 4. |
-| 13 | **Thresh** | 4G | Classical / Frontman | Không | Kẻ địch bị rơi vào trạng thái **Mê Hoặc (Captivated)** của tộc Classical tổng cộng **~275–300 giây**. | Cần kẹp 2/4 Classical từ Stage 2 để tích thời gian Captivated kịp mở Thresh ở đầu Stage 4. |
+| 13 | **Thresh** | 4G | Classical / Frontman | Không | Kẻ địch bị rơi vào trạng thái **Mê Hoặc (Captivated)** của tộc Classical tổng cộng **275 giây**. | Cần kẹp 2/4 Classical từ Stage 2 để tích thời gian Captivated kịp mở Thresh ở đầu Stage 4. |
 | 14 | **Vayne** | 4G | Rock / Trickshot | **Cấp 7** | Ở Cấp 7+, đạt tổng cộng **5 cấp sao duy nhất** của các tướng **Rock** hoặc **Trickshot**. | Ví dụ: hai tướng 2-sao + một tướng 1-sao (= 5 sao) thuộc Rock/Trickshot ở Cấp 7. |
-| 15 | **Wukong** | 4G | Gu Feng / Hitmaker | Không | Đồng minh gây tổng cộng **25.000 sát thương** trong khi có **Xayah** trên bàn đấu. | Ngay khi bắt được Xayah (4 vàng mở sẵn), cho vào sân để vừa tích sát thương mở Wukong vừa làm bàn đạp cho Gu Feng. |
+| 15 | **Wukong** | 4G | Gu Feng | Không | Đồng minh gây tổng cộng **25.000 sát thương** trong khi có **Xayah** trên bàn đấu. | Ngay khi bắt được Xayah (4 vàng mở sẵn), cho vào sân để vừa tích sát thương mở Wukong vừa làm bàn đạp cho Gu Feng. |
 | 16 | **Yasuo** | 4G | True Damage / Slayer | **Cấp 7** | Ở Cấp 7+, đạt tổng cộng **6 cấp sao duy nhất** của các tướng **True Damage** hoặc **Slayer** trên sân. | Ví dụ: ba tướng 2-sao hoặc hai tướng 2-sao + hai tướng 1-sao (= 6 sao) thuộc True Damage/Slayer ở Cấp 7. |
-| 17 | **Zac** | 4G | Beach Pop / Juggernaut | **Cấp 7** | Ở Cấp 7+, đạt tổng cộng **5 cấp sao duy nhất** của các tướng **Beach Pop** hoặc **Juggernaut**. | Dàn chắn chủ lực của bài Beach Pop và điều kiện cần để mở khóa Taliyah 5 vàng. |
-| 18 | **Akali (K/DA)** | 5G | K/DA / Choreographer | Không | Đạt tổng cộng **12 cấp sao** của các tướng **K/DA** trên sân *(Độc quyền: Không thể mở khóa nếu đã mở Akali True Damage)*. | Với bài K/DA Reroll (Lillia/Neeko/Gragas 3-sao), bạn sẽ chạm mốc 12 sao K/DA rất sớm từ cuối Stage 3 hoặc Stage 4! |
+| 17 | **Zac** | 4G | Beach Pop / Juggernaut | **Cấp 7** | Ở Cấp 7+, triển khai **5 tướng khác nhau** thuộc tộc **Beach Pop** hoặc hệ **Juggernaut**. | Dàn chắn chủ lực của bài Beach Pop và điều kiện cần để mở khóa Taliyah 5 vàng. |
+| 18 | **Akali (K/DA)** | 5G | K/DA | Không | Đạt tổng cộng **12 cấp sao** của các tướng **K/DA** trên sân *(Độc quyền: Không thể mở khóa nếu đã mở Akali True Damage)*. | Với bài K/DA Reroll (Lillia/Neeko/Gragas 3-sao), bạn sẽ chạm mốc 12 sao K/DA rất sớm từ cuối Stage 3 hoặc Stage 4! |
 | 19 | **Akali (True Damage)** | 5G | True Damage / Freestyle | Không | Kiếm được **320 True Damage Bling** *(Độc quyền: Không thể mở khóa nếu đã mở Akali K/DA)*. | Chọn đúng mặt đĩa A-Side (khi đang chuỗi thắng) hoặc B-Side (khi đang chuỗi thua) để tích 320 Bling nhanh nhất. |
-| 20 | **Aphelios** | 5G | Heartsteel / Encore | Không | Triển khai **Alune 2-sao** HOẶC **Yone 2-sao** trên bàn đấu. | Vì Yone (4G) mở sẵn từ đầu, bạn có thể lên Yone 2-sao để mở Aphelios ngay cả khi chưa mở khóa Alune. |
+| 20 | **Aphelios** | 5G | Heartsteel | Không | Triển khai **Alune 2-sao** HOẶC **Yone 2-sao** trên bàn đấu. | Vì Yone (4G) mở sẵn từ đầu, bạn có thể lên Yone 2-sao để mở Aphelios ngay cả khi chưa mở khóa Alune. |
 | 21 | **Gwen** | 5G | Ionic Spark / Melodic Heart | Không | Có Fan của tộc **Ionic Spark** cổ vũ (Cheer) đủ **250 lần**. | Chơi dọc mốc 5/7 Ionic Spark từ sớm để tích đủ 250 lượt Cheer trước Stage 5. |
-| 22 | **Janna** | 5G | Windblessed / Gu Feng / Prodigy | Không | Kiếm được **20–25 vàng tiền lãi (interest)** trong khi đang có **Xayah** trên sân. | Giữ mốc 50 vàng (5 vàng lãi/round) với Xayah trên sân trong 4-5 round sẽ mở khóa được Janna. |
+| 22 | **Janna** | 5G | Windblessed / Gu Feng / Prodigy | Không | Kiếm được **25 vàng tiền lãi (interest)** trong khi đang có **Xayah** trên sân. | Giữ mốc 50 vàng (5 vàng lãi/round) với Xayah trên sân trong 5 round sẽ mở khóa được Janna. |
 | 23 | **Lee Sin** | 5G | Gu Feng | Không | Gây tổng cộng **40 sát thương lên Linh thú địch** trong khi đang có **Xayah** trên sân. | Phù hợp khi đang win-streak mạnh ở Stage 4 với Xayah chủ lực (khoảng 3-4 trận thắng đậm). |
-| 24 | **Mordekaiser** | 5G | Pentakill / Juggernaut | Không | Đạt tổng cộng **9 cấp sao duy nhất** của các tướng **Pentakill** trên bàn đấu. | Ví dụ: bốn tướng 2-sao + một tướng 1-sao (= 9 sao) thuộc Pentakill. |
+| 24 | **Mordekaiser** | 5G | Pentakill | Không | Đạt tổng cộng **9 cấp sao duy nhất** của các tướng **Pentakill** trên bàn đấu. | Ví dụ: bốn tướng 2-sao + một tướng 1-sao (= 9 sao) thuộc Pentakill. |
 | 25 | **Pyke** | 5G | Rock / Renegade | **Cấp 7** | Ở Cấp 7+, kết thúc một vòng giao tranh với **tối thiểu 85 vàng** trong ngân quỹ. | Mẹo cực hay với lõi kinh tế (Hedge Fund / Level Up / Rich Get Richer): Tích lên 85 vàng qua 1 round để lấy Pyke 5G ngay ở Cấp 7 rồi mới xả tiền! |
 | 26 | **Taliyah** | 5G | Beach Pop / Encore | Không | Bắt đầu giao tranh với đủ các tướng thuộc mỗi bậc giá (**1, 2, 3, 4, 5 vàng**) đứng trên các ô **Beach Pop**. | Đặt đủ 5 mốc giá (vd: Taric/Zoe 1G + Ashe/Renekton 2G + Syndra 3G + Graves/Zac 4G + 1 tướng 5G bất kỳ) vào các ô nhạc cụ Beach Pop (ưu tiên làm ở vòng PvE). |
 | 27 | **Teemo** | 5G | Hyperpop / Hype Man | Không | Thu thập đủ **900 điểm Hyperpop Hype**. | Capstone tự nhiên của đội hình *Hype Train (Hyperpop Reroll)* ở Stage 4–5. |
@@ -84,8 +84,8 @@ Tài liệu này tổng hợp đầy đủ **94 tướng** của **TFT Mùa 19: 
 14. **Renata Glasc** — Classical / Choreographer
 15. **Renekton** — Beach Pop / Frontman
 16. **Samira** *(🔒 Unlock)* — Classical / Renegade / Trickshot
-17. **Seraphine** *(🔒 Unlock)* — Indie / Swiftstriker
-18. **Tristana** *(🔒 Unlock)* — Hyperpop / Trickshot
+17. **Seraphine** *(🔒 Unlock)* — Indie
+18. **Tristana** *(🔒 Unlock)* — Hyperpop / Hitmaker
 
 ### 3. Tướng 3 Vàng (16 Tướng: 14 Mở sẵn + 2 Khóa)
 1. **Amumu** — Emo / Bodyguard
@@ -107,7 +107,7 @@ Tài liệu này tổng hợp đầy đủ **94 tướng** của **TFT Mùa 19: 
 
 ### 4. Tướng 4 Vàng (22 Tướng: 13 Mở sẵn + 9 Khóa)
 1. **Ahri** — K/DA / Choreographer
-2. **Alistar** *(🔒 Unlock)* — Country / Bodyguard
+2. **Alistar** *(🔒 Unlock)* — Country
 3. **Alune** *(🔒 Unlock)* — Heartsteel / Prodigy / Manager
 4. **Aurora** — Ionic Spark / Renegade
 5. **Garen** — Synthwave / Choreographer
@@ -121,7 +121,7 @@ Tài liệu này tổng hợp đầy đủ **94 tướng** của **TFT Mùa 19: 
 13. **Shyvana** — Ionic Spark / Frontman
 14. **Thresh** *(🔒 Unlock)* — Classical / Frontman
 15. **Vayne** *(🔒 Unlock)* — Rock / Trickshot
-16. **Wukong** *(🔒 Unlock)* — Gu Feng / Hitmaker
+16. **Wukong** *(🔒 Unlock)* — Gu Feng
 17. **Xayah** — Gu Feng / Hitmaker
 18. **Yasuo** *(🔒 Unlock)* — True Damage / Slayer
 19. **Yone** — Heartsteel / Slayer
@@ -141,13 +141,13 @@ Tài liệu này tổng hợp đầy đủ **94 tướng** của **TFT Mùa 19: 
 8. **Zeri** — Goth / Swiftstriker *(Attack Caster)*
 
 #### Nhóm 11 Tướng 5 Vàng Mở khóa (Unlockable 5-Costs):
-9. **Akali (K/DA)** *(🔒 Unlock)* — K/DA / Choreographer
+9. **Akali (K/DA)** *(🔒 Unlock)* — K/DA
 10. **Akali (True Damage)** *(🔒 Unlock)* — True Damage / Freestyle
-11. **Aphelios** *(🔒 Unlock)* — Heartsteel / Encore
+11. **Aphelios** *(🔒 Unlock)* — Heartsteel
 12. **Gwen** *(🔒 Unlock)* — Ionic Spark / Melodic Heart
 13. **Janna** *(🔒 Unlock)* — Windblessed / Gu Feng / Prodigy
 14. **Lee Sin** *(🔒 Unlock)* — Gu Feng
-15. **Mordekaiser** *(🔒 Unlock)* — Pentakill / Juggernaut
+15. **Mordekaiser** *(🔒 Unlock)* — Pentakill
 16. **Pyke** *(🔒 Unlock)* — Rock / Renegade
 17. **Taliyah** *(🔒 Unlock)* — Beach Pop / Encore
 18. **Teemo** *(🔒 Unlock)* — Hyperpop / Hype Man

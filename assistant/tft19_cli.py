@@ -328,6 +328,49 @@ def cmd_audit(engine: TFTSet19Engine) -> None:
         if len(engine.encounters) < live_enc_count:
             issues.append(f"data/encounters.json mới có {len(engine.encounters)}/{live_enc_count} Kỳ Ngộ chính thức.")
 
+        # Cross-check set19_schema.json unlock_quests traits & emblem recipes against live_catalog.json
+        cat_cmap = {}
+        for c in champs_cat:
+            cat_cmap[c["name"]] = c
+            if c["name"] == "K/DA Akali":
+                cat_cmap["Akali (K/DA)"] = c
+            elif c["name"] == "True Damage Akali":
+                cat_cmap["Akali (True Damage)"] = c
+        for uq in engine.schema.get("unlock_quests", []):
+            lc = cat_cmap.get(uq.get("champion"))
+            if lc and set(uq.get("traits", [])) != set(lc.get("trait_names", [])):
+                issues.append(
+                    f"set19_schema.json lệch tộc/hệ unlock '{uq.get('champion')}': "
+                    f"schema={uq.get('traits')} vs live_catalog={lc.get('trait_names')}"
+                )
+        comp_id_map = {
+            "DA_Component_Spatula": "Spatula",
+            "DA_Component_FryingPan": "Frying Pan",
+            "DA_Component_BFSword": "B.F. Sword",
+            "DA_Component_RecurveBow": "Recurve Bow",
+            "DA_Component_NeedlesslyLargeRod": "Needlessly Large Rod",
+            "DA_Component_TearOfTheGoddess": "Tear of the Goddess",
+            "DA_Component_ChainVest": "Chain Vest",
+            "DA_Component_NegatronCloak": "Negatron Cloak",
+            "DA_Component_GiantsBelt": "Giant's Belt",
+            "DA_Component_SparringGloves": "Sparring Gloves",
+        }
+        live_emblems = {}
+        for it in live_cat.get("items", []):
+            if it.get("category") == "emblem" or "Emblem" in it.get("name", ""):
+                tkey = it["name"].replace(" Emblem", "").lower()
+                rec = sorted(comp_id_map.get(x, x) for x in (it.get("composition") or []))
+                live_emblems[tkey] = rec if rec else None
+        for grp in ("bands", "classes"):
+            for tr in (engine.schema.get("traits") or {}).get(grp, []):
+                tname = tr.get("name", "")
+                s_rec = sorted(tr["emblem_recipe"]) if tr.get("emblem_recipe") else None
+                c_rec = live_emblems.get(tname.lower())
+                if s_rec != c_rec:
+                    issues.append(
+                        f"set19_schema.json lệch công thức Ấn '{tname}': schema={s_rec} vs live_catalog={c_rec}"
+                    )
+
         # Verify live_mechanics.json coverage
         if not LIVE_MECHANICS_PATH.exists():
             issues.append("Chưa có data/live_mechanics.json — hãy chạy `python3 assistant/tft19_cli.py sync`.")
