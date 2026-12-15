@@ -2,36 +2,56 @@
 
 const PATCH_ASSETS = {
   units: {
+    Elise: { name: "Elise", cost: 1, icon: "/assets/champions/da_elise19.png" },
     Varus: { name: "Varus", cost: 1, icon: "/assets/champions/da_varus19.png" },
     Lillia: { name: "Lillia", cost: 1, icon: "/assets/champions/da_lillia19.png" },
     Neeko: { name: "Neeko", cost: 1, icon: "/assets/champions/da_neeko19.png" },
+    Ziggs: { name: "Ziggs", cost: 1, icon: "/assets/champions/da_ziggs19.png" },
     Camille: { name: "Camille", cost: 2, icon: "/assets/champions/da_camille19.png" },
+    Jax: { name: "Jax", cost: 2, icon: "/assets/champions/da_jax19.png" },
     RenataGlasc: { name: "Renata Glasc", cost: 2, icon: "/assets/champions/da_renataglasc19.png" },
     Seraphine: { name: "Seraphine", cost: 2, icon: "/assets/champions/da_seraphineindie19.png" },
+    Tristana: { name: "Tristana", cost: 2, icon: "/assets/champions/da_tristana19.png" },
     Gragas: { name: "Gragas", cost: 2, icon: "/assets/champions/da_gragas19.png" },
     Illaoi: { name: "Illaoi", cost: 2, icon: "/assets/champions/da_illaoi19.png" },
     Braum: { name: "Braum", cost: 3, icon: "/assets/champions/da_braum19.png" },
+    Briar: { name: "Briar", cost: 3, icon: "/assets/champions/da_briar19.png" },
     Ekko: { name: "Ekko", cost: 3, icon: "/assets/champions/da_ekko19.png" },
     KSante: { name: "K'Sante", cost: 3, icon: "/assets/champions/da_ksante19.png" },
     KaiSa: { name: "Kai'Sa", cost: 3, icon: "/assets/champions/da_kaisa19.png" },
-    Evelynn: { name: "Evelynn", cost: 1, icon: "/assets/champions/da_evelynn19.png" },
+    Evelynn: { name: "Evelynn", cost: 3, icon: "/assets/champions/da_evelynn19.png" },
     Alistar: { name: "Alistar", cost: 4, icon: "/assets/champions/da_alistar19.png" },
     Jinx: { name: "Jinx", cost: 4, icon: "/assets/champions/da_jinx19.png" },
     Thresh: { name: "Thresh", cost: 4, icon: "/assets/champions/da_thresh19.png" },
     Vayne: { name: "Vayne", cost: 4, icon: "/assets/champions/da_vayne19.png" },
     Garen: { name: "Garen", cost: 4, icon: "/assets/champions/da_garen19.png" },
+    Leona: { name: "Leona", cost: 4, icon: "/assets/champions/da_leona19.png" },
+    Shyvana: { name: "Shyvana", cost: 4, icon: "/assets/champions/da_shyvana19.png" },
+    Wukong: { name: "Wukong", cost: 4, icon: "/assets/champions/da_wukong19.png" },
+    Yorick: { name: "Yorick", cost: 4, icon: "/assets/champions/da_yorick19.png" },
+    Yuumi: { name: "Yuumi", cost: 4, icon: "/assets/champions/da_yuumi19.png" },
+    Zac: { name: "Zac", cost: 4, icon: "/assets/champions/da_zac19.png" },
     Yone: { name: "Yone", cost: 4, icon: "/assets/champions/da_yone19.png" },
     Ahri: { name: "Ahri", cost: 4, icon: "/assets/champions/da_ahri19.png" },
     Kayle: { name: "Kayle", cost: 4, icon: "/assets/champions/da_kayle19.png" },
+    AkaliKDA: { name: "Akali (K/DA)", cost: 5, icon: "/assets/champions/da_akalikda19.png" },
+    AkaliTD: { name: "Akali (True Damage)", cost: 5, icon: "/assets/champions/da_akali_truedamage19.png" },
+    Aphelios: { name: "Aphelios", cost: 5, icon: "/assets/champions/da_aphelios19.png" },
     DrMundo: { name: "Dr. Mundo", cost: 5, icon: "/assets/champions/da_drmundo19.png" },
+    Gwen: { name: "Gwen", cost: 5, icon: "/assets/champions/da_gwen19.png" },
+    LeeSin: { name: "Lee Sin", cost: 5, icon: "/assets/champions/da_leesin19.png" },
+    Mordekaiser: { name: "Mordekaiser", cost: 5, icon: "/assets/champions/da_mordekaiser19.png" },
+    Nidalee: { name: "Nidalee", cost: 5, icon: "/assets/champions/da_nidalee19.png" },
+    Pyke: { name: "Pyke", cost: 5, icon: "/assets/champions/da_pyke19.png" },
     TwistedFate: { name: "Twisted Fate", cost: 5, icon: "/assets/champions/da_twistedfate19.png" },
+    Vi: { name: "Vi", cost: 5, icon: "/assets/champions/da_vi19.png" },
+    Vladimir: { name: "Vladimir", cost: 5, icon: "/assets/champions/da_vladimir19.png" },
+    Zeri: { name: "Zeri", cost: 5, icon: "/assets/champions/da_zeri19.png" },
     Smeech: { name: "Smeech", cost: 7, icon: "/assets/champions/da_smeech19.png" },
     Sona: { name: "Sona", cost: 7, icon: "/assets/champions/da_sona19.png" },
     Qiyana: { name: "Qiyana", cost: 5, icon: "/assets/champions/da_qiyana19.png" },
     Swain: { name: "Swain", cost: 3, icon: "/assets/champions/da_swain19.png" },
-    Ziggs: { name: "Ziggs", cost: 1, icon: "/assets/champions/da_ziggs19.png" },
-    Bard: { name: "Bard", cost: 3, icon: "/assets/champions/da_bard19.png" },
-    Jax: { name: "Jax", cost: 2, icon: "/assets/champions/da_jax19.png" }
+    Bard: { name: "Bard", cost: 3, icon: "/assets/champions/da_bard19.png" }
   },
   traits: {
     Arcanist: { en: "Arcanist", vi: "Pháp Sư", icon: "/assets/traits/da_arcanist19.png" },
@@ -79,17 +99,17 @@ const PATCH_ARTICLES = [
       "/assets/champions/da_ekko19.png",
       "/assets/traits/da_arcanist19.png"
     ],
-    stats: { traits: 7, champions: "16 verified / ~29 PBE", augments: "50+", items: "~12" },
+    stats: { traits: 9, champions: "40", augments: "50+", items: "11" },
     tags: ["PBE Preview", "Balance", "Set 19"],
     en: {
       title: "Patch 19.2 — First Major Set 19 Balance Pass",
-      summary: "Major tuning across 7 traits, ~29 champions, 50+ augments, and the Superstar encounter ahead of TPC Cup #1. Separated cleanly from 19.1b/19.1c hotfixes.",
-      highlights: ["Disco 6 → 5 casts", "Twisted Fate & Arcanist (6) buffs", "Superstar encounter 2 → 3 rounds", "Thresh 320/440/2000 → 340/475/1500"]
+      summary: "Major PBE tuning (build 2026-12-15) across 9 traits, 39 champions (heavy 5-cost buffs & 4-cost 3★ nerfs), 50+ augments, 11 item updates, and the Superstar encounter. Separated cleanly from 19.1b/19.1c hotfixes.",
+      highlights: ["Disco 6 → 5 casts & Jazz (4) +50% on Jazz", "5-Cost buffs: TF, Aphelios, Lee Sin, Mundo, Akali TD", "4-Cost 3★ nerfs (Garen, Leona, Thresh, Yorick, Zac)", "Superstar 2 → 3 rounds"]
     },
     vi: {
       title: "Bản 19.2 — Đợt Cân Bằng Lớn Đầu Tiên Mùa 19",
-      summary: "Tinh chỉnh quy mô lớn trên 7 tộc/hệ, ~29 tướng, hơn 50 lõi nâng cấp và Kỳ ngộ Siêu Sao trước thềm TPC Cup #1. Đã tách riêng khỏi các thay đổi đã lên ở 19.1b/19.1c.",
-      highlights: ["Disco giảm 6 → 5 lần cast", "Buff Twisted Fate & Pháp Sư (6)", "Kỳ ngộ Siêu Sao 2 → 3 vòng", "Thresh 320/440/2000 → 340/475/1500"]
+      summary: "Tinh chỉnh quy mô lớn trên PBE (build 15/12) gồm 9 tộc/hệ, 39 tướng (buff mạnh loạt 5 vàng & nerf 4 vàng 3★), hơn 50 lõi nâng cấp, 11 trang bị và Kỳ ngộ Siêu Sao. Đã tách riêng khỏi các thay đổi ở 19.1b/19.1c.",
+      highlights: ["Disco 6 → 5 cast & Jazz (4) +50% cho tướng Jazz", "Buff loạt 5G: TF, Aphelios, Lee Sin, Mundo, Akali TD", "Nerf 4G 3★ (Garen, Leona, Thresh, Yorick, Zac)", "Kỳ ngộ Siêu Sao 2 → 3 vòng"]
     },
     sections: {
       systems: [
@@ -133,16 +153,29 @@ const PATCH_ARTICLES = [
           vi: { label: "Hào Nhoáng khi thua / mất khi thắng", before: "20 / mất 20%", after: "22 / mất 10%", delta: "+10% / giảm nửa mất" }
         },
         {
+          key: "tr-illbeats", trait: "Illbeats", impact: "buff", bp: "3-Piece",
+          en: { label: "Remix threshold", before: "15", after: "16", delta: "+6.7%" },
+          vi: { label: "Mốc Remix 3 mảnh", before: "15", after: "16", delta: "+6.7%" }
+        },
+        {
           key: "tr-classical", trait: "Classical", impact: "adjust", bp: "(4) / (6)",
-          en: { label: "(4) Heal / (6) Bonus Stats", before: "8% HP / 35%", after: "10% HP / 38%", delta: "+25% / +8.6%" },
-          vi: { label: "(4) Hồi máu / (6) Chỉ số cộng thêm", before: "8% Máu / 35%", after: "10% Máu / 38%", delta: "+25% / +8.6%" }
+          en: { label: "(4) Heal / (6) Bonus Stats", before: "10% HP / 35%", after: "8% HP / 38%", delta: "-20% / +8.6%" },
+          vi: { label: "(4) Hồi máu / (6) Chỉ số cộng thêm", before: "10% Máu / 35%", after: "8% Máu / 38%", delta: "-20% / +8.6%" }
+        },
+        {
+          key: "tr-jazz", trait: "Jazz", impact: "adjust", bp: "(4)",
+          en: { label: "Team HP & Amp / Jazz Unit Bonus", before: "2% HP, 1.75% Amp", after: "1.5% / 1.5% (+50% Jazz = 2.25%)", delta: "Rework" },
+          vi: { label: "Máu & KĐST đội / Thưởng tướng Jazz", before: "2% Máu, 1.75% KĐST", after: "1.5% / 1.5% (+50% Jazz = 2.25%)", delta: "Chỉnh lại" }
         }
       ],
       champions: {
         "1G": [
           {
-            key: "ch-varus", unit: "Varus", impact: "buff",
-            changes: [{ en: "Max Mana", vi: "Mana tối đa", before: "30 / 70", after: "30 / 65", delta: "-7.1%" }]
+            key: "ch-elise", unit: "Elise", impact: "buff",
+            changes: [
+              { en: "Ability Magic Dmg", vi: "ST Phép kỹ năng", before: "325 / 487.5 / 780", after: "350 / 525 / 840", delta: "+7.7%" },
+              { en: "Tank Dmg Multiplier", vi: "Hệ số ST lên Đỡ Đòn", before: "1.3x", after: "1.4x", delta: "+7.7%" }
+            ]
           },
           {
             key: "ch-lillia", unit: "Lillia", impact: "buff",
@@ -151,6 +184,14 @@ const PATCH_ARTICLES = [
           {
             key: "ch-neeko", unit: "Neeko", impact: "buff",
             changes: [{ en: "Ability Damage", vi: "Sát thương kỹ năng", before: "70 / 105 / 155", after: "74 / 110 / 165", delta: "+5.7% / +6.5%" }]
+          },
+          {
+            key: "ch-varus", unit: "Varus", impact: "buff",
+            changes: [{ en: "Max Mana", vi: "Mana tối đa", before: "30 / 70", after: "30 / 65", delta: "-7.1%" }]
+          },
+          {
+            key: "ch-ziggs", unit: "Ziggs", impact: "nerf",
+            changes: [{ en: "AA Magic Damage", vi: "ST Phép đòn đánh", before: "37 / 56 / 84", after: "33 / 50 / 75", delta: "-10.8%" }]
           }
         ],
         "2G": [
@@ -163,8 +204,16 @@ const PATCH_ARTICLES = [
             changes: [{ en: "Toxin Damage (AP)", vi: "Sát thương Độc Tố (SMPT)", before: "160 / 240 / 580", after: "175 / 260 / 600", delta: "+9.4% / +8.3%" }]
           },
           {
+            key: "ch-tristana", unit: "Tristana", impact: "buff",
+            changes: [{ en: "Final Shot %", vi: "ST Phát Bắn Cuối", before: "150/225/340 (300/450/680)", after: "155/230/345 (310/460/690)", delta: "+3.3% / +2.2%" }]
+          },
+          {
             key: "ch-gragas", unit: "Gragas", impact: "nerf",
-            changes: [{ en: "Heal / sec AP Ratio", vi: "Hệ số hồi máu/giây (SMPT)", before: "60 / 66 / 74", after: "55 / 60 / 65", delta: "-8.3% / -12.2%" }]
+            changes: [{ en: "Ability Heal (AP)", vi: "Hồi máu kỹ năng (SMPT)", before: "79 / 85 / 93", after: "74 / 79 / 84", delta: "-6.3% / -9.7%" }]
+          },
+          {
+            key: "ch-jax", unit: "Jax", impact: "nerf",
+            changes: [{ en: "EDM Magic Damage", vi: "Sát thương EDM (SMPT)", before: "50 / 75 / 115", after: "42 / 63 / 100", delta: "-16.0%" }]
           },
           {
             key: "ch-seraphine", unit: "Seraphine", impact: "nerf",
@@ -172,6 +221,10 @@ const PATCH_ARTICLES = [
           }
         ],
         "3G": [
+          {
+            key: "ch-briar", unit: "Briar", impact: "buff",
+            changes: [{ en: "Frenzy Damage (AD)", vi: "Sát thương Cuồng Huyết (SMCK)", before: "80 / 120 / 190", after: "83 / 125 / 210", delta: "+3.8% / +10.5%" }]
+          },
           {
             key: "ch-ekko", unit: "Ekko", impact: "buff",
             changes: [{ en: "Damage Reversal %", vi: "Tỷ lệ tua ngược sát thương", before: "30%", after: "35%", delta: "+16.7%" }]
@@ -183,34 +236,134 @@ const PATCH_ARTICLES = [
           {
             key: "ch-braum", unit: "Braum", impact: "nerf",
             changes: [{ en: "Stun Duration", vi: "Thời gian Làm Choáng", before: "1.5s", after: "1.0s", delta: "-33.3%" }]
+          },
+          {
+            key: "ch-evelynn", unit: "Evelynn", impact: "nerf",
+            changes: [{ en: "MR Ignore %", vi: "Bỏ qua Kháng Phép", before: "40%", after: "35%", delta: "-12.5%" }]
           }
         ],
         "4G": [
           {
-            key: "ch-alistar", unit: "Alistar", impact: "buff",
-            changes: [{ en: "Base Armor & MR", vi: "Giáp & Kháng Phép", before: "60", after: "65", delta: "+8.3%" }]
-          },
-          {
             key: "ch-jinx", unit: "Jinx", impact: "buff",
-            changes: [{ en: "Missile Damage (Ability)", vi: "Sát thương mỗi tên lửa (Kỹ năng)", before: "49 / 74", after: "51 / 77", delta: "+4.1%" }]
+            changes: [{ en: "Missile Damage (AD)", vi: "ST mỗi tên lửa (SMCK)", before: "49 / 74", after: "51 / 77", delta: "+4.1%" }]
           },
           {
-            key: "ch-kayle", unit: "Kayle", impact: "buff",
-            changes: [{ en: "Sword Damage (AP)", vi: "Sát thương mỗi kiếm (SMPT)", before: "45 / 68 / 480", after: "48 / 73 / 480", delta: "+6.7% / +7.4%" }]
+            key: "ch-wukong", unit: "Wukong", impact: "buff",
+            changes: [{ en: "Ability Heal (AP)", vi: "Hồi máu kỹ năng (SMPT)", before: "483 / 558", after: "508 / 608", delta: "+5.2% / +9.0%" }]
+          },
+          {
+            key: "ch-yuumi", unit: "Yuumi", impact: "buff",
+            changes: [
+              { en: "DoT Damage (AP)", vi: "Sát thương theo thời gian", before: "195 / 295", after: "200 / 300", delta: "+2.6% / +1.7%" },
+              { en: "Popped DoT %", vi: "Tỷ lệ nổ sát thương", before: "40%", after: "45%", delta: "+12.5%" }
+            ]
           },
           {
             key: "ch-thresh", unit: "Thresh", impact: "adjust",
             changes: [{ en: "Ability Heal (AP)", vi: "Hồi máu kỹ năng (SMPT)", before: "320 / 440 / 2000", after: "340 / 475 / 1500", delta: "+6.3% / +8% / -25%" }]
+          },
+          {
+            key: "ch-shyvana", unit: "Shyvana", impact: "adjust",
+            changes: [{ en: "Dragon HP (3★ / 4★)", vi: "Máu Rồng (3★ / 4★)", before: "3000 / 2000", after: "2000 / 3000", delta: "Swap fix" }]
+          },
+          {
+            key: "ch-garen", unit: "Garen", impact: "nerf",
+            changes: [
+              { en: "3★ Ability Heal", vi: "Hồi máu 3★", before: "2556", after: "1656", delta: "-35.2%" },
+              { en: "3★ Ability Damage", vi: "Sát thương 3★", before: "2800", after: "1500", delta: "-46.4%" }
+            ]
+          },
+          {
+            key: "ch-leona", unit: "Leona", impact: "nerf",
+            changes: [{ en: "3★ Shield (AP)", vi: "Lá chắn 3★ (SMPT)", before: "2000", after: "1500", delta: "-25.0%" }]
+          },
+          {
+            key: "ch-yorick", unit: "Yorick", impact: "nerf",
+            changes: [{ en: "3★ Heal (AP)", vi: "Hồi máu 3★ (SMPT)", before: "2104", after: "1604", delta: "-23.8%" }]
+          },
+          {
+            key: "ch-zac", unit: "Zac", impact: "nerf",
+            changes: [{ en: "3★ Heal (AP)", vi: "Hồi máu 3★ (SMPT)", before: "2656", after: "1656", delta: "-37.7%" }]
+          },
+          {
+            key: "ch-vayne", unit: "Vayne", impact: "nerf",
+            changes: [{ en: "Tumble Duration", vi: "Thời gian Nhào Lộn", before: "2.0s", after: "1.8s", delta: "-10.0%" }]
           }
         ],
         "5G & 7G": [
           {
+            key: "ch-akalitd", unit: "AkaliTD", impact: "buff",
+            changes: [
+              { en: "Slash Total Damage", vi: "Tổng sát thương Chém", before: "520 / 780", after: "550 / 835", delta: "+5.8% / +7.1%" },
+              { en: "Shroud Durability", vi: "Chống chịu Bom Khói", before: "25%", after: "30%", delta: "+20.0%" }
+            ]
+          },
+          {
+            key: "ch-aphelios", unit: "Aphelios", impact: "buff",
+            changes: [
+              { en: "Base AD / Initial Mana", vi: "SMCK gốc / Mana đầu", before: "60 / 40", after: "65 / 50", delta: "+8.3% / +25%" },
+              { en: "Heartsteel Stan AD / 3★", vi: "ST phụ Heartsteel / 3★", before: "8 / 12 (3300%)", after: "9 / 14 (8300%)", delta: "+12.5% / +151%" }
+            ]
+          },
+          {
             key: "ch-drmundo", unit: "DrMundo", impact: "buff",
-            changes: [{ en: "Base Armor & MR", vi: "Giáp & Kháng Phép", before: "60", after: "65", delta: "+8.3%" }]
+            changes: [
+              { en: "Base Armor & MR", vi: "Giáp & Kháng Phép", before: "60", after: "65", delta: "+8.3%" },
+              { en: "Flat Healing", vi: "Hồi máu cơ bản", before: "555 / 605", after: "606 / 706", delta: "+9.2% / +16.7%" }
+            ]
+          },
+          {
+            key: "ch-gwen", unit: "Gwen", impact: "buff",
+            changes: [{ en: "Split Damage (AP)", vi: "Sát thương chia (SMPT)", before: "830 / 1300", after: "870 / 1375", delta: "+4.8% / +5.8%" }]
+          },
+          {
+            key: "ch-leesin", unit: "LeeSin", impact: "buff",
+            changes: [
+              { en: "Base HP", vi: "Máu cơ bản", before: "1200", after: "1300", delta: "+8.3%" },
+              { en: "Punch / Spin %", vi: "ST Đấm / Xoay", before: "190/300 / 256.5/405", after: "215/340 / 290.25/459", delta: "+13.2% / +13.3%" }
+            ]
+          },
+          {
+            key: "ch-mordekaiser", unit: "Mordekaiser", impact: "buff",
+            changes: [
+              { en: "Base HP", vi: "Máu cơ bản", before: "1200", after: "1250", delta: "+4.2%" },
+              { en: "Slam Damage", vi: "Sát thương Đập", before: "300 / 480", after: "315 / 500", delta: "+5.0% / +4.2%" }
+            ]
+          },
+          {
+            key: "ch-smeech", unit: "Smeech", impact: "buff",
+            changes: [
+              { en: "Shield (AP)", vi: "Lá chắn (SMPT)", before: "200 / 300", after: "250 / 325", delta: "+25% / +8.3%" },
+              { en: "3★ AoE Damage", vi: "ST Diện rộng 3★", before: "4000", after: "6600", delta: "+65.0%" }
+            ]
           },
           {
             key: "ch-tf", unit: "TwistedFate", impact: "buff",
             changes: [{ en: "Ability Damage", vi: "Sát thương kỹ năng", before: "110 / 165", after: "125 / 190", delta: "+13.6% / +15.2%" }]
+          },
+          {
+            key: "ch-akalikda", unit: "AkaliKDA", impact: "nerf",
+            changes: [{ en: "Vulnerable %", vi: "Tỷ lệ suy yếu", before: "10%", after: "8%", delta: "-20.0%" }]
+          },
+          {
+            key: "ch-zeri", unit: "Zeri", impact: "nerf",
+            changes: [{ en: "Armor Pen %", vi: "Xuyên Giáp", before: "40%", after: "35%", delta: "-12.5%" }]
+          },
+          {
+            key: "ch-nidalee", unit: "Nidalee", impact: "buff",
+            changes: [{ en: "3★ Spear / Pounce", vi: "ST Lao / Vồ 3★", before: "3000 / 2000", after: "8000 / 4000", delta: "+167% / +100%" }]
+          },
+          {
+            key: "ch-pyke", unit: "Pyke", impact: "buff",
+            changes: [{ en: "3★ Big Boom / Dash", vi: "ST Nổ / Lướt 3★", before: "4000 / 800", after: "8000 / 1000", delta: "+100% / +25%" }]
+          },
+          {
+            key: "ch-vi", unit: "Vi", impact: "buff",
+            changes: [{ en: "3★ Target AD Dmg", vi: "ST Mục tiêu 3★", before: "1500", after: "8000", delta: "+433%" }]
+          },
+          {
+            key: "ch-vladimir", unit: "Vladimir", impact: "buff",
+            changes: [{ en: "3★ Ability Damage", vi: "ST Kỹ năng 3★", before: "999", after: "1500", delta: "+50.2%" }]
           }
         ]
       },
@@ -236,32 +389,113 @@ const PATCH_ARTICLES = [
         {
           key: "aug-arcanist", impact: "buff",
           icons: ["/assets/traits/da_arcanist19.png", "/assets/champions/da_swain19.png", "/assets/champions/da_ziggs19.png"],
-          en: { name: "Arcanist Crown", before: "1 Swain", after: "1 Swain + 1 Ziggs", note: "Easier early Arcanist breakpoint." },
-          vi: { name: "Vương Miện Pháp Sư", before: "1 Swain", after: "1 Swain + 1 Ziggs", note: "Dễ kẹp mốc Pháp Sư đầu/giữa trận hơn." }
+          en: { name: "Arcanist Crown", before: "1 Swain", after: "1 Swain + 1 Ziggs", note: "Easier early Arcanist breakpoint (Circlet also swaps Swain → Karthus)." },
+          vi: { name: "Vương Miện Pháp Sư", before: "1 Swain", after: "1 Swain + 1 Ziggs", note: "Dễ kẹp mốc Pháp Sư đầu trận (Ấn Bạc đổi Swain → Karthus)." }
         },
         {
           key: "aug-swiftstriker", impact: "buff",
           icons: ["/assets/traits/da_swiftstriker19.png", "/assets/champions/da_bard19.png", "/assets/champions/da_jax19.png"],
-          en: { name: "Swiftstriker Crown", before: "1 Bard", after: "1 Bard + 1 Jax", note: "Adds frontline synergy immediately." },
-          vi: { name: "Vương Miện Tốc Kích", before: "1 Bard", after: "1 Bard + 1 Jax", note: "Thêm tướng tuyến đầu đi kèm." }
+          en: { name: "Swiftstriker Crown", before: "1 Bard", after: "1 Bard + 1 Jax", note: "Adds frontline synergy immediately (plus Circlet/Crown updates across Hitmaker, Heartsteel, Jazz, True Damage)." },
+          vi: { name: "Vương Miện Tốc Kích", before: "1 Bard", after: "1 Bard + 1 Jax", note: "Thêm tướng tuyến đầu đi kèm (cùng loạt nâng cấp Vương Miện/Ấn Hitmaker, Heartsteel, Jazz, True Damage)." }
         },
         {
           key: "aug-slay", impact: "adjust",
           icons: ["/assets/champions/da_kaisa19.png", "/assets/champions/da_evelynn19.png"],
-          en: { name: "100% Chance of Slay", subTag: "New 3-2", before: "Not in pool", after: "Added (Gold 3-2)", note: "New 3-2 Gold augment centered around Kai'Sa & Evelynn; Superstar Power disabled." },
-          vi: { name: "100% Chance of Slay", subTag: "Lõi mới", before: "Chưa có", after: "Thêm mới (Vàng 3-2)", note: "Lõi mới xoay quanh Kai'Sa & Evelynn; lõi Sức Mạnh Siêu Sao bị vô hiệu hóa." }
+          en: { name: "100% Chance of Slay", subTag: "New 3-2", before: "Not in pool", after: "Added (Gold 3-2)", note: "New 3-2 Gold augment centered around Kai'Sa & Evelynn; Star Power disabled." },
+          vi: { name: "100% Chance of Slay", subTag: "Lõi mới", before: "Chưa có", after: "Thêm mới (Vàng 3-2)", note: "Lõi mới xoay quanh Kai'Sa & Evelynn; lõi Sức Mạnh Sao bị tạm gỡ." }
+        },
+        {
+          key: "aug-levelup", impact: "nerf",
+          icons: ["/assets/augments/da_levelup.png"],
+          en: { name: "Level Up!", before: "10 Instant XP", after: "8 Instant XP", note: "Slightly slows the initial Fast 8/9 XP jump." },
+          vi: { name: "Thăng Cấp!", before: "10 XP ngay", after: "8 XP ngay", note: "Giảm nhẹ lượng XP khởi đầu khi chọn lõi lên cấp." }
+        },
+        {
+          key: "aug-epoch", impact: "buff",
+          icons: ["/assets/augments/da_epoch.png"],
+          en: { name: "Epoch / Epoch+", before: "2 Rerolls / stage", after: "3 Rerolls / stage", note: "More free rolls to stabilize Stage 3–4." },
+          vi: { name: "Kỷ Nguyên / Kỷ Nguyên+", before: "2 lượt roll/vòng", after: "3 lượt roll/vòng", note: "Thêm lượt roll miễn phí giữ máu Stage 3–4." }
+        },
+        {
+          key: "aug-cognitive", impact: "buff",
+          icons: ["/assets/augments/da_cognitiveoverload.png"],
+          en: { name: "Cognitive Overload", before: "7 Gold", after: "11 Gold", note: "Bigger instant economy spike." },
+          vi: { name: "Quá Tải Nhận Thức", before: "7 Vàng", after: "11 Vàng", note: "Bơm thêm 4 vàng tức thì." }
+        },
+        {
+          key: "aug-madscience", impact: "nerf",
+          icons: ["/assets/augments/da_madscience.png"],
+          en: { name: "Mad Science", before: "Huge 20% AD/AP, Tiny 20% AS", after: "16% AD/AP, 16% AS", note: "Trims combat stat ceiling." },
+          vi: { name: "Khoa Học Điên", before: "Khổng Lồ 20% AD/AP, Tí Hon 20% AS", after: "16% AD/AP, 16% AS", note: "Giảm bớt trần chỉ số giao tranh." }
+        },
+        {
+          key: "aug-pyramid", impact: "nerf",
+          icons: ["/assets/augments/da_19_pyramidscheme.png"],
+          en: { name: "Pyramid Scheme (Lv1 & Lv2)", before: "Steal 3 / 2 Gold", after: "Steal 1 / 1 Gold", note: "Curbs runaway gold stealing." },
+          vi: { name: "Mô Hình Đa Cấp (Bậc 1 & 2)", before: "Cướp 3 / 2 Vàng", after: "Cướp 1 / 1 Vàng", note: "Hạn chế lượng vàng cướp quá lớn." }
+        },
+        {
+          key: "aug-promised", impact: "nerf",
+          icons: ["/assets/augments/da_promisedprotection.png"],
+          en: { name: "Promised Protection", before: "20% Mana Increase", after: "15% Mana Increase", note: "Trims mana generation." },
+          vi: { name: "Lời Hứa Bảo Hộ", before: "Tăng 20% Mana nhận", after: "Tăng 15% Mana nhận", note: "Giảm tốc độ hồi mana cộng thêm." }
+        },
+        {
+          key: "aug-submit", impact: "nerf",
+          icons: ["/assets/augments/da_submittothepit.png"],
+          en: { name: "Submit to the Pit", before: "3% AD/AP per sec", after: "2.5% AD/AP per sec", note: "Slower scaling in long fights." },
+          vi: { name: "Khuất Phục Hố Sâu", before: "3% AD/AP mỗi giây", after: "2.5% AD/AP mỗi giây", note: "Giảm tốc độ tăng tiến theo thời gian giao tranh." }
+        },
+        {
+          key: "aug-cuts", impact: "nerf",
+          icons: ["/assets/traits/da_swiftstriker19.png"],
+          en: { name: "Death by a Thousand Cuts", before: "12 Gold / cashout", after: "7 Gold / cashout", note: "Significantly lowers Swiftstriker gold payout." },
+          vi: { name: "Ngàn Nhát Chém", before: "12 Vàng / lần nổ", after: "7 Vàng / lần nổ", note: "Giảm mạnh lượng vàng thưởng Tốc Kích." }
+        },
+        {
+          key: "aug-dig", impact: "buff",
+          icons: ["/assets/traits/da_jazz19.png"],
+          en: { name: "Dig on This", before: "1.5x Bonus", after: "2.2x Bonus", note: "Big Jazz augment buff." },
+          vi: { name: "Đào Sâu Nhịp Điệu", before: "Thưởng 1.5x", after: "Thưởng 2.2x", note: "Buff mạnh lõi riêng của Jazz." }
+        },
+        {
+          key: "aug-dummify", impact: "buff",
+          icons: ["/assets/augments/da_dummify.png"],
+          en: { name: "Dummify", before: "60% Combined HP", after: "75% Combined HP", note: "Much tankier Target Dummy." },
+          vi: { name: "Hình Nhân Thế Mạng", before: "60% tổng Máu", after: "75% tổng Máu", note: "Hình nhân trâu hơn đáng kể." }
+        },
+        {
+          key: "aug-gathering", impact: "nerf",
+          icons: ["/assets/augments/da_pentakill19_gatheringstorm.png"],
+          en: { name: "Gathering Storm", before: "8 HP / summon", after: "6 HP / summon", note: "Trims Pentakill Ghoul HP scaling." },
+          vi: { name: "Cơn Bão Tụ Hội", before: "8 Máu / triệu hồi", after: "6 Máu / triệu hồi", note: "Giảm lượng máu cộng dồn từ Ma Sương Pentakill." }
+        },
+        {
+          key: "aug-smallsquad", impact: "buff",
+          icons: ["/assets/augments/da_augment19_heartsteel_smallsquad.png"],
+          en: { name: "Small Squad", before: "1.25x Bonus", after: "1.4x Bonus", note: "Stronger Heartsteel early-board augment." },
+          vi: { name: "Đội Hình Nhỏ", before: "Thưởng 1.25x", after: "Thưởng 1.4x", note: "Tăng sức mạnh lõi Heartsteel." }
+        },
+        {
+          key: "aug-aimhigh", impact: "buff",
+          icons: ["/assets/augments/da_19_aimhigh.png"],
+          en: { name: "Aim High", before: "Recommended item only", after: "Item + 7 Gold", note: "Rewards unlocking 5-cost champions with extra economy." },
+          vi: { name: "Nhắm Tới Đỉnh Cao", before: "Chỉ nhận trang bị", after: "Trang bị + 7 Vàng", note: "Thưởng thêm vàng khi mở khóa tướng 5 tiền." }
         }
       ],
       items: {
         icons: [
-          "/assets/items/da_nashorstooth.png",
+          "/assets/items/da_adaptivehelm.png",
           "/assets/items/da_dragonsclaw.png",
+          "/assets/items/da_nashorstooth.png",
+          "/assets/items/da_randuinsomen.png",
           "/assets/items/da_artifact_seekersarmguard.png",
           "/assets/items/da_artifact_blightingjewel.png",
-          "/assets/items/da_crownguardradiant.png"
+          "/assets/items/da_artifact_forbiddenidol.png",
+          "/assets/items/da_artifact_rapidfirecannon.png"
         ],
-        en: "~12 PBE adjustments across standard, Artifact, and Radiant items (including Nashor's Tooth, Dragon's Claw, Seeker's Armguard, Blighting Jewel, and Radiant Crownguard — awaiting final Riot release numbers).",
-        vi: "Ghi nhận ~12 điều chỉnh trên PBE cho trang bị thường, Tạo Tác và Ánh Sáng (gồm Nanh Nashor, Vuốt Rồng, Giáp Tay Seeker, Đá Hắc Hóa, Vương Miện Hoàng Gia Ánh Sáng — đang chờ số liệu chốt khi lên Live)."
+        en: "11 PBE item updates: Buffs to Adaptive Helm & Radiant Adaptive Helm (Tank/Fighter Armor 80 → 85), Dragon's Claw (Max HP mult 6% → 9%), Nashor's Tooth (Base AS 10% → 15%), Randuin's Omen (Ally Resists 33 → 40), Forbidden Idol (Shield Conv. 40% → 50%), Rapid Firecannon (Damage Amp 5% → 8%), and Seeker's Armguard (Armor/MR 10 → 15, Omnivamp 20% → 25%). Nerf: Blighting Jewel (MR Shred 3 → 2).",
+        vi: "11 chỉnh sửa trang bị trên PBE: Buff Mũ Thích Nghi & Ánh Sáng (Giáp Đỡ Đòn/Đấu Sĩ 80 → 85), Vuốt Rồng (Máu tối đa 6% → 9%), Nanh Nashor (Tốc đánh nền 10% → 15%), Khiên Băng Randuin (Giáp/KP đồng minh 33 → 40), Bùa Nguyền (Chuyển hóa lá chắn 40% → 50%), Đại Bác Liên Thanh (Khuếch đại ST 5% → 8%), và Giáp Tay Seeker (Giáp/KP 10 → 15, Hút máu 20% → 25%). Nerf: Đá Hắc Hóa (Giảm KP mỗi cộng dồn 3 → 2)."
       },
       unlocks: {
         en: "No changes to champion unlock conditions.",
@@ -279,69 +513,50 @@ const PATCH_ARTICLES = [
       ],
       metaImpact: {
         en: [
-          { tier: "Light Tuning (< 6–8%)", text: "Varus, Lillia, Neeko, Camille, Jinx, Kayle (+6.7–7.4% sword dmg), and Seraphine (-5.5% early damage, still solid tempo)." },
-          { tier: "Trait & Frontline Amplification", text: "Alistar, Dr. Mundo (+8.3% Armor/MR), K'Sante, and Ekko (+16.7% reversal) strengthen Stage 4–5 frontlines while Gragas & Braum stun nerfs ease early stall." },
-          { tier: "Breakpoint Shifts (≥ 12–15%)", text: "Disco (6 → 5 casts) is a major tempo breakpoint; Twisted Fate (+13.6–15.2%) & Heartsteel (7) (+16.7%) raise Fast 8/9 ceilings." },
-          { tier: "Indirect Meta Shift", text: "Slower Superstar encounter (2 → 3 rounds) + Seraphine nerf ease Stage 2–3 HP pressure, giving Fast 8/9 comps more breathing room." }
+          { tier: "Light Tuning (< 6–8%)", text: "Elise (+7.7%), Varus, Lillia, Neeko, Camille, Tristana, Briar, Jinx, Wukong, Yuumi, Gwen (+4.8–5.8%), Mordekaiser (+4.2–5%), and Seraphine (-5.5%)." },
+          { tier: "Frontline & Reroll Rebalance", text: "Dr. Mundo (+8.3% Armor/MR & +9–17% heal), K'Sante, Ekko (+16.7% reversal), and Tank items (D-Claw, Adaptive Helm) reinforce Stage 4–5 tanks, while Gragas, Jax (-16%), Ziggs (-10.8%), Braum stun (1.5s → 1s), and 4-cost 3★ caps are toned down." },
+          { tier: "Breakpoint & 5-Cost Shifts (≥ 12–15%)", text: "Disco (6 → 5 casts) is a massive tempo breakpoint; Twisted Fate (+13.6–15.2%), Aphelios (+25% initial mana, +8.3% AD), Lee Sin (+13.2%), Akali TD (+20% shroud), and Heartsteel (7) (+16.7%) elevate Level 8–9 boards." },
+          { tier: "Indirect Meta Shift", text: "Slower Superstar encounter (2 → 3 rounds) + Level Up! trim + early reroll nerfs ease Stage 2–3 bleed while Jazz (4) now funnels +50% extra stats (2.25%) directly onto Jazz carries." }
         ],
         vi: [
-          { tier: "Tinh chỉnh nhẹ (< 6–8%)", text: "Varus, Lillia, Neeko, Camille, Jinx, Kayle (+6.7–7.4% ST kiếm) và Seraphine (mất ~5.5% sát thương đầu trận, vẫn giữ nhịp tốt)." },
-          { tier: "Khuếch đại Tộc/Hệ & Tuyến đầu", text: "Alistar, Dr. Mundo (+8.3% Giáp/Kháng Phép), K'Sante và Ekko (+16.7% tua ngược) giúp dàn chắn Cấp 8–9 cứng hơn; trong khi Gragas & Braum (choáng 1.5s → 1.0s) bị kìm bớt đầu/giữa trận." },
-          { tier: "Đột biến Điểm gãy (≥ 12–15%)", text: "Disco (6 → 5 lần cast) đổi hẳn nhịp kích Cơn Sốt; Twisted Fate (+13.6–15.2%) & Heartsteel (7) (+16.7%) nâng trần Fast 8/9." },
-          { tier: "Dịch chuyển gián tiếp", text: "Kỳ ngộ Siêu Sao chậm lại (2 → 3 vòng) + Seraphine giảm sát thương giúp giảm áp lực máu Stage 2–3, mở đường cho bài Fast 8/9." }
+          { tier: "Tinh chỉnh nhẹ (< 6–8%)", text: "Elise (+7.7%), Varus, Lillia, Neeko, Camille, Tristana, Briar, Jinx, Wukong, Yuumi, Gwen (+4.8–5.8%), Mordekaiser (+4.2–5%) và Seraphine (-5.5%)." },
+          { tier: "Tái cân bằng Tuyến đầu & Reroll", text: "Dr. Mundo (+8.3% Giáp/KP & +9–17% hồi máu), K'Sante, Ekko (+16.7% tua ngược) và đồ Tank (Vuốt Rồng, Mũ Thích Nghi) giúp dàn chắn Stage 4–5 cứng hơn; trong khi Gragas, Jax (-16%), Ziggs (-10.8%), choáng Braum (1.5s → 1s) và trần 4G 3★ đồng loạt bị giảm." },
+          { tier: "Đột biến Điểm gãy & Tướng 5G (≥ 12–15%)", text: "Disco (6 → 5 lần cast) đổi hẳn nhịp kích Cơn Sốt; Twisted Fate (+13.6–15.2%), Aphelios (+25% mana đầu, +8.3% SMCK), Lee Sin (+13.2%), Akali TD (+20% chống chịu) và Heartsteel (7) (+16.7%) nâng trần Cấp 8–9." },
+          { tier: "Dịch chuyển gián tiếp", text: "Siêu Sao chậm lại (2 → 3 vòng) + nerf dàn bài reroll đầu trận giúp giữ máu dễ hơn lên Cấp 8–9, còn Jazz (4) chuyển trọng tâm dồn +50% chỉ số (2.25%) trực tiếp lên tướng Jazz." }
         ]
       },
       editorial: {
         en: {
           kicker: "EDITOR'S META OUTLOOK",
           title: "Comps Poised to Comeback & Rise in 19.2",
-          intro: "With early Stage 2–3 pressure eased (Superstar encounter 2 → 3 rounds, Seraphine & Gragas nerfs) and major buffs hitting 4–5 cost AP/AD flex lines, these compositions stand to gain the most ground:",
+          intro: "With Stage 2–3 pressure eased (Superstar 2 → 3 rounds; Seraphine, Gragas, Jax, Ziggs nerfed) and substantial buffs landing on 5-cost carries, Jazz (4), Arcanist (6), and tank items, these lines gain the most ground:",
           picks: [
             {
               comps: [
                 { slug: "set-19-r-and-b-arcanist" },
                 { slug: "set-19-rock-idol" },
-                { slug: "set-19-draven-kaisa" }
-              ],
-              name: "R&B Arcanist / Twisted Fate Flex",
-              badge: "COMEBACK",
-              badgeCls: "pn-pick-comeback",
-              icons: ["/assets/champions/da_twistedfate19.png", "/assets/champions/da_ahri19.png", "/assets/champions/da_ekko19.png", "/assets/traits/da_arcanist19.png"],
-              reason: "Arcanist (6) jumps to 35%/80% AP, Ekko (+16.7% reversal) & Alistar (+8.3% Armor/MR) reinforce the frontline, and Twisted Fate (+13.6–15.2% dmg) becomes a premier Level 8–9 AP cap across R&B Arcanist and TF flex lines. Note: Build Ionic Spark or Void Staff since Arcanist shells lack innate Shred."
-            },
-            {
-              comps: [
-                { slug: "set-19-renata-guards" },
-                { slug: "set-19-classic-rock" }
-              ],
-              name: "Renata Guards & Classical Reroll",
-              badge: "RISING",
-              badgeCls: "pn-pick-rising",
-              icons: ["/assets/champions/da_renataglasc19.png", "/assets/champions/da_lillia19.png", "/assets/champions/da_ksante19.png", "/assets/traits/da_virtuosos19.png"],
-              reason: "Simultaneous buffs to Renata Glasc (+9.4% Toxin dmg), Lillia (+8.2% heal), K'Sante (+9.1% shield), Varus mana (70 → 65), Thresh 1★/2★ heal, and Classical (4)/(6) push both Renata Guards and Classic Rock into steady Top 4 contention. Needs Burn/Wound (Sunfire/Morello) to close out fights."
-            },
-            {
-              comps: [
-                { slug: "set-19-ionic-spazz" },
+                { slug: "set-19-draven-kaisa" },
                 { slug: "set-19-ionic-spark" }
               ],
-              name: "Jazz Jinx / Hitmaker (4)",
-              badge: "RISING",
-              badgeCls: "pn-pick-rising",
-              icons: ["/assets/champions/da_jinx19.png", "/assets/champions/da_drmundo19.png", "/assets/traits/da_hitmaker19.png"],
-              reason: "Hitmaker (4) climbs from 40% → 45% AD alongside Jinx missile damage buffs (49/74 → 51/77 per rocket) and Dr. Mundo / Alistar frontline buffs, rewarding clean AD item slams into Fast 8 across Jinx Hitmaker variants."
+              name: "R&B Arcanist / Twisted Fate & Gwen Flex",
+              badge: "COMEBACK",
+              badgeCls: "pn-pick-comeback",
+              icons: ["/assets/champions/da_twistedfate19.png", "/assets/champions/da_gwen19.png", "/assets/champions/da_ekko19.png", "/assets/traits/da_arcanist19.png"],
+              reason: "Arcanist (6) jumps to 35%/80% AP, Ekko (+16.7% reversal) reinforces the frontline, and both Twisted Fate (+13.6–15.2%) and Gwen (+4.8–5.8%) get buffed alongside Nashor's Tooth (+5% base AS). Note: Arcanist shells still lack innate Shred — prioritize Ionic Spark or Void Staff."
             },
             {
               comps: [
-                { slug: "set-19-jazz-pentakill" },
-                { slug: "set-19-ap-juggs-kayle" },
-                { slug: "set-19-pentakayle" }
+                { slug: "set-19-jhin-flex" },
+                { slug: "set-19-ionic-spazz" },
+                { slug: "set-19-jazz-vayne" },
+                { slug: "set-19-goth-baddie" },
+                { slug: "set-19-vlad-romance" }
               ],
-              name: "Kayle Carry Lines (Pentakill / Swiftstriker)",
+              name: "Jazz (4) Rework & Jinx / Smeech Caps",
               badge: "RISING",
               badgeCls: "pn-pick-rising",
-              icons: ["/assets/champions/da_kayle19.png", "/assets/traits/da_pentakill19.png", "/assets/traits/da_swiftstriker19.png", "/assets/champions/da_alistar19.png"],
-              reason: "Kayle gains per-sword magic damage (45/68 → 48/73, +6.7–7.4%), synergizing with the Swiftstriker Crown buff (+Jax), Alistar/Ekko frontline buffs, and 19.1c Pentakill buffs. Lucky Kayle, AP Juggs (Kayle), and PentaKayle all spike harder in Stage 4–5."
+              icons: ["/assets/traits/da_jazz19.png", "/assets/champions/da_jinx19.png", "/assets/champions/da_smeech19.png", "/assets/traits/da_hitmaker19.png"],
+              reason: "Jazz (4) now grants 2.25% HP & Amp to Jazz units (Jinx, Smeech, Bard, Lucian) and Dig on This jumps 1.5x → 2.2x. Combined with Hitmaker (4) (40% → 45% AD), Jinx missile buffs, and Smeech Shield buffs (+25%), Jazz-centric boards and Goth/Smeech variants spike cleanly despite Zeri losing 5% Armor Pen."
             },
             {
               comps: [
@@ -350,75 +565,83 @@ const PATCH_ARTICLES = [
                 { slug: "set-19-senna-steel" },
                 { slug: "set-19-sad-senna" }
               ],
-              name: "Heartsteel (7) & True Damage Cashout",
+              name: "Heartsteel (7), Aphelios & True Damage Cashout",
               badge: "HIGH CAP",
               badgeCls: "pn-pick-cap",
-              icons: ["/assets/traits/da_heartsteel19.png", "/assets/traits/da_truedamage19.png", "/assets/champions/da_ekko19.png"],
-              reason: "Heartsteel (7) reward multiplier (120% → 140%) plus K'Sante shield buff and True Damage Side B (3) (+10% bling on loss, half bling lost on win) make all cashout and True Damage/Heartsteel hybrid lines (Heartsteel, True Damage Cashout, Senna Steel, Sad Senna) far less punishing."
+              icons: ["/assets/traits/da_heartsteel19.png", "/assets/champions/da_aphelios19.png", "/assets/champions/da_akali_truedamage19.png", "/assets/traits/da_truedamage19.png"],
+              reason: "Heartsteel (7) climbs to 140% rewards alongside Small Squad (1.25x → 1.4x) and major Aphelios buffs (+5 AD, 40 → 50 initial Mana). Meanwhile True Damage Side B (3) (+10% bling on loss, half lost on win) and Akali True Damage buffs (+5.8–7.1% slash, 30% shroud) make cashout pivots far safer."
             },
             {
               comps: [
-                { slug: "set-19-jhin-flex" },
-                { slug: "set-19-sona-max-cap" }
+                { slug: "set-19-renata-guards" },
+                { slug: "set-19-classic-rock" },
+                { slug: "set-19-beach-rock" },
+                { slug: "set-19-ap-juggs-yuumi" }
               ],
-              name: "Fast 8/9 Disco & 5-Cost Cap",
+              name: "Renata Guards, Yuumi & Classical (6)",
+              badge: "ADJUSTED",
+              badgeCls: "pn-pick-rising",
+              icons: ["/assets/champions/da_renataglasc19.png", "/assets/champions/da_yuumi19.png", "/assets/champions/da_wukong19.png", "/assets/traits/da_virtuosos19.png"],
+              reason: "Classical (4) heal dips 10% → 8%, but Classical (6) rises to 38% and core units get buffed: Renata (+9.4% Toxin), Lillia, K'Sante, Varus (70 → 65 Mana), Thresh 1★/2★, Wukong (+5–9% heal), and Yuumi (+12.5% popped DoT). Remember Burn/Wound since these comps lack innate anti-heal."
+            },
+            {
+              comps: [
+                { slug: "set-19-sona-max-cap" },
+                { slug: "set-19-gu-feng" },
+                { slug: "set-19-pentakayle" }
+              ],
+              name: "Disco & 5-Cost Max Cap (Mundo / Lee Sin / Morde)",
               badge: "COMEBACK",
               badgeCls: "pn-pick-comeback",
-              icons: ["/assets/traits/da_nunu19_uniquetrait.png", "/assets/champions/da_twistedfate19.png", "/assets/champions/da_drmundo19.png"],
-              reason: "Disco dropping from 6 → 5 casts is a massive tempo breakpoint. Combined with slower Superstar tempo and Dr. Mundo / Twisted Fate buffs, greedy Fast 8/9 boards can stabilize reliably."
+              icons: ["/assets/traits/da_nunu19_uniquetrait.png", "/assets/champions/da_drmundo19.png", "/assets/champions/da_leesin19.png", "/assets/champions/da_mordekaiser19.png"],
+              reason: "Disco dropping 6 → 5 casts is a huge tempo breakpoint, and 5-cost frontliners Dr. Mundo (+8.3% Armor/MR, +9–17% heal), Lee Sin (+100 HP, +13.2% skill dmg), and Mordekaiser (+50 HP, +5% slam) all get stronger, rewarding greedy Fast 9 boards and PentaKayle's late cap."
+            },
+            {
+              comps: [
+                { slug: "set-19-hyperpop-reroll" },
+                { slug: "set-19-slayer-viego" },
+                { slug: "set-19-kaynarina" },
+                { slug: "set-19-bite-marks-elise" }
+              ],
+              name: "Elise / Briar / Tristana Reroll Alternatives",
+              badge: "RISING",
+              badgeCls: "pn-pick-rising",
+              icons: ["/assets/champions/da_elise19.png", "/assets/champions/da_tristana19.png", "/assets/champions/da_briar19.png"],
+              reason: "With Jax (-16%), Ziggs (-10.8%), and Seraphine/Gragas toned down, untouched or newly buffed reroll angles like Elise (+7.7% dmg & 1.4x tank mult), Tristana, and Briar (+3.8–10.5% Frenzy) gain breathing room in Stage 2–3."
             }
           ]
         },
         vi: {
           kicker: "NHẬN ĐỊNH TỪ BIÊN TẬP VIÊN",
           title: "Các Đội Hình Sẽ Comeback & Được Ưa Chuộng Ở 19.2",
-          intro: "Khi áp lực máu đầu trận giảm nhiệt (Kỳ ngộ Siêu Sao 2 → 3 vòng, Seraphine & Gragas bị nerf) và loạt buff đổ dồn vào các khung 4–5 vàng lẫn tộc/hệ đánh late, dưới đây là những đội hình hưởng lợi rõ rệt nhất:",
+          intro: "Khi áp lực máu đầu trận hạ nhiệt (Siêu Sao 2 → 3 vòng; Seraphine, Gragas, Jax, Ziggs bị nerf) và loạt buff đổ dồn vào tướng 5 vàng, Jazz (4), Pháp Sư (6) cùng đồ chống chịu, đây là các khung bài hưởng lợi rõ rệt nhất:",
           picks: [
             {
               comps: [
                 { slug: "set-19-r-and-b-arcanist" },
                 { slug: "set-19-rock-idol" },
-                { slug: "set-19-draven-kaisa" }
-              ],
-              name: "Pháp Sư (R&B Arcanist) & Twisted Fate Flex",
-              badge: "COMEBACK",
-              badgeCls: "pn-pick-comeback",
-              icons: ["/assets/champions/da_twistedfate19.png", "/assets/champions/da_ahri19.png", "/assets/champions/da_ekko19.png", "/assets/traits/da_arcanist19.png"],
-              reason: "Pháp Sư (6) nhảy lên 35%/80% SMPT, tuyến đầu Ekko (+16.7% tua ngược) & Alistar (+8.3% Giáp/KP) cứng hơn, còn Twisted Fate (+13.6–15.2% ST) trở thành chủ lực Cấp 8–9 cực uy tín cho cả R&B Arcanist lẫn các bài flex TF. Lưu ý: Khung Pháp Sư thiếu Shred nội tại nên cần ghép Nỏ Sét hoặc Trượng Hư Vô."
-            },
-            {
-              comps: [
-                { slug: "set-19-renata-guards" },
-                { slug: "set-19-classic-rock" }
-              ],
-              name: "Renata Vệ Sĩ & Cổ Điển Reroll",
-              badge: "ĐANG LÊN",
-              badgeCls: "pn-pick-rising",
-              icons: ["/assets/champions/da_renataglasc19.png", "/assets/champions/da_lillia19.png", "/assets/champions/da_ksante19.png", "/assets/traits/da_virtuosos19.png"],
-              reason: "Cả bộ khung đều được buff đồng loạt: Renata (+9.4% ST độc), Lillia (+8.2% hồi máu), K'Sante (+9.1% lá chắn), Varus giảm mana (70 → 65), Thresh 1★/2★ và Cổ Điển (4)/(6) — kéo mạnh cả Renata Vệ Sĩ lẫn Classic Rock. Dễ giữ Top 4 ổn định nếu ghép đủ Giảm Hồi Máu (Giáp Lửa/Quỷ Thư)."
-            },
-            {
-              comps: [
-                { slug: "set-19-ionic-spazz" },
+                { slug: "set-19-draven-kaisa" },
                 { slug: "set-19-ionic-spark" }
               ],
-              name: "Jazz Jinx / Hitmaker (4)",
-              badge: "ĐANG LÊN",
-              badgeCls: "pn-pick-rising",
-              icons: ["/assets/champions/da_jinx19.png", "/assets/champions/da_drmundo19.png", "/assets/traits/da_hitmaker19.png"],
-              reason: "Hitmaker (4) tăng 40% → 45% SMCK đi kèm buff sát thương tên lửa kỹ năng cho Jinx (49/74 → 51/77 mỗi quả) và dàn tank Mundo / Alistar, giúp các biến thể Jinx Hitmaker slam đồ AD sớm lên Cấp 8 mượt hơn."
+              name: "Pháp Sư (R&B Arcanist) & Twisted Fate / Gwen Flex",
+              badge: "COMEBACK",
+              badgeCls: "pn-pick-comeback",
+              icons: ["/assets/champions/da_twistedfate19.png", "/assets/champions/da_gwen19.png", "/assets/champions/da_ekko19.png", "/assets/traits/da_arcanist19.png"],
+              reason: "Pháp Sư (6) lên 35%/80% SMPT, Ekko (+16.7% tua ngược) giữ tuyến đầu tốt hơn, còn cả Twisted Fate (+13.6–15.2%) lẫn Gwen (+4.8–5.8%) đều được buff đi kèm Nanh Nashor (+5% TĐĐ nền). Lưu ý: Khung Pháp Sư thiếu Shred nội tại nên vẫn cần Nỏ Sét hoặc Trượng Hư Vô."
             },
             {
               comps: [
-                { slug: "set-19-jazz-pentakill" },
-                { slug: "set-19-ap-juggs-kayle" },
-                { slug: "set-19-pentakayle" }
+                { slug: "set-19-jhin-flex" },
+                { slug: "set-19-ionic-spazz" },
+                { slug: "set-19-jazz-vayne" },
+                { slug: "set-19-goth-baddie" },
+                { slug: "set-19-vlad-romance" }
               ],
-              name: "Khung Kayle (Pentakill / Đấu Sĩ / Tốc Kích)",
+              name: "Jazz (4) Chỉnh Sửa & Khung Jinx / Smeech",
               badge: "ĐANG LÊN",
               badgeCls: "pn-pick-rising",
-              icons: ["/assets/champions/da_kayle19.png", "/assets/traits/da_pentakill19.png", "/assets/traits/da_swiftstriker19.png", "/assets/champions/da_alistar19.png"],
-              reason: "Kayle được tăng sát thương mỗi thanh kiếm (45/68 → 48/73, +6.7–7.4%), cộng hưởng trực tiếp với buff Vương Miện Tốc Kích (+Jax), Alistar/Ekko tuyến đầu và buff Pentakill từ 19.1c. Cả Lucky Kayle, AP Juggs (Kayle) lẫn PentaKayle đều hưởng lợi rõ ở Stage 4–5."
+              icons: ["/assets/traits/da_jazz19.png", "/assets/champions/da_jinx19.png", "/assets/champions/da_smeech19.png", "/assets/traits/da_hitmaker19.png"],
+              reason: "Jazz (4) chuyển sang cộng 2.25% Máu & KĐST cho tướng Jazz (Jinx, Smeech, Bard, Lucian) và lõi Dig on This nhảy vọt 1.5x → 2.2x. Cộng hưởng với Hitmaker (4) (40% → 45% SMCK), buff tên lửa Jinx và Lá chắn Smeech (+25%), nhóm bài Jazz & Goth Baddie/Vladdies leo hạng mạnh dù Zeri giảm 5% xuyên giáp."
             },
             {
               comps: [
@@ -427,22 +650,49 @@ const PATCH_ARTICLES = [
                 { slug: "set-19-senna-steel" },
                 { slug: "set-19-sad-senna" }
               ],
-              name: "Heartsteel (7) & True Damage Nổ Hũ",
+              name: "Heartsteel (7), Aphelios & True Damage Nổ Hũ",
               badge: "TRẦN CAO",
               badgeCls: "pn-pick-cap",
-              icons: ["/assets/traits/da_heartsteel19.png", "/assets/traits/da_truedamage19.png", "/assets/champions/da_ekko19.png"],
-              reason: "Heartsteel (7) tăng hệ số thưởng 120% → 140% cùng buff K'Sante và True Damage Mặt B (3) (+Hào Nhoáng khi thua, giảm nửa lượng mất khi thắng) giúp toàn bộ nhánh đánh chuỗi thua nổ hũ và lai True Damage/Heartsteel (Heartsteel, True Damage Nổ Hũ, Senna Steel, Sad Senna) lật kèo ít rủi ro hơn."
+              icons: ["/assets/traits/da_heartsteel19.png", "/assets/champions/da_aphelios19.png", "/assets/champions/da_akali_truedamage19.png", "/assets/traits/da_truedamage19.png"],
+              reason: "Heartsteel (7) tăng hệ số thưởng 120% → 140% cùng lõi Small Squad (1.25x → 1.4x) và buff lớn cho Aphelios (+5 SMCK, 40 → 50 Mana đầu). Bên cạnh đó, True Damage Mặt B (3) và Akali True Damage (+5.8–7.1% ST, 30% chống chịu) giúp các bài nổ hũ xoay kèo an toàn hơn hẳn."
             },
             {
               comps: [
-                { slug: "set-19-jhin-flex" },
-                { slug: "set-19-sona-max-cap" }
+                { slug: "set-19-renata-guards" },
+                { slug: "set-19-classic-rock" },
+                { slug: "set-19-beach-rock" },
+                { slug: "set-19-ap-juggs-yuumi" }
               ],
-              name: "Fast 8/9 Disco & Khung 5 Vàng",
+              name: "Renata Vệ Sĩ, Yuumi & Cổ Điển (6)",
+              badge: "ĐIỀU CHỈNH",
+              badgeCls: "pn-pick-rising",
+              icons: ["/assets/champions/da_renataglasc19.png", "/assets/champions/da_yuumi19.png", "/assets/champions/da_wukong19.png", "/assets/traits/da_virtuosos19.png"],
+              reason: "Dù Cổ Điển (4) giảm hồi máu 10% → 8%, mốc (6) tăng lên 38% và dàn tướng nòng cốt đều được buff: Renata (+9.4% ST độc), Lillia, K'Sante, Varus (70 → 65 Mana), Thresh 1★/2★, Wukong (+5–9% hồi máu) và Yuumi (+12.5% nổ DoT). Nhớ ghép Giảm Hồi Máu vì khung này thiếu hiệu ứng nội tại."
+            },
+            {
+              comps: [
+                { slug: "set-19-sona-max-cap" },
+                { slug: "set-19-gu-feng" },
+                { slug: "set-19-pentakayle" }
+              ],
+              name: "Disco & Khung 5 Vàng (Mundo / Lee Sin / Morde)",
               badge: "COMEBACK",
               badgeCls: "pn-pick-comeback",
-              icons: ["/assets/traits/da_nunu19_uniquetrait.png", "/assets/champions/da_twistedfate19.png", "/assets/champions/da_drmundo19.png"],
-              reason: "Disco giảm từ 6 → 5 lần tung chiêu là điểm gãy nhịp độ rất lớn. Cộng hưởng với việc Siêu Sao chậm lại và Mundo / TF được buff, các bài Fast 8/9 tham lam sẽ dễ sống sót tới ngưỡng sức mạnh."
+              icons: ["/assets/traits/da_nunu19_uniquetrait.png", "/assets/champions/da_drmundo19.png", "/assets/champions/da_leesin19.png", "/assets/champions/da_mordekaiser19.png"],
+              reason: "Disco giảm 6 → 5 lần cast là điểm gãy nhịp độ rất lớn, kết hợp dàn tướng 5G tuyến đầu Dr. Mundo (+8.3% Giáp/KP, +9–17% hồi máu), Lee Sin (+100 Máu, +13.2% ST) và Mordekaiser (+50 Máu, +5% Đập) đồng loạt được buff, giúp các bài Fast 9 và trần late của PentaKayle cực kỳ uy tín."
+            },
+            {
+              comps: [
+                { slug: "set-19-hyperpop-reroll" },
+                { slug: "set-19-slayer-viego" },
+                { slug: "set-19-kaynarina" },
+                { slug: "set-19-bite-marks-elise" }
+              ],
+              name: "Phương án Reroll mới: Elise / Briar / Tristana",
+              badge: "ĐANG LÊN",
+              badgeCls: "pn-pick-rising",
+              icons: ["/assets/champions/da_elise19.png", "/assets/champions/da_tristana19.png", "/assets/champions/da_briar19.png"],
+              reason: "Khi Jax (-16%), Ziggs (-10.8%) và Seraphine/Gragas bị kìm lại, các bài reroll giá rẻ vừa được buff như Elise (+7.7% ST & hệ số 1.4x Tank), Tristana và Briar (+3.8–10.5% Cuồng Huyết) có thêm khoảng trống giữ nhịp Stage 2–3."
             }
           ]
         }
