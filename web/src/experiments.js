@@ -59,7 +59,9 @@ const EXP_UNITS = {
   Ashe: { name: "Ashe", cost: 2, icon: "/assets/champions/da_ashe19.png" },
   Elise: { name: "Elise", cost: 1, icon: "/assets/champions/da_elise19.png" },
   Nidalee: { name: "Nidalee", cost: 5, icon: "/assets/champions/da_nidalee19.png" },
-  RenataGlasc: { name: "Renata Glasc", cost: 2, icon: "/assets/champions/da_renataglasc19.png" }
+  RenataGlasc: { name: "Renata Glasc", cost: 2, icon: "/assets/champions/da_renataglasc19.png" },
+  MissFortune: { name: "Miss Fortune", cost: 5, icon: "/assets/champions/da_missfortune19.png" },
+  Neeko: { name: "Neeko", cost: 1, icon: "/assets/champions/da_neeko19.png" }
 };
 
 const EXP_ITEMS = {
@@ -81,7 +83,11 @@ const EXP_ITEMS = {
   Sterak: { name: "Sterak's Gage", icon: "/assets/items/da_steraksgage.png" },
   Crownguard: { name: "Crownguard", icon: "/assets/items/da_crownguard.png" },
   Quicksilver: { name: "Quicksilver", icon: "/assets/items/da_quicksilver.png" },
-  Morello: { name: "Morellonomicon", icon: "/assets/items/da_morellonomicon.png" }
+  Morello: { name: "Morellonomicon", icon: "/assets/items/da_morellonomicon.png" },
+  EdgeOfNight: { name: "Edge of Night", icon: "/assets/items/da_edgeofnight.png" },
+  AdaptiveHelm: { name: "Adaptive Helm", icon: "/assets/items/da_adaptivehelm.png" },
+  StrikersFlail: { name: "Striker's Flail", icon: "/assets/items/da_strikersflail.png" },
+  ThiefsGloves: { name: "Thief's Gloves", icon: "/assets/items/da_thiefsgloves.png" }
 };
 
 const ILLBEATS_DECISION_COMPS = [
@@ -596,6 +602,23 @@ const EXPERIMENT_ARTICLES = [
       summary: "Hai cách triển khai Aphelios 95 từ cao thủ Trung/Hàn: bản Lulu Hyperpop On-Hit và giáo án Biên Đạo Aphelios + Twisted Fate 6 tướng 5G (编舞月卡九五) khi không có Lulu."
     },
     renderBody: renderApheliosLuluArticleBody
+  },
+  {
+    slug: "mf-jazz-smeech-exodia",
+    tags: ["Econ 95", "Anti-Aurora", "GM/Challenger"],
+    updated: "2026-12-16",
+    readMinutes: 5,
+    coverIcon: "/assets/champions/da_missfortune19.png",
+    secondaryIcon: "/assets/champions/da_smeech19.png",
+    en: {
+      title: "Miss Fortune Jazz Smeech 95: Econ Pivot & Anti-Aurora Guide",
+      summary: "When Econ augments push you to Lv 9 in a Zeri-nerfed meta: cheap Lucian/Galio/K'Sante opener, triple AoE (MF + Nunu + Smeech), 8-Bit item scaling, and Rakan Lv 10 cap."
+    },
+    vi: {
+      title: "Giáo Án Miss Fortune Jazz Smeech 95: Bài Lõi Tiền & Khắc Chế Aurora",
+      summary: "Lối ra khi game trả nhiều lõi tiền buộc lên 9: khung def rẻ Lucian + Galio + K'Sante, sát thương AoE hủy diệt hàng sau từ MF + Nunu + Smeech, hack đồ 8-Bit mốc 125k/175k và chốt Rakan ở Lv 10."
+    },
+    renderBody: renderMfJazzExodiaArticleBody
   }
 ];
 
@@ -1364,6 +1387,226 @@ function renderApheliosLuluArticleBody(){
       <div id="expAphRouteBody">
         ${expAphRoute === "choreo_tf" ? renderApheliosChoreoTfRoute() : renderApheliosLuluRoute()}
       </div>
+    </div>
+  `;
+}
+
+let expMfBoardTab = "lv10_img";
+
+const MF_BOARD_PRESETS = [
+  {
+    id: "lv6_def",
+    tab_en: "1. Lv 6 Opener (AD Def)",
+    tab_vi: "1. Lv 6 Def Máu Vật Lý",
+    title_en: "Stage 2–3 AD Opener: Lucian + Galio + K'Sante Core",
+    title_vi: "Form Def Máu Đầu/Giữa Trận: Bộ Ba Lucian + Galio + K'Sante",
+    code: "024154004113FF42641C000000000000TFTSet19",
+    traits_en: "3 Encore • 2 Jazz • 2 Hitmaker • 2 Heartsteel",
+    traits_vi: "3 Encore • 2 Jazz • 2 Hitmaker • 2 Heartsteel",
+    note_en: "Hold Miss Fortune items on Lucian, Ezreal, or Senna to preserve HP. Keep an extra Neeko copy early if possible—rolling 1-cost Neeko at Lv 9 is surprisingly awkward.",
+    note_vi: "Dùng Lucian, Ezreal hoặc Senna cầm đồ hộ cho Miss Fortune để giữ máu. Nên giữ sẵn 1 Neeko từ đầu vì lên Cấp 9 roll lại tướng 1G khá khó.",
+    slots: [
+      { idx: 1, unit: "Galio", items: [] },
+      { idx: 2, unit: "KSante", items: ["Sunfire"] },
+      { idx: 21, unit: "Neeko", items: [] },
+      { idx: 24, unit: "Senna", items: [] },
+      { idx: 26, unit: "Ezreal", items: [] },
+      { idx: 27, unit: "Lucian", items: ["Shojin", "IE", "StrikersFlail"] }
+    ]
+  },
+  {
+    id: "lv9_core",
+    tab_en: "2. Lv 9 Core (9 Units)",
+    tab_vi: "2. Lv 9 Chuẩn (9 Tướng)",
+    title_en: "Lv 9 Standard Core (After Replacing Neeko with Smeech)",
+    title_vi: "Khung Lv 9 Chuẩn (Đã Mở Smeech & Bỏ Neeko)",
+    code: "0242240041141242A3FB41E41541A000TFTSet19",
+    traits_en: "3 Jazz • 2 Frontman • 2 Bodyguard • 2 Manager • 2 Hitmaker • 1 R&B • 1 Heartsteel",
+    traits_vi: "3 Jazz • 2 Frontman • 2 Bodyguard • 2 Manager • 2 Hitmaker • 1 R&B • 1 Heartsteel",
+    note_en: "Main Tank: Dr. Mundo (Warmog + Adaptive Helm + Gargoyle) + Leona (Sunfire). Give Manager Spotlight to Nunu to dodge Alistar/CC and leave Miss Fortune safe in the opposite corner.",
+    note_vi: "Tank chính: Dr. Mundo (Giáp Máu + Mũ Thích Nghi + Thú Tượng) + Leona (Giáp Lửa). Nhường ô Hào Quang cho Nunu để né trâu điên/hất tung và đặt Miss Fortune an toàn ở góc còn lại.",
+    slots: [
+      { idx: 0, unit: "Rell", items: [] },
+      { idx: 1, unit: "Galio", items: [] },
+      { idx: 2, unit: "KSante", items: [] },
+      { idx: 3, unit: "Leona", items: ["Sunfire"] },
+      { idx: 4, unit: "Smeech", items: ["EdgeOfNight"] },
+      { idx: 5, unit: "DrMundo", items: ["Warmog", "AdaptiveHelm", "Gargoyle"] },
+      { idx: 20, unit: "Nunu", items: ["ThiefsGloves"] },
+      { idx: 26, unit: "Lucian", items: [] },
+      { idx: 27, unit: "MissFortune", items: ["Shojin", "IE", "StrikersFlail"] }
+    ]
+  },
+  {
+    id: "lv10_img",
+    tab_en: "3. Smeech / 10-Unit Setup",
+    tab_vi: "3. Form 10 Tướng (Như Ảnh)",
+    title_en: "10-Unit Reference Setup (Keeps Neeko for 2 Encore + 3 Jazz)",
+    title_vi: "Form 10 Tướng Tham Chiếu (Giữ Neeko Kích 2 Encore + 3 Jazz)",
+    code: "0242240041141242A3FB41E41C41541ATFTSet19",
+    traits_en: "3 Jazz • 2 Frontman • 2 Bodyguard • 2 Manager • 2 Encore • 2 Hitmaker • 1 R&B • 1 Heartsteel",
+    traits_vi: "3 Jazz • 2 Frontman • 2 Bodyguard • 2 Manager • 2 Encore • 2 Hitmaker • 1 R&B • 1 Heartsteel",
+    note_en: "Heavy frontline row (6 units) forces enemy Aurora to cast on the frontline instead of Miss Fortune. Note: without Smeech, this 9-unit base hits 8/9 non-unique traits—add 1 non-unique Emblem or a temp 9th-trait unit to unlock Smeech at Lv 9+.",
+    note_vi: "Hàng đầu 6 tướng khiến Aurora đối thủ tung chiêu lên tank thay vì Miss Fortune. Lưu ý mở Smeech: bỏ Smeech ra form 9 tướng còn 8/9 hệ thường -> cần +1 Ấn hệ thường hoặc kẹp tạm 1 tướng kích hệ thứ 9 ở round mở khóa rồi thay lại.",
+    slots: [
+      { idx: 0, unit: "Rell", items: [] },
+      { idx: 1, unit: "Galio", items: [] },
+      { idx: 2, unit: "KSante", items: [] },
+      { idx: 3, unit: "Leona", items: ["Sunfire"] },
+      { idx: 4, unit: "Smeech", items: ["EdgeOfNight"] },
+      { idx: 5, unit: "DrMundo", items: ["Warmog", "AdaptiveHelm", "Gargoyle"] },
+      { idx: 20, unit: "Nunu", items: ["ThiefsGloves"] },
+      { idx: 22, unit: "Neeko", items: [] },
+      { idx: 26, unit: "Lucian", items: [] },
+      { idx: 27, unit: "MissFortune", items: ["Shojin", "IE", "StrikersFlail"] }
+    ]
+  },
+  {
+    id: "lv10_rakan",
+    tab_en: "4. Lv 10 Cap (+ Rakan)",
+    tab_vi: "4. Lv 10 Chốt (+ Rakan)",
+    title_en: "Lv 10 Final Cap: Drop Neeko, Add Rakan (7G)",
+    title_vi: "Form Cap Lv 10: Bỏ Neeko, Thêm Rakan (7G)",
+    code: "0242240041141242A3FB41E41541A448TFTSet19",
+    traits_en: "3 Jazz • 2 Frontman • 2 Bodyguard • 2 Manager • 2 Hitmaker • 1 R&B • 1 Heartsteel",
+    traits_vi: "3 Jazz • 2 Frontman • 2 Bodyguard • 2 Manager • 2 Hitmaker • 1 R&B • 1 Heartsteel",
+    note_en: "Rakan (7G) unlocks at Lv 8+ after 4 wins in a row or 3 losses in a row. If forced into a Stage 4 losestreak before stabilizing, use those 3 losses to unlock Rakan and add him at Lv 10.",
+    note_vi: "Rakan (7G) mở khóa ở Cấp 8+ khi thắng 4 trận liên tiếp hoặc thua 3 trận liên tiếp. Nếu Stage 4 phải đánh chuỗi thua để giữ tiền, hãy tận dụng mốc thua 3 trận đó để mở Rakan và kẹp ở Lv 10.",
+    slots: [
+      { idx: 0, unit: "Rell", items: [] },
+      { idx: 1, unit: "Galio", items: [] },
+      { idx: 2, unit: "KSante", items: [] },
+      { idx: 3, unit: "Leona", items: ["Sunfire"] },
+      { idx: 4, unit: "Smeech", items: ["EdgeOfNight"] },
+      { idx: 5, unit: "DrMundo", items: ["Warmog", "AdaptiveHelm", "Gargoyle"] },
+      { idx: 19, unit: "Rakan", items: [] },
+      { idx: 20, unit: "Nunu", items: ["ThiefsGloves"] },
+      { idx: 26, unit: "Lucian", items: [] },
+      { idx: 27, unit: "MissFortune", items: ["Shojin", "IE", "StrikersFlail"] }
+    ]
+  }
+];
+
+function expSetMfBoardTab(id){
+  if(expMfBoardTab === id) return;
+  expMfBoardTab = id;
+  document.querySelectorAll(".exp-mf-tab").forEach(b => b.classList.toggle("active", b.dataset.mftab === id));
+  const preset = MF_BOARD_PRESETS.find(p => p.id === id) || MF_BOARD_PRESETS[2];
+  const panel = $("#expMfBoardPanel");
+  if(panel) panel.innerHTML = renderExpHexBoard(preset);
+}
+
+function renderMfJazzExodiaArticleBody(){
+  const isVi = lang === "vi";
+  const activePreset = MF_BOARD_PRESETS.find(p => p.id === expMfBoardTab) || MF_BOARD_PRESETS[2];
+  return `
+    <div class="exp-article-stack">
+      <section class="exp-section">
+        <div class="exp-sec-head">
+          <div>
+            <h2>${isVi ? "Vì Sao Bài Này Sinh Ra? (Bối Cảnh Patch B/C & Lõi Tiền)" : "Why This Comp Exists (Post-Nerf Meta & Heavy Econ Lobbies)"}</h2>
+            <p class="exp-muted">${isVi
+              ? "Zeri Exodia đang yếu đi sau khi cả Zeri lẫn Smeech bị giảm sức mạnh ở các bản vá B/C. Tuy nhiên, khi game trả về toàn lõi kinh tế/tiền và ép bạn lên Cấp 9 để tối ưu tài nguyên, Miss Fortune Jazz Smeech 95 là lời giải cực ổn định (đã kiểm chứng 2 Win / 1 Lose tại rank Đại Cao Thủ)."
+              : "Zeri Exodia fell off after both Zeri and Smeech were nerfed in patches B and C. However, when the game hands you Econ/gold augments that force a Fast 9, Miss Fortune Jazz Smeech 95 is a clean, low-item-greed alternative (tested 2 Wins / 1 Loss at Grandmaster+)."}</p>
+          </div>
+        </div>
+        <div class="exp-keep-focus">
+          <div class="exp-keep-focus-title">${isVi ? "4 Lý Do Đội Hình Mạnh & Dễ Triển Khai" : "4 Reasons This Comp Works & Scales"}</div>
+          <div class="exp-keep-focus-grid">
+            <div class="exp-keep-tip">
+              <strong>${isVi ? "1. Def Máu Rẻ & Chuyển Đồ Mượt" : "1. Cheap Opener & Clean Item Handoff"}</strong>
+              <p>${isVi
+                ? "• Giữ máu đầu/giữa trận rất dễ nhờ bộ ba giá rẻ Lucian + Galio + K'Sante.\n• Lucian, Ezreal hoặc Senna cầm đồ vật lý hộ cực tốt trước khi chuyển sang Miss Fortune ở Cấp 8/9."
+                : "• Smooth early defense around the cheap Lucian + Galio + K'Sante trio.\n• Lucian, Ezreal, or Senna carry AD/caster items cleanly until Miss Fortune arrives."}</p>
+            </div>
+            <div class="exp-keep-tip">
+              <strong>${isVi ? "2. Sát Thương AoE Hủy Diệt Hàng Sau & Khắc Chế Aurora" : "2. Triple Backline AoE & Hard Aurora Counter"}</strong>
+              <p>${isVi
+                ? "• Lượng sát thương diện rộng cực lớn từ Nunu + Smeech + Miss Fortune thổi bay hàng sau đối thủ.\n• Dàn tank hàng trên đông (6 tướng) ép Aurora tung chiêu vào hàng tank thay vì Miss Fortune. Đặt Nunu vào ô Hào Quang và xếp MF ở góc còn lại để né Alistar."
+                : "• Massive AoE burst from Nunu + Smeech + Miss Fortune deletes enemy backlines.\n• Packing 6 units on the frontline baited Aurora's ult onto tanks instead of MF. Put Nunu on the Manager Spotlight and keep MF in the opposite corner to dodge Alistar."}</p>
+            </div>
+            <div class="exp-keep-tip">
+              <strong>${isVi ? "3. Xoay Mở Smeech Gọn Bằng Neeko" : "3. Fast Smeech Unlock via Neeko"}</strong>
+              <p>${isVi
+                ? "• Giữ Neeko từ đầu (lên Lv 9 roll lại tướng 1G rất khó hoặc đánh từ khung có Neeko lên).\n• Giữ nguyên khung + Neeko để kích mở Smeech rồi thay Smeech vào đúng vị trí Neeko."
+                : "• Hold a Neeko copy early (rolling a 1-cost at Lv 9 is surprisingly painful) or build up from a Neeko opener.\n• Use Neeko in the board to unlock Smeech, then swap Smeech directly into Neeko's slot."}</p>
+            </div>
+            <div class="exp-keep-tip">
+              <strong>${isVi ? "4. Không Đòi Hỏi Quá Nhiều Đồ (Hack 8-Bit)" : "4. Low Item Greed via 8-Bit Cashouts"}</strong>
+              <p>${isVi
+                ? "• Chỉ cần 1 bộ đồ Tank chính (Dr. Mundo) + 3 đồ chuẩn Miss Fortune + 2 đồ hiệu ứng.\n• Miss Fortune góp gấp 3 điểm 8-Bit, dễ dàng hack thêm trang bị ở 2 mốc 125.000 và 175.000 sát thương."
+                : "• Only requires 1 main Tank set (Dr. Mundo) + BIS Miss Fortune + 2 utility items.\n• Miss Fortune contributes triple 8-Bit score, reliably printing extra items at the 125k and 175k damage thresholds."}</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="exp-section">
+        <div class="exp-sec-head">
+          <div>
+            <h2>${isVi ? "Sơ Đồ Đội Hình & Mã Copy Theo Giai Đoạn" : "Interactive Board & Team Planner Codes by Stage"}</h2>
+            <p class="exp-muted">${isVi
+              ? "Chọn tab để xem vị trí xếp bài chi tiết (bao gồm form 10 tướng đúng như ảnh mẫu và form Lv 10 thêm Rakan) kèm nút Copy mã."
+              : "Switch tabs for hex placement (including the exact 10-unit screenshot setup and Lv 10 Rakan cap) and copyable Team Planner codes."}</p>
+          </div>
+        </div>
+        <div class="exp-mode-tabs">
+          ${MF_BOARD_PRESETS.map(p => `
+            <button type="button" class="pill exp-tab-btn exp-mf-tab ${expMfBoardTab === p.id ? "active" : ""}" data-mftab="${p.id}" onclick="expSetMfBoardTab('${p.id}')">
+              ${esc(isVi ? p.tab_vi : p.tab_en)}
+            </button>
+          `).join("")}
+        </div>
+        <div id="expMfBoardPanel" class="exp-board-wrap">
+          ${renderExpHexBoard(activePreset)}
+        </div>
+      </section>
+
+      <section class="exp-section">
+        <div class="exp-sec-head">
+          <h2>${isVi ? "Lộ Trình Triển Khai & Điểm Yếu Cần Né" : "Gameplan & Positioning Weaknesses"}</h2>
+        </div>
+        <div class="exp-audit-grid">
+          <div class="exp-audit-box good">
+            <h3>${isVi ? "Cách Triển Khai Chuẩn Nhịp" : "Execution Flow"}</h3>
+            <ul>
+              <li>${isVi ? "Đầu trận: Def máu bằng form vật lý (Lucian, Ezreal, Senna) kẹp Galio + K'Sante. Ưu tiên lõi cho vàng (đặc biệt lõi cho tướng thẳng để giữ máu)." : "Early: Stabilize with an AD opener (Lucian, Ezreal, Senna) + Galio/K'Sante. Prioritize gold augments (especially ones granting free units for tempo)."}</li>
+              <li>${isVi ? "Stage 4: Nếu bài chưa tròn có thể chủ động đánh chuỗi thua ngắn để tích tiền/mở Rakan, miễn đủ đỏ ở ngưỡng roll ra Tank 2★ + Miss Fortune 2★." : "Stage 4: You can afford a short Stage 4 losestreak—even from a loose opener—as long as you hit 2★ Tank + 2★ Miss Fortune on your rolldown."}</li>
+              <li>${isVi ? "Cấp 9–10: Hoàn thành khung có Smeech, sau đó kẹp thêm Rakan ở Lv 10 làm trần đội hình." : "Lv 9–10: Finish the Smeech transition, then unlock and cap with Rakan at Lv 10."}</li>
+            </ul>
+          </div>
+          <div class="exp-audit-box warn">
+            <h3>${isVi ? "Điểm Yếu & Lưu Ý Xếp Bài" : "Weaknesses & Positioning Notes"}</h3>
+            <ul>
+              <li>${isVi ? "Bắt buộc soi bàn để né Locke (nhắm kẻ địch xa nhất trong 4 ô rồi dịch chuyển) và Alistar (hất tung 3 ô quanh mục tiêu)." : "Must scout and reposition against Locke (targets furthest enemy within 4 hexes and teleports) and Alistar (3-hex AoE knockup)."}</li>
+              <li>${isVi ? "Không quá tham ô Hào Quang: nếu ô Hào Quang nằm ở góc nguy hiểm hoặc dễ dính CC, nhường nó cho Nunu và đặt Miss Fortune ở góc an toàn đối diện." : "Don't over-greed the Manager Spotlight for Miss Fortune if it exposes her—hand it to Nunu instead."}</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="exp-section">
+        <div class="exp-sec-head">
+          <h2>${isVi ? "Kiểm Định Động Từ Engine Set 19 (CLI Audit)" : "Set 19 Engine Verification (CLI Audit)"}</h2>
+        </div>
+        <div class="exp-audit-grid">
+          <div class="exp-audit-box good">
+            <h3>${isVi ? "Chỉ Số & Tiện Ích Đã Xác Thực" : "Verified Mechanics & Utility"}</h3>
+            <ul>
+              <li>${isVi ? "Tuyến đầu cực dày: 7 tướng 3–7G tuyến đầu (Rell, Galio, K'Sante, Leona, Smeech, Dr. Mundo, Nunu) kèm 4 hệ phòng thủ (Frontman, Bodyguard, Manager, R&B) và 2 Hard CC (Galio, K'Sante)." : "Massive frontline: 7 frontline units (3–7G) across 4 defensive traits (Frontman, Bodyguard, Manager, R&B) plus 2 Hard CC sources (Galio, K'Sante)."}</li>
+              <li>${isVi ? "Hãng Đĩa (Record Mogul) trên Dr. Mundo cho Hợp Đồng (+5% Khuếch đại sát thương) và cộng 25 Máu vĩnh viễn mỗi mạng hạ gục cho Mundo -> càng đánh càng trâu." : "Record Mogul grants Contracted allies +5% Damage Amp and Dr. Mundo +25 permanent HP per takedown."}</li>
+              <li>${isVi ? "Mốc 8-Bit (125.000 & 175.000) tính gấp 3 sát thương của Miss Fortune — khớp hoàn toàn cơ chế hack trang bị của tác giả." : "8-Bit high scores (125k & 175k) count triple Miss Fortune damage—confirming the item-printing spike."}</li>
+            </ul>
+          </div>
+          <div class="exp-audit-box warn">
+            <h3>${isVi ? "2 Điểm Cần Lưu Ý Khi Thực Chiến" : "2 Practical Watchouts"}</h3>
+            <ul>
+              <li>${isVi ? "Mở Smeech (7G | Lv9+) đòi hỏi >= 9 hệ thường: Khung 9–10 tướng kèm Neeko (không có Smeech) đạt 8/9 hệ thường (Jazz, Frontman, Bodyguard, Manager, Encore, Hitmaker, R&B, Heartsteel). Cần có +1 Ấn hệ thường hoặc mượn tạm 1 tướng kích hệ thứ 9 (vd 3 K/DA hoặc 2 Prodigy) ở round mở Smeech rồi mới thay lại." : "Unlocking Smeech (7G | Lv9+) requires 9+ non-unique traits: the 9–10 unit board with Neeko hits 8/9 non-unique traits. Use 1 non-unique Emblem or a temporary 9th-trait unit on the unlock turn before swapping back."}</li>
+              <li>${isVi ? "Thiếu Xuyên Giáp (% Sunder) nội tại cho Miss Fortune / Smeech: Giáp Lửa trên Leona đã lo Giảm hồi máu (cùng Flat Shred phép), nhưng nên ghép thêm Cung Xanh hoặc Giáp Vai Nguyệt Thần để Miss Fortune bắn xuyên dàn tank nhiều giáp." : "No innate Armor Sunder for Miss Fortune / Smeech: Sunfire on Leona covers Burn, so pair Last Whisper or Evenshroud against high-Armor frontlines."}</li>
+            </ul>
+          </div>
+        </div>
+      </section>
     </div>
   `;
 }
