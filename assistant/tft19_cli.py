@@ -1119,6 +1119,21 @@ def main() -> None:
     p_dash = sub.add_parser("dashboard", help="Xuất trang dashboard.html phân tích thuật toán cho mọi tướng Set 19")
     p_dash.add_argument("--open", action="store_true", help="Mở dashboard.html bằng trình duyệt mặc định")
 
+    p_pdiff = sub.add_parser(
+        "patch-diff",
+        help="So sánh toàn diện chỉ số (stats, attributeValues, curveValues, traits, items, augments) giữa Base (latest) và Target (PBE)",
+    )
+    p_pdiff.add_argument("--query", "-q", type=str, default="", help="Lọc theo tên tướng/hệ/đồ/lõi, cách nhau dấu phẩy (vd: 'Aphelios,Twisted Fate')")
+    p_pdiff.add_argument(
+        "--category", "-c", type=str, default="all",
+        choices=["all", "champions", "traits", "items", "augments", "encounters"],
+        help="Chỉ diff một nhóm (mặc định: all)",
+    )
+    p_pdiff.add_argument("--base", type=str, default="", help="URL hoặc đường dẫn JSON Base (mặc định: MetaTFT latest)")
+    p_pdiff.add_argument("--target", type=str, default="", help="URL hoặc đường dẫn JSON Target (mặc định: MetaTFT PBE)")
+    p_pdiff.add_argument("--timeout", type=int, default=20, help="HTTP timeout (giây)")
+    p_pdiff.add_argument("--json", action="store_true", help="Xuất JSON thay vì tóm tắt")
+
     args = parser.parse_args()
 
     engine = TFTSet19Engine()
@@ -1164,6 +1179,20 @@ def main() -> None:
         print(f"✅ Đã xuất Unit Algorithm Dashboard tại: {out_path}")
         if args.open:
             webbrowser.open(out_path.as_uri())
+    elif args.command == "patch-diff":
+        from scrapers.patch_diff import compute_patch_diff, format_patch_diff
+        from scrapers.sync_live_catalog import METATFT_EN_URL, METATFT_PBE_EN_URL
+        diff = compute_patch_diff(
+            base_source=args.base or METATFT_EN_URL,
+            target_source=args.target or METATFT_PBE_EN_URL,
+            query=args.query,
+            category=args.category,
+            timeout=args.timeout,
+        )
+        if args.json:
+            print(json.dumps(diff, indent=2, ensure_ascii=False))
+        else:
+            print(format_patch_diff(diff))
     else:
         cmd_meta(engine)
 

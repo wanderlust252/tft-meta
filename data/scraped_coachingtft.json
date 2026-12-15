@@ -1,9 +1,9 @@
 {
   "source": "coachingtft",
   "source_url": "https://coachingtft.vn",
-  "scraped_at": "2026-12-13T16:50:11.963357+00:00",
+  "scraped_at": "2026-12-14T09:17:39.530642+00:00",
   "set": "TFTSet19",
-  "total_comps": 44,
+  "total_comps": 45,
   "comps": [
     {
       "id": "623",
@@ -850,10 +850,10 @@
           "items": [
             "Thú Tượng Thạch Giáp",
             "Giáp Tâm Linh",
-            "Giáp Tâm Linh"
+            "Vương Miện Hộ Vệ"
           ],
           "alt_items": [
-            "Vương Miện Hộ Vệ",
+            "Giáp Máu Warmog",
             "Lời Thề Hộ Vệ",
             "Quyền Năng Khổng Lồ"
           ]
@@ -1823,6 +1823,107 @@
       ],
       "conditions": [],
       "guide": "Đội hình fast 8 xoay quanh Ahri. Cuối game kẹp Mundo/Nidalee để hoàn thiện đội hình.",
+      "rank_avg": 0.0,
+      "pick_rate": 0.0,
+      "win_rate": 0.0,
+      "top4_rate": 0.0
+    },
+    {
+      "id": "624",
+      "name": "Ahri Yuumi",
+      "patch": "19.1",
+      "tier": "B",
+      "category": "meta",
+      "level_plan": "Cấp 8",
+      "difficulty": "Trung bình",
+      "damage_type": "",
+      "style": "Đội hình fast 8 xoay quanh Ahri-Yuumi. Cấp 9, mở khóa Smeech. Cách chơi tương tự Ahri-Mel cũ.",
+      "champions": [
+        "Garen",
+        "Illaoi",
+        "Galio",
+        "KSante",
+        "Leona",
+        "Lucian",
+        "Yuumi",
+        "Ahri"
+      ],
+      "traits": [
+        "Vanguard 2",
+        "Anima 1",
+        "Arbiter 1",
+        "Blossom 1",
+        "Mecha 1",
+        "Shepherd 1",
+        "Spellweaver 1",
+        "Voyager 1"
+      ],
+      "item_priorities": [
+        {
+          "champion": "Garen",
+          "role": "Chống chịu",
+          "items": [
+            "Thú Tượng Thạch Giáp",
+            "Móng Vuốt Sterak",
+            "Móng Vuốt Sterak"
+          ],
+          "alt_items": [
+            "Vương Miện Hộ Vệ",
+            "Giáp Máu Warmog",
+            "Lời Thề Hộ Vệ"
+          ]
+        },
+        {
+          "champion": "Yuumi",
+          "role": "Phụ sát thương",
+          "items": [
+            "Trượng Hư Vô",
+            "Quỷ Thư Morello",
+            "Bùa Xanh"
+          ],
+          "alt_items": [
+            "Ngọn Giáo Shojin",
+            "Kiếm Súng Hextech",
+            "Găng Bảo Thạch"
+          ]
+        },
+        {
+          "champion": "Ahri",
+          "role": "Chủ lực",
+          "items": [
+            "Ngọn Giáo Shojin",
+            "Găng Bảo Thạch",
+            "Chùy Phá Vệ"
+          ],
+          "alt_items": [
+            "Mũ Phù Thủy Rabadon",
+            "Kiếm Súng Hextech",
+            "Bùa Xanh"
+          ]
+        }
+      ],
+      "augments": [
+        {
+          "name": "Xúc Xắc Hoành Tráng",
+          "tier": "gold",
+          "round": "2.1",
+          "rank": "S"
+        },
+        {
+          "name": "Trung Tâm Thương Mại",
+          "tier": "prismatic",
+          "round": "3.2",
+          "rank": "S"
+        },
+        {
+          "name": "Túi Đồ Cỡ Đại",
+          "tier": "gold",
+          "round": "4.2",
+          "rank": "S"
+        }
+      ],
+      "conditions": [],
+      "guide": "Đội hình fast 8 xoay quanh Ahri-Yuumi. Cấp 9, mở khóa Smeech. Cách chơi tương tự Ahri-Mel cũ.",
       "rank_avg": 0.0,
       "pick_rate": 0.0,
       "win_rate": 0.0,
@@ -6690,6 +6791,7 @@
         "tier": "S",
         "label": "S",
         "augments": [
+          "Đi Trước Ba Bước",
           "Mã Gian Lận III",
           "Trung Tâm Thương Mại",
           "Vận Mệnh Kim Cương+",
@@ -6705,6 +6807,10 @@
           "Giữ Vững Hàng Ngũ"
         ],
         "augmentEntries": [
+          {
+            "id": "Đi Trước Ba Bước",
+            "compIds": []
+          },
           {
             "id": "Mã Gian Lận III",
             "compIds": []
@@ -6767,7 +6873,6 @@
           "Kỳ Vọng Bất Ngờ",
           "Hộp Tăng Cường",
           "Tín Đồ Mua Sắm",
-          "Đi Trước Ba Bước",
           "Vận Mệnh Kim Cương",
           "Thăng Cấp!",
           "Đẩy Nhanh Tiến Độ",
@@ -6838,10 +6943,6 @@
           },
           {
             "id": "Tín Đồ Mua Sắm",
-            "compIds": []
-          },
-          {
-            "id": "Đi Trước Ba Bước",
             "compIds": []
           },
           {
