@@ -983,37 +983,56 @@ def _overlay_tftflow_live_client_data(catalog: Dict[str, Any], timeout: int = 25
 
     counts = {"champions_stats": 0, "champions_abilities": 0, "traits": 0, "items": 0, "augments": 0, "encounters": 0}
 
+    # Detect if TFTFlow client-bin is lagging behind MetaTFT (e.g. MetaTFT jumped to 19.2 while TFTFlow is still 19.1c)
+    cat_by_id = {c["id"]: c for c in catalog.get("champions", []) if c.get("id")}
+    tftflow_behind = False
+    for sid, skey, new_val, old_val in (
+        ("DA_Varus19", "mana", 65, 70),
+        ("DA_DrMundo19", "armor", 65, 60),
+        ("DA_Aphelios19", "damage", 65, 60),
+    ):
+        cs = (cat_by_id.get(sid) or {}).get("stats") or {}
+        fs = champs_f.get(sid) or {}
+        try:
+            f_val = int(round(float(fs.get(skey)))) if fs.get(skey) not in (None, "") else None
+        except (TypeError, ValueError):
+            f_val = None
+        if cs.get(skey) == new_val and f_val == old_val:
+            tftflow_behind = True
+            break
+
     for c in catalog.get("champions", []):
         fc = champs_f.get(c["id"])
         if not isinstance(fc, dict):
             continue
         st = c.get("stats") or {}
         stat_changed = False
-        for int_key in ("hp", "mana", "initialMana", "damage", "armor", "magicResist", "range"):
-            raw_v = fc.get(int_key)
-            if raw_v is None or raw_v == "":
-                continue
-            iv = int(round(float(raw_v)))
-            if int_key == "hp" and iv <= 0 and (st.get("hp") or 0) > 0:
-                continue
-            if st.get(int_key) != iv:
-                st[int_key] = iv
-                stat_changed = True
-        raw_as = fc.get("attackSpeed")
-        if raw_as is not None and raw_as != "":
-            fas = round(float(raw_as), 3)
-            if fas > 0 and st.get("attackSpeed") != fas:
-                st["attackSpeed"] = fas
-                stat_changed = True
-        if stat_changed:
-            c["is_manaless"] = "manaless" in (c.get("role_raw") or "").lower() or (st.get("mana") in (0, None))
-            counts["champions_stats"] += 1
+        if not tftflow_behind:
+            for int_key in ("hp", "mana", "initialMana", "damage", "armor", "magicResist", "range"):
+                raw_v = fc.get(int_key)
+                if raw_v is None or raw_v == "":
+                    continue
+                iv = int(round(float(raw_v)))
+                if int_key == "hp" and iv <= 0 and (st.get("hp") or 0) > 0:
+                    continue
+                if st.get(int_key) != iv:
+                    st[int_key] = iv
+                    stat_changed = True
+            raw_as = fc.get("attackSpeed")
+            if raw_as is not None and raw_as != "":
+                fas = round(float(raw_as), 3)
+                if fas > 0 and st.get("attackSpeed") != fas:
+                    st["attackSpeed"] = fas
+                    stat_changed = True
+            if stat_changed:
+                c["is_manaless"] = "manaless" in (c.get("role_raw") or "").lower() or (st.get("mana") in (0, None))
+                counts["champions_stats"] += 1
 
         f_abs = fc.get("abilities") or []
         if f_abs and isinstance(f_abs[0], dict):
             live_desc = clean_tftflow_html(f_abs[0].get("desc_parsed"))
             ab = c.get("ability") or {}
-            if live_desc and ab.get("desc") != live_desc:
+            if live_desc and (not tftflow_behind or not ab.get("desc")) and ab.get("desc") != live_desc:
                 ab["desc"] = live_desc
                 ab["utility_tags"] = extract_utility_tags(f_abs[0].get("desc_parsed"), live_desc)
                 counts["champions_abilities"] += 1
@@ -1037,7 +1056,7 @@ def _overlay_tftflow_live_client_data(catalog: Dict[str, Any], timeout: int = 25
         if not isinstance(ft, dict):
             continue
         live_desc = clean_tftflow_html(ft.get("desc_parsed") or ft.get("desc"))
-        if live_desc and t.get("description") != live_desc:
+        if live_desc and (not tftflow_behind or not t.get("description")) and t.get("description") != live_desc:
             t["description"] = live_desc
             t["utility_tags"] = extract_utility_tags(ft.get("desc_parsed"), live_desc)
             counts["traits"] += 1
@@ -1048,9 +1067,9 @@ def _overlay_tftflow_live_client_data(catalog: Dict[str, Any], timeout: int = 25
             continue
         live_desc = clean_tftflow_html(fi.get("desc_parsed") or fi.get("desc"))
         stat_line = clean_tftflow_html(fi.get("stat_line") or fi.get("statLine"))
-        if stat_line:
+        if stat_line and (not tftflow_behind or not it.get("stat_line")):
             it["stat_line"] = stat_line
-        if live_desc and it.get("description") != live_desc:
+        if live_desc and (not tftflow_behind or not it.get("description")) and it.get("description") != live_desc:
             it["description"] = live_desc
             it["utility_tags"] = extract_utility_tags(fi.get("desc_parsed"), live_desc)
             counts["items"] += 1
@@ -1060,10 +1079,10 @@ def _overlay_tftflow_live_client_data(catalog: Dict[str, Any], timeout: int = 25
         if not isinstance(fa, dict):
             continue
         f_name = (fa.get("name") or "").strip()
-        if f_name and aug.get("name") != f_name:
+        if f_name and not tftflow_behind and aug.get("name") != f_name:
             aug["name"] = f_name
         live_desc = clean_tftflow_html(fa.get("desc_parsed") or fa.get("desc"))
-        if live_desc and aug.get("description") != live_desc:
+        if live_desc and (not tftflow_behind or not aug.get("description")) and aug.get("description") != live_desc:
             aug["description"] = live_desc
             aug["utility_tags"] = extract_utility_tags(fa.get("desc_parsed"), live_desc)
             counts["augments"] += 1
@@ -1073,12 +1092,13 @@ def _overlay_tftflow_live_client_data(catalog: Dict[str, Any], timeout: int = 25
         if not isinstance(fe, dict):
             continue
         live_desc = clean_tftflow_html(fe.get("desc_parsed") or fe.get("desc"))
-        if live_desc and enc.get("description") != live_desc:
+        if live_desc and (not tftflow_behind or not enc.get("description")) and enc.get("description") != live_desc:
             enc["description"] = live_desc
             counts["encounters"] += 1
 
     catalog.setdefault("sources", {})["tftflow_live_client_bin"] = {
         "url": "https://tftflow.com",
+        "mode": "supplement_only (tftflow behind metatft)" if tftflow_behind else "full_overlay",
         "bundles": {k: urls.get(k) for k in bundle_keys if urls.get(k)},
         "overlaid_counts": counts,
     }

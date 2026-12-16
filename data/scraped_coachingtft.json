@@ -1,7 +1,7 @@
 {
   "source": "coachingtft",
   "source_url": "https://coachingtft.vn",
-  "scraped_at": "2026-12-15T08:59:22.293638+00:00",
+  "scraped_at": "2026-12-16T01:44:51.287318+00:00",
   "set": "TFTSet19",
   "total_comps": 45,
   "comps": [
@@ -367,260 +367,6 @@
       ],
       "conditions": [],
       "guide": "Đội hình Fast 8 sử dụng Locke và Aurora là 2 tướng tập trung gây sát thương ra hàng sau đối phương. Mở khóa Alistar để lấy CC diện rộng và Pyke lấy kết liễu. Xếp Locke ở A3 hoặc A5 để bay ra hàng sau.",
-      "rank_avg": 0.0,
-      "pick_rate": 0.0,
-      "win_rate": 0.0,
-      "top4_rate": 0.0
-    },
-    {
-      "id": "576",
-      "name": "Beach Pop",
-      "patch": "19.1",
-      "tier": "A",
-      "category": "fast-8",
-      "level_plan": "Cấp 8",
-      "difficulty": "Trung bình",
-      "damage_type": "HYBRID",
-      "style": "Đội hình triển khai xoay quanh tộc Beach Pop mốc cao. Ưu tiên chơi với ấn Beach Pop.",
-      "champions": [
-        "Zac",
-        "Renekton",
-        "Graves",
-        "Pyke",
-        "Taric",
-        "Illaoi",
-        "Taliyah",
-        "Yuumi",
-        "Syndra"
-      ],
-      "traits": [
-        "Vanguard 2",
-        "Anima 1",
-        "BeachPop 1",
-        "EmeraldAspect 1",
-        "Factory New 1",
-        "Psionic 1",
-        "Shepherd 1",
-        "Voyager 1"
-      ],
-      "item_priorities": [
-        {
-          "champion": "Zac",
-          "role": "Chống chịu",
-          "items": [
-            "Thú Tượng Thạch Giáp",
-            "Giáp Máu Warmog",
-            "Vương Miện Hộ Vệ"
-          ],
-          "alt_items": [
-            "Giáp Tâm Linh",
-            "Lời Thề Hộ Vệ",
-            "Trái Tim Kiên Định"
-          ]
-        },
-        {
-          "champion": "Yuumi",
-          "role": "Phụ sát thương",
-          "items": [
-            "Ấn Beach Pop",
-            "Trượng Hư Vô",
-            "Quỷ Thư Morello"
-          ],
-          "alt_items": [
-            "Bùa Đỏ",
-            "Bùa Xanh",
-            "Găng Bảo Thạch"
-          ]
-        },
-        {
-          "champion": "Taliyah",
-          "role": "Chủ lực",
-          "items": [
-            "Ngọn Giáo Shojin",
-            "Găng Bảo Thạch",
-            "Mũ Phù Thủy Rabadon"
-          ],
-          "alt_items": [
-            "Bùa Xanh",
-            "Quyền Trượng Thiên Thần",
-            "Chùy Phá Vệ"
-          ]
-        },
-        {
-          "champion": "Yuumi",
-          "role": "Tướng cầm Tạo Tác",
-          "items": [
-            "Ấn Beach Pop|Trượng Hư Vô|Quỷ Thư Morello"
-          ],
-          "alt_items": []
-        },
-        {
-          "champion": "Taliyah",
-          "role": "Tướng cầm Tạo Tác",
-          "items": [
-            "Ấn Renegade|Ngọn Giáo Shojin|Găng Bảo Thạch"
-          ],
-          "alt_items": []
-        },
-        {
-          "champion": "Graves",
-          "role": "Tướng cầm Tạo Tác",
-          "items": [
-            "Rìu Đại Mãng Xà|Bàn Tay Công Lý|Móng Vuốt Sterak",
-            "Rìu Hỏa Ngục|Bàn Tay Công Lý|Móng Vuốt Sterak"
-          ],
-          "alt_items": [
-            "Đại Bác Hải Tặc|Bàn Tay Công Lý|Móng Vuốt Sterak"
-          ]
-        }
-      ],
-      "augments": [
-        {
-          "name": "Xúc Xắc Hoành Tráng",
-          "tier": "gold",
-          "round": "2.1",
-          "rank": "S"
-        },
-        {
-          "name": "Vòng Tròn Beach Pop",
-          "tier": "prismatic",
-          "round": "3.2",
-          "rank": "S"
-        },
-        {
-          "name": "Vương Miện Beach Pop",
-          "tier": "prismatic",
-          "round": "4.2",
-          "rank": "S"
-        }
-      ],
-      "conditions": [],
-      "guide": "Đội hình triển khai xoay quanh tộc Beach Pop mốc cao. Ưu tiên chơi với ấn Beach Pop.",
-      "rank_avg": 0.0,
-      "pick_rate": 0.0,
-      "win_rate": 0.0,
-      "top4_rate": 0.0
-    },
-    {
-      "id": "622",
-      "name": "Graves Tốc Kích",
-      "patch": "19.1",
-      "tier": "A",
-      "category": "fast-8",
-      "level_plan": "Cấp 8",
-      "difficulty": "Trung bình",
-      "damage_type": "HYBRID",
-      "style": "Đội hình fast 8 xoay quanh Graves và Kayle, ưu tiên chơi với ấn Tốc Kích. Cần lõi kinh tế để mở khóa Pyke.",
-      "champions": [
-        "Zac",
-        "Locke",
-        "Yorick",
-        "Olaf",
-        "Pyke",
-        "Graves",
-        "Taric",
-        "Kayle"
-      ],
-      "traits": [
-        "Blossom 1",
-        "EmeraldAspect 1",
-        "Factory New 1",
-        "Juggernaut 1",
-        "Psionic 1",
-        "Rapidfire 1",
-        "Solar 1",
-        "Summoner 1",
-        "Swiftstriker 1",
-        "Vanguard 1",
-        "Voyager 1"
-      ],
-      "item_priorities": [
-        {
-          "champion": "Zac",
-          "role": "Chống chịu",
-          "items": [
-            "Thú Tượng Thạch Giáp",
-            "Giáp Máu Warmog",
-            "Giáp Vai"
-          ],
-          "alt_items": [
-            "Giáp Tâm Linh",
-            "Vương Miện Hộ Vệ",
-            "Lời Thề Hộ Vệ"
-          ]
-        },
-        {
-          "champion": "Kayle",
-          "role": "Phụ sát thương",
-          "items": [
-            "Bùa Đỏ",
-            "Găng Bảo Thạch",
-            "Trượng Hư Vô"
-          ],
-          "alt_items": [
-            "Chùy Phá Vệ",
-            "Mũ Phù Thủy Rabadon",
-            "Diệt Khổng Lồ"
-          ]
-        },
-        {
-          "champion": "Graves",
-          "role": "Chủ lực",
-          "items": [
-            "Ấn Swiftstriker",
-            "Bàn Tay Công Lý",
-            "Áo Choàng Bóng Tối"
-          ],
-          "alt_items": [
-            "Chùy Phá Vệ",
-            "Móng Vuốt Sterak",
-            "Cung Xanh"
-          ]
-        },
-        {
-          "champion": "Graves",
-          "role": "Tướng cầm Tạo Tác",
-          "items": [
-            "Ấn Swiftstriker|Áo Choàng Bóng Tối|Bàn Tay Công Lý",
-            "Rìu Đại Mãng Xà|Áo Choàng Bóng Tối|Bàn Tay Công Lý",
-            "Rìu Hỏa Ngục|Áo Choàng Bóng Tối|Bàn Tay Công Lý"
-          ],
-          "alt_items": []
-        },
-        {
-          "champion": "Kayle",
-          "role": "Tướng cầm Tạo Tác",
-          "items": [],
-          "alt_items": [
-            "Dao Điện Statikk|Bùa Đỏ|Găng Bảo Thạch",
-            "Kiếm Của Tay Bạc|Bùa Đỏ|Găng Bảo Thạch",
-            "Đao Chớp|Bùa Đỏ|Găng Bảo Thạch",
-            "Ấn Renegade|Bùa Đỏ|Găng Bảo Thạch"
-          ]
-        }
-      ],
-      "augments": [
-        {
-          "name": "Vòng Tròn Swiftstriker",
-          "tier": "prismatic",
-          "round": "2.1",
-          "rank": "S"
-        },
-        {
-          "name": "Vương Miện Swiftstriker",
-          "tier": "prismatic",
-          "round": "3.2",
-          "rank": "S"
-        },
-        {
-          "name": "Cắm Rễ Phân Tán",
-          "tier": "gold",
-          "round": "4.2",
-          "rank": "S"
-        }
-      ],
-      "conditions": [],
-      "guide": "Đội hình fast 8 xoay quanh Graves và Kayle, ưu tiên chơi với ấn Tốc Kích. Cần lõi kinh tế để mở khóa Pyke.",
       "rank_avg": 0.0,
       "pick_rate": 0.0,
       "win_rate": 0.0,
@@ -1932,6 +1678,135 @@
       "top4_rate": 0.0
     },
     {
+      "id": "576",
+      "name": "Beach Pop",
+      "patch": "19.1",
+      "tier": "B",
+      "category": "fast-8",
+      "level_plan": "Cấp 8",
+      "difficulty": "Trung bình",
+      "damage_type": "HYBRID",
+      "style": "Đội hình triển khai xoay quanh tộc Beach Pop mốc cao. Ưu tiên chơi với ấn Beach Pop.",
+      "champions": [
+        "Zac",
+        "Renekton",
+        "Graves",
+        "Pyke",
+        "Taric",
+        "Illaoi",
+        "Taliyah",
+        "Yuumi",
+        "Syndra"
+      ],
+      "traits": [
+        "Vanguard 2",
+        "Anima 1",
+        "BeachPop 1",
+        "EmeraldAspect 1",
+        "Factory New 1",
+        "Psionic 1",
+        "Shepherd 1",
+        "Voyager 1"
+      ],
+      "item_priorities": [
+        {
+          "champion": "Zac",
+          "role": "Chống chịu",
+          "items": [
+            "Thú Tượng Thạch Giáp",
+            "Giáp Máu Warmog",
+            "Vương Miện Hộ Vệ"
+          ],
+          "alt_items": [
+            "Giáp Tâm Linh",
+            "Lời Thề Hộ Vệ",
+            "Trái Tim Kiên Định"
+          ]
+        },
+        {
+          "champion": "Yuumi",
+          "role": "Phụ sát thương",
+          "items": [
+            "Ấn Beach Pop",
+            "Trượng Hư Vô",
+            "Quỷ Thư Morello"
+          ],
+          "alt_items": [
+            "Bùa Đỏ",
+            "Bùa Xanh",
+            "Găng Bảo Thạch"
+          ]
+        },
+        {
+          "champion": "Taliyah",
+          "role": "Chủ lực",
+          "items": [
+            "Ngọn Giáo Shojin",
+            "Găng Bảo Thạch",
+            "Mũ Phù Thủy Rabadon"
+          ],
+          "alt_items": [
+            "Bùa Xanh",
+            "Quyền Trượng Thiên Thần",
+            "Chùy Phá Vệ"
+          ]
+        },
+        {
+          "champion": "Yuumi",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Ấn Beach Pop|Trượng Hư Vô|Quỷ Thư Morello"
+          ],
+          "alt_items": []
+        },
+        {
+          "champion": "Taliyah",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Ấn Renegade|Ngọn Giáo Shojin|Găng Bảo Thạch"
+          ],
+          "alt_items": []
+        },
+        {
+          "champion": "Graves",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Rìu Đại Mãng Xà|Bàn Tay Công Lý|Móng Vuốt Sterak",
+            "Rìu Hỏa Ngục|Bàn Tay Công Lý|Móng Vuốt Sterak"
+          ],
+          "alt_items": [
+            "Đại Bác Hải Tặc|Bàn Tay Công Lý|Móng Vuốt Sterak"
+          ]
+        }
+      ],
+      "augments": [
+        {
+          "name": "Xúc Xắc Hoành Tráng",
+          "tier": "gold",
+          "round": "2.1",
+          "rank": "S"
+        },
+        {
+          "name": "Vòng Tròn Beach Pop",
+          "tier": "prismatic",
+          "round": "3.2",
+          "rank": "S"
+        },
+        {
+          "name": "Vương Miện Beach Pop",
+          "tier": "prismatic",
+          "round": "4.2",
+          "rank": "S"
+        }
+      ],
+      "conditions": [],
+      "guide": "Đội hình triển khai xoay quanh tộc Beach Pop mốc cao. Ưu tiên chơi với ấn Beach Pop.",
+      "rank_avg": 0.0,
+      "pick_rate": 0.0,
+      "win_rate": 0.0,
+      "top4_rate": 0.0
+    },
+    {
       "id": "580",
       "name": "Cặp Đôi Hoàn Cảnh",
       "patch": "19.1",
@@ -2440,37 +2315,37 @@
       "top4_rate": 0.0
     },
     {
-      "id": "598",
-      "name": "Graves Ngoại Đạo",
+      "id": "622",
+      "name": "Graves Tốc Kích",
       "patch": "19.1",
       "tier": "B",
       "category": "fast-8",
       "level_plan": "Cấp 8",
       "difficulty": "Trung bình",
       "damage_type": "HYBRID",
-      "style": "Đội hình tập trung kích mốc cao Ngoại Đạo, sử dụng 2 chủ lực chính là Graves và Pyke ở cấp 8. Nên chơi với lõi của Ngoại Đạo \"Đặt Cược Rủi Ro\".",
+      "style": "Đội hình fast 8 xoay quanh Graves và Kayle, ưu tiên chơi với ấn Tốc Kích. Cần lõi kinh tế để mở khóa Pyke.",
       "champions": [
-        "Taric",
-        "Yorick",
         "Zac",
-        "Vi",
-        "Graves",
-        "Qiyana",
+        "Locke",
+        "Yorick",
+        "Olaf",
         "Pyke",
-        "Evelynn",
-        "Aurora"
+        "Graves",
+        "Taric",
+        "Kayle"
       ],
       "traits": [
-        "Juggernaut 2",
-        "Voyager 2",
-        "Anima 1",
         "Blossom 1",
         "EmeraldAspect 1",
         "Factory New 1",
-        "Primal 1",
+        "Juggernaut 1",
         "Psionic 1",
+        "Rapidfire 1",
+        "Solar 1",
         "Summoner 1",
-        "Vanguard 1"
+        "Swiftstriker 1",
+        "Vanguard 1",
+        "Voyager 1"
       ],
       "item_priorities": [
         {
@@ -2479,90 +2354,86 @@
           "items": [
             "Thú Tượng Thạch Giáp",
             "Giáp Máu Warmog",
-            "Vương Miện Hộ Vệ"
+            "Giáp Vai"
           ],
           "alt_items": [
             "Giáp Tâm Linh",
-            "Giáp Vai",
-            "Giáp Lửa"
+            "Vương Miện Hộ Vệ",
+            "Lời Thề Hộ Vệ"
+          ]
+        },
+        {
+          "champion": "Kayle",
+          "role": "Phụ sát thương",
+          "items": [
+            "Bùa Đỏ",
+            "Găng Bảo Thạch",
+            "Trượng Hư Vô"
+          ],
+          "alt_items": [
+            "Chùy Phá Vệ",
+            "Mũ Phù Thủy Rabadon",
+            "Diệt Khổng Lồ"
           ]
         },
         {
           "champion": "Graves",
           "role": "Chủ lực",
           "items": [
+            "Ấn Swiftstriker",
             "Bàn Tay Công Lý",
-            "Cung Xanh",
-            "Chùy Phá Vệ"
+            "Áo Choàng Bóng Tối"
           ],
           "alt_items": [
-            "Áo Choàng Bóng Tối",
+            "Chùy Phá Vệ",
             "Móng Vuốt Sterak",
-            "Gươm Tử Thần"
-          ]
-        },
-        {
-          "champion": "Pyke",
-          "role": "Phụ sát thương",
-          "items": [
-            "Áo Choàng Bóng Tối",
-            "Bàn Tay Công Lý",
-            "Chùy Phá Vệ"
-          ],
-          "alt_items": [
-            "Vô Cực Kiếm",
-            "Gươm Tử Thần",
-            "Móng Vuốt Sterak"
-          ]
-        },
-        {
-          "champion": "Aurora",
-          "role": "Phụ sát thương",
-          "items": [
-            "Ngọn Giáo Shojin",
-            "Găng Bảo Thạch",
-            "Quỷ Thư Morello"
-          ],
-          "alt_items": [
-            "Trượng Hư Vô",
-            "Bùa Đỏ",
-            "Bùa Xanh"
+            "Cung Xanh"
           ]
         },
         {
           "champion": "Graves",
           "role": "Tướng cầm Tạo Tác",
           "items": [
-            "Rìu Đại Mãng Xà|Bàn Tay Công Lý|Móng Vuốt Sterak",
-            "Rìu Hỏa Ngục|Bàn Tay Công Lý|Móng Vuốt Sterak",
-            "Đại Bác Hải Tặc|Bàn Tay Công Lý|Móng Vuốt Sterak",
-            "Bàn Tay Công Lý Ánh Sáng|Cung Xanh|Chùy Phá Vệ"
+            "Ấn Swiftstriker|Áo Choàng Bóng Tối|Bàn Tay Công Lý",
+            "Rìu Đại Mãng Xà|Áo Choàng Bóng Tối|Bàn Tay Công Lý",
+            "Rìu Hỏa Ngục|Áo Choàng Bóng Tối|Bàn Tay Công Lý"
           ],
           "alt_items": []
+        },
+        {
+          "champion": "Kayle",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [],
+          "alt_items": [
+            "Dao Điện Statikk|Bùa Đỏ|Găng Bảo Thạch",
+            "Kiếm Của Tay Bạc|Bùa Đỏ|Găng Bảo Thạch",
+            "Đao Chớp|Bùa Đỏ|Găng Bảo Thạch",
+            "Ấn Renegade|Bùa Đỏ|Găng Bảo Thạch"
+          ]
         }
       ],
       "augments": [
         {
-          "name": "Đầu Tư+",
+          "name": "Vòng Tròn Swiftstriker",
           "tier": "prismatic",
           "round": "2.1",
           "rank": "S"
         },
         {
-          "name": "Đam Mê Kiếm",
+          "name": "Vương Miện Swiftstriker",
           "tier": "prismatic",
           "round": "3.2",
           "rank": "S"
         },
         {
-          "name": "Chơi Lớn",
+          "name": "Cắm Rễ Phân Tán",
           "tier": "gold",
           "round": "4.2",
           "rank": "S"
         }
       ],
       "conditions": [],
-      "guide": "Đội hình tập trung kích mốc cao Ngoại Đạo, sử dụng 2 chủ lực chính là Graves và Pyke ở cấp 8. Nên chơi với lõi của Ngoại Đạo \"Đặt Cược Rủi Ro\".",
+      "guide": "Đội hình fast 8 xoay quanh Graves và Kayle, ưu tiên chơi với ấn Tốc Kích. Cần lõi kinh tế để mở khóa Pyke.",
       "rank_avg": 0.0,
       "pick_rate": 0.0,
       "win_rate": 0.0,
@@ -4478,6 +4349,135 @@
       ],
       "conditions": [],
       "guide": "Đội hình tập trung roll ở cấp 6, hoàn thiện Lucian, Ezreal và Nasus lên 3 sao. Sau đó up cấp và kẹp thêm các tướng bậc cao khác. Biến Ezreal thành Bias trong đội hình.",
+      "rank_avg": 0.0,
+      "pick_rate": 0.0,
+      "win_rate": 0.0,
+      "top4_rate": 0.0
+    },
+    {
+      "id": "598",
+      "name": "Graves Ngoại Đạo",
+      "patch": "19.1",
+      "tier": "C",
+      "category": "fast-8",
+      "level_plan": "Cấp 8",
+      "difficulty": "Trung bình",
+      "damage_type": "HYBRID",
+      "style": "Đội hình tập trung kích mốc cao Ngoại Đạo, sử dụng 2 chủ lực chính là Graves và Pyke ở cấp 8. Nên chơi với lõi của Ngoại Đạo \"Đặt Cược Rủi Ro\".",
+      "champions": [
+        "Taric",
+        "Yorick",
+        "Zac",
+        "Vi",
+        "Graves",
+        "Qiyana",
+        "Pyke",
+        "Evelynn",
+        "Aurora"
+      ],
+      "traits": [
+        "Juggernaut 2",
+        "Voyager 2",
+        "Anima 1",
+        "Blossom 1",
+        "EmeraldAspect 1",
+        "Factory New 1",
+        "Primal 1",
+        "Psionic 1",
+        "Summoner 1",
+        "Vanguard 1"
+      ],
+      "item_priorities": [
+        {
+          "champion": "Zac",
+          "role": "Chống chịu",
+          "items": [
+            "Thú Tượng Thạch Giáp",
+            "Giáp Máu Warmog",
+            "Vương Miện Hộ Vệ"
+          ],
+          "alt_items": [
+            "Giáp Tâm Linh",
+            "Giáp Vai",
+            "Giáp Lửa"
+          ]
+        },
+        {
+          "champion": "Graves",
+          "role": "Chủ lực",
+          "items": [
+            "Bàn Tay Công Lý",
+            "Cung Xanh",
+            "Chùy Phá Vệ"
+          ],
+          "alt_items": [
+            "Áo Choàng Bóng Tối",
+            "Móng Vuốt Sterak",
+            "Gươm Tử Thần"
+          ]
+        },
+        {
+          "champion": "Pyke",
+          "role": "Phụ sát thương",
+          "items": [
+            "Áo Choàng Bóng Tối",
+            "Bàn Tay Công Lý",
+            "Chùy Phá Vệ"
+          ],
+          "alt_items": [
+            "Vô Cực Kiếm",
+            "Gươm Tử Thần",
+            "Móng Vuốt Sterak"
+          ]
+        },
+        {
+          "champion": "Aurora",
+          "role": "Phụ sát thương",
+          "items": [
+            "Ngọn Giáo Shojin",
+            "Găng Bảo Thạch",
+            "Quỷ Thư Morello"
+          ],
+          "alt_items": [
+            "Trượng Hư Vô",
+            "Bùa Đỏ",
+            "Bùa Xanh"
+          ]
+        },
+        {
+          "champion": "Graves",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Rìu Đại Mãng Xà|Bàn Tay Công Lý|Móng Vuốt Sterak",
+            "Rìu Hỏa Ngục|Bàn Tay Công Lý|Móng Vuốt Sterak",
+            "Đại Bác Hải Tặc|Bàn Tay Công Lý|Móng Vuốt Sterak",
+            "Bàn Tay Công Lý Ánh Sáng|Cung Xanh|Chùy Phá Vệ"
+          ],
+          "alt_items": []
+        }
+      ],
+      "augments": [
+        {
+          "name": "Đầu Tư+",
+          "tier": "prismatic",
+          "round": "2.1",
+          "rank": "S"
+        },
+        {
+          "name": "Đam Mê Kiếm",
+          "tier": "prismatic",
+          "round": "3.2",
+          "rank": "S"
+        },
+        {
+          "name": "Chơi Lớn",
+          "tier": "gold",
+          "round": "4.2",
+          "rank": "S"
+        }
+      ],
+      "conditions": [],
+      "guide": "Đội hình tập trung kích mốc cao Ngoại Đạo, sử dụng 2 chủ lực chính là Graves và Pyke ở cấp 8. Nên chơi với lõi của Ngoại Đạo \"Đặt Cược Rủi Ro\".",
       "rank_avg": 0.0,
       "pick_rate": 0.0,
       "win_rate": 0.0,

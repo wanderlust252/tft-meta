@@ -1,10 +1,203 @@
 {
   "source": "datatft",
   "source_url": "https://www.datatft.com/tip",
-  "scraped_at": "2026-12-13T16:50:12.406837+00:00",
+  "scraped_at": "2026-12-16T01:44:51.703658+00:00",
   "set": "TFTSet19",
-  "total_tips": 36,
+  "total_tips": 45,
   "tips": [
+    {
+      "id": 2519,
+      "types": [
+        "other"
+      ],
+      "labels": [],
+      "description": "Fix: The \"crossed swords\" icon on the scoreboard that indicates possible upcoming opponents no longer rarely disappears\nOriginal bug: When fighting a mirror, the \"crossed swords\" icon for the matchup was very likely to be missing",
+      "author": "",
+      "update_time": "2026-12-14T17:47:04",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2518,
+      "types": [
+        "unit"
+      ],
+      "labels": [
+        {
+          "type": "hero",
+          "key": "DA_Locke19",
+          "name": "Locke"
+        }
+      ],
+      "description": "Fix: Locke now deals the correct ability damage when no dash is needed\nOriginal Bug: Locke's ability dealt no teleport damage when the nail hit an adjacent unit\n\nLocke Active: Throws 3 exorcism nails at the farthest enemy within 4 hexes, each dealing magic damage and marking all enemies hit. Then teleports to that enemy, dealing magic damage",
+      "author": "云顶CPU",
+      "update_time": "2026-12-14T17:44:06",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2517,
+      "types": [
+        "unit",
+        "trait"
+      ],
+      "labels": [
+        {
+          "type": "hero",
+          "key": "DA_Thresh19",
+          "name": "Thresh"
+        },
+        {
+          "type": "trait",
+          "key": "DA_Virtuosos19",
+          "name": "Virtuosos"
+        }
+      ],
+      "description": "Fix: 【Thresh】's passive now correctly applies 【Intoxicated】 to enemies\nOld bug: Thresh's passive did not affect the farthest enemy\n\nThresh passive: Every 6 seconds, the farthest enemy not yet Intoxicated becomes Intoxicated for 12 seconds",
+      "author": "云顶CPU",
+      "update_time": "2026-12-14T17:41:09",
+      "likes": 2,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2516,
+      "types": [
+        "augment"
+      ],
+      "labels": [
+        {
+          "type": "hex",
+          "key": "DA_VerticalityIII",
+          "name": "VerticalityIII"
+        },
+        {
+          "type": "hex",
+          "key": "DA_VerticalityI",
+          "name": "VerticalityI"
+        }
+      ],
+      "description": "Fix: Slamming items during combat no longer causes 【Verticality】 to temporarily deactivate\nOriginal bug: Even with no actions taken, Verticality's bonus would unexpectedly be lost, and it wasn't necessarily tied to slamming items",
+      "author": "云顶CPU",
+      "update_time": "2026-12-14T17:35:54",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2515,
+      "types": [
+        "augment"
+      ],
+      "labels": [
+        {
+          "type": "hex",
+          "key": "DA_FindYourCenter",
+          "name": "FindYourCenter"
+        }
+      ],
+      "description": "Fix: 【Find Your Center】 augment effect no longer rarely fails\nOriginal BUG: Find Your Center would with very high probability lose its bonus health and damage amp for a period after the unit left its original position, and it was not rare\n\nFind Your Center: The allied unit at the center of the front row at combat start gains 15% Damage Amp and 25% max Health",
+      "author": "云顶CPU",
+      "update_time": "2026-12-14T17:31:02",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2514,
+      "types": [
+        "augment"
+      ],
+      "labels": [
+        {
+          "type": "hex",
+          "key": "DA_NestingAnvils",
+          "name": "NestingAnvils"
+        }
+      ],
+      "description": "Fix: Fixed an issue with 【Nesting Anvils】\nOriginal bug: If you picked up a loot orb while your bench was full, you would not receive the 【Base Item Anvil】 even after freeing up bench space",
+      "author": "",
+      "update_time": "2026-12-14T17:19:18",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2512,
+      "types": [
+        "unit"
+      ],
+      "labels": [
+        {
+          "type": "hero",
+          "key": "DA_Sona19",
+          "name": "Sona"
+        }
+      ],
+      "description": "Fix: Sona in Mirror Army can now cast her ability normally\nOriginal bug: Mirror Sona wasn't casting her ability",
+      "author": "",
+      "update_time": "2026-12-14T16:59:31",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2511,
+      "types": [
+        "augment"
+      ],
+      "labels": [
+        {
+          "type": "hex",
+          "key": "DA_BonusGift",
+          "name": "BonusGift"
+        },
+        {
+          "type": "hex",
+          "key": "DA_18_WeightTheWorth",
+          "name": "18_WeightTheWorth"
+        }
+      ],
+      "description": "Bonus Gifts can combo with Weight The Worth\nFill your bench with units, and the units Weight The Worth gives become orbs. Each round triggers a ton of Bonus Gifts",
+      "author": "Joyboy",
+      "update_time": "2026-12-14T11:27:44",
+      "likes": 1,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2510,
+      "types": [
+        "item",
+        "augment",
+        "unit"
+      ],
+      "labels": [
+        {
+          "type": "hex",
+          "key": "DA_NoScoutNoPivot",
+          "name": "NoScoutNoPivot"
+        },
+        {
+          "type": "hero",
+          "key": "DA_Bard19",
+          "name": "Bard"
+        },
+        {
+          "type": "equip",
+          "key": "DA_Bard19_UniqueItem",
+          "name": "Bard19_UniqueItem"
+        }
+      ],
+      "description": "NO SCOUT NO PIVOT, cannot remove Bard's Horn of the Traveler by swapping units in and out\n\nNO SCOUT NO PIVOT: After being fielded in a player combat round, units can no longer be returned to the bench or sold. After player combat rounds, your units gain 1% Health, 1% Attack Damage, and 1% Ability Power\nBard's Horn of the Traveler: Move Bard to the bench to remove this item!",
+      "author": "熹徽微微",
+      "update_time": "2026-12-14T09:01:21",
+      "likes": 6,
+      "vip": false,
+      "comment": ""
+    },
     {
       "id": 2496,
       "types": [
@@ -20,7 +213,7 @@
       "description": "Fix: Fixed an issue where Gold Collector dropped gold incorrectly.\nOriginal bug: Gold Collector text stated it guaranteed a gold drop after a 2500% execute, with a chance to drop multiple gold.",
       "author": "",
       "update_time": "2026-12-11T00:25:37",
-      "likes": 1,
+      "likes": 2,
       "vip": false,
       "comment": ""
     },
@@ -64,7 +257,7 @@
       "description": "Fix: Battle Fix has resolved the issue where the \"True Damage\" trait's bonus damage was calculated incorrectly\nOriginal bug: TFT used a \"pseudo-True Damage\" algorithm, while Battle Fix uses a \"full True Damage\" algorithm",
       "author": "云顶精神力",
       "update_time": "2026-12-08T14:56:41",
-      "likes": 1,
+      "likes": 2,
       "vip": false,
       "comment": ""
     },
@@ -95,7 +288,7 @@
       "description": "The shield from Sterak's Gage is a large decaying shield, which normally gets wasted.\nGaren's trait Synthwave grants a 6-second shield at 35% health equal to 50% of the healing and shielding effects gained during this combat.\nGaren's trait can preserve the full Sterak's Gage shield, giving double value and synergy payoff, which supports a double Sterak's Gage build.\nhttps://www.datatft.com/explorer?share=AEAAAAAA0FViL2E4|BbE3CVi|F000",
       "author": "爱吃蓝莓",
       "update_time": "2026-12-08T12:54:11",
-      "likes": 17,
+      "likes": 18,
       "vip": false,
       "comment": ""
     },
@@ -126,7 +319,7 @@
       "description": "Cloud vs. Shovel diff:\nTFT's Crownguard can amplify shields, but when triggered by Garen's trait it only counts once\nShovel's Crownguard can amplify on the first shield, and then get amplified again when Garen's trait triggers",
       "author": "云顶风向标",
       "update_time": "2026-12-07T11:41:46",
-      "likes": 9,
+      "likes": 10,
       "vip": false,
       "comment": ""
     },
@@ -145,7 +338,7 @@
       "description": "Rift vs. Soda differences:\nIn TFT, Seraphine grants a champion after each player combat round, 5 times per stage.\nIn Soda, Seraphine doesn't count the round before a Riftbeast, granting 4 times per stage.\n\nSeraphine's trait Indie Musician: After combat, [Seraphine] attracts new fans, granting you 1 random champion.",
       "author": "云顶精神力",
       "update_time": "2026-12-04T14:55:21",
-      "likes": 9,
+      "likes": 11,
       "vip": false,
       "comment": ""
     },
@@ -165,7 +358,7 @@
       "description": "Differences between TFT and Wild Rift:\nIn TFT, Seraphine's per-stage champion distribution is cost-capped.\nIn Wild Rift, Seraphine's champion distribution has no cap, and the average value of each distribution is higher than in TFT.\n\nSeraphine's trait, Independent Musician: After combat, [Seraphine] attracts new fans, granting you 1 random champion.",
       "author": "云顶精神力",
       "update_time": "2026-12-04T14:55:07",
-      "likes": 8,
+      "likes": 9,
       "vip": false,
       "comment": ""
     },
@@ -293,43 +486,6 @@
       "comment": ""
     },
     {
-      "id": 2474,
-      "types": [
-        "augment"
-      ],
-      "labels": [
-        {
-          "type": "hex",
-          "key": "DA_CapitalGainsII",
-          "name": "CapitalGainsII"
-        },
-        {
-          "type": "hex",
-          "key": "DA_CapitalGainsI",
-          "name": "CapitalGainsI"
-        }
-      ],
-      "description": "云铲差异：\n云顶3-2的利息无法增加资本利得收益\n铲铲3-2的利息一并计算入资本利得收益\n\n资本利得：储存相当于你获得利息的金币。在3-3回合，获得相当于你一定百分比已储存金币的金币",
-      "author": "清蒸鱼汤、云顶精神力",
-      "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
-      "vip": false,
-      "comment": ""
-    },
-    {
-      "id": 2472,
-      "types": [
-        "other"
-      ],
-      "labels": [],
-      "description": "In patch 18.5, the Little Legends' health list on the right side now shows a level number in the bottom-right corner of each avatar, making it easier to get info on your opponents",
-      "author": "小波",
-      "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
-      "vip": false,
-      "comment": ""
-    },
-    {
       "id": 2471,
       "types": [
         "item",
@@ -360,106 +516,50 @@
       "comment": ""
     },
     {
-      "id": 2470,
+      "id": 2474,
       "types": [
-        "item",
         "augment"
       ],
       "labels": [
         {
           "type": "hex",
-          "key": "DA_PromisedProtection",
-          "name": "PromisedProtection"
+          "key": "DA_CapitalGainsII",
+          "name": "CapitalGainsII"
+        },
+        {
+          "type": "hex",
+          "key": "DA_CapitalGainsI",
+          "name": "CapitalGainsI"
+        }
+      ],
+      "description": "云铲差异：\n云顶3-2的利息无法增加资本利得收益\n铲铲3-2的利息一并计算入资本利得收益\n\n资本利得：储存相当于你获得利息的金币。在3-3回合，获得相当于你一定百分比已储存金币的金币",
+      "author": "清蒸鱼汤、云顶精神力",
+      "update_time": "2026-12-02T17:26:06",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2454,
+      "types": [
+        "item",
+        "augment",
+        "position"
+      ],
+      "labels": [
+        {
+          "type": "hex",
+          "key": "DA_SoloPlate",
+          "name": "SoloPlate"
         },
         {
           "type": "equip",
-          "key": "DA_ProtectorsVow",
-          "name": "ProtectorsVow"
+          "key": "DA_GargoyleStoneplate",
+          "name": "GargoyleStoneplate"
         }
       ],
-      "description": "Cloud vs. TFT differences:\nIn TFT, Protector's Vow's unique effect applies to items—each equipped item triggers it once.\nIn Wild Rift, Protector's Vow's unique effect applies to the unit—carrying multiple items still only triggers the health bonus and mana regen bonus once.\n\nPromised Protection: [Protector's Vow] grants its holder 20% bonus mana from all sources and 175 max health.",
+      "description": "Fix: Solo Plate now does not activate when there is a unit with the same name in the same row\n\nOriginal bug: Solo Plate was not affected by having a unit with the same name in the same row, which had some synergy with Double Trouble\n\nSolo Plate: At combat start: allies holding 【Gargoyle Stoneplate】 that are standing alone in their row gain 17% max Health",
       "author": "云顶CPU",
-      "update_time": "2026-12-02T17:26:06",
-      "likes": 10,
-      "vip": false,
-      "comment": ""
-    },
-    {
-      "id": 2467,
-      "types": [
-        "augment"
-      ],
-      "labels": [
-        {
-          "type": "hex",
-          "key": "DA_18_FOURcing",
-          "name": "18_FOURcing"
-        }
-      ],
-      "description": "Rumor: FOURcing unit dying removes team-wide Health bonus\nFact: FOURcing unit dying still keeps team-wide Health bonus\n\nFOURcing: Gain a random 4-cost unit. Your team gains 100 Health for each item that unit holds",
-      "author": "云顶CPU",
-      "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
-      "vip": false,
-      "comment": ""
-    },
-    {
-      "id": 2469,
-      "types": [
-        "augment"
-      ],
-      "labels": [
-        {
-          "type": "hex",
-          "key": "DA_BonusGift",
-          "name": "BonusGift"
-        },
-        {
-          "type": "hex",
-          "key": "DA_Pilfer",
-          "name": "Pilfer"
-        }
-      ],
-      "description": "Bonus Gift and Pilfer can synergize; units pilfered by Pilfer appear as orbs, and picking up an orb with Bonus Gift grants an extra orb\n\nBonus Gift: Whenever you open a loot orb, you have a chance to gain 1 gray loot orb\nPilfer: Each round, gain a 1-star copy of the first unit you killed in the previous combat",
-      "author": "小国",
-      "update_time": "2026-12-02T17:26:06",
-      "likes": 6,
-      "vip": false,
-      "comment": ""
-    },
-    {
-      "id": 2468,
-      "types": [
-        "augment"
-      ],
-      "labels": [
-        {
-          "type": "hex",
-          "key": "DA_TraitLadder",
-          "name": "TraitLadder"
-        }
-      ],
-      "description": "PC/Mobile differences:\nTFT's Trait Ladder shows your currently active traits and the tier reached this round in the augment UI.\nRewards have no cap — trait tiers after 14 all grant the 14-tier Masterwork upgrade.\nWild Rift's Platter Ladder does not show currently active traits or the tier reached this round in the augment UI.\nRewards cap at 14 tiers; activating more traits beyond that gives no benefit.\nTrait Ladder: Gain 1 random emblem. After fielding 2 non-unique traits in a player-vs-player round, gain 1 reward. Each time, the number of traits required for the reward and the reward's size increase.\nTrait Ladder reward table\nhttps://www.datatft.com/rate#6",
-      "author": "DataTFT顾问团",
-      "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
-      "vip": false,
-      "comment": ""
-    },
-    {
-      "id": 2450,
-      "types": [
-        "augment"
-      ],
-      "labels": [
-        {
-          "type": "hex",
-          "key": "DA_CalculatedLoss",
-          "name": "CalculatedLoss"
-        }
-      ],
-      "description": "Cloud/Spatula difference:\nCalculated Loss: After you lose a battle, gain 2 gold and 1 free shop refresh.\nIn TFT, you get the gold at the start of the next round's planning phase after losing. In Spatula, you get the gold immediately after losing. Spatula lets you hit interest earlier — Spatula is stronger.",
-      "author": "云顶精神力",
       "update_time": "2026-12-02T17:26:06",
       "likes": 0,
       "vip": false,
@@ -644,24 +744,19 @@
       "comment": ""
     },
     {
-      "id": 2438,
+      "id": 2450,
       "types": [
-        "item"
+        "augment"
       ],
       "labels": [
         {
-          "type": "equip",
-          "key": "DA_SpiritVisage",
-          "name": "SpiritVisage"
-        },
-        {
-          "type": "equip",
-          "key": "DA_HextechGunblade",
-          "name": "HextechGunblade"
+          "type": "hex",
+          "key": "DA_CalculatedLoss",
+          "name": "CalculatedLoss"
         }
       ],
-      "description": "Rumor: Spirit Visage does not regenerate health at the start\n\nFact: In TFT, Regeneration of less than 20 health is not displayed on screen, so when the health lost is small, Spirit Visage still regenerates health, but the Regeneration number may not be visible on screen",
-      "author": "云顶CPU",
+      "description": "Cloud/Spatula difference:\nCalculated Loss: After you lose a battle, gain 2 gold and 1 free shop refresh.\nIn TFT, you get the gold at the start of the next round's planning phase after losing. In Spatula, you get the gold immediately after losing. Spatula lets you hit interest earlier — Spatula is stronger.",
+      "author": "云顶精神力",
       "update_time": "2026-12-02T17:26:06",
       "likes": 0,
       "vip": false,
@@ -692,26 +787,13 @@
       "comment": ""
     },
     {
-      "id": 2454,
+      "id": 2472,
       "types": [
-        "item",
-        "augment",
-        "position"
+        "other"
       ],
-      "labels": [
-        {
-          "type": "hex",
-          "key": "DA_SoloPlate",
-          "name": "SoloPlate"
-        },
-        {
-          "type": "equip",
-          "key": "DA_GargoyleStoneplate",
-          "name": "GargoyleStoneplate"
-        }
-      ],
-      "description": "Fix: Solo Plate now does not activate when there is a unit with the same name in the same row\n\nOriginal bug: Solo Plate was not affected by having a unit with the same name in the same row, which had some synergy with Double Trouble\n\nSolo Plate: At combat start: allies holding 【Gargoyle Stoneplate】 that are standing alone in their row gain 17% max Health",
-      "author": "云顶CPU",
+      "labels": [],
+      "description": "In patch 18.5, the Little Legends' health list on the right side now shows a level number in the bottom-right corner of each avatar, making it easier to get info on your opponents",
+      "author": "小波",
       "update_time": "2026-12-02T17:26:06",
       "likes": 0,
       "vip": false,
@@ -799,7 +881,7 @@
       "description": "Cloud vs Mobile difference:\nOn TFT (Cloud), Blighting Jewel has a bug with percent MR shred - it calculates the percentage MR shred first, then Blighting Jewel's flat MR reduction. Using Void Staff or Ionic Spark can help Blighting Jewel directly reduce a large amount of enemy MR.\nOn Mobile (Tactics), Blighting Jewel interacts normally with MR shred - flat MR reduction is calculated first, then percentage MR shred. Usually you don't run both at the same time.",
       "author": "沈小夏-海克斯评价",
       "update_time": "2026-12-02T17:26:06",
-      "likes": 3,
+      "likes": 2,
       "vip": false,
       "comment": ""
     },
@@ -824,6 +906,117 @@
       "author": "叶起舞",
       "update_time": "2026-12-02T17:26:06",
       "likes": 1,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2467,
+      "types": [
+        "augment"
+      ],
+      "labels": [
+        {
+          "type": "hex",
+          "key": "DA_18_FOURcing",
+          "name": "18_FOURcing"
+        }
+      ],
+      "description": "Rumor: FOURcing unit dying removes team-wide Health bonus\nFact: FOURcing unit dying still keeps team-wide Health bonus\n\nFOURcing: Gain a random 4-cost unit. Your team gains 100 Health for each item that unit holds",
+      "author": "云顶CPU",
+      "update_time": "2026-12-02T17:26:06",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2468,
+      "types": [
+        "augment"
+      ],
+      "labels": [
+        {
+          "type": "hex",
+          "key": "DA_TraitLadder",
+          "name": "TraitLadder"
+        }
+      ],
+      "description": "PC/Mobile differences:\nTFT's Trait Ladder shows your currently active traits and the tier reached this round in the augment UI.\nRewards have no cap — trait tiers after 14 all grant the 14-tier Masterwork upgrade.\nWild Rift's Platter Ladder does not show currently active traits or the tier reached this round in the augment UI.\nRewards cap at 14 tiers; activating more traits beyond that gives no benefit.\nTrait Ladder: Gain 1 random emblem. After fielding 2 non-unique traits in a player-vs-player round, gain 1 reward. Each time, the number of traits required for the reward and the reward's size increase.\nTrait Ladder reward table\nhttps://www.datatft.com/rate#6",
+      "author": "DataTFT顾问团",
+      "update_time": "2026-12-02T17:26:06",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2469,
+      "types": [
+        "augment"
+      ],
+      "labels": [
+        {
+          "type": "hex",
+          "key": "DA_BonusGift",
+          "name": "BonusGift"
+        },
+        {
+          "type": "hex",
+          "key": "DA_Pilfer",
+          "name": "Pilfer"
+        }
+      ],
+      "description": "Bonus Gift and Pilfer can synergize; units pilfered by Pilfer appear as orbs, and picking up an orb with Bonus Gift grants an extra orb\n\nBonus Gift: Whenever you open a loot orb, you have a chance to gain 1 gray loot orb\nPilfer: Each round, gain a 1-star copy of the first unit you killed in the previous combat",
+      "author": "小国",
+      "update_time": "2026-12-02T17:26:06",
+      "likes": 6,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2470,
+      "types": [
+        "item",
+        "augment"
+      ],
+      "labels": [
+        {
+          "type": "hex",
+          "key": "DA_PromisedProtection",
+          "name": "PromisedProtection"
+        },
+        {
+          "type": "equip",
+          "key": "DA_ProtectorsVow",
+          "name": "ProtectorsVow"
+        }
+      ],
+      "description": "Cloud vs. TFT differences:\nIn TFT, Protector's Vow's unique effect applies to items—each equipped item triggers it once.\nIn Wild Rift, Protector's Vow's unique effect applies to the unit—carrying multiple items still only triggers the health bonus and mana regen bonus once.\n\nPromised Protection: [Protector's Vow] grants its holder 20% bonus mana from all sources and 175 max health.",
+      "author": "云顶CPU",
+      "update_time": "2026-12-02T17:26:06",
+      "likes": 11,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2438,
+      "types": [
+        "item"
+      ],
+      "labels": [
+        {
+          "type": "equip",
+          "key": "DA_SpiritVisage",
+          "name": "SpiritVisage"
+        },
+        {
+          "type": "equip",
+          "key": "DA_HextechGunblade",
+          "name": "HextechGunblade"
+        }
+      ],
+      "description": "Rumor: Spirit Visage does not regenerate health at the start\n\nFact: In TFT, Regeneration of less than 20 health is not displayed on screen, so when the health lost is small, Spirit Visage still regenerates health, but the Regeneration number may not be visible on screen",
+      "author": "云顶CPU",
+      "update_time": "2026-12-02T17:26:06",
+      "likes": 0,
       "vip": false,
       "comment": ""
     }
