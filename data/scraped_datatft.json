@@ -1,7 +1,7 @@
 {
   "source": "datatft",
   "source_url": "https://www.datatft.com/tip",
-  "scraped_at": "2026-12-16T01:44:51.703658+00:00",
+  "scraped_at": "2026-12-17T00:06:17.266944+00:00",
   "set": "TFTSet19",
   "total_tips": 45,
   "tips": [
@@ -163,7 +163,7 @@
       "description": "Bonus Gifts can combo with Weight The Worth\nFill your bench with units, and the units Weight The Worth gives become orbs. Each round triggers a ton of Bonus Gifts",
       "author": "Joyboy",
       "update_time": "2026-12-14T11:27:44",
-      "likes": 1,
+      "likes": 3,
       "vip": false,
       "comment": ""
     },
@@ -194,7 +194,7 @@
       "description": "NO SCOUT NO PIVOT, cannot remove Bard's Horn of the Traveler by swapping units in and out\n\nNO SCOUT NO PIVOT: After being fielded in a player combat round, units can no longer be returned to the bench or sold. After player combat rounds, your units gain 1% Health, 1% Attack Damage, and 1% Ability Power\nBard's Horn of the Traveler: Move Bard to the bench to remove this item!",
       "author": "熹徽微微",
       "update_time": "2026-12-14T09:01:21",
-      "likes": 6,
+      "likes": 5,
       "vip": false,
       "comment": ""
     },
@@ -609,7 +609,7 @@
       "description": "Cloud vs Mobile differences:\nOn TFT PC, Statikk Shiv deals 6 hits of 15 + 35% bonus AP; on TFT Mobile, Statikk Shiv deals 6 hits of 15 + 35% total AP, which is equivalent to 6 hits of 50 + 35% bonus AP. The bonus portion is the same, but the base portion is more than tripled.\nSo on TFT PC, Statikk Shiv needs both attack speed and AP scaling; on TFT Mobile, Statikk Shiv only needs attack speed scaling to deal massive damage. It's the strongest item on Mobile — you can grab it without thinking.\n\nBonus AP scaling: the number shown on the tooltip's AP portion.\nTotal AP scaling: bonus AP scaling + base 100%.\nTFT PC Statikk Shiv: Every 3rd attack deals 15 + 35% of the holder's AP as bonus magic damage to 6 enemies.\nTFT Mobile Statikk Shiv: Every 3rd attack deals 15 + 35% of the holder's AP as bonus magic damage to 6 enemies (BUG description).",
       "author": "云顶CPU",
       "update_time": "2026-12-02T17:26:06",
-      "likes": 1,
+      "likes": 2,
       "vip": false,
       "comment": ""
     },
