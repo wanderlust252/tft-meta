@@ -2581,7 +2581,7 @@ function expSetAphGwenBoardTab(id){
   if(expAphGwenBoardTab === id) return;
   expAphGwenBoardTab = id;
   document.querySelectorAll(".exp-aphgw-tab").forEach(b => b.classList.toggle("active", b.dataset.aphgwtab === id));
-  const preset = APH_GWEN_BOARD_PRESETS.find(p => p.id === id) || APH_GWEN_BOARD_PRESETS[2];
+  const preset = APH_GWEN_BOARD_PRESETS.find(p => p.id === id) || APH_GWEN_BOARD_PRESETS[4];
   const panel = $("#expAphGwenBoardPanel");
   if(panel) panel.innerHTML = renderExpHexBoard(preset);
 }
@@ -2608,16 +2608,37 @@ const APH_GWEN_BOARD_PRESETS = [
     ]
   },
   {
+    id: "gw_lv7_7is",
+    tab_en: "2. Lv 7–8: 7 Ionic Farm",
+    tab_vi: "2. Cấp 7–8: 7 Ionic Farm",
+    title_en: "Lv 7–8 Def — 7 Ionic Spark Farm (Gold + Consumables Every 2 Combats)",
+    title_vi: "Def Cấp 7–8 — Kẹp 7 Ionic Spark Lấy Tiền + Vật Phẩm Buff Đẩy Cấp 9",
+    code: "024403FD3F0433417429409000000000TFTSet19",
+    traits_en: "7 Ionic Spark • 2 Frontman",
+    traits_vi: "7 Ionic Spark • 2 Frontman",
+    note_en: "Alternative tempo route: equip 3 items on an Ionic Spark unit at Lv 7 to unlock Jinx and immediately activate 7 Ionic Spark (+400 HP + gold & a consumable every 2 player combats). Use this extra economy and buff loot to stabilize HP and push Lv 9, or pivot based on your Lv 8 roll.",
+    note_vi: "Hướng đánh farm tài nguyên: lắp 3 đồ lên tướng Ionic Spark ở Cấp 7 để mở Jinx và kích thẳng 7 Ionic Spark (+400 Máu, mỗi 2 giao tranh PvP nhận vàng + vật phẩm buff). Tận dụng lượng tiền và đồ buff này để def giữ máu đẩy Cấp 9 hoặc xoay bài tùy kết quả roll Cấp 8.",
+    slots: [
+      { idx: 2, unit: "Tibbers", items: [] },
+      { idx: 3, unit: "Shyvana", items: ["Gargoyle", "Warmog", "Ionic"] },
+      { idx: 4, unit: "Elise", items: [] },
+      { idx: 9, unit: "Annie", items: [] },
+      { idx: 21, unit: "Lux", items: [] },
+      { idx: 25, unit: "Yunara", items: [] },
+      { idx: 27, unit: "Jinx", items: ["Guinsoo", "IE", "LastWhisper"] }
+    ]
+  },
+  {
     id: "gw_lv8",
-    tab_en: "2. Lv 8 Bridge (Jinx + Alune 2★)",
-    tab_vi: "2. Cấp 8 Chuyển Bài (Jinx + Alune 2★)",
+    tab_en: "3. Lv 8: Alune 2★ Unlock",
+    tab_vi: "3. Cấp 8: Mở Aphelios",
     title_en: "Lv 8 Stabilize — 5 Ionic Spark (Jinx Holds AD) + Roll Alune 2★ for Aphelios",
     title_vi: "Cấp 8 Giữ Máu — 5 Ionic Spark (Jinx Cầm Đồ AD) & Roll Alune 2★ Mở Aphelios",
     code: "024294334094173F03EE411412000000TFTSet19",
     traits_en: "5 Ionic Spark • 3 Bodyguard • 2 Prodigy • 2 Heartsteel • 2 Manager",
     traits_vi: "5 Ionic Spark • 3 Bodyguard • 2 Prodigy • 2 Heartsteel • 2 Manager",
-    note_en: "Equip 3 items on an Ionic Spark unit at Lv 7+ to unlock Jinx as your Lv 8 AD bridge, while Shyvana holds tank items (Sunfire/Ionic) and Annie still covers Burn. Once you hit Alune 2★ (unlocked via 4 Heartsteel at 3-7 Wolves) and 250 Ionic cheers, pivot straight into Aphelios + Gwen.",
-    note_vi: "Lắp 3 đồ lên tướng Ionic Spark ở Cấp 7+ để mở Jinx cầm đồ AD giữ máu Cấp 8, Shyvana cầm đồ tank (Giáp Lửa/Nỏ Sét) còn Annie vẫn giữ Burn nội tại. Khi roll được Alune 2★ (đã mở ở Sói 3-7 bằng 4 Heartsteel) và đủ 250 cổ vũ fan Ionic, xoay thẳng sang Aphelios + Gwen.",
+    note_en: "If rich enough at Lv 8, roll for Alune 2★ (unlocked via 4 Heartsteel at 3-7 Wolves) or Yone 2★ to unlock Aphelios, while Shyvana holds tank items and Annie covers Burn. If you miss Alune/Yone 2★ and are low on gold, bail out to Jinx + Yuumi.",
+    note_vi: "Nếu lên 8 đủ tiền, roll tìm Alune 2★ (đã mở ở Sói 3-7 bằng 4 Heartsteel) hoặc Yone 2★ để mở Aphelios, Shyvana cầm đồ tank còn Annie giữ Burn nội tại. Nếu lên 8 nghèo và hụt Alune/Yone 2★, xoay ngay sang bài Jinx + Yuumi giữ Top 4.",
     slots: [
       { idx: 1, unit: "Leona", items: ["Ionic"] },
       { idx: 2, unit: "Tibbers", items: [] },
@@ -2630,16 +2651,38 @@ const APH_GWEN_BOARD_PRESETS = [
     ]
   },
   {
+    id: "gw_bail_yuumi",
+    tab_en: "4. Bailout: Jinx + Yuumi",
+    tab_vi: "4. Xoay Nghèo: Jinx + Yuumi",
+    title_en: "Lv 8 Poor Bailout — Missed Alune/Yone 2★? Pivot to Jinx + Yuumi",
+    title_vi: "Cửa Thoát Hiểm Cấp 8 Nghèo — Hụt Alune/Yone 2★ → Xoay Sang Jinx + Yuumi",
+    code: "024094414294044114173F0433000000TFTSet19",
+    traits_en: "6 Ionic Spark • 2 Bodyguard • 1 Melodic Heart",
+    traits_vi: "6 Ionic Spark • 2 Bodyguard • 1 Melodic Heart",
+    note_en: "When Lv 8 is too poor to hit Alune 2★ or Yone 2★ for Aphelios, keep Jinx 2★ as your AD carry and pair her with Yuumi (AP + Flat Shred). Keep Annie row 2 for innate Burn/Wound and pair Ionic Spark on Shyvana so % Shred multiplies before Yuumi's Flat Shred.",
+    note_vi: "Khi lên 8 nghèo và không ra Alune 2★ hoặc Yone 2★ để mở Aphelios, giữ Jinx 2★ cầm trọn đồ AD và kẹp thêm Yuumi (AP + Flat Shred). Giữ Annie hàng 2 lấy Thiêu Đốt nội tại và lắp Nỏ Sét trên Shyvana để % Shred nhân trước Flat Shred của Yuumi.",
+    slots: [
+      { idx: 2, unit: "Tibbers", items: [] },
+      { idx: 3, unit: "Shyvana", items: ["Gargoyle", "Warmog", "Ionic"] },
+      { idx: 4, unit: "Gwen", items: ["JG", "HOJ"] },
+      { idx: 5, unit: "KSante", items: [] },
+      { idx: 9, unit: "Annie", items: [] },
+      { idx: 21, unit: "Lux", items: [] },
+      { idx: 24, unit: "Yuumi", items: ["BlueBuff", "Rabadon"] },
+      { idx: 27, unit: "Jinx", items: ["Guinsoo", "IE", "LastWhisper"] }
+    ]
+  },
+  {
     id: "gw_lv9",
-    tab_en: "3. Lv 9 Cap (格温月男九五)",
-    tab_vi: "3. Cấp 9 Chuẩn (格温月男九五)",
-    title_en: "Lv 9 Final Board — 5 Ionic Spark + 3 Heartsteel + 3 Bodyguard (Gwen & Aphelios)",
-    title_vi: "Khung Chuẩn Cấp 9 (格温月男九五) — 5 Ionic Spark + 3 Heartsteel + 3 Bodyguard",
+    tab_en: "5. Lv 9: 5 Ionic + Aphelios",
+    tab_vi: "5. Cấp 9: 5 Ionic + Aphelios",
+    title_en: "Lv 9 Cap — 5 Ionic Spark + 3 Heartsteel + 3 Bodyguard (Or MF Ionic Cap)",
+    title_vi: "Cấp 9 Trần Cao — 5 Ionic Spark + 3 Heartsteel + 3 Bodyguard (Hoặc Kẹp Miss Fortune)",
     code: "024043F14294334094173EE411412000TFTSet19",
     traits_en: "5 Ionic Spark • 3 Heartsteel • 3 Bodyguard • 2 Prodigy • 2 Manager • 1 Melodic Heart",
     traits_vi: "5 Ionic Spark • 3 Heartsteel • 3 Bodyguard • 2 Prodigy • 2 Manager • 1 Melodic Heart",
-    note_en: "5 frontline units (3–5G: Gwen, Shyvana, Tibbers, K'Sante, Leona) + 2 defensive traits. Replacing Annie with Gwen removes Annie's innate Burn, so ensure Sunfire (on Shyvana/Leona) or Red Buff/Morello is equipped alongside Last Whisper on Aphelios. Leona provides Flat Shred—pair Ionic Spark on Shyvana/Leona so % Shred multiplies before Flat Shred.",
-    note_vi: "Đạt chuẩn 5 tướng tuyến đầu 3–5G (Gwen, Shyvana, Tibbers, K'Sante, Leona) + 2 hệ phòng thủ. Khi thay Annie bằng Gwen sẽ mất Thiêu Đốt nội tại của Annie, nên bắt buộc giữ Giáp Lửa (trên Shyvana/Leona) hoặc Bùa Đỏ/Quỷ Thư cùng Cung Xanh trên Aphelios. Leona có Flat Shred — kẹp thêm Nỏ Sét để % Shred nhân trước Flat Shred.",
+    note_en: "If Aphelios is unlocked and you can push Lv 9, cap with Gwen + Aphelios (or run the Web Lite 'Ionic Spark' Lv 9 Miss Fortune board: Jinx, Miss Fortune, Gwen, Shyvana, K'Sante, Aurora, Annie, Elise, Tibbers). Keep Sunfire/Red Buff since Gwen replaces Annie's Burn.",
+    note_vi: "Nếu đã mở Aphelios và đủ lực lên 9, đánh trần cao với Gwen + Aphelios (hoặc nếu không theo Heartsteel có thể đánh luôn bài Ionic Spark Cấp 9 dùng Miss Fortune trên tab Meta Web Lite). Bắt buộc giữ Giáp Lửa/Bùa Đỏ khi bỏ Annie để không hụt Thiêu Đốt.",
     slots: [
       { idx: 1, unit: "Leona", items: ["Ionic"] },
       { idx: 2, unit: "Tibbers", items: [] },
@@ -2651,12 +2694,36 @@ const APH_GWEN_BOARD_PRESETS = [
       { idx: 25, unit: "Jinx", items: [] },
       { idx: 27, unit: "Aphelios", items: ["Guinsoo", "IE", "LastWhisper"] }
     ]
+  },
+  {
+    id: "gw_lv10_cap",
+    tab_en: "6. Lv 10 Ideal Exodia",
+    tab_vi: "6. Cấp 10 Lý Tưởng",
+    title_en: "Ideal Final Form (Lv 10) — Mundo, Nunu, TF, Aphelios, Rell, Alune, Sett, Gwen, Shyvana, Elise",
+    title_vi: "Chốt Form Lý Tưởng (Cấp 10) — Mundo, Nunu, TF, Aphelios, Rell, Alune, Sett, Gwen, Shyvana, Elise",
+    code: "023FB41E4353F14223EE4284044293FDTFTSet19",
+    traits_en: "4 Frontman • 3 Heartsteel • 3 Ionic Spark • 2 Manager • 1 Tango • 1 Disco • 1 Record Mogul • 1 R&B • 1 Beat Master • 1 Melodic Heart",
+    traits_vi: "4 Frontman • 3 Heartsteel • 3 Ionic Spark • 2 Manager • 1 Tango • 1 Disco • 1 Record Mogul • 1 R&B • 1 Beat Master • 1 Melodic Heart",
+    note_en: "5× 3–5G frontline (Mundo, Nunu, Rell, Gwen, Shyvana) + 3 defensive traits (4 Frontman, 2 Manager, 1 R&B). Twisted Fate (Tango 1) grants innate Burn/Wound so you save Sunfire/Morello! Position Elise row 2 next to Tank (60/120 Mana) so she survives to cast her stun.",
+    note_vi: "Chuẩn 5 tướng tuyến đầu 3–5G (Mundo, Nunu, Rell, Gwen, Shyvana) + 3 hệ phòng thủ (4 Frontman, 2 Manager, 1 R&B). Twisted Fate (Tango 1) cấp sẵn Thiêu Đốt/Giảm Hồi Máu giúp bỏ Giáp Lửa/Quỷ Thư! Xếp Elise hàng 2 cạnh Tank (Mana 60/120) để không chết sốc trước khi kịp tung choáng.",
+    slots: [
+      { idx: 1, unit: "Rell", items: [] },
+      { idx: 2, unit: "DrMundo", items: ["Warmog", "Gargoyle"] },
+      { idx: 3, unit: "Shyvana", items: ["Ionic", "SpiritVisage"] },
+      { idx: 4, unit: "Gwen", items: ["JG", "HOJ", "Rabadon"] },
+      { idx: 5, unit: "Sett", items: [] },
+      { idx: 9, unit: "Elise", items: [] },
+      { idx: 21, unit: "Alune", items: [] },
+      { idx: 25, unit: "Nunu", items: [] },
+      { idx: 26, unit: "TwistedFate", items: ["Shojin", "Morello"] },
+      { idx: 27, unit: "Aphelios", items: ["Guinsoo", "IE", "LastWhisper"] }
+    ]
   }
 ];
 
 function renderApheliosGwenRoute(){
   const isVi = lang === "vi";
-  const activePreset = APH_GWEN_BOARD_PRESETS.find(p => p.id === expAphGwenBoardTab) || APH_GWEN_BOARD_PRESETS[2];
+  const activePreset = APH_GWEN_BOARD_PRESETS.find(p => p.id === expAphGwenBoardTab) || APH_GWEN_BOARD_PRESETS[4];
   const unlocks = isVi ? [
     { step: "1", unit: "Tibbers", gate: "Stage 2–3 • Đặt Annie 2★ cầm 1 trang bị -> mở Tibbers (3G) vào khung Ionic Spark" },
     { step: "2", unit: "Jinx", gate: "Cấp 7+ • Lắp 3 trang bị cho tướng Ionic Spark/Hitmaker -> mở Jinx (4G) cầm đồ AD" },
@@ -2755,21 +2822,48 @@ function renderApheliosGwenRoute(){
 
       <section class="exp-section">
         <div class="exp-sec-head">
+          <div>
+            <h2>${isVi ? "Cây Quyết Định Cấp 7–10: 7 Ionic Farm, Xoay Jinx Yuumi & Chốt Form Lý Tưởng" : "Lv 7–10 Decision Tree: 7 Ionic Farm, Jinx Yuumi Bailout & Ideal Cap"}</h2>
+            <p class="exp-muted">${isVi ? "Linh hoạt đổi hướng theo lượng vàng ở Cấp 8 để không bị kẹt máu khi hụt Alune/Yone 2★." : "Branch cleanly based on Lv 8 economy so you never bleed out when missing Alune/Yone 2★."}</p>
+          </div>
+        </div>
+        <div class="exp-audit-grid">
+          <div class="exp-audit-box good">
+            <h3>${isVi ? "Nhánh Def Farm & Lên 9 Trần Cao" : "7 Ionic Farm & Lv 9–10 Cap Routes"}</h3>
+            <ul>
+              <li>${isVi ? "<strong>Kẹp 7 Ionic Spark ở Cấp 7–8:</strong> Dùng <code>Yunara, Elise, Annie, Tibbers, Lux, Shyvana, Jinx</code> lấy +400 Máu và nhận <strong>vàng + vật phẩm buff mỗi 2 giao tranh PvP</strong> để giữ máu đẩy Cấp 9." : "<strong>Field 7 Ionic Spark at Lv 7–8:</strong> Run <code>Yunara, Elise, Annie, Tibbers, Lux, Shyvana, Jinx</code> for +400 HP plus <strong>gold &amp; consumables every 2 player combats</strong> to push Lv 9."}</li>
+              <li>${isVi ? "<strong>Đủ lực lên 9:</strong> Đánh <code>5 Ionic + Gwen + Aphelios</code>, hoặc nếu không theo Heartsteel thì chốt bài <strong>Ionic Spark Cấp 9 dùng Miss Fortune</strong> (có sẵn trên tab Meta Web Lite: <code>Jinx, Miss Fortune, Gwen, Shyvana, K'Sante, Aurora, Annie, Elise, Tibbers</code>)." : "<strong>Rich enough for Lv 9:</strong> Cap with <code>5 Ionic + Gwen + Aphelios</code>, or pivot into the Web Lite <strong>Ionic Spark Lv 9 Miss Fortune</strong> board (<code>Jinx, Miss Fortune, Gwen, Shyvana, K'Sante, Aurora, Annie, Elise, Tibbers</code>)."}</li>
+              <li>${isVi ? "<strong>Chốt Form Lý Tưởng (Cấp 10 Exodia):</strong> <code>Dr. Mundo, Nunu, Twisted Fate, Aphelios, Rell, Alune, Sett, Gwen, Shyvana, Elise</code> (<code>4 Frontman • 3 Heartsteel • 3 Ionic • 2 Manager • 1 Tango • 1 Disco • 1 R&amp;B</code>)." : "<strong>Ideal Final Form (Lv 10 Exodia):</strong> <code>Dr. Mundo, Nunu, Twisted Fate, Aphelios, Rell, Alune, Sett, Gwen, Shyvana, Elise</code> (<code>4 Frontman • 3 Heartsteel • 3 Ionic • 2 Manager • 1 Tango • 1 Disco • 1 R&amp;B</code>)."}</li>
+            </ul>
+          </div>
+          <div class="exp-audit-box warn">
+            <h3>${isVi ? "Cửa Thoát Hiểm Khi Lên 8 Nghèo" : "Lv 8 Poor Bailout (Top 4 Save)"}</h3>
+            <ul>
+              <li>${isVi ? "<strong>Hụt Alune 2★ / Yone 2★:</strong> Nếu lên Cấp 8 cạn vàng và không mở được Aphelios, <strong>xoay ngay sang Jinx + Yuumi</strong> (giữ <code>Jinx, Yuumi, Shyvana, Gwen, K'Sante, Lux, Annie, Tibbers</code>)." : "<strong>Missed Alune 2★ / Yone 2★:</strong> If you hit Lv 8 broke without unlocking Aphelios, <strong>pivot straight to Jinx + Yuumi</strong> (<code>Jinx, Yuumi, Shyvana, Gwen, K'Sante, Lux, Annie, Tibbers</code>)."}</li>
+              <li>${isVi ? "<strong>Chuyển đồ 0 lãng phí:</strong> Toàn bộ đồ AD của Aphelios (<code>Cuồng Đao, Vô Cực, Cung Xanh</code>) nằm nguyên trên Jinx; đồ AP/Mana dồn cho Yuumi + Gwen." : "<strong>Zero wasted items:</strong> Aphelios AD items (<code>Guinsoo, IE, Last Whisper</code>) stay on Jinx; AP/Mana items go to Yuumi + Gwen."}</li>
+              <li>${isVi ? "<strong>Lưu ý tiện ích khi xoay:</strong> Giữ Annie hàng 2 lấy Burn nội tại; lắp <code>Nỏ Sét</code> trên Shyvana để <code>% Shred</code> nhân trước <code>Flat Shred</code> của Yuumi." : "<strong>Bailout utility:</strong> Keep Annie row 2 for innate Burn; equip <code>Ionic Spark</code> on Shyvana so <code>% Shred</code> multiplies before Yuumi's <code>Flat Shred</code>."}</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="exp-section">
+        <div class="exp-sec-head">
           <h2>${isVi ? "Kiểm Toán Agent (CLI Inspect + Nguồn CN)" : "Agent Audit (CLI Inspect + CN Source)"}</h2>
         </div>
         <div class="exp-audit-grid">
           <div class="exp-audit-box good">
             <h3>${isVi ? "Điểm Mạnh Đã Kiểm Chứng" : "Verified Strengths"}</h3>
             <ul>
-              <li>${isVi ? "Tuyến đầu cực dày: 5 tướng 3–5G (Gwen, Shyvana, Tibbers, K'Sante, Leona) kích 3 Bodyguard + 2 Manager + 2 Prodigy (Lux + Alune)." : "Heavy frontline: 5× 3–5G units (Gwen, Shyvana, Tibbers, K'Sante, Leona) with 3 Bodyguard + 2 Manager + 2 Prodigy."}</li>
+              <li>${isVi ? "Tuyến đầu cực dày: Form 9 giữ 5 tướng 3–5G (3 Bodyguard + 2 Manager); Form 10 lý tưởng có 5 tuyến đầu 3–5G (Mundo, Nunu, Rell, Gwen, Shyvana) kèm 4 Frontman + 2 Manager + 1 R&B." : "Heavy frontline: Lv 9 runs 5× 3–5G units (3 Bodyguard + 2 Manager); Lv 10 Ideal Form upgrades to 5× 3–5G frontline (Mundo, Nunu, Rell, Gwen, Shyvana) with 4 Frontman + 2 Manager + 1 R&B."}</li>
               <li>${isVi ? "5/5 tướng khóa đều mở tự nhiên theo đúng khung bài, không cần kẹp tướng mồi ngoài hệ." : "All 5 unlockable units unlock naturally in-line without off-trait anchors."}</li>
-              <li>${isVi ? "Linh hoạt đồ AD/AP: dư đồ phép dồn Gwen + Lux/Alune; dư đồ vật lý dồn Aphelios + Jinx." : "True AD/AP flex: surplus rods/AP go to Gwen, surplus bows/swords go to Aphelios."}</li>
+              <li>${isVi ? "Ở Form 10 lý tưởng, Twisted Fate (Tango 1) cấp sẵn Thiêu Đốt/Giảm Hồi Máu nội tại -> giải phóng 1 slot đồ Tank/AP khỏi Giáp Lửa/Quỷ Thư." : "In the Lv 10 Ideal Form, Twisted Fate (Tango 1) grants innate Burn/Wound -> frees a tank/AP slot from Sunfire/Morello."}</li>
             </ul>
           </div>
           <div class="exp-audit-box warn">
-            <h3>${isVi ? "Lưu Ý Trang Bị & Bể Tướng" : "Itemization & Pool Hygiene"}</h3>
+            <h3>${isVi ? "Lưu Ý Trang Bị, Xếp Bài & Bể Tướng" : "Itemization, Positioning & Pool Hygiene"}</h3>
             <ul>
-              <li>${isVi ? "Bỏ Annie ở Cấp 9 là mất Burn nội tại -> bắt buộc giữ Giáp Lửa (Shyvana/Leona) hoặc Bùa Đỏ/Quỷ Thư, kèm Cung Xanh trên Aphelios (không có Sunder nội tại)." : "Swapping Annie for Gwen at Lv 9 drops innate Burn -> keep Sunfire/Red Buff/Morello plus Last Whisper on Aphelios (0 innate Sunder)."}</li>
+              <li>${isVi ? "Ở Form 9 (chưa có TF), bỏ Annie là mất Burn nội tại -> giữ Giáp Lửa/Bùa Đỏ/Quỷ Thư, kèm Cung Xanh trên Aphelios (0 Sunder nội tại). Ở Form 10, xếp Elise hàng 2 cạnh Tank (Mana 60/120) để kịp tung choáng." : "At Lv 9 (without TF), swapping Annie drops innate Burn -> keep Sunfire/Red Buff/Morello plus Last Whisper on Aphelios (0 innate Sunder). At Lv 10, position Elise row 2 next to Tank (60/120 Mana) so she casts her stun."}</li>
               <li>${isVi ? "Ở Lv 7–8, tránh lắp Giáp Lưới lên tướng Caster/Marksman (kẻo mở nhầm Alistar làm loãng bể 4G khi tìm Shyvana/Alune/Leona)." : "At Lv 7–8, avoid Chain Vest on Caster/Marksman so you don't accidentally unlock Alistar into your 4G pool."}</li>
             </ul>
           </div>
