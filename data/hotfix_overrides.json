@@ -1,8 +1,19 @@
 {
-  "patch_version": "19.2",
-  "verified_date": "2026-12-16",
-  "notes": "Patch 19.2 Live verified. Previous 19.1c hotfixes (e.g. Illaoi Fame 2 -> 3, threshold 185 -> 175) are now baked into MetaTFT TFTSet19_latest_en_us.json (rls-19.2.0).",
-  "champions": {},
+  "patch_version": "19.2b",
+  "verified_date": "2026-12-18",
+  "notes": "Patch 19.2b (Dec 18 Mid-Patch Update): Annie Shield 325/375/525 -> 300/350/475; Jax Ability Empowered Attack Damage 200/300/480 -> 190/285/450.",
+  "champions": {
+    "Annie": {
+      "ability_replacements_en": [["325/375/525", "300/350/475"]],
+      "ability_replacements_vi": [["325/375/525", "300/350/475"]],
+      "note": "19.2b (18/12): Shield 325/375/525 -> 300/350/475"
+    },
+    "Jax": {
+      "ability_replacements_en": [["200/300/480", "190/285/450"]],
+      "ability_replacements_vi": [["200/300/480", "190/285/450"]],
+      "note": "19.2b (18/12): Empowered Attack Damage 200/300/480 -> 190/285/450"
+    }
+  },
   "traits": {},
   "items": {},
   "augments": {}

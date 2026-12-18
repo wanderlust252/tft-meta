@@ -7,6 +7,7 @@ const PATCH_ASSETS = {
     Lillia: { name: "Lillia", cost: 1, icon: "/assets/champions/da_lillia19.png" },
     Neeko: { name: "Neeko", cost: 1, icon: "/assets/champions/da_neeko19.png" },
     Ziggs: { name: "Ziggs", cost: 1, icon: "/assets/champions/da_ziggs19.png" },
+    Annie: { name: "Annie", cost: 2, icon: "/assets/champions/da_annie19.png" },
     Camille: { name: "Camille", cost: 2, icon: "/assets/champions/da_camille19.png" },
     Jax: { name: "Jax", cost: 2, icon: "/assets/champions/da_jax19.png" },
     RenataGlasc: { name: "Renata Glasc", cost: 2, icon: "/assets/champions/da_renataglasc19.png" },
@@ -86,6 +87,146 @@ const PATCH_ASSETS = {
 };
 
 const PATCH_ARTICLES = [
+  {
+    id: "19.2b",
+    version: "19.2b",
+    status: "hotfix",
+    date: "2026-12-18",
+    baseline: "19.2",
+    heroIcons: [
+      "/assets/champions/da_annie19.png",
+      "/assets/champions/da_jax19.png",
+      "/assets/champions/da_smeech19.png",
+      "/assets/champions/da_ashe19.png",
+      "/assets/champions/da_lulu19.png"
+    ],
+    stats: { traits: 0, champions: "2", augments: 0, items: 0 },
+    tags: ["Hotfix", "Mid-Patch", "Set 19"],
+    en: {
+      title: "Patch 19.2b — Holiday Mid-Patch Update (Dec 18)",
+      summary: "Final small balance patch before Riot's holiday break until Jan 6. Targets dominant 2-cost reroll foundations (Annie & Jax) and records three live bug fixes (Smeech R&B unlock, Locke crash, Double Up).",
+      highlights: [
+        "Annie Shield: 325/375/525 → 300/350/475 AP",
+        "Jax Empowered Attack: 200/300/480 → 190/285/450 AP",
+        "Bugfix: Smeech counts R&B toward unlock again",
+        "Bugfix: Locke vs Yuumi/Draven crash & Double Up prop"
+      ]
+    },
+    vi: {
+      title: "Bản 19.2b — Vá Nóng Giữa Kỳ Trước Nghỉ Lễ (18/12)",
+      summary: "Đợt cân bằng nhỏ cuối cùng trước kỳ nghỉ lễ đến 06/01 của Riot. Giảm sức mạnh 2 tướng reroll 2 vàng quá trội (Annie & Jax) kèm 3 bản sửa lỗi (Smeech R&B, crash Locke, Double Up).",
+      highlights: [
+        "Annie Lá chắn: 325/375/525 → 300/350/475 SMPT",
+        "Jax Đòn đánh cường hóa: 200/300/480 → 190/285/450 SMPT",
+        "Sửa lỗi: Smeech tính lại R&B vào điều kiện mở khóa",
+        "Sửa lỗi: Crash Locke vs Yuumi/Draven & vật thể Double Up"
+      ]
+    },
+    sections: {
+      systems: [],
+      traits: [],
+      champions: {
+        "2G": [
+          {
+            key: "ch-annie-192b",
+            unit: "Annie",
+            impact: "nerf",
+            changes: [
+              { en: "Shield (We DID Start the Fire)", vi: "Lá chắn kỹ năng", before: "325 / 375 / 525 AP", after: "300 / 350 / 475 AP", delta: "-7.7% / -6.7% / -9.5%" }
+            ]
+          },
+          {
+            key: "ch-jax-192b",
+            unit: "Jax",
+            impact: "nerf",
+            changes: [
+              { en: "Ability Empowered Attack Damage", vi: "ST đòn đánh cường hóa kỹ năng", before: "200 / 300 / 480 AP", after: "190 / 285 / 450 AP", delta: "-5.0% / -5.0% / -6.3%" }
+            ]
+          }
+        ]
+      },
+      augments: [],
+      items: { icons: [], en: "No changes.", vi: "Không đổi." },
+      unlocks: {
+        en: "No balance changes (Smeech R&B unlock counting restored under Bug Fixes).",
+        vi: "Không đổi cân bằng (đã sửa lỗi tính R&B mở khóa Smeech ở mục Sửa lỗi)."
+      },
+      bugfixes: [
+        {
+          en: "Smeech once again counts R&B towards his unlock condition (fixed shortly after 19.2 launch).",
+          vi: "Smeech đã tính lại R&B vào điều kiện mở khóa (lỗi xuất hiện ngày đầu 19.2, đã được vá ngay sau đó)."
+        },
+        {
+          en: "Fixed a server crash observed in some situations where Locke fought against Yuumi and Draven during combat.",
+          vi: "Sửa lỗi crash server trong một số tình huống Locke đối đầu với Yuumi và Draven trong giao tranh."
+        },
+        {
+          en: "Double Up: Fixed an invisible untargetable Beach Pop instrument prop spawning on the player's board after reinforcing.",
+          vi: "Double Up: Sửa lỗi sinh ra vật thể nhạc cụ Beach Pop tàng hình không thể chọn mục tiêu trên bàn cờ sau khi chi viện."
+        }
+      ],
+      editorial: {
+        en: {
+          kicker: "EDITORIAL TAKEAWAY",
+          title: "What 19.2b Changes for the Holiday Meta",
+          intro: "Because Riot won't patch again until January 6, 19.2b aims to prevent Annie/Ashe/Lulu and Jax reroll from monopolizing lobbies over the next two weeks.",
+          picks: [
+            {
+              comps: [
+                { slug: "set-19-ashe-lulu" },
+                { slug: "set-19-ionic-spark" },
+                { slug: "set-19-r-and-b-arcanist" }
+              ],
+              name: "Annie / Ashe / Lulu Reroll — Noticeable Frontline Trim",
+              badge: "NERFED",
+              badgeCls: "pn-pick-nerf",
+              icons: ["/assets/champions/da_annie19.png", "/assets/champions/da_ashe19.png", "/assets/champions/da_lulu19.png"],
+              reason: "Annie's 3★ shield drops by 50 AP (-9.5%), making her slightly less unkillable as a solo supertank in Stage 3–4. Still playable with Ionic Spark / Crownguard / Gargoyle, but front-to-back AoE carries and melee burst comps now have a fairer window to break through."
+            },
+            {
+              comps: [
+                { slug: "set-19-jaxdd" }
+              ],
+              name: "JAXDD (Jax Reroll) — Controlled Tap Down",
+              badge: "NERFED",
+              badgeCls: "pn-pick-nerf",
+              icons: ["/assets/champions/da_jax19.png"],
+              reason: "Following the EDM beam nerf in 19.2, Jax loses another 5–6.3% on his empowered bonk. Remains a solid top-4 tempo angle when uncontested, but no longer an auto-win 2-cost lobby staple."
+            }
+          ]
+        },
+        vi: {
+          kicker: "NHẬN ĐỊNH TỪ BIÊN TẬP VIÊN",
+          title: "Tác Động Của Bản 19.2b Lên Meta Nghỉ Lễ",
+          intro: "Do Riot nghỉ lễ đến 06/01 mới có bản vá mới, 19.2b ra mắt để kìm 2 khung bài reroll 2 vàng thống trị nhất là Annie/Ashe/Lulu và JAXDD.",
+          picks: [
+            {
+              comps: [
+                { slug: "set-19-ashe-lulu" },
+                { slug: "set-19-ionic-spark" },
+                { slug: "set-19-r-and-b-arcanist" }
+              ],
+              name: "Annie / Ashe / Lulu Reroll — Giảm Độ Trâu Tuyến Đầu",
+              badge: "GIẢM SỨC MẠNH",
+              badgeCls: "pn-pick-nerf",
+              icons: ["/assets/champions/da_annie19.png", "/assets/champions/da_ashe19.png", "/assets/champions/da_lulu19.png"],
+              reason: "Annie 3★ mất 50 giá trị lá chắn (-9.5%), bớt tình trạng một mình tank cả thế giới ở Stage 3–4. Bài vẫn chơi được nếu ra đẹp, nhưng các carry đánh từ trước ra sau và sát thủ cận chiến đã có cửa xuyên phá hơn."
+            },
+            {
+              comps: [
+                { slug: "set-19-jaxdd" }
+              ],
+              name: "JAXDD (Jax Reroll) — Hạ Nhiệt Nhẹ",
+              badge: "GIẢM SỨC MẠNH",
+              badgeCls: "pn-pick-nerf",
+              icons: ["/assets/champions/da_jax19.png"],
+              reason: "Sau khi bị giảm tia EDM ở 19.2, Jax mất thêm 5–6.3% sát thương đòn đánh cường hóa. Vẫn giữ nhịp Top 4 tốt khi không bị tranh bài, nhưng không còn quá áp đảo mọi sảnh như trước."
+            }
+          ]
+        }
+      }
+    }
+  },
   {
     id: "19.2",
     version: "19.2",

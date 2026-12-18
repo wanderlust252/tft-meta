@@ -596,32 +596,32 @@
           {
             "stage": "Stage 2",
             "sequence": "Mua tướng -> Mua XP -> Roll -> Bán tướng",
-            "reward": "1x Mảnh Trang Bị + 6 Vàng",
-            "reward_en": "Random Component + 6x Gold Coin"
+            "reward": "1x Mảnh Trang Bị + 8 Vàng",
+            "reward_en": "Random Component + 8x Gold Coin"
           },
           {
             "stage": "Stage 3",
             "sequence": "[33.3%] Roll -> Mua tướng -> Roll -> Mua tướng -> Roll -> Roll -> Bán tướng | [33.3%] Mua XP -> Mua tướng -> Roll -> Bán tướng -> Mua XP -> Mua tướng -> Roll | [33.3%] Mua XP -> Roll -> Mua tướng -> Mua tướng -> Mua tướng -> Mua tướng -> Mua tướng",
-            "reward": "3x Tướng 3 Vàng + 6 Vàng",
-            "reward_en": "3x Random 3-cost + 6x Gold Coin"
+            "reward": "3x Tướng 3 Vàng + 9 Vàng",
+            "reward_en": "3x Random 3-cost + 9x Gold Coin"
           },
           {
             "stage": "Stage 4",
             "sequence": "[50.0%] Mua tướng -> Roll -> Bán tướng -> Mua tướng -> Mua tướng -> Roll -> Bán tướng | [50.0%] Mua tướng -> Mua tướng -> Mua XP -> Mua XP -> Bán tướng -> Bán tướng -> Roll",
-            "reward": "5x Tướng 4 Vàng",
-            "reward_en": "5x Random 4-cost"
+            "reward": "5x Tướng 4 Vàng + 4 Vàng",
+            "reward_en": "5x Random 4-cost + 4x Gold Coin"
           },
           {
             "stage": "Stage 5",
-            "sequence": "[50.0%] Mua XP -> Mua XP -> Roll -> Roll -> Mua tướng -> Bán tướng -> Mua tướng -> Bán tướng -> Mua XP -> Roll | [50.0%] Mua tướng -> Mua XP -> Bán tướng -> Mua tướng -> Mua XP -> Roll -> Mua tướng -> Mua XP -> Bán tướng -> Mua tướng -> Mua XP -> Roll",
-            "reward": "10 Vàng + 4x Tướng 5 Vàng",
-            "reward_en": "10x Gold Coin + 4x Random 5-cost"
+            "sequence": "[50.0%] Mua XP -> Mua XP -> Roll -> Roll -> Mua tướng -> Bán tướng -> Mua tướng -> Bán tướng | [50.0%] Roll -> Roll -> Mua tướng -> Mua tướng -> Mua XP -> Mua XP -> Bán tướng -> Bán tướng",
+            "reward": "12 Vàng + 4x Tướng 5 Vàng",
+            "reward_en": "12x Gold Coin + 4x Random 5-cost"
           },
           {
             "stage": "Stage 6+",
-            "sequence": "[50.0%] Roll -> Bán tướng -> Bán tướng -> Bán tướng -> Bán tướng -> Mua tướng -> Mua tướng -> Mua tướng -> Mua tướng -> Mua XP | [50.0%] Mua tướng -> Bán tướng -> Mua tướng -> Bán tướng -> Mua XP -> Mua XP -> Mua XP -> Roll -> Mua tướng -> Bán tướng",
-            "reward": "28 Vàng",
-            "reward_en": "28x Gold Coin"
+            "sequence": "[50.0%] Roll -> Bán tướng -> Bán tướng -> Bán tướng -> Mua tướng -> Mua tướng -> Mua tướng -> Mua XP | [50.0%] Mua tướng -> Bán tướng -> Mua tướng -> Bán tướng -> Mua XP -> Mua XP -> Mua XP -> Roll",
+            "reward": "14 Vàng",
+            "reward_en": "14x Gold Coin"
           }
         ],
         "stages_sequences": [
@@ -690,14 +690,14 @@
               {
                 "id": "DA_Cheatcode_5A",
                 "odds": "50.0%",
-                "sequence_vi": "Mua XP -> Mua XP -> Roll -> Roll -> Mua tướng -> Bán tướng -> Mua tướng -> Bán tướng -> Mua XP -> Roll",
-                "sequence_en": "XP -> XP -> Roll -> Roll -> Buy -> Sell -> Buy -> Sell -> XP -> Roll"
+                "sequence_vi": "Mua XP -> Mua XP -> Roll -> Roll -> Mua tướng -> Bán tướng -> Mua tướng -> Bán tướng",
+                "sequence_en": "XP -> XP -> Roll -> Roll -> Buy -> Sell -> Buy -> Sell"
               },
               {
                 "id": "DA_Cheatcode_5B",
                 "odds": "50.0%",
-                "sequence_vi": "Mua tướng -> Mua XP -> Bán tướng -> Mua tướng -> Mua XP -> Roll -> Mua tướng -> Mua XP -> Bán tướng -> Mua tướng -> Mua XP -> Roll",
-                "sequence_en": "Buy -> XP -> Sell -> Buy -> XP -> Roll -> Buy -> XP -> Sell -> Buy -> XP -> Roll"
+                "sequence_vi": "Roll -> Roll -> Mua tướng -> Mua tướng -> Mua XP -> Mua XP -> Bán tướng -> Bán tướng",
+                "sequence_en": "Roll -> Roll -> Buy -> Buy -> XP -> XP -> Sell -> Sell"
               }
             ]
           },
@@ -709,14 +709,14 @@
               {
                 "id": "DA_Cheatcode_6A",
                 "odds": "50.0%",
-                "sequence_vi": "Roll -> Bán tướng -> Bán tướng -> Bán tướng -> Bán tướng -> Mua tướng -> Mua tướng -> Mua tướng -> Mua tướng -> Mua XP",
-                "sequence_en": "Roll -> Sell -> Sell -> Sell -> Sell -> Buy -> Buy -> Buy -> Buy -> XP"
+                "sequence_vi": "Roll -> Bán tướng -> Bán tướng -> Bán tướng -> Mua tướng -> Mua tướng -> Mua tướng -> Mua XP",
+                "sequence_en": "Roll -> Sell -> Sell -> Sell -> Buy -> Buy -> Buy -> XP"
               },
               {
                 "id": "DA_Cheatcode_6B",
                 "odds": "50.0%",
-                "sequence_vi": "Mua tướng -> Bán tướng -> Mua tướng -> Bán tướng -> Mua XP -> Mua XP -> Mua XP -> Roll -> Mua tướng -> Bán tướng",
-                "sequence_en": "Buy -> Sell -> Buy -> Sell -> XP -> XP -> XP -> Roll -> Buy -> Sell"
+                "sequence_vi": "Mua tướng -> Bán tướng -> Mua tướng -> Bán tướng -> Mua XP -> Mua XP -> Mua XP -> Roll",
+                "sequence_en": "Buy -> Sell -> Buy -> Sell -> XP -> XP -> XP -> Roll"
               }
             ]
           }
@@ -742,15 +742,15 @@
           },
           {
             "stage": "Stage 5",
-            "sequence": "[50.0%] Mua XP -> Mua XP -> Roll -> Roll -> Mua tướng -> Bán tướng -> Mua tướng -> Bán tướng -> Mua XP -> Roll | [50.0%] Mua tướng -> Mua XP -> Bán tướng -> Mua tướng -> Mua XP -> Roll -> Mua tướng -> Mua XP -> Bán tướng -> Mua tướng -> Mua XP -> Roll",
+            "sequence": "[50.0%] Mua XP -> Mua XP -> Roll -> Roll -> Mua tướng -> Bán tướng -> Mua tướng -> Bán tướng | [50.0%] Roll -> Roll -> Mua tướng -> Mua tướng -> Mua XP -> Mua XP -> Bán tướng -> Bán tướng",
             "reward": "12 Vàng + 2x Tướng 5 Vàng",
             "reward_en": "12x Gold Coin + 2x Random 5-cost"
           },
           {
             "stage": "Stage 6+",
-            "sequence": "[50.0%] Roll -> Bán tướng -> Bán tướng -> Bán tướng -> Bán tướng -> Mua tướng -> Mua tướng -> Mua tướng -> Mua tướng -> Mua XP | [50.0%] Mua tướng -> Bán tướng -> Mua tướng -> Bán tướng -> Mua XP -> Mua XP -> Mua XP -> Roll -> Mua tướng -> Bán tướng",
-            "reward": "20 Vàng",
-            "reward_en": "20x Gold Coin"
+            "sequence": "[50.0%] Roll -> Bán tướng -> Bán tướng -> Bán tướng -> Mua tướng -> Mua tướng -> Mua tướng -> Mua XP | [50.0%] Mua tướng -> Bán tướng -> Mua tướng -> Bán tướng -> Mua XP -> Mua XP -> Mua XP -> Roll",
+            "reward": "10 Vàng",
+            "reward_en": "10x Gold Coin"
           }
         ],
         "milestones_cheat_code_ii_gold": [
@@ -763,26 +763,26 @@
           {
             "stage": "Stage 3",
             "sequence": "[33.3%] Roll -> Mua tướng -> Roll -> Mua tướng -> Roll -> Roll -> Bán tướng | [33.3%] Mua XP -> Mua tướng -> Roll -> Bán tướng -> Mua XP -> Mua tướng -> Roll | [33.3%] Mua XP -> Roll -> Mua tướng -> Mua tướng -> Mua tướng -> Mua tướng -> Mua tướng",
-            "reward": "3 Vàng + 3x Tướng 3 Vàng",
-            "reward_en": "3x Gold Coin + 3x Random 3-cost"
+            "reward": "5 Vàng + 3x Tướng 3 Vàng",
+            "reward_en": "5x Gold Coin + 3x Random 3-cost"
           },
           {
             "stage": "Stage 4",
             "sequence": "[50.0%] Mua tướng -> Roll -> Bán tướng -> Mua tướng -> Mua tướng -> Roll -> Bán tướng | [50.0%] Mua tướng -> Mua tướng -> Mua XP -> Mua XP -> Bán tướng -> Bán tướng -> Roll",
-            "reward": "4 Vàng + 3x Tướng 4 Vàng",
-            "reward_en": "4x Gold Coin + 3x Random 4-cost"
+            "reward": "6 Vàng + 3x Tướng 4 Vàng",
+            "reward_en": "6x Gold Coin + 3x Random 4-cost"
           },
           {
             "stage": "Stage 5",
-            "sequence": "[50.0%] Mua XP -> Mua XP -> Roll -> Roll -> Mua tướng -> Bán tướng -> Mua tướng -> Bán tướng -> Mua XP -> Roll | [50.0%] Mua tướng -> Mua XP -> Bán tướng -> Mua tướng -> Mua XP -> Roll -> Mua tướng -> Mua XP -> Bán tướng -> Mua tướng -> Mua XP -> Roll",
+            "sequence": "[50.0%] Mua XP -> Mua XP -> Roll -> Roll -> Mua tướng -> Bán tướng -> Mua tướng -> Bán tướng | [50.0%] Roll -> Roll -> Mua tướng -> Mua tướng -> Mua XP -> Mua XP -> Bán tướng -> Bán tướng",
             "reward": "10 Vàng + 3x Tướng 5 Vàng",
             "reward_en": "10x Gold Coin + 3x Random 5-cost"
           },
           {
             "stage": "Stage 6+",
-            "sequence": "[50.0%] Roll -> Bán tướng -> Bán tướng -> Bán tướng -> Bán tướng -> Mua tướng -> Mua tướng -> Mua tướng -> Mua tướng -> Mua XP | [50.0%] Mua tướng -> Bán tướng -> Mua tướng -> Bán tướng -> Mua XP -> Mua XP -> Mua XP -> Roll -> Mua tướng -> Bán tướng",
-            "reward": "23 Vàng",
-            "reward_en": "23x Gold Coin"
+            "sequence": "[50.0%] Roll -> Bán tướng -> Bán tướng -> Bán tướng -> Mua tướng -> Mua tướng -> Mua tướng -> Mua XP | [50.0%] Mua tướng -> Bán tướng -> Mua tướng -> Bán tướng -> Mua XP -> Mua XP -> Mua XP -> Roll",
+            "reward": "12 Vàng",
+            "reward_en": "12x Gold Coin"
           }
         ]
       },
