@@ -1717,7 +1717,11 @@ const EXP_UNITS = {
   Nidalee: { name: "Nidalee", cost: 5, icon: "/assets/champions/da_nidalee19.png" },
   RenataGlasc: { name: "Renata Glasc", cost: 2, icon: "/assets/champions/da_renataglasc19.png" },
   MissFortune: { name: "Miss Fortune", cost: 5, icon: "/assets/champions/da_missfortune19.png" },
-  Neeko: { name: "Neeko", cost: 1, icon: "/assets/champions/da_neeko19.png" }
+  Neeko: { name: "Neeko", cost: 1, icon: "/assets/champions/da_neeko19.png" },
+  Gwen: { name: "Gwen", cost: 5, icon: "/assets/champions/da_gwen19.png" },
+  Shyvana: { name: "Shyvana", cost: 4, icon: "/assets/champions/da_shyvana19.png" },
+  Tibbers: { name: "Tibbers", cost: 3, icon: "/assets/champions/da_tibbers19.png" },
+  Lux: { name: "Lux", cost: 2, icon: "/assets/champions/da_lux19.png" }
 };
 
 const EXP_ITEMS = {
@@ -1743,7 +1747,10 @@ const EXP_ITEMS = {
   EdgeOfNight: { name: "Edge of Night", icon: "/assets/items/da_edgeofnight.png" },
   AdaptiveHelm: { name: "Adaptive Helm", icon: "/assets/items/da_adaptivehelm.png" },
   StrikersFlail: { name: "Striker's Flail", icon: "/assets/items/da_strikersflail.png" },
-  ThiefsGloves: { name: "Thief's Gloves", icon: "/assets/items/da_thiefsgloves.png" }
+  ThiefsGloves: { name: "Thief's Gloves", icon: "/assets/items/da_thiefsgloves.png" },
+  HOJ: { name: "Hand of Justice", icon: "/assets/items/da_handofjustice.png" },
+  Rabadon: { name: "Rabadon's Deathcap", icon: "/assets/items/da_rabadonsdeathcap.png" },
+  BT: { name: "Bloodthirster", icon: "/assets/items/da_bloodthirster.png" }
 };
 
 const ILLBEATS_DECISION_COMPS = [
@@ -2244,18 +2251,18 @@ const EXPERIMENT_ARTICLES = [
   },
   {
     slug: "aphelios-lulu-cn95-audit",
-    tags: ["CN/KR Tech", "Dual Route 95", "Agent Audit"],
-    updated: "2026-12-14",
-    readMinutes: 8,
+    tags: ["CN/KR Tech", "Triple Route 95", "Agent Audit"],
+    updated: "2026-12-18",
+    readMinutes: 10,
     coverIcon: "/assets/champions/da_aphelios19.png",
-    secondaryIcon: "/assets/champions/da_twistedfate19.png",
+    secondaryIcon: "/assets/champions/da_gwen19.png",
     en: {
-      title: "Aphelios CN 95 Playbook: Lulu Hyperpop & Choreographer TF Exodia (No-Lulu)",
-      summary: "Two Challenger CN/KR Aphelios routes in one interactive guide: the Lulu Hyperpop On-Hit build and the No-Lulu Choreographer + Twisted Fate 6×5G Exodia (编舞月卡九五)."
+      title: "Aphelios CN 95 Playbook: Choreographer TF, Gwen Ionic 95 & Lulu Hyperpop",
+      summary: "Three Challenger CN/KR Aphelios routes in one interactive guide: Choreographer + TF 6×5G Exodia (编舞月卡九五), the new Gwen + Aphelios 5 Ionic Spark 95 (格温月男九五), and Lulu Hyperpop On-Hit."
     },
     vi: {
-      title: "Aphelios CN 95 Toàn Tập: Nhánh Lulu & Nhánh Biên Đạo TF Exodia (Không Lulu)",
-      summary: "Hai cách triển khai Aphelios 95 từ cao thủ Trung/Hàn: bản Lulu Hyperpop On-Hit và giáo án Biên Đạo Aphelios + Twisted Fate 6 tướng 5G (编舞月卡九五) khi không có Lulu."
+      title: "Aphelios CN 95 Toàn Tập: Biên Đạo TF, Gwen Ionic 95 & Lulu Hyperpop",
+      summary: "Ba giáo án Aphelios 95 từ cao thủ Trung/Hàn: Biên Đạo TF 6 tướng 5G (编舞月卡九五), giáo án mới Gwen + Aphelios 5 Ionic Spark (格温月男九五) và bản Lulu Hyperpop On-Hit."
     },
     renderBody: renderApheliosLuluArticleBody
   },
@@ -2281,6 +2288,7 @@ const EXPERIMENT_ARTICLES = [
 let expAphRoute = "choreo_tf";
 let expAphBoardTab = "lv8";
 let expAphTfBoardTab = "tf_lv9";
+let expAphGwenBoardTab = "gw_lv9";
 
 const APH_BOARD_PRESETS = [
   {
@@ -2562,7 +2570,217 @@ function expSetAphRoute(route){
   expAphRoute = route;
   document.querySelectorAll(".exp-aph-route-btn").forEach(b => b.classList.toggle("active", b.dataset.aphroute === route));
   const box = $("#expAphRouteBody");
-  if(box) box.innerHTML = route === "choreo_tf" ? renderApheliosChoreoTfRoute() : renderApheliosLuluRoute();
+  if(box){
+    box.innerHTML = route === "choreo_tf"
+      ? renderApheliosChoreoTfRoute()
+      : (route === "gwen_ionic" ? renderApheliosGwenRoute() : renderApheliosLuluRoute());
+  }
+}
+
+function expSetAphGwenBoardTab(id){
+  if(expAphGwenBoardTab === id) return;
+  expAphGwenBoardTab = id;
+  document.querySelectorAll(".exp-aphgw-tab").forEach(b => b.classList.toggle("active", b.dataset.aphgwtab === id));
+  const preset = APH_GWEN_BOARD_PRESETS.find(p => p.id === id) || APH_GWEN_BOARD_PRESETS[2];
+  const panel = $("#expAphGwenBoardPanel");
+  if(panel) panel.innerHTML = renderExpHexBoard(preset);
+}
+
+const APH_GWEN_BOARD_PRESETS = [
+  {
+    id: "gw_s2",
+    tab_en: "1. Stage 2–3: Ionic + Tibbers",
+    tab_vi: "1. Stage 2–3: Ionic + Tibbers",
+    title_en: "Stage 2–3 Opener — Unlock Tibbers (Annie 2★ + 1 Item) & Farm Ionic Cheers",
+    title_vi: "Giữ Bàn Stage 2–3 — Mở Tibbers (Annie 2★ + 1 Đồ) & Tích Cổ Vũ Fan Ionic Spark",
+    code: "023F0433417440428411000000000000TFTSet19",
+    traits_en: "4 Ionic Spark • 2 Bodyguard • 2 Heartsteel",
+    traits_vi: "4 Ionic Spark • 2 Bodyguard • 2 Heartsteel",
+    note_en: "Field Annie 2★ with 1 item to unlock Tibbers and start stacking the 250 Ionic Spark fan cheers for Gwen. Yunara holds Aphelios AD items cleanly; Annie provides innate Burn/Wound so position her row 2 next to Tibbers.",
+    note_vi: "Cho Annie 2★ cầm 1 đồ để mở khóa Tibbers và tích sớm 250 lượt cổ vũ fan Ionic Spark mở Gwen. Yunara cầm hộ đồ AD cho Aphelios; Annie có sẵn Thiêu Đốt/Giảm Hồi Máu nên xếp hàng 2 cạnh Tibbers để kịp tung chiêu.",
+    slots: [
+      { idx: 2, unit: "Tibbers", items: ["Gargoyle", "Warmog"] },
+      { idx: 3, unit: "KSante", items: [] },
+      { idx: 4, unit: "Sett", items: [] },
+      { idx: 9, unit: "Annie", items: [] },
+      { idx: 21, unit: "Lux", items: [] },
+      { idx: 27, unit: "Yunara", items: ["Guinsoo", "IE"] }
+    ]
+  },
+  {
+    id: "gw_lv8",
+    tab_en: "2. Lv 8 Bridge (Jinx + Alune 2★)",
+    tab_vi: "2. Cấp 8 Chuyển Bài (Jinx + Alune 2★)",
+    title_en: "Lv 8 Stabilize — 5 Ionic Spark (Jinx Holds AD) + Roll Alune 2★ for Aphelios",
+    title_vi: "Cấp 8 Giữ Máu — 5 Ionic Spark (Jinx Cầm Đồ AD) & Roll Alune 2★ Mở Aphelios",
+    code: "024294334094173F03EE411412000000TFTSet19",
+    traits_en: "5 Ionic Spark • 3 Bodyguard • 2 Prodigy • 2 Heartsteel • 2 Manager",
+    traits_vi: "5 Ionic Spark • 3 Bodyguard • 2 Prodigy • 2 Heartsteel • 2 Manager",
+    note_en: "Equip 3 items on an Ionic Spark unit at Lv 7+ to unlock Jinx as your Lv 8 AD bridge, while Shyvana holds tank items (Sunfire/Ionic) and Annie still covers Burn. Once you hit Alune 2★ (unlocked via 4 Heartsteel at 3-7 Wolves) and 250 Ionic cheers, pivot straight into Aphelios + Gwen.",
+    note_vi: "Lắp 3 đồ lên tướng Ionic Spark ở Cấp 7+ để mở Jinx cầm đồ AD giữ máu Cấp 8, Shyvana cầm đồ tank (Giáp Lửa/Nỏ Sét) còn Annie vẫn giữ Burn nội tại. Khi roll được Alune 2★ (đã mở ở Sói 3-7 bằng 4 Heartsteel) và đủ 250 cổ vũ fan Ionic, xoay thẳng sang Aphelios + Gwen.",
+    slots: [
+      { idx: 1, unit: "Leona", items: ["Ionic"] },
+      { idx: 2, unit: "Tibbers", items: [] },
+      { idx: 3, unit: "Shyvana", items: ["Gargoyle", "Warmog", "Sunfire"] },
+      { idx: 4, unit: "KSante", items: [] },
+      { idx: 9, unit: "Annie", items: [] },
+      { idx: 21, unit: "Lux", items: [] },
+      { idx: 23, unit: "Alune", items: [] },
+      { idx: 27, unit: "Jinx", items: ["Guinsoo", "IE", "LastWhisper"] }
+    ]
+  },
+  {
+    id: "gw_lv9",
+    tab_en: "3. Lv 9 Cap (格温月男九五)",
+    tab_vi: "3. Cấp 9 Chuẩn (格温月男九五)",
+    title_en: "Lv 9 Final Board — 5 Ionic Spark + 3 Heartsteel + 3 Bodyguard (Gwen & Aphelios)",
+    title_vi: "Khung Chuẩn Cấp 9 (格温月男九五) — 5 Ionic Spark + 3 Heartsteel + 3 Bodyguard",
+    code: "024043F14294334094173EE411412000TFTSet19",
+    traits_en: "5 Ionic Spark • 3 Heartsteel • 3 Bodyguard • 2 Prodigy • 2 Manager • 1 Melodic Heart",
+    traits_vi: "5 Ionic Spark • 3 Heartsteel • 3 Bodyguard • 2 Prodigy • 2 Manager • 1 Melodic Heart",
+    note_en: "5 frontline units (3–5G: Gwen, Shyvana, Tibbers, K'Sante, Leona) + 2 defensive traits. Replacing Annie with Gwen removes Annie's innate Burn, so ensure Sunfire (on Shyvana/Leona) or Red Buff/Morello is equipped alongside Last Whisper on Aphelios. Leona provides Flat Shred—pair Ionic Spark on Shyvana/Leona so % Shred multiplies before Flat Shred.",
+    note_vi: "Đạt chuẩn 5 tướng tuyến đầu 3–5G (Gwen, Shyvana, Tibbers, K'Sante, Leona) + 2 hệ phòng thủ. Khi thay Annie bằng Gwen sẽ mất Thiêu Đốt nội tại của Annie, nên bắt buộc giữ Giáp Lửa (trên Shyvana/Leona) hoặc Bùa Đỏ/Quỷ Thư cùng Cung Xanh trên Aphelios. Leona có Flat Shred — kẹp thêm Nỏ Sét để % Shred nhân trước Flat Shred.",
+    slots: [
+      { idx: 1, unit: "Leona", items: ["Ionic"] },
+      { idx: 2, unit: "Tibbers", items: [] },
+      { idx: 3, unit: "Shyvana", items: ["Gargoyle", "Warmog", "Sunfire"] },
+      { idx: 4, unit: "Gwen", items: ["JG", "HOJ", "Rabadon"] },
+      { idx: 5, unit: "KSante", items: [] },
+      { idx: 21, unit: "Lux", items: [] },
+      { idx: 23, unit: "Alune", items: [] },
+      { idx: 25, unit: "Jinx", items: [] },
+      { idx: 27, unit: "Aphelios", items: ["Guinsoo", "IE", "LastWhisper"] }
+    ]
+  }
+];
+
+function renderApheliosGwenRoute(){
+  const isVi = lang === "vi";
+  const activePreset = APH_GWEN_BOARD_PRESETS.find(p => p.id === expAphGwenBoardTab) || APH_GWEN_BOARD_PRESETS[2];
+  const unlocks = isVi ? [
+    { step: "1", unit: "Tibbers", gate: "Stage 2–3 • Đặt Annie 2★ cầm 1 trang bị -> mở Tibbers (3G) vào khung Ionic Spark" },
+    { step: "2", unit: "Jinx", gate: "Cấp 7+ • Lắp 3 trang bị cho tướng Ionic Spark/Hitmaker -> mở Jinx (4G) cầm đồ AD" },
+    { step: "3", unit: "Alune", gate: "Sói 3-7 (Lv 7) • Ra sân 4 Heartsteel/Prodigy -> mở Alune ở 4-1 không mất máu" },
+    { step: "4", unit: "Aphelios", gate: "Cấp 8 • Nâng Alune 2★ (hoặc Yone 2★) -> mở Aphelios (5G) thế chỗ Jinx" },
+    { step: "5", unit: "Gwen", gate: "Tích lũy • Fan Ionic Spark cổ vũ đủ 250 lần -> mở Gwen (5G) thế chỗ Annie" }
+  ] : [
+    { step: "1", unit: "Tibbers", gate: "Stage 2–3 • Field 2★ Annie with 1 item -> unlock Tibbers (3G) for Ionic frontline" },
+    { step: "2", unit: "Jinx", gate: "Lv 7+ • Equip 3 items on an Ionic Spark/Hitmaker unit -> unlock Jinx (4G) AD bridge" },
+    { step: "3", unit: "Alune", gate: "3-7 Wolves (Lv 7) • Field 4 Heartsteel/Prodigy -> unlock Alune at 4-1 with 0 HP lost" },
+    { step: "4", unit: "Aphelios", gate: "Lv 8 • Hit Alune 2★ (or Yone 2★) -> unlock Aphelios (5G) to take Jinx items" },
+    { step: "5", unit: "Gwen", gate: "Passive • Reach 250 Ionic Spark fan cheers -> unlock Gwen (5G) to replace Annie" }
+  ];
+
+  return `
+    <div class="exp-article-stack">
+      <section class="exp-section">
+        <div class="exp-hero-grid">
+          <div class="exp-pillar-card">
+            <div class="exp-pillar-top">
+              <img class="exp-pillar-ico cost-5" src="${EXP_UNITS.Gwen.icon}" alt="Gwen">
+              <div>
+                <div class="exp-pillar-kicker">${isVi ? "Đấu Sĩ Phép • 5 Vàng (250 Cổ Vũ)" : "AP Fighter • 5 Cost (250 Cheers)"}</div>
+                <h2>Gwen <span class="exp-cost-tag">Ionic Spark • Melodic Heart</span></h2>
+              </div>
+            </div>
+            <div class="exp-stat-pills">
+              <span>Mana 0/100</span>
+              <span>Range 2</span>
+              <span class="exp-plat-pill">${isVi ? "5 Ionic: +225 Máu & Quà +25% AD/AP" : "5 Ionic: +225 HP & +25% AD/AP Gifts"}</span>
+            </div>
+            <p class="exp-muted">${isVi
+              ? "Mở tự nhiên khi chơi 3→5 Ionic Spark từ đầu trận. Đòn đánh lướt kèm sát thương phép hình nón và hoàn 50 Mana nếu chiêu chỉ trúng ≤1 mục tiêu, dọn dàn tank cực nhanh cùng Aphelios."
+              : "Unlocks naturally by running 3→5 Ionic Spark from Stage 2. Cone magic damage on attacks plus 50 Mana refund on single-target snips melts frontlines alongside Aphelios."}</p>
+          </div>
+
+          <div class="exp-pillar-card">
+            <div class="exp-pillar-top">
+              <img class="exp-pillar-ico cost-5" src="${EXP_UNITS.Aphelios.icon}" alt="Aphelios">
+              <div>
+                <div class="exp-pillar-kicker">${isVi ? "Chủ Lực AD • 5 Vàng (Ôm Chung Bể)" : "AD Carry • 5 Cost (Dual-Lobby Flex)"}</div>
+                <h2>Aphelios <span class="exp-cost-tag">Heartsteel • Range 5</span></h2>
+              </div>
+            </div>
+            <div class="exp-stat-pills">
+              <span>Mana 50/180</span>
+              <span class="exp-plat-pill">${isVi ? "3 Heartsteel: Khởi đầu 5 Thăng Hoa Luân" : "3 Heartsteel: Starts w/ 5 Chakrams"}</span>
+              <span>${isVi ? "Jinx → Aphelios mượt 100%" : "Seamless Jinx → Aphelios Swap"}</span>
+            </div>
+            <p class="exp-muted">${isVi
+              ? "Điểm mạnh lớn nhất theo 金铲铲剑神 (18/12): bài này tranh/chia sẻ bể tướng với cả nhà Heartsteel lẫn nhà Ionic Spark, chuyển đồ mượt từ Yunara → Jinx → Aphelios mà không cần giữ Lulu."
+              : "Key CN insight from 金铲铲剑神 (Dec 18): contests/shares pools with both Heartsteel and Ionic Spark lobbies, transferring AD items cleanly from Yunara → Jinx → Aphelios with zero Lulu gate."}</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="exp-section">
+        <div class="exp-sec-head">
+          <div>
+            <h2>${isVi ? "Lộ Trình 4×7 Hex: Gwen + Aphelios (5 Ionic Spark + 3 Heartsteel)" : "4×7 Hex Progression: Gwen + Aphelios (5 Ionic Spark + 3 Heartsteel)"}</h2>
+            <p class="exp-muted">${isVi ? "Từ khung mở bài Annie/Tibbers → cầu nối Jinx/Shyvana Cấp 8 → chốt 5 Ionic + 3 Heartsteel + 3 Bodyguard ở Cấp 9." : "From Annie/Tibbers opener → Lv 8 Jinx/Shyvana bridge → Lv 9 5 Ionic + 3 Heartsteel + 3 Bodyguard cap."}</p>
+          </div>
+        </div>
+        <div class="exp-mode-tabs">
+          ${APH_GWEN_BOARD_PRESETS.map(p => `
+            <button type="button" class="pill exp-aphgw-tab ${p.id === activePreset.id ? "active" : ""}" data-aphgwtab="${p.id}" onclick="expSetAphGwenBoardTab('${p.id}')">
+              ${esc(isVi ? p.tab_vi : p.tab_en)}
+            </button>
+          `).join("")}
+        </div>
+        <div class="exp-board-panel" id="expAphGwenBoardPanel">
+          ${renderExpHexBoard(activePreset)}
+        </div>
+      </section>
+
+      <section class="exp-section">
+        <div class="exp-sec-head">
+          <h2>${isVi ? "Chuỗi Mở Khóa 5 Bước Đúng Nhịp (100% In-Line)" : "5-Step In-Line Unlock Sequence"}</h2>
+        </div>
+        <div class="exp-unlock-chain">
+          ${unlocks.map(u => {
+            const meta = EXP_UNITS[u.unit];
+            const nm = meta ? tEnt("champions", meta.name) : u.unit;
+            return `
+              <div class="exp-unlock-node">
+                <div class="exp-unlock-top">
+                  <span class="exp-step-num">${u.step}</span>
+                  ${meta ? `<img class="cost-${meta.cost}" src="${esc(meta.icon)}" alt="${esc(nm)}">` : ""}
+                  <strong>${esc(nm)}</strong>
+                </div>
+                <p>${esc(u.gate)}</p>
+              </div>`;
+          }).join("")}
+        </div>
+      </section>
+
+      <section class="exp-section">
+        <div class="exp-sec-head">
+          <h2>${isVi ? "Kiểm Toán Agent (CLI Inspect + Nguồn CN)" : "Agent Audit (CLI Inspect + CN Source)"}</h2>
+        </div>
+        <div class="exp-audit-grid">
+          <div class="exp-audit-box good">
+            <h3>${isVi ? "Điểm Mạnh Đã Kiểm Chứng" : "Verified Strengths"}</h3>
+            <ul>
+              <li>${isVi ? "Tuyến đầu cực dày: 5 tướng 3–5G (Gwen, Shyvana, Tibbers, K'Sante, Leona) kích 3 Bodyguard + 2 Manager + 2 Prodigy (Lux + Alune)." : "Heavy frontline: 5× 3–5G units (Gwen, Shyvana, Tibbers, K'Sante, Leona) with 3 Bodyguard + 2 Manager + 2 Prodigy."}</li>
+              <li>${isVi ? "5/5 tướng khóa đều mở tự nhiên theo đúng khung bài, không cần kẹp tướng mồi ngoài hệ." : "All 5 unlockable units unlock naturally in-line without off-trait anchors."}</li>
+              <li>${isVi ? "Linh hoạt đồ AD/AP: dư đồ phép dồn Gwen + Lux/Alune; dư đồ vật lý dồn Aphelios + Jinx." : "True AD/AP flex: surplus rods/AP go to Gwen, surplus bows/swords go to Aphelios."}</li>
+            </ul>
+          </div>
+          <div class="exp-audit-box warn">
+            <h3>${isVi ? "Lưu Ý Trang Bị & Bể Tướng" : "Itemization & Pool Hygiene"}</h3>
+            <ul>
+              <li>${isVi ? "Bỏ Annie ở Cấp 9 là mất Burn nội tại -> bắt buộc giữ Giáp Lửa (Shyvana/Leona) hoặc Bùa Đỏ/Quỷ Thư, kèm Cung Xanh trên Aphelios (không có Sunder nội tại)." : "Swapping Annie for Gwen at Lv 9 drops innate Burn -> keep Sunfire/Red Buff/Morello plus Last Whisper on Aphelios (0 innate Sunder)."}</li>
+              <li>${isVi ? "Ở Lv 7–8, tránh lắp Giáp Lưới lên tướng Caster/Marksman (kẻo mở nhầm Alistar làm loãng bể 4G khi tìm Shyvana/Alune/Leona)." : "At Lv 7–8, avoid Chain Vest on Caster/Marksman so you don't accidentally unlock Alistar into your 4G pool."}</li>
+            </ul>
+          </div>
+        </div>
+        <div class="exp-sources-row">
+          <span>${isVi ? "Nguồn cào live CN (18/12/2026):" : "Live CN Source (Dec 18, 2026):"}</span>
+          <a class="btn" href="https://www.bilibili.com/video/BV183UbzMEvC/" target="_blank" rel="noopener">金铲铲剑神 (最新轮椅格温月男九五) ${ICO.ext}</a>
+        </div>
+      </section>
+    </div>
+  `;
 }
 
 function expSetAphTfBoardTab(id){
@@ -3024,6 +3242,12 @@ function renderApheliosLuluArticleBody(){
                 : "• Open Bow / Gloves / Cloak + Beach Pop (0g Ashe unlock on 2-1) + Elise winstreak.\n• Skips Hyperpop & Alistar gates; uses Disco Nunu (+125% AS) + Tango TF (+15% AS & innate Burn/Wound) + 6×5G ceiling."}</p>
             </div>
             <div class="exp-keep-tip">
+              <strong>${isVi ? "Nhánh Gwen Ionic 95 (格温月男九五 — Mới)" : "Gwen Ionic 95 Route (格温月男九五 — New)"}</strong>
+              <p>${isVi
+                ? "• Khởi đầu ra khung Ionic Spark (Annie + 1 đồ mở Tibbers) + mảnh Cung/Gậy (hỗn hợp AD + AP).\n• Dùng Jinx + Shyvana giữ máu Lv 8, đẩy Lv 9 chốt 5 Ionic Spark + 3 Heartsteel + 3 Bodyguard."
+                : "• Open Ionic Spark (Annie + 1 item unlocks Tibbers) with mixed Bow + Rod components.\n• Bridge Lv 8 with Jinx + Shyvana, then cap Lv 9 at 5 Ionic Spark + 3 Heartsteel + 3 Bodyguard."}</p>
+            </div>
+            <div class="exp-keep-tip">
               <strong>${isVi ? "Nhánh Có Lulu — Hyperpop On-Hit (经钢月璐)" : "With-Lulu Route — Hyperpop On-Hit (经钢月璐)"}</strong>
               <p>${isVi
                 ? "• Khởi đầu dư Nước Mắt (Shojin / Bùa Xanh) + ra sớm Ziggs & Kobuko (kích Hyperpop cast đủ 10 lần ở Stage 2–3).\n• Sát thương hỗn hợp AD + Phép trên đòn đánh cực mạnh ở Stage 4 ngay khi Aphelios mới 1★, kẹp Alistar khống chế cứng."
@@ -3033,15 +3257,20 @@ function renderApheliosLuluArticleBody(){
         </div>
         <div class="exp-mode-tabs">
           <button type="button" class="pill exp-tab-btn exp-aph-route-btn ${expAphRoute === "choreo_tf" ? "active" : ""}" data-aphroute="choreo_tf" onclick="expSetAphRoute('choreo_tf')">
-            ${isVi ? "Nhánh 1 (Mới): Không Lulu — Biên Đạo + TF Exodia (编舞月卡九五)" : "Route 1 (New): No-Lulu — Choreographer + TF Exodia (编舞月卡九五)"}
+            ${isVi ? "Nhánh 1: Không Lulu — Biên Đạo + TF Exodia (编舞月卡九五)" : "Route 1: No-Lulu — Choreographer + TF Exodia (编舞月卡九五)"}
           </button>
-          <button type="button" class="pill exp-tab-btn exp-aph-route-btn ${expAphRoute === "lulu" ? "active" : ""}" data-aphroute="lulu" onclick="expSetAphRoute('lulu')">
-            ${isVi ? "Nhánh 2: Có Lulu — Hyperpop On-Hit (经钢月璐)" : "Route 2: With Lulu — Hyperpop On-Hit (经钢月璐)"}
+          <button type="button" class="pill exp-tab-btn exp-aph-route-btn ${expAphRoute === "gwen_ionic" ? "active" : ""}" data-aphroute="gwen_ionic" onclick="expSetAphRoute('gwen_ionic')">
+            ${isVi ? "Nhánh 2 (Mới): Gwen Ionic + Heartsteel 95 (格温月男九五)" : "Route 2 (New): Gwen Ionic + Heartsteel 95 (格温月男九五)"}
+          </button>
+          <button type="button" class="pill exp-tab-btn exp-aph-route-btn ${expAphRoute === "lulu" ? "active" : ""}" data-aphroute="lulu">
+            ${isVi ? "Nhánh 3: Có Lulu — Hyperpop On-Hit (经钢月璐)" : "Route 3: With Lulu — Hyperpop On-Hit (经钢月璐)"}
           </button>
         </div>
       </section>
       <div id="expAphRouteBody">
-        ${expAphRoute === "choreo_tf" ? renderApheliosChoreoTfRoute() : renderApheliosLuluRoute()}
+        ${expAphRoute === "choreo_tf"
+          ? renderApheliosChoreoTfRoute()
+          : (expAphRoute === "gwen_ionic" ? renderApheliosGwenRoute() : renderApheliosLuluRoute())}
       </div>
     </div>
   `;
