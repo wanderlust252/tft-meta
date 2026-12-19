@@ -2,7 +2,7 @@
   "set": 19,
   "channel": "Live",
   "source_build": "multi_source_live (tftflow_client_bin + metatft_en_vi + ddragon_vi)",
-  "synced_at": "2026-12-18T03:16:12.336198+00:00",
+  "synced_at": "2026-12-19T04:00:00.762845+00:00",
   "source_landing": "https://data.metatft.com/lookups/TFTSet19_latest_en_us.json",
   "sources": {
     "en_us": {
@@ -17,7 +17,7 @@
       "url": "https://tftflow.com",
       "mode": "full_overlay",
       "bundles": {
-        "set19-champion-data-js-js": "https://tftflow.com/wp-content/cache/autoptimize/js/autoptimize_single_1042ba085405dbf57852a2cbfe1b5c3c.js",
+        "set19-champion-data-js-js": "https://tftflow.com/wp-content/cache/autoptimize/js/autoptimize_single_57e1c3cb7f07bd12a04b9c130ca7e593.js",
         "set19-trait-data-js-js": "https://tftflow.com/wp-content/cache/autoptimize/js/autoptimize_single_75904dc3ef75ab0fb91fd14448eaa981.js",
         "set19-item-data-js-js": "https://tftflow.com/wp-content/cache/autoptimize/js/autoptimize_single_c4ce66db65aff544fcaea344c84aeee7.js",
         "set19-augment-data-js-js": "https://tftflow.com/wp-content/cache/autoptimize/js/autoptimize_single_6e5752e20d1a3898915939f806aa1fe1.js",
@@ -1770,7 +1770,7 @@
       "ability": {
         "name": "Instant Crush",
         "name_vi": "Nghiền Nát Tức Thì",
-        "desc": "Bash the current target, dealing 190/285/450/816 ( [AP]) magic damage and healing for 20% of damage dealt. Gain 15/15/15/30% Attack Speed for the rest of combat. EDM Upgrade: Fire beams at the 2 nearest enemies that deal 42/63/100/170 ( [AP]) 42/63/100/170 ( [AP]) magic damage, reduced by for each enemy they pass through.",
+        "desc": "Bash the current target, dealing 190/285/450/765 ( [AP]) magic damage and healing for 20% of damage dealt. Gain 15/15/15/30% Attack Speed for the rest of combat. EDM Upgrade: Fire beams at the 2 nearest enemies that deal 42/63/100/170 ( [AP]) 42/63/100/170 ( [AP]) magic damage, reduced by for each enemy they pass through.",
         "desc_vi": "Đập mục tiêu hiện tại, gây 190/285/450 [AP] sát thương phép và hồi máu bằng 0.2 lượng sát thương gây ra. Nhận 0.15/0.3 Tốc Độ Đánh cho đến hết giao tranh. Nâng Cấp EDM: Bắn tia năng lượng vào 2 kẻ địch gần nhất gây 42/63/100 [AP]42/63/100 [AP] sát thương phép, giảm đi 0.4 với mỗi kẻ địch tia năng lượng xuyên qua.",
         "scalings": [
           "AbilityPower",
