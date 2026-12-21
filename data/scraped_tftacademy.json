@@ -1,18 +1,341 @@
 {
   "source": "tftacademy",
   "source_url": "https://tftacademy.com/tierlist/comps",
-  "scraped_at": "2026-12-19T03:59:55.468824+00:00",
+  "scraped_at": "2026-12-21T03:25:35.126180+00:00",
   "set": "TFTSet19",
   "total_comps": 57,
   "comps": [
     {
+      "id": "cvk3b223c2gx8ac",
+      "slug": "set-19-samira-qiyana",
+      "name": "Renegade Reroll",
+      "tier": "S",
+      "sub_tier": null,
+      "sticker": 2,
+      "display_index": 0,
+      "rank": null,
+      "style": "2-Cost Reroll",
+      "difficulty": "MEDIUM",
+      "main_champion": "Qiyana",
+      "early_comp": [
+        "Kennen",
+        "Qiyana",
+        "Ekko",
+        "Evelynn"
+      ],
+      "final_comp": [
+        {
+          "unit": "Kennen",
+          "stars": 2,
+          "items": [],
+          "board_index": 13
+        },
+        {
+          "unit": "Gragas",
+          "stars": 3,
+          "items": [
+            "GargoyleStoneplate",
+            "SpiritVisage",
+            "Crownguard"
+          ],
+          "board_index": 1
+        },
+        {
+          "unit": "Qiyana",
+          "stars": 3,
+          "items": [
+            "HandOfJustice",
+            "EdgeOfNight",
+            "Deathblade"
+          ],
+          "board_index": 0
+        },
+        {
+          "unit": "Ekko",
+          "stars": 2,
+          "items": [],
+          "board_index": 27
+        },
+        {
+          "unit": "KSante",
+          "stars": 2,
+          "items": [],
+          "board_index": 6
+        },
+        {
+          "unit": "Evelynn",
+          "stars": 3,
+          "items": [
+            "JeweledGauntlet",
+            "RabadonsDeathcap",
+            "HandOfJustice"
+          ],
+          "board_index": 14
+        },
+        {
+          "unit": "Aurora",
+          "stars": 2,
+          "items": [
+            "Morellonomicon"
+          ],
+          "board_index": 22
+        },
+        {
+          "unit": "Graves",
+          "stars": 2,
+          "items": [
+            "ThiefsGloves"
+          ],
+          "board_index": 21
+        }
+      ],
+      "level_up_units": [
+        {
+          "unit": "Pyke",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Akali_TrueDamage",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Kennen"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Pyke",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "KSante"
+          ],
+          "board_index": null
+        }
+      ],
+      "alt_builds": [
+        {
+          "unit": "Qiyana",
+          "stars": 2,
+          "items": [
+            "Artifact_InfinityForce",
+            "Artifact_Mittens",
+            "Artifact_GoldCollector"
+          ]
+        }
+      ],
+      "augments": [
+        "Renegade19_HighRolling",
+        "MarksmanApprentice",
+        "TradeSector",
+        "SoloPlate",
+        "RenegadeCirclet",
+        "RenegadeCrown",
+        "AllThatShimmers",
+        "RadiantRelic"
+      ],
+      "augment_types": [
+        "ITEMS",
+        "ECON",
+        "COMBAT"
+      ],
+      "augments_tip": "Ideally play win streak True Damage and flip to B-side lose streak when the lobby spikes. But you can also start lose streak if needed. Can also primary tank Illaoi 3.",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "You can unlock Evelynn in Stage 1 PvE. If you have early slams and upgrades, play A-side win streak. Otherwise, lose streak on B-side."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Level to 6 and roll for your 2* upgrades to stabilize and win streak Stage 3. Econ up and slow roll above 50g for 3*."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Cash out a big True Damage reward (400+) and finish your 3*. Push levels for more frontline / Renegades. Akali caps your board."
+        }
+      ],
+      "updated": "2026-12-20 09:23:24.034Z",
+      "url": "https://tftacademy.com/tierlist/comps/set-19-samira-qiyana"
+    },
+    {
+      "id": "v5fps1ybm8gsuh0",
+      "slug": "set-19-draven-kaisa",
+      "name": "Draven Kai'Sa",
+      "tier": "A",
+      "sub_tier": null,
+      "sticker": 2,
+      "display_index": 1,
+      "rank": null,
+      "style": "3-Cost Reroll",
+      "difficulty": "MEDIUM",
+      "main_champion": "Draven",
+      "early_comp": [
+        "Gnar",
+        "Olaf",
+        "Taric",
+        "Draven"
+      ],
+      "final_comp": [
+        {
+          "unit": "Demonvision_InfernalIdol",
+          "stars": 2,
+          "items": [],
+          "board_index": 17
+        },
+        {
+          "unit": "Olaf",
+          "stars": 2,
+          "items": [],
+          "board_index": 3
+        },
+        {
+          "unit": "Illaoi",
+          "stars": 2,
+          "items": [],
+          "board_index": 1
+        },
+        {
+          "unit": "Swain",
+          "stars": 2,
+          "items": [],
+          "board_index": 2
+        },
+        {
+          "unit": "Braum",
+          "stars": 3,
+          "items": [
+            "GargoyleStoneplate",
+            "Crownguard",
+            "ProtectorsVow"
+          ],
+          "board_index": 4
+        },
+        {
+          "unit": "Draven",
+          "stars": 3,
+          "items": [
+            "InfinityEdge",
+            "SpearOfShojin",
+            "Deathblade"
+          ],
+          "board_index": 26
+        },
+        {
+          "unit": "Kaisa",
+          "stars": 3,
+          "items": [
+            "GuinsoosRageblade",
+            "KrakensFury",
+            "LastWhisper"
+          ],
+          "board_index": 25
+        },
+        {
+          "unit": "Vayne",
+          "stars": 2,
+          "items": [],
+          "board_index": 21
+        },
+        {
+          "unit": "TwistedFate",
+          "stars": 1,
+          "items": [],
+          "board_index": 27
+        }
+      ],
+      "level_up_units": [],
+      "max_cap": [
+        {
+          "unit": "Gnar",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Vayne"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Gragas",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Swain"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Yorick",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Illaoi"
+          ],
+          "board_index": null
+        }
+      ],
+      "alt_builds": [
+        {
+          "unit": "Kaisa",
+          "stars": 2,
+          "items": [
+            "Artifact_TitanicHydra",
+            "Artifact_GamblersBlade",
+            "IllBeats19_Emblem"
+          ]
+        }
+      ],
+      "augments": [
+        "Swordsmith",
+        "SwordSmith1",
+        "SwordOverflow",
+        "ChampDeliveryPlus",
+        "FocusedFire",
+        "SoloPlate",
+        "AllThatShimmers",
+        "LegionOfThrees"
+      ],
+      "augment_types": [
+        "ITEMS",
+        "ECON",
+        "COMBAT"
+      ],
+      "augments_tip": "Keep the Decibel levels balanced between AD / HP because there are diminishing returns maxing either stat. Outside of Braum, the frontline is flexible. Twisted Fate gives free anti-heal but if you can't reach him, build your own anti-heal item.",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Play for win streak. Slam every item for Draven / Kai'Sa. Generally, gold chance drop % is bait but if you're guaranteed to win, you can greed."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Add more Trickshot and Juggernaut frontline as you go. Try to focus on itemizing 1 of Draven / Viego first + tank before working on the other carry."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Aim to have Kai'Sa 2 and Draven 2 with upgraded frontline tank 2* by 4-1. Then econ up and slow roll for 3*. Once you finish, push levels for 4 Trickshot."
+        }
+      ],
+      "updated": "2026-12-20 09:23:24.034Z",
+      "url": "https://tftacademy.com/tierlist/comps/set-19-draven-kaisa"
+    },
+    {
       "id": "lli0lax4cx3j2wl",
       "slug": "set-19-jaxdd",
       "name": "JAXDD",
-      "tier": "S",
+      "tier": "A",
       "sub_tier": null,
-      "sticker": 0,
-      "display_index": 0,
+      "sticker": 3,
+      "display_index": 2,
       "rank": null,
       "style": "2-Cost Reroll",
       "difficulty": "EASY",
@@ -151,7 +474,7 @@
           "tip": "If Lillia or Kennen 3 is too hard to get, abandon Seraphine's 4th 3* and get to 6 Bodyguard ASAP. Look for Vi for 2 EDM. Cap with Zeri."
         }
       ],
-      "updated": "2026-12-18 21:03:06.155Z",
+      "updated": "2026-12-20 09:23:24.034Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-jaxdd"
     },
     {
@@ -161,7 +484,7 @@
       "tier": "A",
       "sub_tier": null,
       "sticker": 0,
-      "display_index": 1,
+      "display_index": 3,
       "rank": null,
       "style": "4-Cost Fast 8",
       "difficulty": "EASY",
@@ -322,185 +645,8 @@
           "tip": "Fast 8 and look for Kayle 2 with upgraded frontline. Once stable enough, start pushing 9 to get to Smeech or more Swiftstrikers."
         }
       ],
-      "updated": "2026-12-18 21:03:06.155Z",
+      "updated": "2026-12-20 09:23:24.037Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-jazz-pentakill"
-    },
-    {
-      "id": "nqdceleutfzq8w5",
-      "slug": "set-19-vayne-graves",
-      "name": "Vayne Graves",
-      "tier": "A",
-      "sub_tier": null,
-      "sticker": 0,
-      "display_index": 2,
-      "rank": null,
-      "style": "4-Cost Fast 8",
-      "difficulty": "MEDIUM",
-      "main_champion": "Vayne",
-      "early_comp": [
-        "Olaf",
-        "Taric",
-        "Gnar",
-        "Karthus"
-      ],
-      "final_comp": [
-        {
-          "unit": "Gnar",
-          "stars": 2,
-          "items": [],
-          "board_index": 21
-        },
-        {
-          "unit": "Vayne",
-          "stars": 2,
-          "items": [
-            "GuinsoosRageblade",
-            "KrakensFury",
-            "LastWhisper"
-          ],
-          "board_index": 27
-        },
-        {
-          "unit": "Taric",
-          "stars": 2,
-          "items": [],
-          "board_index": 12
-        },
-        {
-          "unit": "Maracas",
-          "stars": 2,
-          "items": [],
-          "board_index": 11
-        },
-        {
-          "unit": "Zac",
-          "stars": 2,
-          "items": [
-            "ProtectorsVow",
-            "GargoyleStoneplate",
-            "SunfireCape"
-          ],
-          "board_index": 5
-        },
-        {
-          "unit": "Yorick",
-          "stars": 2,
-          "items": [],
-          "board_index": 4
-        },
-        {
-          "unit": "Graves",
-          "stars": 2,
-          "items": [
-            "SteraksGage",
-            "HandOfJustice",
-            "StrikersFlail"
-          ],
-          "board_index": 19
-        },
-        {
-          "unit": "Pyke",
-          "stars": 2,
-          "items": [],
-          "board_index": 18
-        },
-        {
-          "unit": "Olaf",
-          "stars": 2,
-          "items": [],
-          "board_index": 10
-        },
-        {
-          "unit": "Demonvision_InfernalIdol",
-          "stars": 2,
-          "items": [],
-          "board_index": 22
-        }
-      ],
-      "level_up_units": [
-        {
-          "unit": "TwistedFate",
-          "level": 9,
-          "stars": 2,
-          "items": [],
-          "predecessors": [],
-          "board_index": null
-        }
-      ],
-      "max_cap": [
-        {
-          "unit": "Braum",
-          "level": null,
-          "stars": 2,
-          "items": [],
-          "predecessors": [
-            "Yorick"
-          ],
-          "board_index": null
-        },
-        {
-          "unit": "Draven",
-          "level": null,
-          "stars": 2,
-          "items": [],
-          "predecessors": [
-            "Gnar"
-          ],
-          "board_index": null
-        }
-      ],
-      "alt_builds": [
-        {
-          "unit": "Vayne",
-          "stars": 2,
-          "items": [
-            "Artifact_GoldCollector",
-            "Artifact_GamblersBlade",
-            "Renegade19_Emblem"
-          ]
-        },
-        {
-          "unit": "Graves",
-          "stars": 2,
-          "items": [
-            "Artifact_HellfireHatchet",
-            "Artifact_TitanicHydra",
-            "Artifact_WitsEnd"
-          ]
-        }
-      ],
-      "augments": [
-        "GildedSteel",
-        "BodyguardTraining",
-        "Ascension",
-        "FocusedFire",
-        "CyberneticImplants_Gold",
-        "ThatsThatEspresso",
-        "BuriedTreasuresIII",
-        "CheatCode"
-      ],
-      "augment_types": [
-        "ECON",
-        "ITEMS",
-        "COMBAT"
-      ],
-      "augments_tip": "Items are very flexible so slam anything that make sense. The composition isn't high cap so make sure to play for a strong Stage 3 + 4 to guarantee good placements. If you are poor, consider an econ augment late to unlock Pyke.",
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": "Open with a strong AD opener, preferably around Gnar Juggernauts. Slam generic AD items and Tank items for a win streak."
-        },
-        {
-          "stage": "Stage 3",
-          "tip": "Ideally start holding more Juggernauts to pair with the either Pentakill opener. If ahead, unlock level to 7 early to unlock Vayne."
-        },
-        {
-          "stage": "Stage 4",
-          "tip": "Level and roll for Vayne 2 and 4 Trickshot. You can push 9 when you hit upgraded item holders. Leftover AD items on Pyke / Draven."
-        }
-      ],
-      "updated": "2026-12-18 21:03:06.199Z",
-      "url": "https://tftacademy.com/tierlist/comps/set-19-vayne-graves"
     },
     {
       "id": "if68z1xlxcjte49",
@@ -509,7 +655,7 @@
       "tier": "A",
       "sub_tier": null,
       "sticker": 0,
-      "display_index": 3,
+      "display_index": 4,
       "rank": null,
       "style": "4-Cost Fast 8",
       "difficulty": "MEDIUM",
@@ -677,7 +823,7 @@
           "tip": "Unlock Pyke as the main priority before your Level 8 roll down. You should be stable on upgraded tank + Locke 2 + Aurora 2. Then go 9 for 5 costs."
         }
       ],
-      "updated": "2026-12-18 21:03:06.158Z",
+      "updated": "2026-12-20 09:23:24.046Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-backstage-access"
     },
     {
@@ -687,7 +833,7 @@
       "tier": "A",
       "sub_tier": null,
       "sticker": 2,
-      "display_index": 4,
+      "display_index": 5,
       "rank": null,
       "style": "4-Cost Fast 8",
       "difficulty": "EASY",
@@ -834,168 +980,8 @@
           "tip": "Level to 8 and roll for Ahri 2, A 2 star frontliner and Yuumi 2. Once stable, push 9 for Smeech. "
         }
       ],
-      "updated": "2026-12-18 21:03:06.156Z",
+      "updated": "2026-12-20 09:23:24.046Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-ahri-yuumi"
-    },
-    {
-      "id": "cvk3b223c2gx8ac",
-      "slug": "set-19-samira-qiyana",
-      "name": "Renegade Reroll",
-      "tier": "A",
-      "sub_tier": null,
-      "sticker": 2,
-      "display_index": 5,
-      "rank": null,
-      "style": "2-Cost Reroll",
-      "difficulty": "MEDIUM",
-      "main_champion": "Qiyana",
-      "early_comp": [
-        "Kennen",
-        "Qiyana",
-        "Ekko",
-        "Evelynn"
-      ],
-      "final_comp": [
-        {
-          "unit": "Kennen",
-          "stars": 2,
-          "items": [],
-          "board_index": 13
-        },
-        {
-          "unit": "Gragas",
-          "stars": 3,
-          "items": [
-            "GargoyleStoneplate",
-            "SpiritVisage",
-            "Crownguard"
-          ],
-          "board_index": 1
-        },
-        {
-          "unit": "Qiyana",
-          "stars": 3,
-          "items": [
-            "HandOfJustice",
-            "EdgeOfNight",
-            "Deathblade"
-          ],
-          "board_index": 0
-        },
-        {
-          "unit": "Ekko",
-          "stars": 2,
-          "items": [],
-          "board_index": 27
-        },
-        {
-          "unit": "KSante",
-          "stars": 2,
-          "items": [],
-          "board_index": 6
-        },
-        {
-          "unit": "Evelynn",
-          "stars": 3,
-          "items": [
-            "JeweledGauntlet",
-            "RabadonsDeathcap",
-            "HandOfJustice"
-          ],
-          "board_index": 14
-        },
-        {
-          "unit": "Aurora",
-          "stars": 2,
-          "items": [
-            "Morellonomicon"
-          ],
-          "board_index": 22
-        },
-        {
-          "unit": "Graves",
-          "stars": 2,
-          "items": [
-            "ThiefsGloves"
-          ],
-          "board_index": 21
-        }
-      ],
-      "level_up_units": [
-        {
-          "unit": "Pyke",
-          "level": 9,
-          "stars": 2,
-          "items": [],
-          "predecessors": [],
-          "board_index": null
-        }
-      ],
-      "max_cap": [
-        {
-          "unit": "Akali_TrueDamage",
-          "level": null,
-          "stars": 2,
-          "items": [],
-          "predecessors": [
-            "Kennen"
-          ],
-          "board_index": null
-        },
-        {
-          "unit": "Pyke",
-          "level": null,
-          "stars": 2,
-          "items": [],
-          "predecessors": [
-            "KSante"
-          ],
-          "board_index": null
-        }
-      ],
-      "alt_builds": [
-        {
-          "unit": "Qiyana",
-          "stars": 2,
-          "items": [
-            "Artifact_InfinityForce",
-            "Artifact_Mittens",
-            "Artifact_GoldCollector"
-          ]
-        }
-      ],
-      "augments": [
-        "Renegade19_HighRolling",
-        "MarksmanApprentice",
-        "TradeSector",
-        "SoloPlate",
-        "RenegadeCirclet",
-        "RenegadeCrown",
-        "AllThatShimmers",
-        "RadiantRelic"
-      ],
-      "augment_types": [
-        "ITEMS",
-        "ECON",
-        "COMBAT"
-      ],
-      "augments_tip": "Ideally play win streak True Damage and flip to B-side lose streak when the lobby spikes. But you can also start lose streak if needed. Can also primary tank Illaoi 3.",
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": "You can unlock Evelynn in Stage 1 PvE. If you have early slams and upgrades, play A-side win streak. Otherwise, lose streak on B-side."
-        },
-        {
-          "stage": "Stage 3",
-          "tip": "Level to 6 and roll for your 2* upgrades to stabilize and win streak Stage 3. Econ up and slow roll above 50g for 3*."
-        },
-        {
-          "stage": "Stage 4",
-          "tip": "Cash out a big True Damage reward (400+) and finish your 3*. Push levels for more frontline / Renegades. Akali caps your board."
-        }
-      ],
-      "updated": "2026-12-18 21:03:06.178Z",
-      "url": "https://tftacademy.com/tierlist/comps/set-19-samira-qiyana"
     },
     {
       "id": "mszjxty8z8hp4zx",
@@ -1010,10 +996,10 @@
       "difficulty": "MEDIUM",
       "main_champion": "Ashe",
       "early_comp": [
-        "Annie",
-        "Ashe",
+        "Ziggs",
         "Lulu",
-        "Ziggs"
+        "Annie",
+        "Ashe"
       ],
       "final_comp": [
         {
@@ -1144,7 +1130,7 @@
       "tips": [
         {
           "stage": "Stage 2",
-          "tip": "You can unlock Kobuko / Ashe in Stage 1 PvE. Prioritize Tank items + Ashe items. "
+          "tip": "You can unlock Kobuko / Ashe in Stage 1 PvE. Prioritize Tank items + Lulu items because Lulu items = more Annie tank + Ashe DPS."
         },
         {
           "stage": "Stage 3",
@@ -1155,171 +1141,185 @@
           "tip": "Finish your 3* units then push for more Juggernauts. Take an item augment so you can have 3x Ashe, 3x Annie, 3x Lulu items by end of stage."
         }
       ],
-      "updated": "2026-12-18 21:03:06.171Z",
+      "updated": "2026-12-20 09:23:24.154Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-ashe-lulu"
     },
     {
-      "id": "v5fps1ybm8gsuh0",
-      "slug": "set-19-draven-kaisa",
-      "name": "Draven Kai'Sa",
+      "id": "nqdceleutfzq8w5",
+      "slug": "set-19-vayne-graves",
+      "name": "Vayne Graves",
       "tier": "A",
       "sub_tier": null,
-      "sticker": 2,
+      "sticker": 0,
       "display_index": 7,
       "rank": null,
-      "style": "3-Cost Reroll",
+      "style": "4-Cost Fast 8",
       "difficulty": "MEDIUM",
-      "main_champion": "Draven",
+      "main_champion": "Vayne",
       "early_comp": [
-        "Gnar",
         "Olaf",
         "Taric",
-        "Draven"
+        "Gnar",
+        "Karthus"
       ],
       "final_comp": [
         {
-          "unit": "Demonvision_InfernalIdol",
-          "stars": 2,
-          "items": [],
-          "board_index": 17
-        },
-        {
-          "unit": "Olaf",
-          "stars": 2,
-          "items": [],
-          "board_index": 3
-        },
-        {
-          "unit": "Illaoi",
-          "stars": 2,
-          "items": [],
-          "board_index": 1
-        },
-        {
-          "unit": "Swain",
-          "stars": 2,
-          "items": [],
-          "board_index": 2
-        },
-        {
-          "unit": "Braum",
-          "stars": 3,
-          "items": [
-            "GargoyleStoneplate",
-            "Crownguard",
-            "ProtectorsVow"
-          ],
-          "board_index": 4
-        },
-        {
-          "unit": "Draven",
-          "stars": 3,
-          "items": [
-            "InfinityEdge",
-            "SpearOfShojin",
-            "Deathblade"
-          ],
-          "board_index": 26
-        },
-        {
-          "unit": "Kaisa",
-          "stars": 3,
-          "items": [
-            "GuinsoosRageblade",
-            "KrakensFury",
-            "LastWhisper"
-          ],
-          "board_index": 25
-        },
-        {
-          "unit": "Vayne",
+          "unit": "Gnar",
           "stars": 2,
           "items": [],
           "board_index": 21
         },
         {
-          "unit": "TwistedFate",
-          "stars": 1,
-          "items": [],
-          "board_index": 27
-        }
-      ],
-      "level_up_units": [],
-      "max_cap": [
-        {
-          "unit": "Gnar",
-          "level": null,
+          "unit": "Vayne",
           "stars": 2,
-          "items": [],
-          "predecessors": [
-            "Vayne"
+          "items": [
+            "GuinsoosRageblade",
+            "KrakensFury",
+            "LastWhisper"
           ],
-          "board_index": null
+          "board_index": 27
         },
         {
-          "unit": "Gragas",
-          "level": null,
+          "unit": "Taric",
           "stars": 2,
           "items": [],
-          "predecessors": [
-            "Swain"
+          "board_index": 12
+        },
+        {
+          "unit": "Maracas",
+          "stars": 2,
+          "items": [],
+          "board_index": 11
+        },
+        {
+          "unit": "Zac",
+          "stars": 2,
+          "items": [
+            "ProtectorsVow",
+            "GargoyleStoneplate",
+            "SunfireCape"
           ],
-          "board_index": null
+          "board_index": 5
         },
         {
           "unit": "Yorick",
+          "stars": 2,
+          "items": [],
+          "board_index": 4
+        },
+        {
+          "unit": "Graves",
+          "stars": 2,
+          "items": [
+            "SteraksGage",
+            "HandOfJustice",
+            "StrikersFlail"
+          ],
+          "board_index": 19
+        },
+        {
+          "unit": "Pyke",
+          "stars": 2,
+          "items": [],
+          "board_index": 18
+        },
+        {
+          "unit": "Olaf",
+          "stars": 2,
+          "items": [],
+          "board_index": 10
+        },
+        {
+          "unit": "Demonvision_InfernalIdol",
+          "stars": 2,
+          "items": [],
+          "board_index": 22
+        }
+      ],
+      "level_up_units": [
+        {
+          "unit": "TwistedFate",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Braum",
           "level": null,
           "stars": 2,
           "items": [],
           "predecessors": [
-            "Illaoi"
+            "Yorick"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Draven",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Gnar"
           ],
           "board_index": null
         }
       ],
       "alt_builds": [
         {
-          "unit": "Kaisa",
+          "unit": "Vayne",
           "stars": 2,
           "items": [
-            "Artifact_TitanicHydra",
+            "Artifact_GoldCollector",
             "Artifact_GamblersBlade",
-            "IllBeats19_Emblem"
+            "Renegade19_Emblem"
+          ]
+        },
+        {
+          "unit": "Graves",
+          "stars": 2,
+          "items": [
+            "Artifact_HellfireHatchet",
+            "Artifact_TitanicHydra",
+            "Artifact_WitsEnd"
           ]
         }
       ],
       "augments": [
-        "Swordsmith",
-        "SwordSmith1",
-        "SwordOverflow",
-        "ChampDeliveryPlus",
+        "GildedSteel",
+        "BodyguardTraining",
+        "Ascension",
         "FocusedFire",
-        "SoloPlate",
-        "AllThatShimmers",
-        "LegionOfThrees"
+        "CyberneticImplants_Gold",
+        "ThatsThatEspresso",
+        "BuriedTreasuresIII",
+        "CheatCode"
       ],
       "augment_types": [
-        "ITEMS",
         "ECON",
+        "ITEMS",
         "COMBAT"
       ],
-      "augments_tip": "Keep the Decibel levels balanced between AD / HP because there are diminishing returns maxing either stat. Outside of Braum, the frontline is flexible. Twisted Fate gives free anti-heal but if you can't reach him, build your own anti-heal item.",
+      "augments_tip": "Items are very flexible so slam anything that make sense. The composition isn't high cap so make sure to play for a strong Stage 3 + 4 to guarantee good placements. If you are poor, consider an econ augment late to unlock Pyke.",
       "tips": [
         {
           "stage": "Stage 2",
-          "tip": "Play for win streak. Slam every item for Draven / Kai'Sa. Generally, gold chance drop % is bait but if you're guaranteed to win, you can greed."
+          "tip": "Open with a strong AD opener, preferably around Gnar Juggernauts. Slam generic AD items and Tank items for a win streak."
         },
         {
           "stage": "Stage 3",
-          "tip": "Add more Trickshot and Juggernaut frontline as you go. Try to focus on itemizing 1 of Draven / Viego first + tank before working on the other carry."
+          "tip": "Ideally start holding more Juggernauts to pair with the either Pentakill opener. If ahead, unlock level to 7 early to unlock Vayne."
         },
         {
           "stage": "Stage 4",
-          "tip": "Aim to have Kai'Sa 2 and Draven 2 with upgraded frontline tank 2* by 4-1. Then econ up and slow roll for 3*. Once you finish, push levels for 4 Trickshot."
+          "tip": "Level and roll for Vayne 2 and 4 Trickshot. You can push 9 when you hit upgraded item holders. Leftover AD items on Pyke / Draven."
         }
       ],
-      "updated": "2026-12-18 21:03:06.185Z",
-      "url": "https://tftacademy.com/tierlist/comps/set-19-draven-kaisa"
+      "updated": "2026-12-20 09:23:24.361Z",
+      "url": "https://tftacademy.com/tierlist/comps/set-19-vayne-graves"
     },
     {
       "id": "53ccuie3gqjfijo",
@@ -1485,147 +1485,628 @@
           "tip": "Level and roll for Vayne 2 and 4 Trickshot. You can push 9 when you hit upgraded item holders. Leftover AD items on Pyke / Draven."
         }
       ],
-      "updated": "2026-12-18 21:03:06.200Z",
+      "updated": "2026-12-20 09:23:24.160Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-ad-juggs-vayne"
     },
     {
-      "id": "vng43ec6vnhisyz",
-      "slug": "set-19-chordekaiser",
-      "name": "Chordekaiser ",
+      "id": "t6p98j6nxikdpsx",
+      "slug": "set-19-ionic-spazz",
+      "name": "Jazz Jinx Yuumi",
       "tier": "B",
       "sub_tier": null,
-      "sticker": 1,
+      "sticker": 2,
       "display_index": 8,
       "rank": null,
       "style": "4-Cost Fast 8",
-      "difficulty": "HARD",
-      "main_champion": "Mordekaiser",
+      "difficulty": "MEDIUM",
+      "main_champion": "Jinx",
       "early_comp": [
-        "Olaf",
-        "Gnar",
         "Annie",
-        "Karthus"
+        "Zoe",
+        "Taric",
+        "Renekton"
       ],
       "final_comp": [
         {
-          "unit": "Olaf",
-          "stars": 1,
-          "items": [],
-          "board_index": 6
-        },
-        {
-          "unit": "Garen",
+          "unit": "Annie",
           "stars": 2,
-          "items": [
-            "Crownguard",
-            "SteraksGage",
-            "ProtectorsVow"
-          ],
+          "items": [],
           "board_index": 2
         },
         {
-          "unit": "Mordekaiser",
+          "unit": "Mel",
           "stars": 1,
           "items": [
-            "EdgeOfNight",
-            "GuinsoosRageblade",
-            "Bloodthirster"
-          ],
-          "board_index": 14
-        },
-        {
-          "unit": "Nidalee",
-          "stars": 2,
-          "items": [
-            "Morellonomicon",
             "VoidStaff",
-            "JeweledGauntlet"
+            "Morellonomicon"
           ],
-          "board_index": 21
+          "board_index": 23
         },
         {
-          "unit": "Yorick",
-          "stars": 1,
+          "unit": "Braum",
+          "stars": 2,
           "items": [],
           "board_index": 3
         },
         {
-          "unit": "Karthus",
-          "stars": 1,
+          "unit": "Galio",
+          "stars": 2,
           "items": [],
-          "board_index": 24
+          "board_index": 1
         },
         {
-          "unit": "Viego",
-          "stars": 1,
+          "unit": "Yuumi",
+          "stars": 2,
           "items": [
-            "ThiefsGloves"
+            "BlueBuff",
+            "JeweledGauntlet",
+            "StrikersFlail"
+          ],
+          "board_index": 21
+        },
+        {
+          "unit": "Jinx",
+          "stars": 2,
+          "items": [
+            "LastWhisper",
+            "InfinityEdge",
+            "GuinsoosRageblade"
+          ],
+          "board_index": 27
+        },
+        {
+          "unit": "Lucian",
+          "stars": 2,
+          "items": [],
+          "board_index": 25
+        },
+        {
+          "unit": "Shyvana",
+          "stars": 2,
+          "items": [
+            "Crownguard",
+            "ProtectorsVow",
+            "GargoyleStoneplate"
           ],
           "board_index": 4
         },
         {
-          "unit": "Mel",
+          "unit": "Smeech",
           "stars": 2,
-          "items": [],
-          "board_index": 27
+          "items": [
+            "SteraksGage",
+            "Bloodthirster"
+          ],
+          "board_index": 26
         }
       ],
       "level_up_units": [],
       "max_cap": [
         {
-          "unit": "Rakan",
+          "unit": "Alistar",
           "level": null,
           "stars": 2,
           "items": [],
-          "predecessors": [
-            "Nidalee"
-          ],
+          "predecessors": [],
           "board_index": null
         },
         {
-          "unit": "Yone",
+          "unit": "Thresh",
           "level": null,
           "stars": 2,
           "items": [],
-          "predecessors": [
-            "Nidalee"
-          ],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Vi",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
           "board_index": null
         }
       ],
       "alt_builds": [],
       "augments": [
-        "SpeedyDoubleKill",
-        "Pentakill19_GatheringStorm",
         "ClutteredMind",
-        "BodyguardTraining",
-        "ComebackStory",
-        "BaronsLair",
-        "ChoreographerCrown",
-        "CalculatedLoss"
+        "PatientStudy",
+        "AllThatShimmers",
+        "DuoQueue",
+        "BuriedTreasuresIII",
+        "SmallGrabBag",
+        "EpicRolldown",
+        "CommerceCore"
       ],
       "augment_types": [
         "ECON",
         "ITEMS",
         "COMBAT"
       ],
-      "augments_tip": "Shield tank items = Garen Maintank, Pure tank items = Yorick Tank. Hard prio rageblade +eon +healing as your morde build, best played from highroll to unlock rakan.",
+      "augments_tip": "Jazz emblem not necessary, but it is quite strong. ILLBEATS should be even split of AP / HP. Main carries are Mel / Yuumi (AP) + Jinx (AD) > Leftover items on Smeech (AD). ",
       "tips": [
         {
           "stage": "Stage 2",
-          "tip": "Open with upgraded Pentakill and slam items on for Morde. Gnar  can hold rageblade and viego can hold melee items. Without rageblade opener you will be weak so consider losestreak without it."
+          "tip": "Look for any upgraded AP opener and play for win streak. Example shown: Zoe can hold items. Outside of Blue Buff don't overgreed for BIS."
         },
         {
           "stage": "Stage 3",
-          "tip": "Make sure you hold every copy up to 2star for the pentakill units, we need 9 star levels for Morde. "
+          "tip": "Flex in more Arcanists and frontline. Focus heavily on econ and items. Finish your Mel and tank items."
         },
         {
           "stage": "Stage 4",
-          "tip": "Level to 8 and roll for Mordekaiser unlock and 4 cost frontliners. Once stable, go 9 for 5 costs / Choreographers."
+          "tip": "Level and roll for Jinx 2 and upgraded frontline. Play around whoever you upgrade first between Yuumi / Mel. Once stable, go 9 for 5 costs. "
         }
       ],
-      "updated": "2026-12-18 21:03:06.201Z",
-      "url": "https://tftacademy.com/tierlist/comps/set-19-chordekaiser"
+      "updated": "2026-12-20 09:23:24.127Z",
+      "url": "https://tftacademy.com/tierlist/comps/set-19-ionic-spazz"
+    },
+    {
+      "id": "7zacdjrgxccemhg",
+      "slug": "set-19-ionic-spark",
+      "name": "Ionic Spark",
+      "tier": "B",
+      "sub_tier": null,
+      "sticker": 2,
+      "display_index": 9,
+      "rank": null,
+      "style": "4-Cost Fast 8",
+      "difficulty": "MEDIUM",
+      "main_champion": "Gwen",
+      "early_comp": [
+        "Sett",
+        "Elise",
+        "Yunara",
+        "Annie"
+      ],
+      "final_comp": [
+        {
+          "unit": "Jinx",
+          "stars": 1,
+          "items": [
+            "GuinsoosRageblade",
+            "LastWhisper",
+            "InfinityEdge"
+          ],
+          "board_index": 21
+        },
+        {
+          "unit": "MissFortune",
+          "stars": 1,
+          "items": [],
+          "board_index": 23
+        },
+        {
+          "unit": "Shyvana",
+          "stars": 1,
+          "items": [
+            "SpiritVisage",
+            "GargoyleStoneplate",
+            "SpiritVisage"
+          ],
+          "board_index": 3
+        },
+        {
+          "unit": "Gwen",
+          "stars": 1,
+          "items": [
+            "Morellonomicon",
+            "JeweledGauntlet",
+            "HandOfJustice"
+          ],
+          "board_index": 17
+        },
+        {
+          "unit": "KSante",
+          "stars": 2,
+          "items": [],
+          "board_index": 10
+        },
+        {
+          "unit": "Aurora",
+          "stars": 1,
+          "items": [],
+          "board_index": 27
+        },
+        {
+          "unit": "Annie",
+          "stars": 1,
+          "items": [],
+          "board_index": 18
+        },
+        {
+          "unit": "Elise",
+          "stars": 1,
+          "items": [],
+          "board_index": 16
+        },
+        {
+          "unit": "Tibbers",
+          "stars": 1,
+          "items": [],
+          "board_index": 9
+        }
+      ],
+      "level_up_units": [],
+      "max_cap": [
+        {
+          "unit": "Rell",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Annie"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Nunu",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Elise"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Vi",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Aurora"
+          ],
+          "board_index": null
+        }
+      ],
+      "alt_builds": [],
+      "augments": [
+        "IonicSpark19_LightUpTheSky",
+        "VerticalityII",
+        "AllThatShimmers",
+        "BuriedTreasuresIII",
+        "SpreadingRootsPlus",
+        "SpiritOfRedemption",
+        "IonicSpark19_OurHeartsAligned",
+        "IonicSparkCrown"
+      ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "COMBAT"
+      ],
+      "augments_tip": "Use 7 Ionic Spark as a resource generator and cheap stats to get to level 9 -> Transition to 5 Ionic Spark + 5 cost value. Annie, Elise, Aurora, and Tibbers are the flexible slots. Annie provides free anti-heal, but its not very reliable late game.",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Open with upgraded Ionic Spark and slam items on Yunara for Jinx.  If you have Rageblade, prioritize 2 Frontman on 4 -> 2 Swiftstriker on 5."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "If you are far ahead, you can level to 7 early to unlock Jinx. You can also go for 7 Ionic Spark on level 7 to get consumables."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Level to 8 and look for Jinx 2 and Shyvana 2. Aurora holds items until you unlock Gwen. Once 9, drop down to 5 Ionic Spark for 5 cost value."
+        }
+      ],
+      "updated": "2026-12-20 09:23:24.156Z",
+      "url": "https://tftacademy.com/tierlist/comps/set-19-ionic-spark"
+    },
+    {
+      "id": "odnhpzjbr01yftw",
+      "slug": "set-19-jhin-flex",
+      "name": "Jazz Jhin",
+      "tier": "B",
+      "sub_tier": null,
+      "sticker": 3,
+      "display_index": 10,
+      "rank": null,
+      "style": "4-Cost Fast 8",
+      "difficulty": "MEDIUM",
+      "main_champion": "Jhin",
+      "early_comp": [
+        "Lillia",
+        "RenataGlasc",
+        "Nasus",
+        "Samira"
+      ],
+      "final_comp": [
+        {
+          "unit": "Lucian",
+          "stars": 1,
+          "items": [],
+          "board_index": 25
+        },
+        {
+          "unit": "Nasus",
+          "stars": 1,
+          "items": [],
+          "board_index": 16
+        },
+        {
+          "unit": "Galio",
+          "stars": 1,
+          "items": [],
+          "board_index": 18
+        },
+        {
+          "unit": "KSante",
+          "stars": 1,
+          "items": [],
+          "board_index": 15
+        },
+        {
+          "unit": "Mel",
+          "stars": 1,
+          "items": [],
+          "board_index": 21
+        },
+        {
+          "unit": "Jhin",
+          "stars": 1,
+          "items": [
+            "Deathblade",
+            "InfinityEdge",
+            "LastWhisper"
+          ],
+          "board_index": 27
+        },
+        {
+          "unit": "Thresh",
+          "stars": 1,
+          "items": [
+            "SpiritVisage",
+            "Crownguard",
+            "GargoyleStoneplate"
+          ],
+          "board_index": 4
+        },
+        {
+          "unit": "Vladimir",
+          "stars": 1,
+          "items": [
+            "BlueBuff",
+            "Morellonomicon"
+          ],
+          "board_index": 17
+        }
+      ],
+      "level_up_units": [
+        {
+          "unit": "Rell",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Smeech",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [],
+      "alt_builds": [
+        {
+          "unit": "Jhin",
+          "stars": 2,
+          "items": [
+            "Artifact_GoldCollector",
+            "Artifact_Fishbones",
+            "Hitmaker19_Emblem"
+          ]
+        }
+      ],
+      "augments": [
+        "SwordSmith1",
+        "Swordsmith",
+        "SwordOverflow",
+        "VirtuososCirclet",
+        "Classical19_CombatAugment",
+        "EpicRolldown",
+        "DeadlierBlades",
+        "FocusedFire"
+      ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "COMBAT"
+      ],
+      "augments_tip": "Early Renata + Nasus is the best way to unlock early Thresh. If you itemize Vlad, make sure he has a mana item so he can cast the Chandelier. Positioning in this way will naturally unlock Vlad but you can move up units if needed. Play 6 Classical only with emblem.",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Play Classical ASAP, preferably around Renata and Nasus. Samira can hold Jhin items, but she isn't great until 2* so prioritize playing stronger board."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Level and add in frontline for more stall. Econ up heavily. If all goes well, unlock Thresh by mid Stage 3. Itemize him immediately."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Level to 8 at 4-1/4-2 with Thresh unlocked. Position to unlock Vladimir. Look for Jhin 2, Thresh 2, and Mel then go 9 for Smeech / 5 costs. "
+        }
+      ],
+      "updated": "2026-12-20 09:23:24.155Z",
+      "url": "https://tftacademy.com/tierlist/comps/set-19-jhin-flex"
+    },
+    {
+      "id": "tm70nrm5i2stb2d",
+      "slug": "set-19-heartsteel",
+      "name": "Heartsteel Aphelios",
+      "tier": "B",
+      "sub_tier": null,
+      "sticker": 2,
+      "display_index": 11,
+      "rank": null,
+      "style": "4-Cost Fast 8",
+      "difficulty": "EASY",
+      "main_champion": "Aphelios",
+      "early_comp": [
+        "Elise",
+        "Sett",
+        "Kayn",
+        "Ezreal"
+      ],
+      "final_comp": [
+        {
+          "unit": "Kayn",
+          "stars": 1,
+          "items": [],
+          "board_index": 23
+        },
+        {
+          "unit": "Sett",
+          "stars": 1,
+          "items": [],
+          "board_index": 21
+        },
+        {
+          "unit": "KSante",
+          "stars": 1,
+          "items": [
+            "GargoyleStoneplate",
+            "WarmogsArmor",
+            "ProtectorsVow"
+          ],
+          "board_index": 4
+        },
+        {
+          "unit": "Yone",
+          "stars": 1,
+          "items": [
+            "Morellonomicon",
+            "LastWhisper"
+          ],
+          "board_index": 26
+        },
+        {
+          "unit": "Ezreal",
+          "stars": 2,
+          "items": [],
+          "board_index": 22
+        },
+        {
+          "unit": "Aphelios",
+          "stars": 1,
+          "items": [
+            "GuinsoosRageblade",
+            "InfinityEdge",
+            "StrikersFlail"
+          ],
+          "board_index": 27
+        },
+        {
+          "unit": "Leona",
+          "stars": 1,
+          "items": [
+            "SpiritVisage",
+            "Crownguard",
+            "BrambleVest"
+          ],
+          "board_index": 3
+        },
+        {
+          "unit": "Alune",
+          "stars": 1,
+          "items": [],
+          "board_index": 24
+        }
+      ],
+      "level_up_units": [
+        {
+          "unit": "DrMundo",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Nunu",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Ezreal",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Aphelios"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Shyvana",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Nunu"
+          ],
+          "board_index": null
+        }
+      ],
+      "alt_builds": [
+        {
+          "unit": "Leona",
+          "stars": 2,
+          "items": [
+            "Frontman19_Emblem"
+          ]
+        },
+        {
+          "unit": "Aphelios",
+          "stars": 2,
+          "items": [
+            "Artifact_GoldCollector"
+          ]
+        }
+      ],
+      "augments": [
+        "Augment19_Heartsteel_BigSolo",
+        "BodyguardTraining",
+        "TacticiansKitchen",
+        "Royalties",
+        "VerticalityII",
+        "AdvancedLoanPlus",
+        "AdvancedLoan",
+        "Slammin"
+      ],
+      "augment_types": [
+        "ITEMS",
+        "EMBLEM",
+        "ECON"
+      ],
+      "augments_tip": "Bias Aphelios + K'Sante. Main tank K'sante over Leona but having 2 tanks is strong, Heartsteel emblem not that good because we want the Ezreal crit bonus. Play Nunu on 9 or Mundo if you have frontman emblem.",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Play around a win streak Hearsteel opener with Kayn / Ezreal holding items. Slam all items -- this comp can pretty much use everything."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Flex in other frontline traits such as Frontman and Bodyguards while pushing levels. If ahead, you can unlock Alune early on 7."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Level to 8 and roll for Yone 2 / Alune 2 to unlock Aphelios. Aphelios 1 can carry if you have good enough frontline. Once stable, push levels to 9 for 5 costs."
+        }
+      ],
+      "updated": "2026-12-20 09:23:24.426Z",
+      "url": "https://tftacademy.com/tierlist/comps/set-19-heartsteel"
     },
     {
       "id": "ixmb6vci86uf41p",
@@ -1634,7 +2115,7 @@
       "tier": "B",
       "sub_tier": null,
       "sticker": 3,
-      "display_index": 9,
+      "display_index": 12,
       "rank": null,
       "style": "Fast 9",
       "difficulty": "HARD",
@@ -1797,7 +2278,7 @@
           "tip": "If healthy, you can sac Stage 4 and push level 9 by 5-1 / 5-2. Aim for around 70+ gold for the rolldown. Look for 9 traits to unlock Smeech."
         }
       ],
-      "updated": "2026-12-18 21:03:06.166Z",
+      "updated": "2026-12-20 09:23:24.285Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-goth-baddie"
     },
     {
@@ -1807,7 +2288,7 @@
       "tier": "B",
       "sub_tier": null,
       "sticker": 0,
-      "display_index": 11,
+      "display_index": 13,
       "rank": null,
       "style": "4-Cost Fast 8",
       "difficulty": "MEDIUM",
@@ -1976,285 +2457,8 @@
           "tip": "Level to 8 and roll down for 7 Beach Pop and Yuumi. Upgrade all your 4 cost item holders before pushing levels. Save up for Pyke on your way to 9."
         }
       ],
-      "updated": "2026-12-18 21:03:06.823Z",
+      "updated": "2026-12-20 09:23:24.416Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-beach-rock"
-    },
-    {
-      "id": "odnhpzjbr01yftw",
-      "slug": "set-19-jhin-flex",
-      "name": "Jazz Jhin",
-      "tier": "B",
-      "sub_tier": null,
-      "sticker": 3,
-      "display_index": 12,
-      "rank": null,
-      "style": "4-Cost Fast 8",
-      "difficulty": "MEDIUM",
-      "main_champion": "Jhin",
-      "early_comp": [
-        "Lillia",
-        "RenataGlasc",
-        "Nasus",
-        "Samira"
-      ],
-      "final_comp": [
-        {
-          "unit": "Lucian",
-          "stars": 1,
-          "items": [],
-          "board_index": 25
-        },
-        {
-          "unit": "Nasus",
-          "stars": 1,
-          "items": [],
-          "board_index": 16
-        },
-        {
-          "unit": "Galio",
-          "stars": 1,
-          "items": [],
-          "board_index": 18
-        },
-        {
-          "unit": "KSante",
-          "stars": 1,
-          "items": [],
-          "board_index": 15
-        },
-        {
-          "unit": "Mel",
-          "stars": 1,
-          "items": [],
-          "board_index": 21
-        },
-        {
-          "unit": "Jhin",
-          "stars": 1,
-          "items": [
-            "Deathblade",
-            "InfinityEdge",
-            "LastWhisper"
-          ],
-          "board_index": 27
-        },
-        {
-          "unit": "Thresh",
-          "stars": 1,
-          "items": [
-            "SpiritVisage",
-            "Crownguard",
-            "GargoyleStoneplate"
-          ],
-          "board_index": 4
-        },
-        {
-          "unit": "Vladimir",
-          "stars": 1,
-          "items": [
-            "BlueBuff",
-            "Morellonomicon"
-          ],
-          "board_index": 17
-        }
-      ],
-      "level_up_units": [
-        {
-          "unit": "Rell",
-          "level": 9,
-          "stars": 2,
-          "items": [],
-          "predecessors": [],
-          "board_index": null
-        },
-        {
-          "unit": "Smeech",
-          "level": 9,
-          "stars": 2,
-          "items": [],
-          "predecessors": [],
-          "board_index": null
-        }
-      ],
-      "max_cap": [],
-      "alt_builds": [
-        {
-          "unit": "Jhin",
-          "stars": 2,
-          "items": [
-            "Artifact_GoldCollector",
-            "Artifact_Fishbones",
-            "Hitmaker19_Emblem"
-          ]
-        }
-      ],
-      "augments": [
-        "SwordSmith1",
-        "Swordsmith",
-        "SwordOverflow",
-        "VirtuososCirclet",
-        "Classical19_CombatAugment",
-        "EpicRolldown",
-        "DeadlierBlades",
-        "FocusedFire"
-      ],
-      "augment_types": [
-        "ECON",
-        "ITEMS",
-        "COMBAT"
-      ],
-      "augments_tip": "Early Renata + Nasus is the best way to unlock early Thresh. If you itemize Vlad, make sure he has a mana item so he can cast the Chandelier. Positioning in this way will naturally unlock Vlad but you can move up units if needed. Play 6 Classical only with emblem.",
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": "Play Classical ASAP, preferably around Renata and Nasus. Samira can hold Jhin items, but she isn't great until 2* so prioritize playing stronger board."
-        },
-        {
-          "stage": "Stage 3",
-          "tip": "Level and add in frontline for more stall. Econ up heavily. If all goes well, unlock Thresh by mid Stage 3. Itemize him immediately."
-        },
-        {
-          "stage": "Stage 4",
-          "tip": "Level to 8 at 4-1/4-2 with Thresh unlocked. Position to unlock Vladimir. Look for Jhin 2, Thresh 2, and Mel then go 9 for Smeech / 5 costs. "
-        }
-      ],
-      "updated": "2026-12-18 21:03:06.182Z",
-      "url": "https://tftacademy.com/tierlist/comps/set-19-jhin-flex"
-    },
-    {
-      "id": "kxnz6sutdpfszlz",
-      "slug": "set-19-hyperpop-reroll",
-      "name": "Hyperpop Reroll",
-      "tier": "B",
-      "sub_tier": null,
-      "sticker": 3,
-      "display_index": 13,
-      "rank": null,
-      "style": "1-Cost Reroll",
-      "difficulty": "EASY",
-      "main_champion": "Ziggs",
-      "early_comp": [
-        "Ziggs",
-        "Kobuko",
-        "Lulu",
-        "Seraphine19_Indie"
-      ],
-      "final_comp": [
-        {
-          "unit": "Kobuko",
-          "stars": 3,
-          "items": [
-            "GargoyleStoneplate",
-            "GargoyleStoneplate",
-            "SpiritVisage"
-          ],
-          "board_index": 3
-        },
-        {
-          "unit": "Ziggs",
-          "stars": 3,
-          "items": [
-            "GuinsoosRageblade",
-            "JeweledGauntlet",
-            "StrikersFlail"
-          ],
-          "board_index": 21
-        },
-        {
-          "unit": "Tristana",
-          "stars": 1,
-          "items": [],
-          "board_index": 27
-        },
-        {
-          "unit": "Seraphine19_Indie",
-          "stars": 3,
-          "items": [
-            "VoidStaff",
-            "Morellonomicon",
-            "SpearOfShojin"
-          ],
-          "board_index": 22
-        },
-        {
-          "unit": "Teemo",
-          "stars": 1,
-          "items": [],
-          "board_index": 23
-        },
-        {
-          "unit": "Lulu",
-          "stars": 3,
-          "items": [],
-          "board_index": 24
-        },
-        {
-          "unit": "Swain",
-          "stars": 1,
-          "items": [],
-          "board_index": 9
-        }
-      ],
-      "level_up_units": [
-        {
-          "unit": "Garen",
-          "level": 8,
-          "stars": 1,
-          "items": [],
-          "predecessors": [],
-          "board_index": null
-        },
-        {
-          "unit": "Alistar",
-          "level": 8,
-          "stars": 1,
-          "items": [],
-          "predecessors": [],
-          "board_index": null
-        },
-        {
-          "unit": "Vladimir",
-          "level": 9,
-          "stars": 2,
-          "items": [],
-          "predecessors": [],
-          "board_index": null
-        }
-      ],
-      "max_cap": [],
-      "alt_builds": [],
-      "augments": [
-        "Glitterbomb19_RerollExe",
-        "CasterApprentice",
-        "PrismaticTicket",
-        "StaffSmith1",
-        "Staffsmith",
-        "SoloPlate",
-        "EarlyLearnings",
-        "NoScoutNoPivot"
-      ],
-      "augment_types": [
-        "ECON",
-        "ITEMS",
-        "COMBAT"
-      ],
-      "augments_tip": "Seraphine is optional carry but she can accelerate your econ heavily. Tristana 3 / Swain 3 is nice to have but luxury. End game, transfer utility items (Void Staff / Morello / Red Buff) to Teemo and carry Seraphine 3 with pure AP items.",
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": "Roll 4 times before Stage 2 carousel to unlock Seraphine and field her. Always field max Hyperpop to generate hype. Slam Ziggs / Kobuko items."
-        },
-        {
-          "stage": "Stage 3",
-          "tip": "Slow roll above 50g on level 5 for Ziggs, Kobuko, Seraphine, and Lulu. Finish 3 items Ziggs and Kobuko."
-        },
-        {
-          "stage": "Stage 4",
-          "tip": "Finish your 4th 3* and start leveling for more frontline. Level up for Choreographer or Arcanist. Teemo 2 with items caps your board."
-        }
-      ],
-      "updated": "2026-12-18 21:03:08.099Z",
-      "url": "https://tftacademy.com/tierlist/comps/set-19-hyperpop-reroll"
     },
     {
       "id": "ww5lbjhmy9vvjjl",
@@ -2386,314 +2590,8 @@
           "tip": "Once you finish Gragas 3, go to level 7 and roll for Eve 3*. Then level for 15 K/DA for more damage. Akali 2 with items cap your board."
         }
       ],
-      "updated": "2026-12-18 21:03:23.907Z",
+      "updated": "2026-12-20 09:23:24.395Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-kda-reroll"
-    },
-    {
-      "id": "7zacdjrgxccemhg",
-      "slug": "set-19-ionic-spark",
-      "name": "Ionic Spark",
-      "tier": "B",
-      "sub_tier": null,
-      "sticker": 2,
-      "display_index": 15,
-      "rank": null,
-      "style": "4-Cost Fast 8",
-      "difficulty": "MEDIUM",
-      "main_champion": "Gwen",
-      "early_comp": [
-        "Sett",
-        "Elise",
-        "Yunara",
-        "Annie"
-      ],
-      "final_comp": [
-        {
-          "unit": "Jinx",
-          "stars": 1,
-          "items": [
-            "GuinsoosRageblade",
-            "LastWhisper",
-            "InfinityEdge"
-          ],
-          "board_index": 21
-        },
-        {
-          "unit": "MissFortune",
-          "stars": 1,
-          "items": [],
-          "board_index": 23
-        },
-        {
-          "unit": "Shyvana",
-          "stars": 1,
-          "items": [
-            "SpiritVisage",
-            "GargoyleStoneplate",
-            "SpiritVisage"
-          ],
-          "board_index": 3
-        },
-        {
-          "unit": "Gwen",
-          "stars": 1,
-          "items": [
-            "Morellonomicon",
-            "JeweledGauntlet",
-            "HandOfJustice"
-          ],
-          "board_index": 17
-        },
-        {
-          "unit": "KSante",
-          "stars": 2,
-          "items": [],
-          "board_index": 10
-        },
-        {
-          "unit": "Aurora",
-          "stars": 1,
-          "items": [],
-          "board_index": 27
-        },
-        {
-          "unit": "Annie",
-          "stars": 1,
-          "items": [],
-          "board_index": 18
-        },
-        {
-          "unit": "Elise",
-          "stars": 1,
-          "items": [],
-          "board_index": 16
-        },
-        {
-          "unit": "Tibbers",
-          "stars": 1,
-          "items": [],
-          "board_index": 9
-        }
-      ],
-      "level_up_units": [],
-      "max_cap": [
-        {
-          "unit": "Rell",
-          "level": null,
-          "stars": 2,
-          "items": [],
-          "predecessors": [
-            "Annie"
-          ],
-          "board_index": null
-        },
-        {
-          "unit": "Nunu",
-          "level": null,
-          "stars": 2,
-          "items": [],
-          "predecessors": [
-            "Elise"
-          ],
-          "board_index": null
-        },
-        {
-          "unit": "Vi",
-          "level": null,
-          "stars": 2,
-          "items": [],
-          "predecessors": [
-            "Aurora"
-          ],
-          "board_index": null
-        }
-      ],
-      "alt_builds": [],
-      "augments": [
-        "IonicSpark19_LightUpTheSky",
-        "VerticalityII",
-        "AllThatShimmers",
-        "BuriedTreasuresIII",
-        "SpreadingRootsPlus",
-        "SpiritOfRedemption",
-        "IonicSpark19_OurHeartsAligned",
-        "IonicSparkCrown"
-      ],
-      "augment_types": [
-        "ECON",
-        "ITEMS",
-        "COMBAT"
-      ],
-      "augments_tip": "Use 7 Ionic Spark as a resource generator and cheap stats to get to level 9 -> Transition to 5 Ionic Spark + 5 cost value. Annie, Elise, Aurora, and Tibbers are the flexible slots. Annie provides free anti-heal, but its not very reliable late game.",
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": "Open with upgraded Ionic Spark and slam items on Yunara for Jinx.  If you have Rageblade, prioritize 2 Frontman on 4 -> 2 Swiftstriker on 5."
-        },
-        {
-          "stage": "Stage 3",
-          "tip": "If you are far ahead, you can level to 7 early to unlock Jinx. You can also go for 7 Ionic Spark on level 7 to get consumables."
-        },
-        {
-          "stage": "Stage 4",
-          "tip": "Level to 8 and look for Jinx 2 and Shyvana 2. Aurora holds items until you unlock Gwen. Once 9, drop down to 5 Ionic Spark for 5 cost value."
-        }
-      ],
-      "updated": "2026-12-18 21:03:06.189Z",
-      "url": "https://tftacademy.com/tierlist/comps/set-19-ionic-spark"
-    },
-    {
-      "id": "t6p98j6nxikdpsx",
-      "slug": "set-19-ionic-spazz",
-      "name": "Jazz Jinx Yuumi",
-      "tier": "B",
-      "sub_tier": null,
-      "sticker": 2,
-      "display_index": 15,
-      "rank": null,
-      "style": "4-Cost Fast 8",
-      "difficulty": "MEDIUM",
-      "main_champion": "Jinx",
-      "early_comp": [
-        "Annie",
-        "Zoe",
-        "Taric",
-        "Renekton"
-      ],
-      "final_comp": [
-        {
-          "unit": "Annie",
-          "stars": 2,
-          "items": [],
-          "board_index": 2
-        },
-        {
-          "unit": "Mel",
-          "stars": 1,
-          "items": [
-            "VoidStaff",
-            "Morellonomicon"
-          ],
-          "board_index": 23
-        },
-        {
-          "unit": "Braum",
-          "stars": 2,
-          "items": [],
-          "board_index": 3
-        },
-        {
-          "unit": "Galio",
-          "stars": 2,
-          "items": [],
-          "board_index": 1
-        },
-        {
-          "unit": "Yuumi",
-          "stars": 2,
-          "items": [
-            "BlueBuff",
-            "JeweledGauntlet",
-            "StrikersFlail"
-          ],
-          "board_index": 21
-        },
-        {
-          "unit": "Jinx",
-          "stars": 2,
-          "items": [
-            "LastWhisper",
-            "InfinityEdge",
-            "GuinsoosRageblade"
-          ],
-          "board_index": 27
-        },
-        {
-          "unit": "Lucian",
-          "stars": 2,
-          "items": [],
-          "board_index": 25
-        },
-        {
-          "unit": "Shyvana",
-          "stars": 2,
-          "items": [
-            "Crownguard",
-            "ProtectorsVow",
-            "GargoyleStoneplate"
-          ],
-          "board_index": 4
-        },
-        {
-          "unit": "Smeech",
-          "stars": 2,
-          "items": [
-            "SteraksGage",
-            "Bloodthirster"
-          ],
-          "board_index": 26
-        }
-      ],
-      "level_up_units": [],
-      "max_cap": [
-        {
-          "unit": "Alistar",
-          "level": null,
-          "stars": 2,
-          "items": [],
-          "predecessors": [],
-          "board_index": null
-        },
-        {
-          "unit": "Thresh",
-          "level": null,
-          "stars": 2,
-          "items": [],
-          "predecessors": [],
-          "board_index": null
-        },
-        {
-          "unit": "Vi",
-          "level": null,
-          "stars": 2,
-          "items": [],
-          "predecessors": [],
-          "board_index": null
-        }
-      ],
-      "alt_builds": [],
-      "augments": [
-        "ClutteredMind",
-        "PatientStudy",
-        "AllThatShimmers",
-        "DuoQueue",
-        "BuriedTreasuresIII",
-        "SmallGrabBag",
-        "EpicRolldown",
-        "CommerceCore"
-      ],
-      "augment_types": [
-        "ECON",
-        "ITEMS",
-        "COMBAT"
-      ],
-      "augments_tip": "Jazz emblem not necessary, but it is quite strong. ILLBEATS should be even split of AP / HP. Main carries are Mel / Yuumi (AP) + Jinx (AD) > Leftover items on Smeech (AD). ",
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": "Look for any upgraded AP opener and play for win streak. Example shown: Zoe can hold items. Outside of Blue Buff don't overgreed for BIS."
-        },
-        {
-          "stage": "Stage 3",
-          "tip": "Flex in more Arcanists and frontline. Focus heavily on econ and items. Finish your Mel and tank items."
-        },
-        {
-          "stage": "Stage 4",
-          "tip": "Level and roll for Jinx 2 and upgraded frontline. Play around whoever you upgrade first between Yuumi / Mel. Once stable, go 9 for 5 costs. "
-        }
-      ],
-      "updated": "2026-12-18 16:51:28.740Z",
-      "url": "https://tftacademy.com/tierlist/comps/set-19-ionic-spazz"
     },
     {
       "id": "y4ncjiiotx2gpcv",
@@ -2702,7 +2600,7 @@
       "tier": "B",
       "sub_tier": null,
       "sticker": 0,
-      "display_index": 16,
+      "display_index": 15,
       "rank": null,
       "style": "3-Cost Reroll",
       "difficulty": "MEDIUM",
@@ -2866,7 +2764,7 @@
           "tip": "Aim to have Malazahar 2 and upgraded frontline tank 2* by 4-1. Then econ up and slow roll for 3*. Once you finish, push levels for Managers or Baron Nashor."
         }
       ],
-      "updated": "2026-12-18 21:03:08.101Z",
+      "updated": "2026-12-20 09:23:24.397Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-malzahar-prodigy"
     },
     {
@@ -2876,7 +2774,7 @@
       "tier": "B",
       "sub_tier": null,
       "sticker": 2,
-      "display_index": 17,
+      "display_index": 16,
       "rank": null,
       "style": "4-Cost Fast 8",
       "difficulty": "HARD",
@@ -3037,7 +2935,7 @@
           "tip": "Level to 8 and roll until you have Xayah 2 + Wukong 2. If you play 4 Gu Feng, take Scroll of Prayer to be safe. Go 9 for Smeech."
         }
       ],
-      "updated": "2026-12-18 21:03:12.701Z",
+      "updated": "2026-12-20 09:23:24.417Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-xayah-flex"
     },
     {
@@ -3047,7 +2945,7 @@
       "tier": "B",
       "sub_tier": null,
       "sticker": 0,
-      "display_index": 18,
+      "display_index": 17,
       "rank": null,
       "style": "3-Cost Reroll",
       "difficulty": "HARD",
@@ -3206,8 +3104,154 @@
           "tip": "Aim to have Senna 2 with upgraded tank 2* latest by 4-1. Cash out ASAP, everyone wants to be strong now. You can chase more 3* or level for 5 costs."
         }
       ],
-      "updated": "2026-12-18 21:03:19.265Z",
+      "updated": "2026-12-20 09:23:24.390Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-sad-senna"
+    },
+    {
+      "id": "vfeel88lbnumgew",
+      "slug": "set-19-r-and-b-arcanist",
+      "name": "R&B Arcanist",
+      "tier": "B",
+      "sub_tier": null,
+      "sticker": 0,
+      "display_index": 18,
+      "rank": null,
+      "style": "4-Cost Fast 8",
+      "difficulty": "MEDIUM",
+      "main_champion": "Mel",
+      "early_comp": [
+        "Annie",
+        "Taric",
+        "Zoe",
+        "Renekton"
+      ],
+      "final_comp": [
+        {
+          "unit": "Mel",
+          "stars": 1,
+          "items": [
+            "BlueBuff",
+            "VoidStaff",
+            "ArchangelsStaff"
+          ],
+          "board_index": 27
+        },
+        {
+          "unit": "Rell",
+          "stars": 1,
+          "items": [
+            "GargoyleStoneplate",
+            "WarmogsArmor",
+            "ProtectorsVow"
+          ],
+          "board_index": 4
+        },
+        {
+          "unit": "Vladimir",
+          "stars": 1,
+          "items": [
+            "Morellonomicon",
+            "AdaptiveHelm"
+          ],
+          "board_index": 17
+        },
+        {
+          "unit": "Nunu",
+          "stars": 1,
+          "items": [],
+          "board_index": 14
+        },
+        {
+          "unit": "Annie",
+          "stars": 1,
+          "items": [],
+          "board_index": 10
+        },
+        {
+          "unit": "Nasus",
+          "stars": 2,
+          "items": [],
+          "board_index": 9
+        },
+        {
+          "unit": "Swain",
+          "stars": 1,
+          "items": [],
+          "board_index": 8
+        },
+        {
+          "unit": "DrMundo",
+          "stars": 1,
+          "items": [],
+          "board_index": 7
+        },
+        {
+          "unit": "Leona",
+          "stars": 1,
+          "items": [],
+          "board_index": 11
+        }
+      ],
+      "level_up_units": [],
+      "max_cap": [
+        {
+          "unit": "Alistar",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Thresh",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Vi",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "alt_builds": [],
+      "augments": [
+        "FlowingTears",
+        "StaffSmith1",
+        "DuoQueue",
+        "Staffsmith",
+        "SeraphimsStaff",
+        "WandOverflow",
+        "HoldTheLine",
+        "CyberneticUplink_Gold"
+      ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "COMBAT"
+      ],
+      "augments_tip": "Core of the comp is Mel + Rell + Vlad. Every other unit is a flex slot. Managers are the most common cap option but you can also play more Frontman, Classical, Choreographers, or even push for Sona if you can get to 10.",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Look for any upgraded AP opener and play for win streak. Example shown: Zoe can hold items for Mel. Outside of Blue Buff don't overgreed for BIS."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Flex in more Arcanists and frontline. Focus heavily on econ and items. Finish your Mel and tank items."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Level and roll for Mel 2 and upgraded frontline. Once stable, go 9 for 5 costs. Always itemize your upgraded units as a priority."
+        }
+      ],
+      "updated": "2026-12-20 09:23:24.392Z",
+      "url": "https://tftacademy.com/tierlist/comps/set-19-r-and-b-arcanist"
     },
     {
       "id": "d7yjn5my9c3y5y0",
@@ -3405,305 +3449,8 @@
           "tip": "Aim to have Viego 2, Briar 2, and Amumu 2* by 4-1. Then econ up and slow roll for 3*. "
         }
       ],
-      "updated": "2026-12-18 21:03:06.820Z",
+      "updated": "2026-12-20 09:23:24.393Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-slayer-viego"
-    },
-    {
-      "id": "yj377okv84lfn1k",
-      "slug": "",
-      "name": "Heartsteel Slayers",
-      "tier": "B",
-      "sub_tier": null,
-      "sticker": 2,
-      "display_index": 20,
-      "rank": null,
-      "style": "4-Cost Fast 8",
-      "difficulty": "EASY",
-      "main_champion": "Yone",
-      "early_comp": [
-        "Elise",
-        "Sett",
-        "Kayn",
-        "Ezreal"
-      ],
-      "final_comp": [
-        {
-          "unit": "Kayn",
-          "stars": 1,
-          "items": [],
-          "board_index": 23
-        },
-        {
-          "unit": "KSante",
-          "stars": 1,
-          "items": [],
-          "board_index": 20
-        },
-        {
-          "unit": "Alune",
-          "stars": 1,
-          "items": [
-            "BlueBuff",
-            "VoidStaff",
-            "Morellonomicon"
-          ],
-          "board_index": 25
-        },
-        {
-          "unit": "Leona",
-          "stars": 1,
-          "items": [
-            "WarmogsArmor",
-            "GargoyleStoneplate"
-          ],
-          "board_index": 4
-        },
-        {
-          "unit": "Yone",
-          "stars": 1,
-          "items": [
-            "InfinityEdge",
-            "HandOfJustice",
-            "EdgeOfNight"
-          ],
-          "board_index": 26
-        },
-        {
-          "unit": "DrMundo",
-          "stars": 2,
-          "items": [],
-          "board_index": 24
-        },
-        {
-          "unit": "Aphelios",
-          "stars": 1,
-          "items": [
-            "GuinsoosRageblade",
-            "KrakensFury",
-            "LastWhisper"
-          ],
-          "board_index": 27
-        },
-        {
-          "unit": "Yasuo",
-          "stars": 2,
-          "items": [],
-          "board_index": 22
-        },
-        {
-          "unit": "Viego",
-          "stars": 2,
-          "items": [],
-          "board_index": 21
-        }
-      ],
-      "level_up_units": [],
-      "max_cap": [
-        {
-          "unit": "Ezreal",
-          "level": null,
-          "stars": 2,
-          "items": [],
-          "predecessors": [
-            "Aphelios"
-          ],
-          "board_index": null
-        }
-      ],
-      "alt_builds": [
-        {
-          "unit": "Leona",
-          "stars": 2,
-          "items": [
-            "Frontman19_Emblem"
-          ]
-        },
-        {
-          "unit": "Aphelios",
-          "stars": 2,
-          "items": [
-            "Artifact_GoldCollector"
-          ]
-        }
-      ],
-      "augments": [
-        "HeartsteelCirclet",
-        "HeartsteelCrown",
-        "VerticalityI",
-        "Augment19_Heartsteel_BigSolo",
-        "CyberneticImplants_Gold",
-        "BuriedTreasuresIII",
-        "BodyguardTraining",
-        "ZZRotAugment"
-      ],
-      "augment_types": [
-        "ITEMS",
-        "EMBLEM",
-        "ECON"
-      ],
-      "augments_tip": "Only Recommended with Hearthsteel Emblem. Bias Alune + Yone. Swap Yone Bias to Aphelios 2 lategame if you have items for him.",
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": "Play around a win streak Hearsteel opener with Kayn / Ezreal holding items. Slam all items -- this comp can pretty much use everything."
-        },
-        {
-          "stage": "Stage 3",
-          "tip": "Flex in other frontline traits such as Frontman and Bodyguards while pushing levels. If ahead, you can unlock Alune early on 7."
-        },
-        {
-          "stage": "Stage 4",
-          "tip": "Level to 8 and roll for Yone 2 / Alune 2 to unlock Aphelios. "
-        }
-      ],
-      "updated": "2026-12-18 21:03:12.699Z",
-      "url": "https://tftacademy.com/tierlist/comps"
-    },
-    {
-      "id": "vfeel88lbnumgew",
-      "slug": "set-19-r-and-b-arcanist",
-      "name": "R&B Arcanist",
-      "tier": "B",
-      "sub_tier": null,
-      "sticker": 0,
-      "display_index": 21,
-      "rank": null,
-      "style": "4-Cost Fast 8",
-      "difficulty": "MEDIUM",
-      "main_champion": "Mel",
-      "early_comp": [
-        "Annie",
-        "Taric",
-        "Zoe",
-        "Renekton"
-      ],
-      "final_comp": [
-        {
-          "unit": "Mel",
-          "stars": 1,
-          "items": [
-            "BlueBuff",
-            "VoidStaff",
-            "ArchangelsStaff"
-          ],
-          "board_index": 27
-        },
-        {
-          "unit": "Rell",
-          "stars": 1,
-          "items": [
-            "GargoyleStoneplate",
-            "WarmogsArmor",
-            "ProtectorsVow"
-          ],
-          "board_index": 4
-        },
-        {
-          "unit": "Vladimir",
-          "stars": 1,
-          "items": [
-            "Morellonomicon",
-            "AdaptiveHelm"
-          ],
-          "board_index": 17
-        },
-        {
-          "unit": "Nunu",
-          "stars": 1,
-          "items": [],
-          "board_index": 14
-        },
-        {
-          "unit": "Annie",
-          "stars": 1,
-          "items": [],
-          "board_index": 10
-        },
-        {
-          "unit": "Nasus",
-          "stars": 2,
-          "items": [],
-          "board_index": 9
-        },
-        {
-          "unit": "Swain",
-          "stars": 1,
-          "items": [],
-          "board_index": 8
-        },
-        {
-          "unit": "DrMundo",
-          "stars": 1,
-          "items": [],
-          "board_index": 7
-        },
-        {
-          "unit": "Leona",
-          "stars": 1,
-          "items": [],
-          "board_index": 11
-        }
-      ],
-      "level_up_units": [],
-      "max_cap": [
-        {
-          "unit": "Alistar",
-          "level": null,
-          "stars": 2,
-          "items": [],
-          "predecessors": [],
-          "board_index": null
-        },
-        {
-          "unit": "Thresh",
-          "level": null,
-          "stars": 2,
-          "items": [],
-          "predecessors": [],
-          "board_index": null
-        },
-        {
-          "unit": "Vi",
-          "level": null,
-          "stars": 2,
-          "items": [],
-          "predecessors": [],
-          "board_index": null
-        }
-      ],
-      "alt_builds": [],
-      "augments": [
-        "FlowingTears",
-        "StaffSmith1",
-        "DuoQueue",
-        "Staffsmith",
-        "SeraphimsStaff",
-        "WandOverflow",
-        "HoldTheLine",
-        "CyberneticUplink_Gold"
-      ],
-      "augment_types": [
-        "ECON",
-        "ITEMS",
-        "COMBAT"
-      ],
-      "augments_tip": "Core of the comp is Mel + Rell + Vlad. Every other unit is a flex slot. Managers are the most common cap option but you can also play more Frontman, Classical, Choreographers, or even push for Sona if you can get to 10.",
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": "Look for any upgraded AP opener and play for win streak. Example shown: Zoe can hold items for Mel. Outside of Blue Buff don't overgreed for BIS."
-        },
-        {
-          "stage": "Stage 3",
-          "tip": "Flex in more Arcanists and frontline. Focus heavily on econ and items. Finish your Mel and tank items."
-        },
-        {
-          "stage": "Stage 4",
-          "tip": "Level and roll for Mel 2 and upgraded frontline. Once stable, go 9 for 5 costs. Always itemize your upgraded units as a priority."
-        }
-      ],
-      "updated": "2026-12-18 21:03:23.824Z",
-      "url": "https://tftacademy.com/tierlist/comps/set-19-r-and-b-arcanist"
     },
     {
       "id": "6g8topdnk9jc8qv",
@@ -3712,7 +3459,7 @@
       "tier": "B",
       "sub_tier": null,
       "sticker": 0,
-      "display_index": 33,
+      "display_index": 20,
       "rank": null,
       "style": "Fast 9",
       "difficulty": "HARD",
@@ -3812,15 +3559,25 @@
           "unit": "Sona",
           "stars": 2,
           "items": [
-            "AdaptiveHelm",
             "BlueBuff",
-            "ArchangelsStaff"
+            "AdaptiveHelm",
+            "GuinsoosRageblade"
           ],
           "board_index": 27
         }
       ],
       "level_up_units": [],
       "max_cap": [
+        {
+          "unit": "Ahri",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Mel"
+          ],
+          "board_index": null
+        },
         {
           "unit": "Nidalee",
           "level": null,
@@ -3848,7 +3605,7 @@
         "ITEMS",
         "COMBAT"
       ],
-      "augments_tip": "Play on heavy resource encounters like Scuttle Party or Prismatic Party. K/DA Sona to unlock Smeech then convert to Heartsteel Sona. Manager spots are flexible. Use Heartsteel and R&B for easy Smeech unlocks on 10.",
+      "augments_tip": "Sona converts all AD and AS into AP. Play on heavy resource encounters like Scuttle Party or Prismatic Party. Look for K/DA Sona for the mana discount. Manager spots are flexible. Use Heartsteel and R&B for easy Smeech unlocks on 10.",
       "tips": [
         {
           "stage": "Stage 2",
@@ -3863,8 +3620,145 @@
           "tip": "Begin to sac rounds and prepare for a fast 9. You likely will need to roll some on 9 first to stabilze before going to 10."
         }
       ],
-      "updated": "2026-12-19 03:33:17.292Z",
+      "updated": "2026-12-20 09:23:24.363Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-sona-max-cap"
+    },
+    {
+      "id": "aefiavgsjnys810",
+      "slug": "set-19-sad-sax",
+      "name": "Sad Sax",
+      "tier": "B",
+      "sub_tier": null,
+      "sticker": 0,
+      "display_index": 22,
+      "rank": null,
+      "style": "3-Cost Reroll",
+      "difficulty": "EASY",
+      "main_champion": "Bard",
+      "early_comp": [
+        "Sett",
+        "Yunara",
+        "Elise",
+        "Bard"
+      ],
+      "final_comp": [
+        {
+          "unit": "Jax",
+          "stars": 2,
+          "items": [],
+          "board_index": 18
+        },
+        {
+          "unit": "Galio",
+          "stars": 2,
+          "items": [],
+          "board_index": 16
+        },
+        {
+          "unit": "KSante",
+          "stars": 2,
+          "items": [],
+          "board_index": 15
+        },
+        {
+          "unit": "Swain",
+          "stars": 2,
+          "items": [],
+          "board_index": 17
+        },
+        {
+          "unit": "Amumu",
+          "stars": 3,
+          "items": [
+            "GargoyleStoneplate",
+            "Crownguard",
+            "SpiritVisage"
+          ],
+          "board_index": 3
+        },
+        {
+          "unit": "Bard",
+          "stars": 3,
+          "items": [
+            "JeweledGauntlet",
+            "StrikersFlail",
+            "NashorsTooth"
+          ],
+          "board_index": 21
+        },
+        {
+          "unit": "Mel",
+          "stars": 2,
+          "items": [
+            "Morellonomicon",
+            "VoidStaff"
+          ],
+          "board_index": 23
+        }
+      ],
+      "level_up_units": [
+        {
+          "unit": "Zeri",
+          "level": 8,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Rell",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [
+        {
+          "unit": "Vi",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Amumu"
+          ],
+          "board_index": null
+        }
+      ],
+      "alt_builds": [],
+      "augments": [
+        "LegionOfThrees",
+        "Jazz19_DigOnThis",
+        "JazzCirclet",
+        "SoloPlate",
+        "FighterApprentice",
+        "HeroicGrabBagPlusPlus",
+        "PrismaticTicket",
+        "ChampDeliveryPlus"
+      ],
+      "augment_types": [
+        "ITEMS",
+        "ECON",
+        "COMBAT"
+      ],
+      "augments_tip": "Do NOT equip Bard's horn because he will do no damage with his ability. If very rich with resources, you can also go for other 3 cost 3* tanks. If you have extra flex spots, go for more Swiftstrikers or add in 5 costs.",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Ideally play around a Bard opener that can win streak. Tank any upgraded unit in the front until you find Amumu. "
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Add Jazz and frontline as you go. Finish Bard items by end of stage. If you are very rich, you can level to 7 early on 3-5 and roll for upgrades."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Aim to have Bard 2 and Amumu 2* by 4-1. Then econ up and slow roll for 3*. Once you finish, push levels for 5 costs."
+        }
+      ],
+      "updated": "2026-12-20 09:23:24.415Z",
+      "url": "https://tftacademy.com/tierlist/comps/set-19-sad-sax"
     },
     {
       "id": "30sxc07z19evy7k",
@@ -3971,7 +3865,7 @@
           "tip": ""
         }
       ],
-      "updated": "2026-12-18 21:03:17.982Z",
+      "updated": "2026-12-20 09:23:24.132Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-classic-rock"
     },
     {
@@ -4135,7 +4029,7 @@
           "tip": "Aim to have Viego 2 and Draven 2 with upgraded frontline tank 2* by 4-1. Then econ up and slow roll for 3*. Once you finish, push levels for 4 Trickshot and Choreographer."
         }
       ],
-      "updated": "2026-12-18 21:03:06.176Z",
+      "updated": "2026-12-20 09:23:24.035Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-draven-viego"
     },
     {
@@ -4288,7 +4182,7 @@
           "tip": "Level to 8 and roll for Ahri 2, Leona 2, and Mel. Once stable, push 9 for Smeech. Save a Viego on bench for post-Smeech."
         }
       ],
-      "updated": "2026-12-18 21:03:06.158Z",
+      "updated": "2026-12-20 09:23:24.048Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-foxtrot-ahri"
     },
     {
@@ -4444,169 +4338,8 @@
           "tip": "Unlock Vlad on 8 and immediately transfer AP items. If healthy, you can sac Stage 4 and push level 9 by 5-1 / 5-2. Aim for around 70+ gold for the rolldown. "
         }
       ],
-      "updated": "2026-12-18 21:03:06.174Z",
+      "updated": "2026-12-20 09:23:24.378Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-vlad-romance"
-    },
-    {
-      "id": "tm70nrm5i2stb2d",
-      "slug": "set-19-heartsteel",
-      "name": "Heartsteel",
-      "tier": "B",
-      "sub_tier": null,
-      "sticker": 2,
-      "display_index": 1001,
-      "rank": null,
-      "style": "4-Cost Fast 8",
-      "difficulty": "EASY",
-      "main_champion": "Yone",
-      "early_comp": [
-        "Elise",
-        "Sett",
-        "Kayn",
-        "Ezreal"
-      ],
-      "final_comp": [
-        {
-          "unit": "Kayn",
-          "stars": 1,
-          "items": [],
-          "board_index": 23
-        },
-        {
-          "unit": "Sett",
-          "stars": 1,
-          "items": [],
-          "board_index": 21
-        },
-        {
-          "unit": "Neeko",
-          "stars": 2,
-          "items": [],
-          "board_index": 22
-        },
-        {
-          "unit": "KSante",
-          "stars": 1,
-          "items": [],
-          "board_index": 20
-        },
-        {
-          "unit": "Yone",
-          "stars": 1,
-          "items": [
-            "InfinityEdge",
-            "HandOfJustice",
-            "EdgeOfNight"
-          ],
-          "board_index": 26
-        },
-        {
-          "unit": "Leona",
-          "stars": 1,
-          "items": [
-            "Heartsteel19_Emblem",
-            "WarmogsArmor",
-            "GargoyleStoneplate"
-          ],
-          "board_index": 4
-        },
-        {
-          "unit": "Aphelios",
-          "stars": 1,
-          "items": [
-            "GuinsoosRageblade",
-            "KrakensFury",
-            "LastWhisper"
-          ],
-          "board_index": 27
-        },
-        {
-          "unit": "DrMundo",
-          "stars": 2,
-          "items": [],
-          "board_index": 24
-        },
-        {
-          "unit": "Alune",
-          "stars": 1,
-          "items": [
-            "BlueBuff",
-            "VoidStaff",
-            "Morellonomicon"
-          ],
-          "board_index": 25
-        }
-      ],
-      "level_up_units": [
-        {
-          "unit": "DrMundo",
-          "level": 9,
-          "stars": 2,
-          "items": [],
-          "predecessors": [],
-          "board_index": 24
-        }
-      ],
-      "max_cap": [
-        {
-          "unit": "Ezreal",
-          "level": null,
-          "stars": 2,
-          "items": [],
-          "predecessors": [
-            "Aphelios"
-          ],
-          "board_index": null
-        }
-      ],
-      "alt_builds": [
-        {
-          "unit": "Aphelios",
-          "stars": 2,
-          "items": [
-            "Artifact_GoldCollector"
-          ]
-        },
-        {
-          "unit": "Leona",
-          "stars": 2,
-          "items": [
-            "Frontman19_Emblem"
-          ]
-        }
-      ],
-      "augments": [
-        "HeartsteelCirclet",
-        "HeartsteelCrown",
-        "VerticalityI",
-        "Augment19_Heartsteel_BigSolo",
-        "CyberneticImplants_Gold",
-        "BuriedTreasuresIII",
-        "BodyguardTraining",
-        "ZZRotAugment"
-      ],
-      "augment_types": [
-        "ITEMS",
-        "EMBLEM",
-        "ECON"
-      ],
-      "augments_tip": "Only Recommended with Hearthsteel Emblem. Bias Alune + Yone. Swap Yone Bias to Aphelios 2 lategame if you have items for him.",
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": "Play around a win streak Hearsteel opener with Kayn / Ezreal holding items. Slam all items -- this comp can pretty much use everything."
-        },
-        {
-          "stage": "Stage 3",
-          "tip": "Flex in other frontline traits such as Frontman and Bodyguards while pushing levels. If ahead, you can unlock Alune early on 7."
-        },
-        {
-          "stage": "Stage 4",
-          "tip": "Level to 8 and roll for Yone 2 / Alune 2 to unlock Aphelios. "
-        }
-      ],
-      "updated": "2026-12-18 21:03:21.546Z",
-      "url": "https://tftacademy.com/tierlist/comps/set-19-heartsteel"
     },
     {
       "id": "xfri2an4yte4yio",
@@ -4759,7 +4492,7 @@
           "tip": "Level to 8 and roll for 7 Pentakill to unlock Mordekaiser. Once stable, go 9 for 5 costs / Choreographers."
         }
       ],
-      "updated": "2026-12-18 21:03:06.164Z",
+      "updated": "2026-12-20 09:23:24.046Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-pentakayle"
     },
     {
@@ -4906,7 +4639,7 @@
           "tip": "Level to 8 and roll down for Graves 2 and a 4-cost Juggernaut tank upgrade. If you don't have Pyke unlocked, play any Renegade instead."
         }
       ],
-      "updated": "2026-12-18 21:03:06.188Z",
+      "updated": "2026-12-20 09:23:24.431Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-swiftstriker-graves"
     },
     {
@@ -5080,7 +4813,7 @@
           "tip": "Level to 8 and roll for Ahri 2, A 2 star frontliner, and Alune 2. Once stable, push 9 for Mundo. Late game drop viego for Nidalee/Rakan."
         }
       ],
-      "updated": "2026-12-18 21:03:06.201Z",
+      "updated": "2026-12-20 09:23:24.376Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-ahri-alune"
     },
     {
@@ -5248,7 +4981,7 @@
           "tip": "Level to 8 and roll down for 7 Beach Pop and Aurora. Upgrade all your 4 cost item holders before pushing to 9. "
         }
       ],
-      "updated": "2026-12-18 21:03:08.417Z",
+      "updated": "2026-12-20 09:23:24.410Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-beach-spark"
     },
     {
@@ -5417,8 +5150,282 @@
           "tip": "Unlock Pyke + Vlad + roll for Vayne 2 on level 8. You can push levels once you upgrade Vayne + frontline. Leftover AP on Vlad, AD on Pyke"
         }
       ],
-      "updated": "2026-12-18 21:03:06.156Z",
+      "updated": "2026-12-20 09:23:24.185Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-jazz-vayne"
+    },
+    {
+      "id": "kxnz6sutdpfszlz",
+      "slug": "set-19-hyperpop-reroll",
+      "name": "Hyperpop Reroll",
+      "tier": "C",
+      "sub_tier": null,
+      "sticker": 3,
+      "display_index": 21,
+      "rank": null,
+      "style": "1-Cost Reroll",
+      "difficulty": "EASY",
+      "main_champion": "Ziggs",
+      "early_comp": [
+        "Ziggs",
+        "Kobuko",
+        "Lulu",
+        "Seraphine19_Indie"
+      ],
+      "final_comp": [
+        {
+          "unit": "Kobuko",
+          "stars": 3,
+          "items": [
+            "GargoyleStoneplate",
+            "GargoyleStoneplate",
+            "SpiritVisage"
+          ],
+          "board_index": 3
+        },
+        {
+          "unit": "Ziggs",
+          "stars": 3,
+          "items": [
+            "GuinsoosRageblade",
+            "JeweledGauntlet",
+            "StrikersFlail"
+          ],
+          "board_index": 21
+        },
+        {
+          "unit": "Tristana",
+          "stars": 1,
+          "items": [],
+          "board_index": 27
+        },
+        {
+          "unit": "Seraphine19_Indie",
+          "stars": 3,
+          "items": [
+            "VoidStaff",
+            "Morellonomicon",
+            "SpearOfShojin"
+          ],
+          "board_index": 22
+        },
+        {
+          "unit": "Teemo",
+          "stars": 1,
+          "items": [],
+          "board_index": 23
+        },
+        {
+          "unit": "Lulu",
+          "stars": 3,
+          "items": [],
+          "board_index": 24
+        },
+        {
+          "unit": "Swain",
+          "stars": 1,
+          "items": [],
+          "board_index": 9
+        }
+      ],
+      "level_up_units": [
+        {
+          "unit": "Garen",
+          "level": 8,
+          "stars": 1,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Alistar",
+          "level": 8,
+          "stars": 1,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        },
+        {
+          "unit": "Vladimir",
+          "level": 9,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "max_cap": [],
+      "alt_builds": [],
+      "augments": [
+        "Glitterbomb19_RerollExe",
+        "CasterApprentice",
+        "PrismaticTicket",
+        "StaffSmith1",
+        "Staffsmith",
+        "SoloPlate",
+        "EarlyLearnings",
+        "NoScoutNoPivot"
+      ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "COMBAT"
+      ],
+      "augments_tip": "Seraphine is optional carry but she can accelerate your econ heavily. Tristana 3 / Swain 3 is nice to have but luxury. End game, transfer utility items (Void Staff / Morello / Red Buff) to Teemo and carry Seraphine 3 with pure AP items.",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Roll 4 times before Stage 2 carousel to unlock Seraphine and field her. Always field max Hyperpop to generate hype. Slam Ziggs / Kobuko items."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Slow roll above 50g on level 5 for Ziggs, Kobuko, Seraphine, and Lulu. Finish 3 items Ziggs and Kobuko."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Finish your 4th 3* and start leveling for more frontline. Level up for Choreographer or Arcanist. Teemo 2 with items caps your board."
+        }
+      ],
+      "updated": "2026-12-20 09:23:24.352Z",
+      "url": "https://tftacademy.com/tierlist/comps/set-19-hyperpop-reroll"
+    },
+    {
+      "id": "vng43ec6vnhisyz",
+      "slug": "set-19-chordekaiser",
+      "name": "Chordekaiser ",
+      "tier": "C",
+      "sub_tier": null,
+      "sticker": 3,
+      "display_index": 23,
+      "rank": null,
+      "style": "4-Cost Fast 8",
+      "difficulty": "HARD",
+      "main_champion": "Mordekaiser",
+      "early_comp": [
+        "Olaf",
+        "Gnar",
+        "Annie",
+        "Karthus"
+      ],
+      "final_comp": [
+        {
+          "unit": "Olaf",
+          "stars": 1,
+          "items": [],
+          "board_index": 6
+        },
+        {
+          "unit": "Garen",
+          "stars": 2,
+          "items": [
+            "Crownguard",
+            "SteraksGage",
+            "ProtectorsVow"
+          ],
+          "board_index": 2
+        },
+        {
+          "unit": "Mordekaiser",
+          "stars": 1,
+          "items": [
+            "EdgeOfNight",
+            "GuinsoosRageblade",
+            "Bloodthirster"
+          ],
+          "board_index": 14
+        },
+        {
+          "unit": "Nidalee",
+          "stars": 2,
+          "items": [
+            "Morellonomicon",
+            "VoidStaff",
+            "JeweledGauntlet"
+          ],
+          "board_index": 21
+        },
+        {
+          "unit": "Yorick",
+          "stars": 1,
+          "items": [],
+          "board_index": 3
+        },
+        {
+          "unit": "Karthus",
+          "stars": 1,
+          "items": [],
+          "board_index": 24
+        },
+        {
+          "unit": "Viego",
+          "stars": 1,
+          "items": [
+            "ThiefsGloves"
+          ],
+          "board_index": 4
+        },
+        {
+          "unit": "Mel",
+          "stars": 2,
+          "items": [],
+          "board_index": 27
+        }
+      ],
+      "level_up_units": [],
+      "max_cap": [
+        {
+          "unit": "Rakan",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Nidalee"
+          ],
+          "board_index": null
+        },
+        {
+          "unit": "Yone",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [
+            "Nidalee"
+          ],
+          "board_index": null
+        }
+      ],
+      "alt_builds": [],
+      "augments": [
+        "SpeedyDoubleKill",
+        "Pentakill19_GatheringStorm",
+        "ClutteredMind",
+        "BodyguardTraining",
+        "ComebackStory",
+        "BaronsLair",
+        "ChoreographerCrown",
+        "CalculatedLoss"
+      ],
+      "augment_types": [
+        "ECON",
+        "ITEMS",
+        "COMBAT"
+      ],
+      "augments_tip": "Shield tank items = Garen Maintank, Pure tank items = Yorick Tank. Hard prio rageblade +eon +healing as your morde build, best played from highroll to unlock rakan.",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Open with upgraded Pentakill and slam items on for Morde. Gnar  can hold rageblade and viego can hold melee items. Without rageblade opener you will be weak so consider losestreak without it."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Make sure you hold every copy up to 2star for the pentakill units, we need 9 star levels for Morde. "
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Level to 8 and roll for Mordekaiser unlock and 4 cost frontliners. Once stable, go 9 for 5 costs / Choreographers."
+        }
+      ],
+      "updated": "2026-12-20 09:23:24.345Z",
+      "url": "https://tftacademy.com/tierlist/comps/set-19-chordekaiser"
     },
     {
       "id": "7iipva5v0tcmp5a",
@@ -5427,7 +5434,7 @@
       "tier": "C",
       "sub_tier": null,
       "sticker": 0,
-      "display_index": 22,
+      "display_index": 24,
       "rank": null,
       "style": "4-Cost Fast 8",
       "difficulty": "MEDIUM",
@@ -5578,145 +5585,8 @@
           "tip": "Level and roll for 6 Juggernauts + Yuumi. You can push 9 when you hit upgraded item holders. Leftover AD items on Vi."
         }
       ],
-      "updated": "2026-12-18 21:03:23.915Z",
+      "updated": "2026-12-20 09:23:24.433Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-ap-juggs-yuumi"
-    },
-    {
-      "id": "aefiavgsjnys810",
-      "slug": "set-19-sad-sax",
-      "name": "Sad Sax",
-      "tier": "C",
-      "sub_tier": null,
-      "sticker": 0,
-      "display_index": 23,
-      "rank": null,
-      "style": "3-Cost Reroll",
-      "difficulty": "EASY",
-      "main_champion": "Bard",
-      "early_comp": [
-        "Sett",
-        "Yunara",
-        "Elise",
-        "Bard"
-      ],
-      "final_comp": [
-        {
-          "unit": "Jax",
-          "stars": 2,
-          "items": [],
-          "board_index": 18
-        },
-        {
-          "unit": "Galio",
-          "stars": 2,
-          "items": [],
-          "board_index": 16
-        },
-        {
-          "unit": "KSante",
-          "stars": 2,
-          "items": [],
-          "board_index": 15
-        },
-        {
-          "unit": "Swain",
-          "stars": 2,
-          "items": [],
-          "board_index": 17
-        },
-        {
-          "unit": "Amumu",
-          "stars": 3,
-          "items": [
-            "GargoyleStoneplate",
-            "Crownguard",
-            "SpiritVisage"
-          ],
-          "board_index": 3
-        },
-        {
-          "unit": "Bard",
-          "stars": 3,
-          "items": [
-            "JeweledGauntlet",
-            "StrikersFlail",
-            "NashorsTooth"
-          ],
-          "board_index": 21
-        },
-        {
-          "unit": "Mel",
-          "stars": 2,
-          "items": [
-            "Morellonomicon",
-            "VoidStaff"
-          ],
-          "board_index": 23
-        }
-      ],
-      "level_up_units": [
-        {
-          "unit": "Zeri",
-          "level": 8,
-          "stars": 2,
-          "items": [],
-          "predecessors": [],
-          "board_index": null
-        },
-        {
-          "unit": "Rell",
-          "level": 9,
-          "stars": 2,
-          "items": [],
-          "predecessors": [],
-          "board_index": null
-        }
-      ],
-      "max_cap": [
-        {
-          "unit": "Vi",
-          "level": null,
-          "stars": 2,
-          "items": [],
-          "predecessors": [
-            "Amumu"
-          ],
-          "board_index": null
-        }
-      ],
-      "alt_builds": [],
-      "augments": [
-        "LegionOfThrees",
-        "Jazz19_DigOnThis",
-        "JazzCirclet",
-        "SoloPlate",
-        "FighterApprentice",
-        "HeroicGrabBagPlusPlus",
-        "PrismaticTicket",
-        "ChampDeliveryPlus"
-      ],
-      "augment_types": [
-        "ITEMS",
-        "ECON",
-        "COMBAT"
-      ],
-      "augments_tip": "Do NOT equip Bard's horn because he will do no damage with his ability. If very rich with resources, you can also go for other 3 cost 3* tanks. If you have extra flex spots, go for more Swiftstrikers or add in 5 costs.",
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": "Ideally play around a Bard opener that can win streak. Tank any upgraded unit in the front until you find Amumu. "
-        },
-        {
-          "stage": "Stage 3",
-          "tip": "Add Jazz and frontline as you go. Finish Bard items by end of stage. If you are very rich, you can level to 7 early on 3-5 and roll for upgrades."
-        },
-        {
-          "stage": "Stage 4",
-          "tip": "Aim to have Bard 2 and Amumu 2* by 4-1. Then econ up and slow roll for 3*. Once you finish, push levels for 5 costs."
-        }
-      ],
-      "updated": "2026-12-18 21:03:40.187Z",
-      "url": "https://tftacademy.com/tierlist/comps/set-19-sad-sax"
     },
     {
       "id": "vawjyl3erk7iihk",
@@ -5725,7 +5595,7 @@
       "tier": "C",
       "sub_tier": null,
       "sticker": 0,
-      "display_index": 24,
+      "display_index": 25,
       "rank": null,
       "style": "2-Cost Reroll",
       "difficulty": "EASY",
@@ -5872,7 +5742,7 @@
           "tip": "Finish your 3* then level for 6 Bodyguard. If you have Jax 3 fully itemized, look for Vi for 2 EDM. Can also cap the board with Zeri."
         }
       ],
-      "updated": "2026-12-18 21:03:35.671Z",
+      "updated": "2026-12-20 09:23:24.395Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-renata-guards"
     },
     {
@@ -5882,7 +5752,7 @@
       "tier": "C",
       "sub_tier": null,
       "sticker": 0,
-      "display_index": 25,
+      "display_index": 26,
       "rank": null,
       "style": "4-Cost Fast 8",
       "difficulty": "HARD",
@@ -5992,7 +5862,7 @@
           "tip": "Cash out a big True Damage reward (400+) and finish your 3*. Push levels for more frontline / Renegades. Akali caps your board."
         }
       ],
-      "updated": "2026-12-18 21:03:38.905Z",
+      "updated": "2026-12-20 09:23:24.390Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-gu-damage"
     },
     {
@@ -6002,7 +5872,7 @@
       "tier": "C",
       "sub_tier": null,
       "sticker": 0,
-      "display_index": 26,
+      "display_index": 27,
       "rank": null,
       "style": "2-Cost Reroll",
       "difficulty": "MEDIUM",
@@ -6166,7 +6036,7 @@
           "tip": "Finish your 3* then push levels for more 4 Encore. Leftover utility / AD on Lucian. Any 4 Encore will do, but Jhin / Yuumi are best."
         }
       ],
-      "updated": "2026-12-18 21:03:38.589Z",
+      "updated": "2026-12-20 09:23:24.378Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-lucian-ez"
     },
     {
@@ -6176,7 +6046,7 @@
       "tier": "C",
       "sub_tier": null,
       "sticker": 0,
-      "display_index": 27,
+      "display_index": 28,
       "rank": null,
       "style": "4-Cost Fast 8",
       "difficulty": "EASY",
@@ -6323,7 +6193,7 @@
           "tip": "Level to 8 and roll for Ahri 2, Leona 2, and unlock Akali. If you're not chasing a 3* 3 cost, push 9 for 5 costs."
         }
       ],
-      "updated": "2026-12-18 21:03:26.194Z",
+      "updated": "2026-12-20 09:23:24.386Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-firestarter"
     },
     {
@@ -6333,7 +6203,7 @@
       "tier": "C",
       "sub_tier": null,
       "sticker": 0,
-      "display_index": 28,
+      "display_index": 29,
       "rank": null,
       "style": "1-Cost Reroll",
       "difficulty": "EASY",
@@ -6488,7 +6358,7 @@
           "tip": "Finish your 3* then push levels for more Slayers / frontline. You can add in Yone and look for 5 Heartsteel or add in value 5 costs."
         }
       ],
-      "updated": "2026-12-18 21:03:23.912Z",
+      "updated": "2026-12-20 09:23:24.431Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-kaynarina"
     },
     {
@@ -6498,7 +6368,7 @@
       "tier": "C",
       "sub_tier": null,
       "sticker": 0,
-      "display_index": 29,
+      "display_index": 30,
       "rank": null,
       "style": "4-Cost Fast 8",
       "difficulty": "EASY",
@@ -6671,7 +6541,7 @@
           "tip": "Unlock Vayne and Pyke. Roll hard on level 8 to upgrade Vayne and get 7 Rock online. Then go 9 for 5 costs."
         }
       ],
-      "updated": "2026-12-18 21:03:41.465Z",
+      "updated": "2026-12-20 09:23:24.377Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-rock-idol"
     },
     {
@@ -6681,7 +6551,7 @@
       "tier": "C",
       "sub_tier": null,
       "sticker": 0,
-      "display_index": 30,
+      "display_index": 31,
       "rank": null,
       "style": "2-Cost Reroll",
       "difficulty": "EASY",
@@ -6823,7 +6693,7 @@
           "tip": "Finish your 4th 3* and start leveling for more frontline. Level up for 6 Juggernauts, Beach Pop, or more Arcanists as needed."
         }
       ],
-      "updated": "2026-12-18 21:03:37.949Z",
+      "updated": "2026-12-20 09:23:24.326Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-jugg-karthus"
     },
     {
@@ -6977,7 +6847,7 @@
           "tip": "Level and roll for 6 Juggernauts + Kayle and a duo-carry. You can push 9 when you hit upgraded item holders. Leftover AD items on Vi."
         }
       ],
-      "updated": "2026-12-18 21:03:30.912Z",
+      "updated": "2026-12-20 09:23:24.383Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-ap-juggs-kayle"
     },
     {
@@ -7139,7 +7009,7 @@
           "tip": "Finish your 3* then push levels for more frontline. Leftover carry items on Jax. Zeri and Vi cap your board."
         }
       ],
-      "updated": "2026-12-18 21:03:06.198Z",
+      "updated": "2026-12-20 09:23:24.336Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-ashe-reroll"
     },
     {
@@ -7279,7 +7149,7 @@
           "tip": "Aim to have Senna 2 with upgraded tank 2* latest by 4-1. Cash out ASAP, everyone wants to be strong now. You can chase more 3* or level for 5 costs."
         }
       ],
-      "updated": "2026-12-18 21:03:19.266Z",
+      "updated": "2026-12-20 09:23:24.414Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-senna-steel"
     },
     {
@@ -7466,7 +7336,7 @@
           "tip": "Level to 8 and roll down for Graves 2 and a 4-cost Juggernaut tank upgrade. If you don't have Pyke unlocked, play any Renegade instead."
         }
       ],
-      "updated": "2026-12-18 21:03:06.188Z",
+      "updated": "2026-12-20 09:23:24.164Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-graves-juggs"
     },
     {
@@ -7476,7 +7346,7 @@
       "tier": "X",
       "sub_tier": "A",
       "sticker": 9,
-      "display_index": 31,
+      "display_index": 32,
       "rank": null,
       "style": "Fast 9",
       "difficulty": "HARD",
@@ -7620,7 +7490,7 @@
           "tip": "Level to 8 and roll until you have Xayah 2 + Wukong 2 then push 9. If the lobby is very high cap, take Scroll of Prayer to be safe."
         }
       ],
-      "updated": "2026-12-18 21:03:31.230Z",
+      "updated": "2026-12-20 09:23:24.156Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-gu-feng"
     },
     {
@@ -7630,7 +7500,7 @@
       "tier": "X",
       "sub_tier": "A",
       "sticker": 9,
-      "display_index": 32,
+      "display_index": 33,
       "rank": null,
       "style": "3-Cost Reroll",
       "difficulty": "MEDIUM",
@@ -7758,8 +7628,158 @@
           "tip": "Level to 7 and roll until you have Bard, Galio, and Lucian all 2*. Then econ up and slow roll for 3*. Once you finish, push levels for Smeech."
         }
       ],
-      "updated": "2026-12-19 03:31:11.904Z",
+      "updated": "2026-12-20 09:23:24.186Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-dig-on-this-jazz"
+    },
+    {
+      "id": "2yt7qdfmm7o04k7",
+      "slug": "set-19-max-cap-aphelios",
+      "name": "Max Cap Aphelios",
+      "tier": "X",
+      "sub_tier": "B",
+      "sticker": 10,
+      "display_index": 34,
+      "rank": null,
+      "style": "4-Cost Fast 8",
+      "difficulty": "HARD",
+      "main_champion": "Aphelios",
+      "early_comp": [
+        "Elise",
+        "Sett",
+        "Kayn",
+        "Ezreal"
+      ],
+      "final_comp": [
+        {
+          "unit": "KSante",
+          "stars": 1,
+          "items": [],
+          "board_index": 4
+        },
+        {
+          "unit": "DrMundo",
+          "stars": 2,
+          "items": [
+            "ThiefsGloves"
+          ],
+          "board_index": 3
+        },
+        {
+          "unit": "Aphelios",
+          "stars": 1,
+          "items": [
+            "GuinsoosRageblade",
+            "InfinityEdge",
+            "StrikersFlail"
+          ],
+          "board_index": 27
+        },
+        {
+          "unit": "TwistedFate",
+          "stars": 2,
+          "items": [
+            "LastWhisper"
+          ],
+          "board_index": 26
+        },
+        {
+          "unit": "Rell",
+          "stars": 2,
+          "items": [],
+          "board_index": 2
+        },
+        {
+          "unit": "Leona",
+          "stars": 1,
+          "items": [],
+          "board_index": 1
+        },
+        {
+          "unit": "Garen",
+          "stars": 2,
+          "items": [
+            "ProtectorsVow",
+            "Crownguard",
+            "SpiritVisage"
+          ],
+          "board_index": 5
+        },
+        {
+          "unit": "Nidalee",
+          "stars": 2,
+          "items": [
+            "JeweledGauntlet",
+            "HandOfJustice",
+            "NashorsTooth"
+          ],
+          "board_index": 25
+        },
+        {
+          "unit": "Alune",
+          "stars": 1,
+          "items": [],
+          "board_index": 21
+        }
+      ],
+      "level_up_units": [],
+      "max_cap": [
+        {
+          "unit": "Rakan",
+          "level": null,
+          "stars": 2,
+          "items": [],
+          "predecessors": [],
+          "board_index": null
+        }
+      ],
+      "alt_builds": [
+        {
+          "unit": "Leona",
+          "stars": 2,
+          "items": [
+            "Frontman19_Emblem"
+          ]
+        },
+        {
+          "unit": "Aphelios",
+          "stars": 2,
+          "items": [
+            "Artifact_GoldCollector"
+          ]
+        }
+      ],
+      "augments": [
+        "AdvancedLoanPlus",
+        "AdvancedLoan",
+        "Slammin",
+        "CheatCodeGold",
+        "CheatCodePrismatic",
+        "CheatCode",
+        "LevelUp",
+        "PyramidScheme"
+      ],
+      "augment_types": [
+        "ITEMS",
+        "EMBLEM",
+        "ECON"
+      ],
+      "augments_tip": "Max Cap version of Aphelios, Ideally played from a 7 heartsteel or Ahri transition. ",
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Play around a win streak Hearsteel opener with Kayn / Ezreal holding items. Slam all items -- this comp can pretty much use everything."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Flex in other frontline traits such as Frontman and Bodyguards while pushing levels. If ahead, you can unlock Alune early on 7."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Roll for Yone or Alune 2 on 8 to unlock Aphelios, you need to hit him very early to play this version.\nGo 9 on Aphelios 1 and roll for other 5 costs."
+        }
+      ],
+      "updated": "2026-12-20 09:23:24.172Z",
+      "url": "https://tftacademy.com/tierlist/comps/set-19-max-cap-aphelios"
     },
     {
       "id": "gfzrb3emfm4ow5h",
@@ -7768,7 +7788,7 @@
       "tier": "X",
       "sub_tier": "B",
       "sticker": 10,
-      "display_index": 34,
+      "display_index": 35,
       "rank": null,
       "style": "3-Cost Reroll",
       "difficulty": "EASY",
@@ -7920,7 +7940,7 @@
           "tip": "Aim to have Kai'Sa 2 and Evelynn 2 with upgraded frontline tank 2* by 4-1. Then econ up and slow roll for 3*. Once you finish, push levels for 15 K/DA + Akali."
         }
       ],
-      "updated": "2026-12-19 03:32:03.438Z",
+      "updated": "2026-12-20 09:23:24.430Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-kda-eve-kaisa"
     },
     {
@@ -7930,7 +7950,7 @@
       "tier": "X",
       "sub_tier": "B",
       "sticker": 10,
-      "display_index": 35,
+      "display_index": 36,
       "rank": null,
       "style": "1-Cost Reroll",
       "difficulty": "EASY",
@@ -8065,7 +8085,7 @@
           "tip": "Rush 6 Bodyguards as your default level 8 board. Akali ideally caps your board. If you get to 9, look for Vi / EDM."
         }
       ],
-      "updated": "2026-12-18 21:03:21.546Z",
+      "updated": "2026-12-20 09:23:24.211Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-hes-electric-kennen"
     },
     {
@@ -8075,7 +8095,7 @@
       "tier": "X",
       "sub_tier": "B",
       "sticker": 10,
-      "display_index": 36,
+      "display_index": 37,
       "rank": null,
       "style": "2-Cost Reroll",
       "difficulty": "EASY",
@@ -8198,7 +8218,7 @@
           "tip": "Finish your 3* then push levels for more Jazz value. Make sure to unlock Zac on 7 with Beach Pop + Juggernauts. Cap with Vi / 5 costs."
         }
       ],
-      "updated": "2026-12-18 21:03:35.512Z",
+      "updated": "2026-12-20 09:23:24.413Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-lifeguard-on-duty-renekton"
     },
     {
@@ -8208,7 +8228,7 @@
       "tier": "X",
       "sub_tier": "C",
       "sticker": 11,
-      "display_index": 37,
+      "display_index": 38,
       "rank": null,
       "style": "1-Cost Reroll",
       "difficulty": "EASY",
@@ -8329,7 +8349,7 @@
           "tip": "Finish your 4th 3* and start leveling for more frontline. Rush for 15 K/DA and frontline units. Akali 2 with items cap your board."
         }
       ],
-      "updated": "2026-12-18 21:03:31.230Z",
+      "updated": "2026-12-20 09:23:24.415Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-dancin-n-prancin-lillia"
     },
     {
@@ -8339,7 +8359,7 @@
       "tier": "X",
       "sub_tier": "C",
       "sticker": 11,
-      "display_index": 38,
+      "display_index": 39,
       "rank": null,
       "style": "1-Cost Reroll",
       "difficulty": "EASY",
@@ -8447,7 +8467,7 @@
           "tip": "Finish your 3* then push levels for 6 Juggernauts. Cap with Graves 2 + Renegade with items."
         }
       ],
-      "updated": "2026-12-18 21:03:35.672Z",
+      "updated": "2026-12-20 09:23:24.404Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-axe-crescendo-olaf"
     },
     {
@@ -8457,7 +8477,7 @@
       "tier": "X",
       "sub_tier": "C",
       "sticker": 11,
-      "display_index": 39,
+      "display_index": 40,
       "rank": null,
       "style": "1-Cost Reroll",
       "difficulty": "EASY",
@@ -8582,7 +8602,7 @@
           "tip": "Rush 7 Heartsteel + Manager as your default level 8 board. Extra items go on Aphelios. Give leftover AP on Alune."
         }
       ],
-      "updated": "2026-12-18 21:03:28.476Z",
+      "updated": "2026-12-20 09:23:24.434Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-punch-line-sett"
     },
     {
@@ -8592,7 +8612,7 @@
       "tier": "X",
       "sub_tier": "C",
       "sticker": 11,
-      "display_index": 40,
+      "display_index": 41,
       "rank": null,
       "style": "1-Cost Reroll",
       "difficulty": "EASY",
@@ -8713,7 +8733,7 @@
           "tip": "Rush 7 Ionic Spark + Swain as your default level 8 board. Transfer items to Gwen when you unlock her. Give leftover AD on Jinx, AP on Aurora."
         }
       ],
-      "updated": "2026-12-18 21:03:23.914Z",
+      "updated": "2026-12-20 09:23:24.386Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-bite-marks-elise"
     },
     {
@@ -8723,7 +8743,7 @@
       "tier": "X",
       "sub_tier": "C",
       "sticker": 11,
-      "display_index": 41,
+      "display_index": 42,
       "rank": null,
       "style": "2-Cost Reroll",
       "difficulty": "EASY",
@@ -8853,7 +8873,7 @@
           "tip": "Finish your 3* then push levels for 7 Ionic Spark to start scaling stats. If you can't get Tibbers 3, prioritize Shyvana tank instead."
         }
       ],
-      "updated": "2026-12-18 21:03:38.909Z",
+      "updated": "2026-12-20 09:23:24.264Z",
       "url": "https://tftacademy.com/tierlist/comps/set-19-tibbers-i-cant-see-the-stage-annie"
     }
   ]

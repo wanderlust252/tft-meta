@@ -2,7 +2,7 @@
   "set": 19,
   "channel": "Live",
   "source_build": "multi_source_live (tftflow_client_bin + metatft_en_vi + ddragon_vi)",
-  "synced_at": "2026-12-19T04:00:00.762845+00:00",
+  "synced_at": "2026-12-21T03:25:43.814530+00:00",
   "source_landing": "https://data.metatft.com/lookups/TFTSet19_latest_en_us.json",
   "sources": {
     "en_us": {
