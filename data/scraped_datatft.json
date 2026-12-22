@@ -1,10 +1,84 @@
 {
   "source": "datatft",
   "source_url": "https://www.datatft.com/tip",
-  "scraped_at": "2026-12-17T00:06:17.266944+00:00",
+  "scraped_at": "2026-12-22T09:52:45.429988+00:00",
   "set": "TFTSet19",
-  "total_tips": 45,
+  "total_tips": 47,
   "tips": [
+    {
+      "id": 2528,
+      "types": [
+        "unit"
+      ],
+      "labels": [
+        {
+          "type": "hero",
+          "key": "DA_Smeech19",
+          "name": "Smeech"
+        },
+        {
+          "type": "trait",
+          "key": "DA_RnB19",
+          "name": "RnB"
+        }
+      ],
+      "description": "Fix: Fixed an issue where R&B couldn't be counted as an active trait for Smeech's unlock quest\nOriginal bug: When running 9 traits for the Smeech unlock quest, using R&B didn't register and couldn't unlock it",
+      "author": "cyh",
+      "update_time": "2026-12-21T08:38:57",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2526,
+      "types": [
+        "unit",
+        "item"
+      ],
+      "labels": [
+        {
+          "type": "hero",
+          "key": "DA_Alistar19",
+          "name": "Alistar"
+        },
+        {
+          "type": "equip",
+          "key": "DA_Component_ChainVest",
+          "name": "Component_ChainVest"
+        }
+      ],
+      "description": "The unlock mechanic text says \"From level 7. A caster or Trickshot unit holding at least 1 Chain Vest\", but in practice you can unlock it using a completed item made from Chain Vest. So if you made a completed item from Chain Vest early on and want to unlock Alistar, you don't need an extra Chain Vest to unlock it.",
+      "author": "羽凡",
+      "update_time": "2026-12-21T08:32:08",
+      "likes": 0,
+      "vip": false,
+      "comment": ""
+    },
+    {
+      "id": 2470,
+      "types": [
+        "item",
+        "augment"
+      ],
+      "labels": [
+        {
+          "type": "hex",
+          "key": "DA_PromisedProtection",
+          "name": "PromisedProtection"
+        },
+        {
+          "type": "equip",
+          "key": "DA_ProtectorsVow",
+          "name": "ProtectorsVow"
+        }
+      ],
+      "description": "Fix: The TFT Mobile patch fixed an issue where the augment \"Promised Protection\" didn't stack its bonus effect from multiple items.\n\nOriginal PC vs. Mobile difference:\nOn PC, Protector's Vow's unique effect is applied to the item, so it triggers once per item equipped.\nOn TFT Mobile, Protector's Vow's unique effect is applied to the unit, so equipping multiple copies only triggers the health and mana bonus once.\n\nPromised Protection: 【Protector's Vow】 grants its holder 15% bonus mana from all sources and 175 max Health",
+      "author": "云顶CPU",
+      "update_time": "2026-12-17T20:57:34",
+      "likes": 18,
+      "vip": false,
+      "comment": ""
+    },
     {
       "id": 2519,
       "types": [
@@ -58,7 +132,7 @@
       "description": "Fix: 【Thresh】's passive now correctly applies 【Intoxicated】 to enemies\nOld bug: Thresh's passive did not affect the farthest enemy\n\nThresh passive: Every 6 seconds, the farthest enemy not yet Intoxicated becomes Intoxicated for 12 seconds",
       "author": "云顶CPU",
       "update_time": "2026-12-14T17:41:09",
-      "likes": 2,
+      "likes": 3,
       "vip": false,
       "comment": ""
     },
@@ -163,7 +237,7 @@
       "description": "Bonus Gifts can combo with Weight The Worth\nFill your bench with units, and the units Weight The Worth gives become orbs. Each round triggers a ton of Bonus Gifts",
       "author": "Joyboy",
       "update_time": "2026-12-14T11:27:44",
-      "likes": 3,
+      "likes": 7,
       "vip": false,
       "comment": ""
     },
@@ -194,7 +268,7 @@
       "description": "NO SCOUT NO PIVOT, cannot remove Bard's Horn of the Traveler by swapping units in and out\n\nNO SCOUT NO PIVOT: After being fielded in a player combat round, units can no longer be returned to the bench or sold. After player combat rounds, your units gain 1% Health, 1% Attack Damage, and 1% Ability Power\nBard's Horn of the Traveler: Move Bard to the bench to remove this item!",
       "author": "熹徽微微",
       "update_time": "2026-12-14T09:01:21",
-      "likes": 5,
+      "likes": 10,
       "vip": false,
       "comment": ""
     },
@@ -288,7 +362,7 @@
       "description": "The shield from Sterak's Gage is a large decaying shield, which normally gets wasted.\nGaren's trait Synthwave grants a 6-second shield at 35% health equal to 50% of the healing and shielding effects gained during this combat.\nGaren's trait can preserve the full Sterak's Gage shield, giving double value and synergy payoff, which supports a double Sterak's Gage build.\nhttps://www.datatft.com/explorer?share=AEAAAAAA0FViL2E4|BbE3CVi|F000",
       "author": "爱吃蓝莓",
       "update_time": "2026-12-08T12:54:11",
-      "likes": 18,
+      "likes": 20,
       "vip": false,
       "comment": ""
     },
@@ -393,7 +467,7 @@
       "description": "Cloud vs. Sha differences:\nTFT Seraphine grants an Artifact Anvil and 5 gold on the fourth 3-star champion\nWild Rift Seraphine grants a Thief's Gloves on the fourth 3-star champion\n\nSeraphine's trait, Indie Musician: When you upgrade 1 champion to 3-star, she becomes \"Rising Star\", upgrading her ability and bringing you exclusive subscriber rewards.\nAfter upgrading 4 champions to 3-star, she becomes \"Superstar\"!",
       "author": "云顶精神力",
       "update_time": "2026-12-04T14:54:20",
-      "likes": 2,
+      "likes": 1,
       "vip": false,
       "comment": ""
     },
@@ -481,59 +555,18 @@
       "description": "The white orbs dropped by Ensemble can also trigger Unexpected Power by chance, so when playing an Ensemble comp you can prioritize picking Bonus Gift as extra economy",
       "author": "",
       "update_time": "2026-12-03T12:12:47",
-      "likes": 2,
+      "likes": 1,
       "vip": false,
       "comment": ""
     },
     {
-      "id": 2471,
+      "id": 2472,
       "types": [
-        "item",
-        "augment"
+        "other"
       ],
-      "labels": [
-        {
-          "type": "hex",
-          "key": "DA_CookingPot",
-          "name": "CookingPot"
-        },
-        {
-          "type": "equip",
-          "key": "DA_Component_Spatula",
-          "name": "Component_Spatula"
-        },
-        {
-          "type": "equip",
-          "key": "DA_Component_FryingPan",
-          "name": "Component_FryingPan"
-        }
-      ],
-      "description": "TFT vs. Golden Spatula differences:\nTFT's Cooking Pot grants health at the start of each planning phase, not at the start of each combat phase—meaning you don't get the health on the round you acquire the augment.\nGolden Spatula's Cooking Pot grants health at the start of each combat phase, not at the start of each planning phase, so Golden Spatula's Cooking Pot stacks one round ahead of TFT's every round.\n\nCooking Pot: At the start of each round, all allies holding a 【Frying Pan】 or 【Spatula】 item grant 70 permanent Health to the nearest unit",
-      "author": "封侯",
-      "update_time": "2026-12-02T17:26:06",
-      "likes": 0,
-      "vip": false,
-      "comment": ""
-    },
-    {
-      "id": 2474,
-      "types": [
-        "augment"
-      ],
-      "labels": [
-        {
-          "type": "hex",
-          "key": "DA_CapitalGainsII",
-          "name": "CapitalGainsII"
-        },
-        {
-          "type": "hex",
-          "key": "DA_CapitalGainsI",
-          "name": "CapitalGainsI"
-        }
-      ],
-      "description": "云铲差异：\n云顶3-2的利息无法增加资本利得收益\n铲铲3-2的利息一并计算入资本利得收益\n\n资本利得：储存相当于你获得利息的金币。在3-3回合，获得相当于你一定百分比已储存金币的金币",
-      "author": "清蒸鱼汤、云顶精神力",
+      "labels": [],
+      "description": "In patch 18.5, the Little Legends' health list on the right side now shows a level number in the bottom-right corner of each avatar, making it easier to get info on your opponents",
+      "author": "小波",
       "update_time": "2026-12-02T17:26:06",
       "likes": 0,
       "vip": false,
@@ -609,7 +642,7 @@
       "description": "Cloud vs Mobile differences:\nOn TFT PC, Statikk Shiv deals 6 hits of 15 + 35% bonus AP; on TFT Mobile, Statikk Shiv deals 6 hits of 15 + 35% total AP, which is equivalent to 6 hits of 50 + 35% bonus AP. The bonus portion is the same, but the base portion is more than tripled.\nSo on TFT PC, Statikk Shiv needs both attack speed and AP scaling; on TFT Mobile, Statikk Shiv only needs attack speed scaling to deal massive damage. It's the strongest item on Mobile — you can grab it without thinking.\n\nBonus AP scaling: the number shown on the tooltip's AP portion.\nTotal AP scaling: bonus AP scaling + base 100%.\nTFT PC Statikk Shiv: Every 3rd attack deals 15 + 35% of the holder's AP as bonus magic damage to 6 enemies.\nTFT Mobile Statikk Shiv: Every 3rd attack deals 15 + 35% of the holder's AP as bonus magic damage to 6 enemies (BUG description).",
       "author": "云顶CPU",
       "update_time": "2026-12-02T17:26:06",
-      "likes": 2,
+      "likes": 3,
       "vip": false,
       "comment": ""
     },
@@ -787,13 +820,24 @@
       "comment": ""
     },
     {
-      "id": 2472,
+      "id": 2474,
       "types": [
-        "other"
+        "augment"
       ],
-      "labels": [],
-      "description": "In patch 18.5, the Little Legends' health list on the right side now shows a level number in the bottom-right corner of each avatar, making it easier to get info on your opponents",
-      "author": "小波",
+      "labels": [
+        {
+          "type": "hex",
+          "key": "DA_CapitalGainsII",
+          "name": "CapitalGainsII"
+        },
+        {
+          "type": "hex",
+          "key": "DA_CapitalGainsI",
+          "name": "CapitalGainsI"
+        }
+      ],
+      "description": "云铲差异：\n云顶3-2的利息无法增加资本利得收益\n铲铲3-2的利息一并计算入资本利得收益\n\n资本利得：储存相当于你获得利息的金币。在3-3回合，获得相当于你一定百分比已储存金币的金币",
+      "author": "清蒸鱼汤、云顶精神力",
       "update_time": "2026-12-02T17:26:06",
       "likes": 0,
       "vip": false,
@@ -967,12 +1011,12 @@
       "description": "Bonus Gift and Pilfer can synergize; units pilfered by Pilfer appear as orbs, and picking up an orb with Bonus Gift grants an extra orb\n\nBonus Gift: Whenever you open a loot orb, you have a chance to gain 1 gray loot orb\nPilfer: Each round, gain a 1-star copy of the first unit you killed in the previous combat",
       "author": "小国",
       "update_time": "2026-12-02T17:26:06",
-      "likes": 6,
+      "likes": 7,
       "vip": false,
       "comment": ""
     },
     {
-      "id": 2470,
+      "id": 2471,
       "types": [
         "item",
         "augment"
@@ -980,19 +1024,24 @@
       "labels": [
         {
           "type": "hex",
-          "key": "DA_PromisedProtection",
-          "name": "PromisedProtection"
+          "key": "DA_CookingPot",
+          "name": "CookingPot"
         },
         {
           "type": "equip",
-          "key": "DA_ProtectorsVow",
-          "name": "ProtectorsVow"
+          "key": "DA_Component_Spatula",
+          "name": "Component_Spatula"
+        },
+        {
+          "type": "equip",
+          "key": "DA_Component_FryingPan",
+          "name": "Component_FryingPan"
         }
       ],
-      "description": "Cloud vs. TFT differences:\nIn TFT, Protector's Vow's unique effect applies to items—each equipped item triggers it once.\nIn Wild Rift, Protector's Vow's unique effect applies to the unit—carrying multiple items still only triggers the health bonus and mana regen bonus once.\n\nPromised Protection: [Protector's Vow] grants its holder 20% bonus mana from all sources and 175 max health.",
-      "author": "云顶CPU",
+      "description": "TFT vs. Golden Spatula differences:\nTFT's Cooking Pot grants health at the start of each planning phase, not at the start of each combat phase—meaning you don't get the health on the round you acquire the augment.\nGolden Spatula's Cooking Pot grants health at the start of each combat phase, not at the start of each planning phase, so Golden Spatula's Cooking Pot stacks one round ahead of TFT's every round.\n\nCooking Pot: At the start of each round, all allies holding a 【Frying Pan】 or 【Spatula】 item grant 70 permanent Health to the nearest unit",
+      "author": "封侯",
       "update_time": "2026-12-02T17:26:06",
-      "likes": 11,
+      "likes": 0,
       "vip": false,
       "comment": ""
     },

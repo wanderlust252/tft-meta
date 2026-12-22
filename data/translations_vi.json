@@ -341,6 +341,10 @@
     "24d774d651589496": "Sona chuyển hóa toàn bộ AD và Tốc Đánh thành AP. Nên chơi ở các Kỳ Ngộ nhiều tài nguyên như Tiệc Cua hoặc Tiệc Kim Cương. Tìm Sona K/DA để được giảm Mana. Các ô Manager xếp linh hoạt. Tận dụng Heartsteel và R&B để mở khóa Smeech dễ dàng ở Cấp 10.",
     "c8d433a2bcedd05a": "Aphelios Trần Cao Tối Đa",
     "ddd9311cb191396c": "Phiên bản trần cao tối đa của Aphelios, lý tưởng nhất là xoay từ 7 Heartsteel hoặc chuyển bài từ khung Ahri.",
-    "433d3ad73f50af3a": "Roll tìm Yone hoặc Alune 2★ ở Cấp 8 để mở khóa Aphelios — cần ra sớm mới chơi được phiên bản này.\nĐẩy lên Cấp 9 ngay với Aphelios 1★ và roll tìm các tướng 5 vàng khác."
+    "433d3ad73f50af3a": "Roll tìm Yone hoặc Alune 2★ ở Cấp 8 để mở khóa Aphelios — cần ra sớm mới chơi được phiên bản này.\nĐẩy lên Cấp 9 ngay với Aphelios 1★ và roll tìm các tướng 5 vàng khác.",
+    "ddacc29849cda6ad": "Áp dụng khi không có Xayah sớm nên khó kích 4 Cổ Phong. Nếu ra nhiều Kiếm B.F và mở khóa được Thresh, xoay sang Illbeats Yuumi hoặc 4 Hitmaker Miss Fortune. Nếu ra nhiều Cung Gỗ / Ấn, có thể đánh Jinx + Miss Fortune kích 4 Hitmaker.",
+    "eb2c1659fd144479": "Sửa lỗi: Khắc phục lỗi R&B không được tính là tộc/hệ kích hoạt cho nhiệm vụ mở khóa Smeech.\nLỗi gốc: Khi kích 9 tộc/hệ để làm nhiệm vụ mở khóa Smeech, dùng R&B không được ghi nhận nên không mở khóa được.",
+    "2dec8ca96df1839f": "Mô tả cơ chế mở khóa ghi \"Từ cấp 7. Một tướng Thuật Sư hoặc Xạ Thuật Sư cầm ít nhất 1 Giáp Lưới\", nhưng thực tế bạn có thể mở khóa bằng trang bị hoàn chỉnh ghép từ Giáp Lưới. Vì vậy nếu đầu trận đã ghép đồ lớn từ Giáp Lưới và muốn mở khóa Alistar, bạn không cần giữ thêm 1 Giáp Lưới lẻ nữa.",
+    "af351b59194601bd": "Sửa lỗi: Bản vá Golden Spatula (Mobile TQ) đã sửa lỗi lõi \"Thệ Ước Bảo Hộ\" không cộng dồn hiệu ứng thưởng khi mang nhiều trang bị.\n\nKhác biệt gốc giữa ĐTCL PC và Golden Spatula:\nTrên ĐTCL PC, hiệu ứng riêng của Lời Thề Hộ Vệ gắn trên trang bị nên mang nhiều món sẽ kích hoạt tương ứng từng món.\nTrên Golden Spatula, hiệu ứng gắn trên tướng nên mang nhiều Lời Thề Hộ Vệ chỉ kích hoạt thưởng Máu và Năng Lượng 1 lần.\n\nThệ Ước Bảo Hộ: 【Lời Thề Hộ Vệ】 cho chủ sở hữu thêm 15% Năng Lượng từ mọi nguồn và 175 Máu tối đa."
   }
 }

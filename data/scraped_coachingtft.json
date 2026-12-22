@@ -1,7 +1,7 @@
 {
   "source": "coachingtft",
   "source_url": "https://coachingtft.vn",
-  "scraped_at": "2026-12-21T03:25:40.649238+00:00",
+  "scraped_at": "2026-12-22T09:52:44.973905+00:00",
   "set": "TFTSet19",
   "total_comps": 90,
   "comps": [
@@ -18,18 +18,20 @@
       "champions": [
         "Qiyana",
         "Gragas",
-        "KSante",
-        "Kennen",
+        "Ekko",
+        "Lillia",
         "Evelynn",
         "Graves",
         "Aurora",
-        "Ekko"
+        "Kennen"
       ],
       "traits": [
         "Anima 1",
         "Brawler 1",
+        "Defender 1",
         "Executioner 1",
         "Factory New 1",
+        "Fae 1",
         "Inferno 1",
         "Psionic 1",
         "Voyager 1"
@@ -841,18 +843,10 @@
         {
           "champion": "Wukong",
           "role": "Tướng cầm Tạo Tác",
-          "items": [
-            "Giáp Đại Hãn|Thú Tượng Thạch Giáp|Giáp Tâm Linh"
-          ],
-          "alt_items": []
-        },
-        {
-          "champion": "LeeSin",
-          "role": "Tướng cầm Tạo Tác",
-          "items": [
-            "Vũ Khúc Tử Thần|Móng Vuốt Sterak|Quyền Năng Khổng Lồ"
-          ],
-          "alt_items": []
+          "items": [],
+          "alt_items": [
+            "Giáp Đại Hãn|Thú Tượng Thạch Giáp|Giáp Máu Warmog"
+          ]
         }
       ],
       "augments": [
@@ -962,7 +956,8 @@
           "items": [
             "Ấn Illbeats|Cuồng Đao Guinsoo|Thịnh Nộ Thủy Quái",
             "Rìu Đại Mãng Xà|Cuồng Đao Guinsoo|Thịnh Nộ Thủy Quái",
-            "Kiếm Của Tay Bạc|Cuồng Đao Guinsoo|Thịnh Nộ Thủy Quái"
+            "Kiếm Của Tay Bạc|Cuồng Đao Guinsoo|Thịnh Nộ Thủy Quái",
+            "Rìu Hỏa Ngục|Cuồng Đao Guinsoo|Thịnh Nộ Thủy Quái"
           ],
           "alt_items": []
         },

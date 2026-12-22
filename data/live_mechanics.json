@@ -1,6 +1,6 @@
 {
   "set": "TFTSet19",
-  "synced_at": "2026-12-21T03:25:53.137961+00:00",
+  "synced_at": "2026-12-22T09:52:57.271185+00:00",
   "sources": {
     "tftflow_home": "https://tftflow.com",
     "tftflow_bundles": {
@@ -8,7 +8,7 @@
       "set19-special-slot-data-js-js": "https://tftflow.com/wp-content/cache/autoptimize/js/autoptimize_single_f474ade3fa2fee0ce17ccca5c6164d6b.js",
       "set19-augment-group-data-js-js": "https://tftflow.com/wp-content/cache/autoptimize/js/autoptimize_single_1b4a02d1dfd85360a19ac6f5fadec01d.js",
       "set19-opener-formula-data-js-js": "https://tftflow.com/wp-content/cache/autoptimize/js/autoptimize_single_30e871570f2ada6b9bc9a9b606b19f28.js",
-      "set19-champion-build-data-js-js": "https://tftflow.com/wp-content/cache/autoptimize/js/autoptimize_single_dd9aa906da09ba0ccf0ae692dc33dad0.js"
+      "set19-champion-build-data-js-js": "https://tftflow.com/wp-content/cache/autoptimize/js/autoptimize_single_b9cb806233aa40d6f357556e4d001e33.js"
     },
     "tftacademy_augments": "https://tftacademy.com/api/tierlist/augments?set=19",
     "tftacademy_items": "https://tftacademy.com/api/tierlist/items?set=19",
