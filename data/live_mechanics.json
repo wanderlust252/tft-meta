@@ -1,6 +1,6 @@
 {
   "set": "TFTSet19",
-  "synced_at": "2026-12-22T09:52:57.271185+00:00",
+  "synced_at": "2026-12-23T01:49:05.032530+00:00",
   "sources": {
     "tftflow_home": "https://tftflow.com",
     "tftflow_bundles": {
@@ -8,7 +8,7 @@
       "set19-special-slot-data-js-js": "https://tftflow.com/wp-content/cache/autoptimize/js/autoptimize_single_f474ade3fa2fee0ce17ccca5c6164d6b.js",
       "set19-augment-group-data-js-js": "https://tftflow.com/wp-content/cache/autoptimize/js/autoptimize_single_1b4a02d1dfd85360a19ac6f5fadec01d.js",
       "set19-opener-formula-data-js-js": "https://tftflow.com/wp-content/cache/autoptimize/js/autoptimize_single_30e871570f2ada6b9bc9a9b606b19f28.js",
-      "set19-champion-build-data-js-js": "https://tftflow.com/wp-content/cache/autoptimize/js/autoptimize_single_b9cb806233aa40d6f357556e4d001e33.js"
+      "set19-champion-build-data-js-js": "https://tftflow.com/wp-content/cache/autoptimize/js/autoptimize_single_d007d4b0e3cdda282a373f4d8ba7fb3d.js"
     },
     "tftacademy_augments": "https://tftacademy.com/api/tierlist/augments?set=19",
     "tftacademy_items": "https://tftacademy.com/api/tierlist/items?set=19",
@@ -16318,336 +16318,9 @@
   ],
   "tierlists": {
     "tftacademy": {
-      "augments_updated_at": "2026-12-20 15:10:38.541Z",
-      "items_updated_at": "2026-12-20 15:10:04.739Z",
+      "augments_updated_at": "2026-12-22 17:43:21.252Z",
+      "items_updated_at": "2026-12-22 17:40:12.554Z",
       "augment_tierlists": {
-        "Prismatic": {
-          "4-2": {
-            "A": [
-              "DA_19_ChoreographerCirclet",
-              "DA_CallToChaos",
-              "DA_MadScience",
-              "DA_19_IllBeatsCirclet",
-              "DA_MoneyMonsoon",
-              "DA_Royalties",
-              "DA_RadiantRascal",
-              "DA_InvestedPlusPlus",
-              "DA_SwordOverflow",
-              "DA_BeltOverflow",
-              "DA_WandOverflow",
-              "DA_SoulAwakening",
-              "DA_TonsOfStatsII",
-              "DA_GoldenGamblePlusPlus",
-              "DA_GiantAndMighty",
-              "DA_BaronsLair",
-              "DA_StrangeDuetIII",
-              "DA_NestingAnvilsPlus",
-              "DA_SweetTreats"
-            ],
-            "B": [
-              "DA_19_KDACirclet",
-              "DA_UrfsGrabBag",
-              "DA_Augment19_Manager_ManagementTrackPlus",
-              "DA_BandOfThievesIIPlusPlus",
-              "DA_19_ManagerCirclet",
-              "DA_19_OceanSongCirclet",
-              "DA_19_RenegadeCirclet",
-              "DA_VerticalityIII",
-              "DA_19_HeartsteelCirclet",
-              "DA_LuckyGlovesPlus",
-              "DA_19_HitmakerCirclet",
-              "DA_DuplicatorDeal",
-              "DA_19_IonicSparkCirclet",
-              "DA_19_JazzCirclet",
-              "DA_19_PentakillCirclet",
-              "DA_19_SwiftstrikerCirclet",
-              "DA_19_VirtuososCirclet",
-              "DA_CelestialBlessingIII"
-            ],
-            "C": [
-              "DA_19_MosherCirclet",
-              "DA_19_ArcanistCirclet",
-              "DA_19_DemonVisionCirclet",
-              "DA_19_TrueDamageCirclet",
-              "DA_GoldenEgg",
-              "DA_19_HeartsteelPrismaticTourPlus",
-              "DA_19_IonicSparkPrismaticTourPlus",
-              "DA_19_TrueDamagePrismaticTour",
-              "DA_19_PentakillPrismaticTourPlus"
-            ],
-            "S": [
-              "DA_CommerceCore",
-              "DA_19_PyramidScheme",
-              "DA_OneBuffTwoBuff",
-              "DA_JeweledLotus_II",
-              "DA_RadiantRelic",
-              "DA_HoldTheLine",
-              "DA_ThreeStepsAhead"
-            ]
-          },
-          "3-2": {
-            "A": [
-              "DA_PrismaticDestinyPlus",
-              "DA_PandorasItemsIII",
-              "DA_19_ChoreographerCirclet",
-              "DA_MadScience",
-              "DA_Min_Max",
-              "DA_WandOverflow",
-              "DA_SwordOverflow",
-              "DA_BeltOverflow",
-              "DA_PrismaticTicket",
-              "DA_BandOfThievesIIPlus",
-              "DA_HoldTheLine",
-              "DA_RadiantRascal",
-              "DA_GiantAndMighty",
-              "DA_BaronsLair",
-              "DA_NestingAnvils",
-              "DA_GoldenGamblePlus",
-              "DA_TonsOfStatsII",
-              "DA_StrangeDuetIII",
-              "DA_SweetTreats"
-            ],
-            "B": [
-              "DA_InvestedPlus",
-              "DA_UrfsGrabBag",
-              "DA_19_KDACirclet",
-              "DA_19_IllBeatsCirclet",
-              "DA_PandorasBox",
-              "DA_Heavenscale19_TheImmortalJourney",
-              "DA_VerticalityIII",
-              "DA_SoulAwakening",
-              "DA_LuxurySubscription",
-              "DA_LuckyGlovesPlus",
-              "DA_CelestialBlessingIII",
-              "DA_19_ManagerCirclet",
-              "DA_19_PentakillCirclet",
-              "DA_19_RenegadeCirclet",
-              "DA_19_OceanSongCirclet",
-              "DA_19_JazzCirclet",
-              "DA_19_IonicSparkCirclet",
-              "DA_19_DemonVisionCirclet",
-              "DA_19_HeartsteelCirclet",
-              "DA_19_VirtuososCirclet",
-              "DA_19_HitmakerCirclet",
-              "DA_19_SwiftstrikerCirclet",
-              "DA_Augment19_Manager_ManagementTrack"
-            ],
-            "C": [
-              "DA_CursedCrown",
-              "DA_19_TrueDamageCirclet",
-              "DA_19_ArcanistCirclet",
-              "DA_19_KDAPrismaticTourPlus",
-              "DA_19_PentakillPrismaticTourPlus",
-              "DA_19_HeartsteelPrismaticTourPlus",
-              "DA_19_IonicSparkPrismaticTourPlus",
-              "DA_19_MosherCirclet"
-            ],
-            "S": [
-              "DA_TheTraitTreePlus",
-              "DA_RadiantRelic",
-              "DA_OneBuffTwoBuff",
-              "DA_JeweledLotus_II"
-            ]
-          },
-          "2-1": {
-            "A": [
-              "DA_WorththeWaitII",
-              "DA_WeStickTogether",
-              "DA_StarOfTheShow",
-              "DA_19_HitmakerCrown",
-              "DA_ForgedInStrength",
-              "DA_LivingForge",
-              "DA_ExpectedUnexpectedness",
-              "DA_UpwardMobility",
-              "DA_19_OceanSongCrown",
-              "DA_19_IonicSparkCrown",
-              "DA_Flexible",
-              "DA_19_VirtuososCrown",
-              "DA_19_PentakillCrown",
-              "DA_PrismaticDestiny",
-              "DA_ComebackStory",
-              "DA_DeadlierBlades",
-              "DA_TraitLadder",
-              "DA_PrismaticTicket",
-              "DA_GoldenGamble",
-              "DA_DeadlierCaps",
-              "DA_ShoppingSpree",
-              "DA_LevelUp",
-              "DA_CheatCodePrismatic"
-            ],
-            "B": [
-              "DA_ComponentQuest",
-              "DA_19_MosherCrown",
-              "DA_19_KDACrown",
-              "DA_InvestmentStrategy",
-              "DA_19_ArcanistCrown",
-              "DA_19_HeartsteelCrown",
-              "DA_HardCommit",
-              "DA_CursedCrown",
-              "DA_Oceansong19_EconAugment",
-              "DA_HedgeFund",
-              "DA_BirthdayPresent",
-              "DA_LuckyGloves",
-              "DA_BuildABud",
-              "DA_BandOfThievesII",
-              "DA_19_JazzCrown"
-            ],
-            "C": [
-              "DA_19_DemonVisionCrown",
-              "DA_19_PentakillPrismaticTour",
-              "DA_19_KDAPrismaticTour",
-              "DA_19_HeartsteelPrismaticTour",
-              "DA_19_IonicSparkPrismaticTour"
-            ],
-            "S": [
-              "DA_19_RenegadeCrown",
-              "DA_19_ChoreographerCrown",
-              "DA_BuriedTreasuresIII",
-              "DA_19_IllBeatsCrown",
-              "DA_19_TrueDamageCrown",
-              "DA_RadiantRelic",
-              "DA_PandorasItemsIII",
-              "DA_TacticiansKitchen",
-              "DA_ShimmerscaleEssence",
-              "DA_TheTraitTree",
-              "DA_BoosterBox",
-              "DA_Cloning",
-              "DA_19_SwiftstrikerCrown",
-              "DA_TrueDamage19_PainIntoPassion"
-            ]
-          },
-          "All": {
-            "A": [
-              "DA_CheatCodePrismatic",
-              "DA_StarOfTheShow",
-              "DA_GoldenGamble",
-              "DA_TrueDamage19_PainIntoPassion",
-              "DA_19_PyramidScheme",
-              "DA_TraitLadder",
-              "DA_PandorasItemsIII",
-              "DA_19_HitmakerCrown",
-              "DA_ComponentQuest",
-              "DA_19_MosherCrown",
-              "DA_Flexible",
-              "DA_PrismaticDestinyPlus",
-              "DA_CallToChaos",
-              "DA_Min_Max",
-              "DA_PrismaticTicket",
-              "DA_BeltOverflow",
-              "DA_ExpectedUnexpectedness",
-              "DA_19_DemonVisionCrown",
-              "DA_19_OceanSongCrown",
-              "DA_ForgedInStrength",
-              "DA_WandOverflow",
-              "DA_Heavenscale19_TheImmortalJourney",
-              "DA_InvestedPlus",
-              "DA_19_IonicSparkCrown",
-              "DA_SwordOverflow",
-              "DA_UrfsGrabBag",
-              "DA_LivingForge",
-              "DA_OneBuffTwoBuff",
-              "DA_19_KDACirclet",
-              "DA_GoldenGamblePlus",
-              "DA_GoldenGamblePlusPlus",
-              "DA_19_KDACrown",
-              "DA_19_JazzCrown",
-              "DA_19_VirtuososCrown",
-              "DA_19_ChoreographerCirclet",
-              "DA_MadScience",
-              "DA_PandorasBox",
-              "DA_DeadlierCaps",
-              "DA_Royalties",
-              "DA_InvestedPlusPlus",
-              "DA_LevelUp",
-              "DA_UpwardMobility",
-              "DA_InvestmentStrategy",
-              "DA_19_IllBeatsCirclet",
-              "DA_MoneyMonsoon",
-              "DA_19_HeartsteelCrown",
-              "DA_RadiantRascal",
-              "DA_DeadlierBlades",
-              "DA_ShoppingSpree",
-              "DA_SoulAwakening",
-              "DA_GiantAndMighty",
-              "DA_BaronsLair",
-              "DA_NestingAnvilsPlus",
-              "DA_NestingAnvils",
-              "DA_ComebackStory",
-              "DA_PrismaticDestiny",
-              "DA_SweetTreats",
-              "DA_TonsOfStatsII",
-              "DA_VerticalityIII",
-              "DA_StrangeDuetIII",
-              "DA_19_ArcanistCrown",
-              "DA_BandOfThievesIIPlus"
-            ],
-            "B": [
-              "DA_19_PentakillCrown",
-              "DA_Oceansong19_EconAugment",
-              "DA_HardCommit",
-              "DA_Augment19_Manager_ManagementTrackPlus",
-              "DA_HedgeFund",
-              "DA_BirthdayPresent",
-              "DA_LuxurySubscription",
-              "DA_LuckyGloves",
-              "DA_LuckyGlovesPlus",
-              "DA_BandOfThievesII",
-              "DA_BandOfThievesIIPlusPlus",
-              "DA_Augment19_Manager_ManagementTrack",
-              "DA_ThreeStepsAhead",
-              "DA_19_HeartsteelPrismaticTour",
-              "DA_19_HeartsteelPrismaticTourPlus",
-              "DA_19_IonicSparkPrismaticTour",
-              "DA_19_KDAPrismaticTourPlus",
-              "DA_19_KDAPrismaticTour",
-              "DA_19_IonicSparkPrismaticTourPlus",
-              "DA_DuplicatorDeal",
-              "DA_19_PentakillPrismaticTourPlus",
-              "DA_19_TrueDamagePrismaticTour",
-              "DA_19_ManagerCirclet",
-              "DA_19_MosherCirclet",
-              "DA_19_VirtuososCirclet",
-              "DA_19_PentakillPrismaticTour",
-              "DA_19_TrueDamageCirclet",
-              "DA_19_SwiftstrikerCirclet",
-              "DA_19_RenegadeCirclet",
-              "DA_19_PentakillCirclet",
-              "DA_19_OceanSongCirclet",
-              "DA_19_JazzCirclet",
-              "DA_19_IonicSparkCirclet",
-              "DA_19_HitmakerCirclet",
-              "DA_19_HeartsteelCirclet",
-              "DA_19_ArcanistCirclet",
-              "DA_19_DemonVisionCirclet",
-              "DA_CelestialBlessingIII",
-              "DA_BuildABud",
-              "DA_CursedCrown"
-            ],
-            "C": [
-              "DA_GoldenEgg"
-            ],
-            "S": [
-              "DA_JeweledLotus_II",
-              "DA_19_RenegadeCrown",
-              "DA_19_SwiftstrikerCrown",
-              "DA_Cloning",
-              "DA_19_ChoreographerCrown",
-              "DA_19_IllBeatsCrown",
-              "DA_WeStickTogether",
-              "DA_RadiantRelic",
-              "DA_TheTraitTreePlus",
-              "DA_TheTraitTree",
-              "DA_WorththeWaitII",
-              "DA_BoosterBox",
-              "DA_BuriedTreasuresIII",
-              "DA_HoldTheLine",
-              "DA_ShimmerscaleEssence",
-              "DA_CommerceCore",
-              "DA_TacticiansKitchen",
-              "DA_19_TrueDamageCrown"
-            ]
-          }
-        },
         "Silver": {
           "4-2": {
             "A": [
@@ -16689,6 +16362,58 @@
               "DA_BoxingLessons",
               "DA_PartialAscension",
               "DA_SilverDestinyPlusPlus"
+            ]
+          },
+          "3-2": {
+            "A": [
+              "DA_TwinGuardians",
+              "DA_RollingForDays",
+              "DA_BlindBoxPlus",
+              "DA_FourFourTime",
+              "DA_ReunionShowI",
+              "DA_TankApprentice",
+              "DA_FighterApprentice",
+              "DA_CasterApprentice",
+              "DA_MarksmanApprentice",
+              "DA_TheDrop",
+              "DA_ItemGrabBag",
+              "DA_GlassCannon_Silver",
+              "DA_FeelingLucky",
+              "DA_FocusedFire",
+              "DA_MakeshiftArmorI",
+              "DA_BandOfThieves",
+              "DA_GroupHugI",
+              "DA_PandorasItemsI",
+              "DA_FindYourCenter",
+              "DA_ElectrochargeI",
+              "DA_BoxingLessons",
+              "DA_VerticalityI",
+              "DA_ChampDeliveryPlus",
+              "DA_PartialAscension",
+              "DA_PandorasBench",
+              "DA_StrangeDuet"
+            ],
+            "B": [
+              "DA_LateGameSpecialist",
+              "DA_FighterFlight",
+              "DA_SilverDestinyPlus",
+              "DA_Dummify",
+              "DA_TheTower",
+              "DA_Corrosion",
+              "DA_Kingslayer",
+              "DA_CritQuintessencePlus",
+              "DA_CelestialBlessingI",
+              "DA_HealingOrbsI"
+            ],
+            "C": [
+              "DA_Recombobulator"
+            ],
+            "S": [
+              "DA_BranchingOutPlus",
+              "DA_TeamBuilding",
+              "DA_SmallGrabBag",
+              "DA_AugmentedPower",
+              "DA_MissedConnections"
             ]
           },
           "2-1": {
@@ -16844,143 +16569,70 @@
               "DA_MissedConnections",
               "DA_RollingForDays"
             ]
-          },
-          "3-2": {
-            "A": [
-              "DA_TwinGuardians",
-              "DA_RollingForDays",
-              "DA_BlindBoxPlus",
-              "DA_FourFourTime",
-              "DA_ReunionShowI",
-              "DA_TankApprentice",
-              "DA_FighterApprentice",
-              "DA_CasterApprentice",
-              "DA_MarksmanApprentice",
-              "DA_TheDrop",
-              "DA_ItemGrabBag",
-              "DA_GlassCannon_Silver",
-              "DA_FeelingLucky",
-              "DA_FocusedFire",
-              "DA_MakeshiftArmorI",
-              "DA_BandOfThieves",
-              "DA_GroupHugI",
-              "DA_PandorasItemsI",
-              "DA_FindYourCenter",
-              "DA_ElectrochargeI",
-              "DA_BoxingLessons",
-              "DA_VerticalityI",
-              "DA_ChampDeliveryPlus",
-              "DA_PartialAscension",
-              "DA_PandorasBench",
-              "DA_StrangeDuet"
-            ],
-            "B": [
-              "DA_LateGameSpecialist",
-              "DA_FighterFlight",
-              "DA_SilverDestinyPlus",
-              "DA_Dummify",
-              "DA_TheTower",
-              "DA_Corrosion",
-              "DA_Kingslayer",
-              "DA_CritQuintessencePlus",
-              "DA_CelestialBlessingI",
-              "DA_HealingOrbsI"
-            ],
-            "C": [
-              "DA_Recombobulator"
-            ],
-            "S": [
-              "DA_BranchingOutPlus",
-              "DA_TeamBuilding",
-              "DA_SmallGrabBag",
-              "DA_AugmentedPower",
-              "DA_MissedConnections"
-            ]
           }
         },
         "Gold": {
-          "2-1": {
+          "4-2": {
             "A": [
-              "DA_PortableForge",
-              "DA_BodyguardTraining",
-              "DA_CheatCodeGold",
-              "DA_SpiritOfRedemption",
-              "DA_CaretakersFavor",
-              "DA_PatientStudy",
-              "DA_TradeSector",
-              "DA_Augment19_Heartsteel_BigSolo",
-              "DA_BundleOShroomsGold",
-              "DA_Pentakill19_GatheringStorm",
-              "DA_Pinata",
-              "DA_Epoch",
-              "DA_Jazz19_DigOnThis",
-              "DA_CryMeARiver",
-              "DA_FrontlineFoundation",
-              "DA_TimeSkip",
-              "DA_ThatsThatEspresso",
-              "DA_SpeedyDoubleKill",
-              "DA_AdvancedLoan",
-              "DA_BacklineBlueprint",
-              "DA_Replication",
-              "DA_BoosterPack",
-              "DA_MoneyHungry_NotBroken",
-              "DA_SalvageBin",
-              "DA_Slammin",
-              "DA_SeraphimsStaff",
-              "DA_CapitalGainsII",
-              "DA_ClutteredMind",
-              "DA_PandorasItemsIIMinus"
+              "DA_BoosterPackPlusPlus",
+              "DA_BattleOfTheBands",
+              "DA_GoodFOURtune",
+              "DA_GildedSteel",
+              "DA_KDA19_RunningWild",
+              "DA_ZZRotAugment",
+              "DA_RanduinsOmenAugment",
+              "DA_KnowledgeDownloadII",
+              "DA_ItsMeBaby",
+              "DA_PlotArmor",
+              "DA_ChaliceOfPowerAugment",
+              "DA_Augment19_Heartsteel_SmallSquad",
+              "DA_CyberneticImplants_Gold",
+              "DA_CyberneticUplink_Gold",
+              "DA_19_AimHigh",
+              "DA_TheDropGold",
+              "DA_19_RareCollection",
+              "DA_ExclusiveCustomization",
+              "DA_GainGoldPlus",
+              "DA_StrangeDuetII",
+              "DA_Omelas",
+              "DA_SalvageBinPlus",
+              "DA_MaxBuild",
+              "DA_SubmitToThePit",
+              "DA_GlassCannon_Gold",
+              "DA_PortableForge"
             ],
             "B": [
-              "DA_BirthdayReunion",
-              "DA_IonicSpark19_ForeverBurningBrighter",
-              "DA_ArmorStand",
-              "DA_Classical19_CombatAugment",
               "DA_ArmedAndGenerous",
-              "DA_IonicSpark19_LightUpTheSky",
               "DA_URF",
-              "DA_LateGameScaling",
-              "DA_NoScoutNoPivot",
-              "DA_ClearMind",
-              "DA_HardBargain",
-              "DA_WovenMagic",
-              "DA_HeartOfSteel",
-              "DA_LegionOfThrees",
-              "DA_SoloLeveling",
-              "DA_InfinityProtection",
-              "DA_Augment19_Heartsteel_SmallSquad",
-              "DA_Glitterbomb19_RerollExe",
-              "DA_ChampionAirdrop",
-              "DA_EarlyLearnings",
-              "DA_Renekton19_HeroAugment",
-              "DA_ZZRotAugment",
-              "DA_WorththeWait",
-              "DA_DoubleTrouble",
-              "DA_BonusGift",
-              "DA_Warpath",
-              "DA_HeroicGrabBag",
-              "DA_StatsOnStatsII",
-              "DA_InvestmentStrategyI",
+              "DA_TonsOfStatsI",
+              "DA_ZekesHeraldAugment",
+              "DA_IonicSpark19_OurHeartsAligned",
+              "DA_GroupHugII",
+              "DA_FighterFlightII",
+              "DA_Ascension",
               "DA_ElectrochargeII",
-              "DA_Omelas"
+              "DA_IonicSpark19_LightUpTheSky",
+              "DA_Augment19_Heartsteel_BigSolo",
+              "DA_VerticalityII",
+              "DA_PandorasItemsIIPlusPlus",
+              "DA_CelestialBlessingII",
+              "DA_HealingOrbsII",
+              "DA_Classical19_CombatAugment",
+              "DA_ThatsThatEspresso",
+              "DA_Augment19_Manager_StakeholderMeetingLate"
             ],
             "C": [
-              "DA_Hustler",
-              "DA_CookingPot",
-              "DA_DemonVision19_Deathbringer",
-              "DA_DemonVision19_RockAllNite",
-              "DA_Annie19_HeroAugment"
+              "DA_DemonVision19_RockAllNite"
             ],
             "S": [
-              "DA_BlindBoxII",
-              "DA_GoldDestiny",
-              "DA_SoloPlate",
-              "DA_PromisedProtection",
-              "DA_Swiftstriker19_DeathByAThousandCuts",
-              "DA_SpreadingRoots",
-              "DA_AllThatShimmers",
-              "DA_Renegade19_HighRolling",
-              "DA_CalculatedLoss"
+              "DA_Staffsmith",
+              "DA_Swordsmith",
+              "DA_BeltSmith2",
+              "DA_DuoQueue",
+              "DA_HeroicGrabBagPlusPlus",
+              "DA_ArcaneViktory",
+              "DA_JeweledLotus_I",
+              "DA_BigGrabBag"
             ]
           },
           "3-2": {
@@ -17067,6 +16719,90 @@
               "DA_JeweledLotus_I",
               "DA_BigGrabBag",
               "DA_AllThatShimmers+"
+            ]
+          },
+          "2-1": {
+            "A": [
+              "DA_PortableForge",
+              "DA_BodyguardTraining",
+              "DA_CheatCodeGold",
+              "DA_SpiritOfRedemption",
+              "DA_CaretakersFavor",
+              "DA_PatientStudy",
+              "DA_TradeSector",
+              "DA_Augment19_Heartsteel_BigSolo",
+              "DA_BundleOShroomsGold",
+              "DA_Pentakill19_GatheringStorm",
+              "DA_Pinata",
+              "DA_Epoch",
+              "DA_Jazz19_DigOnThis",
+              "DA_CryMeARiver",
+              "DA_FrontlineFoundation",
+              "DA_TimeSkip",
+              "DA_ThatsThatEspresso",
+              "DA_SpeedyDoubleKill",
+              "DA_AdvancedLoan",
+              "DA_BacklineBlueprint",
+              "DA_Replication",
+              "DA_BoosterPack",
+              "DA_MoneyHungry_NotBroken",
+              "DA_SalvageBin",
+              "DA_Slammin",
+              "DA_SeraphimsStaff",
+              "DA_CapitalGainsII",
+              "DA_ClutteredMind",
+              "DA_PandorasItemsIIMinus"
+            ],
+            "B": [
+              "DA_BirthdayReunion",
+              "DA_IonicSpark19_ForeverBurningBrighter",
+              "DA_ArmorStand",
+              "DA_Classical19_CombatAugment",
+              "DA_ArmedAndGenerous",
+              "DA_IonicSpark19_LightUpTheSky",
+              "DA_URF",
+              "DA_LateGameScaling",
+              "DA_NoScoutNoPivot",
+              "DA_ClearMind",
+              "DA_HardBargain",
+              "DA_WovenMagic",
+              "DA_HeartOfSteel",
+              "DA_LegionOfThrees",
+              "DA_SoloLeveling",
+              "DA_InfinityProtection",
+              "DA_Augment19_Heartsteel_SmallSquad",
+              "DA_Glitterbomb19_RerollExe",
+              "DA_ChampionAirdrop",
+              "DA_EarlyLearnings",
+              "DA_Renekton19_HeroAugment",
+              "DA_ZZRotAugment",
+              "DA_WorththeWait",
+              "DA_DoubleTrouble",
+              "DA_BonusGift",
+              "DA_Warpath",
+              "DA_HeroicGrabBag",
+              "DA_StatsOnStatsII",
+              "DA_InvestmentStrategyI",
+              "DA_ElectrochargeII",
+              "DA_Omelas"
+            ],
+            "C": [
+              "DA_Hustler",
+              "DA_CookingPot",
+              "DA_DemonVision19_Deathbringer",
+              "DA_DemonVision19_RockAllNite",
+              "DA_Annie19_HeroAugment"
+            ],
+            "S": [
+              "DA_BlindBoxII",
+              "DA_GoldDestiny",
+              "DA_SoloPlate",
+              "DA_PromisedProtection",
+              "DA_Swiftstriker19_DeathByAThousandCuts",
+              "DA_SpreadingRoots",
+              "DA_AllThatShimmers",
+              "DA_Renegade19_HighRolling",
+              "DA_CalculatedLoss"
             ]
           },
           "All": {
@@ -17219,389 +16955,348 @@
               "DA_BeltSmith2",
               "DA_SpreadingRootsPlus"
             ]
+          }
+        },
+        "Prismatic": {
+          "3-2": {
+            "A": [
+              "DA_PrismaticDestinyPlus",
+              "DA_PandorasItemsIII",
+              "DA_19_ChoreographerCirclet",
+              "DA_MadScience",
+              "DA_Min_Max",
+              "DA_WandOverflow",
+              "DA_SwordOverflow",
+              "DA_BeltOverflow",
+              "DA_PrismaticTicket",
+              "DA_BandOfThievesIIPlus",
+              "DA_HoldTheLine",
+              "DA_RadiantRascal",
+              "DA_GiantAndMighty",
+              "DA_BaronsLair",
+              "DA_NestingAnvils",
+              "DA_GoldenGamblePlus",
+              "DA_TonsOfStatsII",
+              "DA_StrangeDuetIII",
+              "DA_SweetTreats"
+            ],
+            "B": [
+              "DA_InvestedPlus",
+              "DA_UrfsGrabBag",
+              "DA_19_KDACirclet",
+              "DA_19_IllBeatsCirclet",
+              "DA_PandorasBox",
+              "DA_Heavenscale19_TheImmortalJourney",
+              "DA_VerticalityIII",
+              "DA_SoulAwakening",
+              "DA_LuxurySubscription",
+              "DA_LuckyGlovesPlus",
+              "DA_CelestialBlessingIII",
+              "DA_19_ManagerCirclet",
+              "DA_19_PentakillCirclet",
+              "DA_19_RenegadeCirclet",
+              "DA_19_OceanSongCirclet",
+              "DA_19_JazzCirclet",
+              "DA_19_IonicSparkCirclet",
+              "DA_19_DemonVisionCirclet",
+              "DA_19_HeartsteelCirclet",
+              "DA_19_VirtuososCirclet",
+              "DA_19_HitmakerCirclet",
+              "DA_19_SwiftstrikerCirclet",
+              "DA_Augment19_Manager_ManagementTrack"
+            ],
+            "C": [
+              "DA_CursedCrown",
+              "DA_19_TrueDamageCirclet",
+              "DA_19_ArcanistCirclet",
+              "DA_19_KDAPrismaticTourPlus",
+              "DA_19_PentakillPrismaticTourPlus",
+              "DA_19_HeartsteelPrismaticTourPlus",
+              "DA_19_IonicSparkPrismaticTourPlus",
+              "DA_19_MosherCirclet"
+            ],
+            "S": [
+              "DA_TheTraitTreePlus",
+              "DA_RadiantRelic",
+              "DA_OneBuffTwoBuff",
+              "DA_JeweledLotus_II"
+            ]
+          },
+          "2-1": {
+            "A": [
+              "DA_CheatCodePrismatic",
+              "DA_WorththeWaitII",
+              "DA_WeStickTogether",
+              "DA_StarOfTheShow",
+              "DA_19_HitmakerCrown",
+              "DA_ForgedInStrength",
+              "DA_LivingForge",
+              "DA_ExpectedUnexpectedness",
+              "DA_UpwardMobility",
+              "DA_19_OceanSongCrown",
+              "DA_19_IonicSparkCrown",
+              "DA_Flexible",
+              "DA_19_VirtuososCrown",
+              "DA_19_PentakillCrown",
+              "DA_PrismaticDestiny",
+              "DA_ComebackStory",
+              "DA_DeadlierBlades",
+              "DA_TraitLadder",
+              "DA_PrismaticTicket",
+              "DA_DeadlierCaps",
+              "DA_ShoppingSpree",
+              "DA_LevelUp"
+            ],
+            "B": [
+              "DA_ComponentQuest",
+              "DA_19_MosherCrown",
+              "DA_19_KDACrown",
+              "DA_InvestmentStrategy",
+              "DA_19_ArcanistCrown",
+              "DA_19_HeartsteelCrown",
+              "DA_HardCommit",
+              "DA_CursedCrown",
+              "DA_Oceansong19_EconAugment",
+              "DA_HedgeFund",
+              "DA_BirthdayPresent",
+              "DA_LuckyGloves",
+              "DA_BuildABud",
+              "DA_BandOfThievesII",
+              "DA_19_JazzCrown"
+            ],
+            "C": [
+              "DA_19_DemonVisionCrown",
+              "DA_19_PentakillPrismaticTour",
+              "DA_19_KDAPrismaticTour",
+              "DA_19_HeartsteelPrismaticTour",
+              "DA_19_IonicSparkPrismaticTour"
+            ],
+            "S": [
+              "DA_19_RenegadeCrown",
+              "DA_19_ChoreographerCrown",
+              "DA_BuriedTreasuresIII",
+              "DA_19_IllBeatsCrown",
+              "DA_19_TrueDamageCrown",
+              "DA_RadiantRelic",
+              "DA_PandorasItemsIII",
+              "DA_TacticiansKitchen",
+              "DA_ShimmerscaleEssence",
+              "DA_TheTraitTree",
+              "DA_BoosterBox",
+              "DA_Cloning",
+              "DA_19_SwiftstrikerCrown",
+              "DA_TrueDamage19_PainIntoPassion",
+              "DA_GoldenGamble"
+            ]
           },
           "4-2": {
             "A": [
-              "DA_BoosterPackPlusPlus",
-              "DA_BattleOfTheBands",
-              "DA_GoodFOURtune",
-              "DA_GildedSteel",
-              "DA_KDA19_RunningWild",
-              "DA_ZZRotAugment",
-              "DA_RanduinsOmenAugment",
-              "DA_KnowledgeDownloadII",
-              "DA_ItsMeBaby",
-              "DA_PlotArmor",
-              "DA_ChaliceOfPowerAugment",
-              "DA_Augment19_Heartsteel_SmallSquad",
-              "DA_CyberneticImplants_Gold",
-              "DA_CyberneticUplink_Gold",
-              "DA_19_AimHigh",
-              "DA_TheDropGold",
-              "DA_19_RareCollection",
-              "DA_ExclusiveCustomization",
-              "DA_GainGoldPlus",
-              "DA_StrangeDuetII",
-              "DA_Omelas",
-              "DA_SalvageBinPlus",
-              "DA_MaxBuild",
-              "DA_SubmitToThePit",
-              "DA_GlassCannon_Gold",
-              "DA_PortableForge"
+              "DA_19_ChoreographerCirclet",
+              "DA_CallToChaos",
+              "DA_MadScience",
+              "DA_19_IllBeatsCirclet",
+              "DA_MoneyMonsoon",
+              "DA_Royalties",
+              "DA_RadiantRascal",
+              "DA_InvestedPlusPlus",
+              "DA_SwordOverflow",
+              "DA_BeltOverflow",
+              "DA_WandOverflow",
+              "DA_SoulAwakening",
+              "DA_TonsOfStatsII",
+              "DA_GoldenGamblePlusPlus",
+              "DA_GiantAndMighty",
+              "DA_BaronsLair",
+              "DA_StrangeDuetIII",
+              "DA_NestingAnvilsPlus",
+              "DA_SweetTreats"
             ],
             "B": [
-              "DA_ArmedAndGenerous",
-              "DA_URF",
-              "DA_TonsOfStatsI",
-              "DA_ZekesHeraldAugment",
-              "DA_IonicSpark19_OurHeartsAligned",
-              "DA_GroupHugII",
-              "DA_FighterFlightII",
-              "DA_Ascension",
-              "DA_ElectrochargeII",
-              "DA_IonicSpark19_LightUpTheSky",
-              "DA_Augment19_Heartsteel_BigSolo",
-              "DA_VerticalityII",
-              "DA_PandorasItemsIIPlusPlus",
-              "DA_CelestialBlessingII",
-              "DA_HealingOrbsII",
-              "DA_Classical19_CombatAugment",
-              "DA_ThatsThatEspresso",
-              "DA_Augment19_Manager_StakeholderMeetingLate"
+              "DA_19_KDACirclet",
+              "DA_UrfsGrabBag",
+              "DA_Augment19_Manager_ManagementTrackPlus",
+              "DA_BandOfThievesIIPlusPlus",
+              "DA_19_ManagerCirclet",
+              "DA_19_OceanSongCirclet",
+              "DA_19_RenegadeCirclet",
+              "DA_VerticalityIII",
+              "DA_19_HeartsteelCirclet",
+              "DA_LuckyGlovesPlus",
+              "DA_19_HitmakerCirclet",
+              "DA_DuplicatorDeal",
+              "DA_19_IonicSparkCirclet",
+              "DA_19_JazzCirclet",
+              "DA_19_PentakillCirclet",
+              "DA_19_SwiftstrikerCirclet",
+              "DA_19_VirtuososCirclet",
+              "DA_CelestialBlessingIII"
             ],
             "C": [
-              "DA_DemonVision19_RockAllNite"
+              "DA_19_MosherCirclet",
+              "DA_19_ArcanistCirclet",
+              "DA_19_DemonVisionCirclet",
+              "DA_19_TrueDamageCirclet",
+              "DA_GoldenEgg",
+              "DA_19_HeartsteelPrismaticTourPlus",
+              "DA_19_IonicSparkPrismaticTourPlus",
+              "DA_19_TrueDamagePrismaticTour",
+              "DA_19_PentakillPrismaticTourPlus"
             ],
             "S": [
-              "DA_Staffsmith",
-              "DA_Swordsmith",
-              "DA_BeltSmith2",
-              "DA_DuoQueue",
-              "DA_HeroicGrabBagPlusPlus",
-              "DA_ArcaneViktory",
-              "DA_JeweledLotus_I",
-              "DA_BigGrabBag"
+              "DA_CommerceCore",
+              "DA_19_PyramidScheme",
+              "DA_OneBuffTwoBuff",
+              "DA_JeweledLotus_II",
+              "DA_RadiantRelic",
+              "DA_HoldTheLine",
+              "DA_ThreeStepsAhead"
+            ]
+          },
+          "All": {
+            "A": [
+              "DA_CheatCodePrismatic",
+              "DA_TrueDamage19_PainIntoPassion",
+              "DA_StarOfTheShow",
+              "DA_19_TrueDamageCrown",
+              "DA_19_PyramidScheme",
+              "DA_TraitLadder",
+              "DA_PandorasItemsIII",
+              "DA_19_HitmakerCrown",
+              "DA_ComponentQuest",
+              "DA_19_MosherCrown",
+              "DA_Flexible",
+              "DA_PrismaticDestinyPlus",
+              "DA_CallToChaos",
+              "DA_Min_Max",
+              "DA_PrismaticTicket",
+              "DA_BeltOverflow",
+              "DA_ExpectedUnexpectedness",
+              "DA_19_DemonVisionCrown",
+              "DA_19_OceanSongCrown",
+              "DA_ForgedInStrength",
+              "DA_WandOverflow",
+              "DA_Heavenscale19_TheImmortalJourney",
+              "DA_InvestedPlus",
+              "DA_19_IonicSparkCrown",
+              "DA_SwordOverflow",
+              "DA_UrfsGrabBag",
+              "DA_LivingForge",
+              "DA_OneBuffTwoBuff",
+              "DA_19_KDACirclet",
+              "DA_GoldenGamblePlus",
+              "DA_GoldenGamblePlusPlus",
+              "DA_19_KDACrown",
+              "DA_19_JazzCrown",
+              "DA_19_VirtuososCrown",
+              "DA_19_ChoreographerCirclet",
+              "DA_MadScience",
+              "DA_PandorasBox",
+              "DA_DeadlierCaps",
+              "DA_Royalties",
+              "DA_InvestedPlusPlus",
+              "DA_LevelUp",
+              "DA_UpwardMobility",
+              "DA_InvestmentStrategy",
+              "DA_19_IllBeatsCirclet",
+              "DA_MoneyMonsoon",
+              "DA_19_HeartsteelCrown",
+              "DA_RadiantRascal",
+              "DA_DeadlierBlades",
+              "DA_ShoppingSpree",
+              "DA_SoulAwakening",
+              "DA_GiantAndMighty",
+              "DA_BaronsLair",
+              "DA_NestingAnvilsPlus",
+              "DA_NestingAnvils",
+              "DA_ComebackStory",
+              "DA_PrismaticDestiny",
+              "DA_SweetTreats",
+              "DA_TonsOfStatsII",
+              "DA_VerticalityIII",
+              "DA_StrangeDuetIII",
+              "DA_19_ArcanistCrown",
+              "DA_BandOfThievesIIPlus"
+            ],
+            "B": [
+              "DA_19_PentakillCrown",
+              "DA_Oceansong19_EconAugment",
+              "DA_HardCommit",
+              "DA_Augment19_Manager_ManagementTrackPlus",
+              "DA_HedgeFund",
+              "DA_BirthdayPresent",
+              "DA_LuxurySubscription",
+              "DA_LuckyGloves",
+              "DA_LuckyGlovesPlus",
+              "DA_BandOfThievesII",
+              "DA_BandOfThievesIIPlusPlus",
+              "DA_Augment19_Manager_ManagementTrack",
+              "DA_ThreeStepsAhead",
+              "DA_19_HeartsteelPrismaticTour",
+              "DA_19_HeartsteelPrismaticTourPlus",
+              "DA_19_IonicSparkPrismaticTour",
+              "DA_19_KDAPrismaticTourPlus",
+              "DA_19_KDAPrismaticTour",
+              "DA_19_IonicSparkPrismaticTourPlus",
+              "DA_DuplicatorDeal",
+              "DA_19_PentakillPrismaticTourPlus",
+              "DA_19_TrueDamagePrismaticTour",
+              "DA_19_ManagerCirclet",
+              "DA_19_MosherCirclet",
+              "DA_19_VirtuososCirclet",
+              "DA_19_PentakillPrismaticTour",
+              "DA_19_TrueDamageCirclet",
+              "DA_19_SwiftstrikerCirclet",
+              "DA_19_RenegadeCirclet",
+              "DA_19_PentakillCirclet",
+              "DA_19_OceanSongCirclet",
+              "DA_19_JazzCirclet",
+              "DA_19_IonicSparkCirclet",
+              "DA_19_HitmakerCirclet",
+              "DA_19_HeartsteelCirclet",
+              "DA_19_ArcanistCirclet",
+              "DA_19_DemonVisionCirclet",
+              "DA_CelestialBlessingIII",
+              "DA_BuildABud",
+              "DA_CursedCrown"
+            ],
+            "C": [
+              "DA_GoldenEgg"
+            ],
+            "S": [
+              "DA_JeweledLotus_II",
+              "DA_19_RenegadeCrown",
+              "DA_19_SwiftstrikerCrown",
+              "DA_Cloning",
+              "DA_19_ChoreographerCrown",
+              "DA_19_IllBeatsCrown",
+              "DA_WeStickTogether",
+              "DA_RadiantRelic",
+              "DA_TheTraitTreePlus",
+              "DA_TheTraitTree",
+              "DA_WorththeWaitII",
+              "DA_BoosterBox",
+              "DA_BuriedTreasuresIII",
+              "DA_HoldTheLine",
+              "DA_ShimmerscaleEssence",
+              "DA_CommerceCore",
+              "DA_TacticiansKitchen",
+              "DA_GoldenGamble"
             ]
           }
         }
       },
       "augment_rank_by_id": {
-        "DA_19_ChoreographerCirclet": {
-          "rarity": "Prismatic",
-          "4-2": "A",
-          "3-2": "A",
-          "All": "A"
-        },
-        "DA_CallToChaos": {
-          "rarity": "Prismatic",
-          "4-2": "A",
-          "All": "A"
-        },
-        "DA_MadScience": {
-          "rarity": "Prismatic",
-          "4-2": "A",
-          "3-2": "A",
-          "All": "A"
-        },
-        "DA_19_IllBeatsCirclet": {
-          "rarity": "Prismatic",
-          "4-2": "A",
-          "3-2": "B",
-          "All": "A"
-        },
-        "DA_MoneyMonsoon": {
-          "rarity": "Prismatic",
-          "4-2": "A",
-          "All": "A"
-        },
-        "DA_Royalties": {
-          "rarity": "Prismatic",
-          "4-2": "A",
-          "All": "A"
-        },
-        "DA_RadiantRascal": {
-          "rarity": "Prismatic",
-          "4-2": "A",
-          "3-2": "A",
-          "All": "A"
-        },
-        "DA_InvestedPlusPlus": {
-          "rarity": "Prismatic",
-          "4-2": "A",
-          "All": "A"
-        },
-        "DA_SwordOverflow": {
-          "rarity": "Prismatic",
-          "4-2": "A",
-          "3-2": "A",
-          "All": "A"
-        },
-        "DA_BeltOverflow": {
-          "rarity": "Prismatic",
-          "4-2": "A",
-          "3-2": "A",
-          "All": "A"
-        },
-        "DA_WandOverflow": {
-          "rarity": "Prismatic",
-          "4-2": "A",
-          "3-2": "A",
-          "All": "A"
-        },
-        "DA_SoulAwakening": {
-          "rarity": "Prismatic",
-          "4-2": "A",
-          "3-2": "B",
-          "All": "A"
-        },
-        "DA_TonsOfStatsII": {
-          "rarity": "Prismatic",
-          "4-2": "A",
-          "3-2": "A",
-          "All": "A"
-        },
-        "DA_GoldenGamblePlusPlus": {
-          "rarity": "Prismatic",
-          "4-2": "A",
-          "All": "A"
-        },
-        "DA_GiantAndMighty": {
-          "rarity": "Prismatic",
-          "4-2": "A",
-          "3-2": "A",
-          "All": "A"
-        },
-        "DA_BaronsLair": {
-          "rarity": "Prismatic",
-          "4-2": "A",
-          "3-2": "A",
-          "All": "A"
-        },
-        "DA_StrangeDuetIII": {
-          "rarity": "Prismatic",
-          "4-2": "A",
-          "3-2": "A",
-          "All": "A"
-        },
-        "DA_NestingAnvilsPlus": {
-          "rarity": "Prismatic",
-          "4-2": "A",
-          "All": "A"
-        },
-        "DA_SweetTreats": {
-          "rarity": "Prismatic",
-          "4-2": "A",
-          "3-2": "A",
-          "All": "A"
-        },
-        "DA_19_KDACirclet": {
-          "rarity": "Prismatic",
-          "4-2": "B",
-          "3-2": "B",
-          "All": "A"
-        },
-        "DA_UrfsGrabBag": {
-          "rarity": "Prismatic",
-          "4-2": "B",
-          "3-2": "B",
-          "All": "A"
-        },
-        "DA_Augment19_Manager_ManagementTrackPlus": {
-          "rarity": "Prismatic",
-          "4-2": "B",
-          "All": "B"
-        },
-        "DA_BandOfThievesIIPlusPlus": {
-          "rarity": "Prismatic",
-          "4-2": "B",
-          "All": "B"
-        },
-        "DA_19_ManagerCirclet": {
-          "rarity": "Prismatic",
-          "4-2": "B",
-          "3-2": "B",
-          "All": "B"
-        },
-        "DA_19_OceanSongCirclet": {
-          "rarity": "Prismatic",
-          "4-2": "B",
-          "3-2": "B",
-          "All": "B"
-        },
-        "DA_19_RenegadeCirclet": {
-          "rarity": "Prismatic",
-          "4-2": "B",
-          "3-2": "B",
-          "All": "B"
-        },
-        "DA_VerticalityIII": {
-          "rarity": "Prismatic",
-          "4-2": "B",
-          "3-2": "B",
-          "All": "A"
-        },
-        "DA_19_HeartsteelCirclet": {
-          "rarity": "Prismatic",
-          "4-2": "B",
-          "3-2": "B",
-          "All": "B"
-        },
-        "DA_LuckyGlovesPlus": {
-          "rarity": "Prismatic",
-          "4-2": "B",
-          "3-2": "B",
-          "All": "B"
-        },
-        "DA_19_HitmakerCirclet": {
-          "rarity": "Prismatic",
-          "4-2": "B",
-          "3-2": "B",
-          "All": "B"
-        },
-        "DA_DuplicatorDeal": {
-          "rarity": "Prismatic",
-          "4-2": "B",
-          "All": "B"
-        },
-        "DA_19_IonicSparkCirclet": {
-          "rarity": "Prismatic",
-          "4-2": "B",
-          "3-2": "B",
-          "All": "B"
-        },
-        "DA_19_JazzCirclet": {
-          "rarity": "Prismatic",
-          "4-2": "B",
-          "3-2": "B",
-          "All": "B"
-        },
-        "DA_19_PentakillCirclet": {
-          "rarity": "Prismatic",
-          "4-2": "B",
-          "3-2": "B",
-          "All": "B"
-        },
-        "DA_19_SwiftstrikerCirclet": {
-          "rarity": "Prismatic",
-          "4-2": "B",
-          "3-2": "B",
-          "All": "B"
-        },
-        "DA_19_VirtuososCirclet": {
-          "rarity": "Prismatic",
-          "4-2": "B",
-          "3-2": "B",
-          "All": "B"
-        },
-        "DA_CelestialBlessingIII": {
-          "rarity": "Prismatic",
-          "4-2": "B",
-          "3-2": "B",
-          "All": "B"
-        },
-        "DA_19_MosherCirclet": {
-          "rarity": "Prismatic",
-          "4-2": "C",
-          "3-2": "C",
-          "All": "B"
-        },
-        "DA_19_ArcanistCirclet": {
-          "rarity": "Prismatic",
-          "4-2": "C",
-          "3-2": "C",
-          "All": "B"
-        },
-        "DA_19_DemonVisionCirclet": {
-          "rarity": "Prismatic",
-          "4-2": "C",
-          "3-2": "B",
-          "All": "B"
-        },
-        "DA_19_TrueDamageCirclet": {
-          "rarity": "Prismatic",
-          "4-2": "C",
-          "3-2": "C",
-          "All": "B"
-        },
-        "DA_GoldenEgg": {
-          "rarity": "Prismatic",
-          "4-2": "C",
-          "All": "C"
-        },
-        "DA_19_HeartsteelPrismaticTourPlus": {
-          "rarity": "Prismatic",
-          "4-2": "C",
-          "3-2": "C",
-          "All": "B"
-        },
-        "DA_19_IonicSparkPrismaticTourPlus": {
-          "rarity": "Prismatic",
-          "4-2": "C",
-          "3-2": "C",
-          "All": "B"
-        },
-        "DA_19_TrueDamagePrismaticTour": {
-          "rarity": "Prismatic",
-          "4-2": "C",
-          "All": "B"
-        },
-        "DA_19_PentakillPrismaticTourPlus": {
-          "rarity": "Prismatic",
-          "4-2": "C",
-          "3-2": "C",
-          "All": "B"
-        },
-        "DA_CommerceCore": {
-          "rarity": "Prismatic",
-          "4-2": "S",
-          "All": "S"
-        },
-        "DA_19_PyramidScheme": {
-          "rarity": "Prismatic",
-          "4-2": "S",
-          "All": "A"
-        },
-        "DA_OneBuffTwoBuff": {
-          "rarity": "Prismatic",
-          "4-2": "S",
-          "3-2": "S",
-          "All": "A"
-        },
-        "DA_JeweledLotus_II": {
-          "rarity": "Prismatic",
-          "4-2": "S",
-          "3-2": "S",
-          "All": "S"
-        },
-        "DA_RadiantRelic": {
-          "rarity": "Prismatic",
-          "4-2": "S",
-          "3-2": "S",
-          "2-1": "S",
-          "All": "S"
-        },
-        "DA_HoldTheLine": {
-          "rarity": "Prismatic",
-          "4-2": "S",
-          "3-2": "A",
-          "All": "S"
-        },
-        "DA_ThreeStepsAhead": {
-          "rarity": "Prismatic",
-          "4-2": "S",
-          "All": "B"
-        },
         "DA_MissedConnections": {
           "rarity": "Silver",
           "4-2": "A",
-          "All": "S",
-          "3-2": "S"
+          "3-2": "S",
+          "All": "S"
         },
         "DA_GroupHugI": {
           "rarity": "Silver",
           "4-2": "A",
-          "All": "A",
-          "3-2": "A"
+          "3-2": "A",
+          "All": "A"
         },
         "DA_KnowledgeDownloadI": {
           "rarity": "Silver",
@@ -17631,40 +17326,40 @@
         "DA_StrangeDuet": {
           "rarity": "Silver",
           "4-2": "A",
-          "All": "A",
-          "3-2": "A"
+          "3-2": "A",
+          "All": "A"
         },
         "DA_TheDrop": {
           "rarity": "Silver",
           "4-2": "A",
-          "All": "A",
-          "3-2": "A"
+          "3-2": "A",
+          "All": "A"
         },
         "DA_ItemGrabBag": {
           "rarity": "Silver",
           "4-2": "A",
+          "3-2": "A",
           "2-1": "A",
-          "All": "A",
-          "3-2": "A"
+          "All": "A"
         },
         "DA_GlassCannon_Silver": {
           "rarity": "Silver",
           "4-2": "A",
-          "All": "A",
-          "3-2": "A"
+          "3-2": "A",
+          "All": "A"
         },
         "DA_FocusedFire": {
           "rarity": "Silver",
           "4-2": "A",
-          "All": "A",
-          "3-2": "A"
+          "3-2": "A",
+          "All": "A"
         },
         "DA_BandOfThieves": {
           "rarity": "Silver",
           "4-2": "A",
+          "3-2": "A",
           "2-1": "A",
-          "All": "A",
-          "3-2": "A"
+          "All": "A"
         },
         "DA_ChampDeliveryPlusPlus": {
           "rarity": "Silver",
@@ -17674,8 +17369,8 @@
         "DA_Corrosion": {
           "rarity": "Silver",
           "4-2": "A",
-          "All": "B",
-          "3-2": "B"
+          "3-2": "B",
+          "All": "B"
         },
         "DA_ForgeAFriend": {
           "rarity": "Silver",
@@ -17685,46 +17380,46 @@
         "DA_FighterFlight": {
           "rarity": "Silver",
           "4-2": "B",
-          "All": "A",
-          "3-2": "B"
+          "3-2": "B",
+          "All": "A"
         },
         "DA_FindYourCenter": {
           "rarity": "Silver",
           "4-2": "B",
-          "All": "A",
-          "3-2": "A"
+          "3-2": "A",
+          "All": "A"
         },
         "DA_VerticalityI": {
           "rarity": "Silver",
           "4-2": "B",
-          "All": "A",
-          "3-2": "A"
+          "3-2": "A",
+          "All": "A"
         },
         "DA_TheTower": {
           "rarity": "Silver",
           "4-2": "B",
+          "3-2": "B",
           "2-1": "B",
-          "All": "B",
-          "3-2": "B"
+          "All": "B"
         },
         "DA_CelestialBlessingI": {
           "rarity": "Silver",
           "4-2": "B",
-          "All": "A",
-          "3-2": "B"
+          "3-2": "B",
+          "All": "A"
         },
         "DA_PandorasItemsI": {
           "rarity": "Silver",
           "4-2": "B",
+          "3-2": "A",
           "2-1": "S",
-          "All": "A",
-          "3-2": "A"
+          "All": "A"
         },
         "DA_HealingOrbsI": {
           "rarity": "Silver",
           "4-2": "B",
-          "All": "B",
-          "3-2": "B"
+          "3-2": "B",
+          "All": "B"
         },
         "DA_BlindBoxPlusPlus": {
           "rarity": "Silver",
@@ -17739,43 +17434,359 @@
         "DA_RollingForDays": {
           "rarity": "Silver",
           "4-2": "S",
-          "All": "S",
-          "3-2": "A"
+          "3-2": "A",
+          "All": "S"
         },
         "DA_SmallGrabBag": {
           "rarity": "Silver",
           "4-2": "S",
-          "All": "S",
-          "3-2": "S"
+          "3-2": "S",
+          "All": "S"
         },
         "DA_ElectrochargeI": {
           "rarity": "Silver",
           "4-2": "S",
+          "3-2": "A",
           "2-1": "B",
-          "All": "A",
-          "3-2": "A"
+          "All": "A"
         },
         "DA_TwinGuardians": {
           "rarity": "Silver",
           "4-2": "S",
-          "All": "A",
-          "3-2": "A"
+          "3-2": "A",
+          "All": "A"
         },
         "DA_BoxingLessons": {
           "rarity": "Silver",
           "4-2": "S",
-          "All": "A",
-          "3-2": "A"
+          "3-2": "A",
+          "All": "A"
         },
         "DA_PartialAscension": {
           "rarity": "Silver",
           "4-2": "S",
-          "All": "A",
-          "3-2": "A"
+          "3-2": "A",
+          "All": "A"
         },
         "DA_SilverDestinyPlusPlus": {
           "rarity": "Silver",
           "4-2": "S",
+          "All": "S"
+        },
+        "DA_BoosterPackPlusPlus": {
+          "rarity": "Gold",
+          "4-2": "A",
+          "All": "A"
+        },
+        "DA_BattleOfTheBands": {
+          "rarity": "Gold",
+          "4-2": "A",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_GoodFOURtune": {
+          "rarity": "Gold",
+          "4-2": "A",
+          "All": "A"
+        },
+        "DA_GildedSteel": {
+          "rarity": "Gold",
+          "4-2": "A",
+          "All": "A"
+        },
+        "DA_KDA19_RunningWild": {
+          "rarity": "Gold",
+          "4-2": "A",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_ZZRotAugment": {
+          "rarity": "Gold",
+          "4-2": "A",
+          "3-2": "B",
+          "2-1": "B",
+          "All": "A"
+        },
+        "DA_RanduinsOmenAugment": {
+          "rarity": "Gold",
+          "4-2": "A",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_KnowledgeDownloadII": {
+          "rarity": "Gold",
+          "4-2": "A",
+          "All": "A"
+        },
+        "DA_ItsMeBaby": {
+          "rarity": "Gold",
+          "4-2": "A",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_PlotArmor": {
+          "rarity": "Gold",
+          "4-2": "A",
+          "3-2": "B",
+          "All": "A"
+        },
+        "DA_ChaliceOfPowerAugment": {
+          "rarity": "Gold",
+          "4-2": "A",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_Augment19_Heartsteel_SmallSquad": {
+          "rarity": "Gold",
+          "4-2": "A",
+          "3-2": "B",
+          "2-1": "B",
+          "All": "A"
+        },
+        "DA_CyberneticImplants_Gold": {
+          "rarity": "Gold",
+          "4-2": "A",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_CyberneticUplink_Gold": {
+          "rarity": "Gold",
+          "4-2": "A",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_19_AimHigh": {
+          "rarity": "Gold",
+          "4-2": "A",
+          "All": "B"
+        },
+        "DA_TheDropGold": {
+          "rarity": "Gold",
+          "4-2": "A",
+          "3-2": "B",
+          "All": "A"
+        },
+        "DA_19_RareCollection": {
+          "rarity": "Gold",
+          "4-2": "A",
+          "3-2": "B",
+          "All": "A"
+        },
+        "DA_ExclusiveCustomization": {
+          "rarity": "Gold",
+          "4-2": "A",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_GainGoldPlus": {
+          "rarity": "Gold",
+          "4-2": "A",
+          "All": "A"
+        },
+        "DA_StrangeDuetII": {
+          "rarity": "Gold",
+          "4-2": "A",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_Omelas": {
+          "rarity": "Gold",
+          "4-2": "A",
+          "3-2": "B",
+          "2-1": "B",
+          "All": "B"
+        },
+        "DA_SalvageBinPlus": {
+          "rarity": "Gold",
+          "4-2": "A",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_MaxBuild": {
+          "rarity": "Gold",
+          "4-2": "A",
+          "All": "A"
+        },
+        "DA_SubmitToThePit": {
+          "rarity": "Gold",
+          "4-2": "A",
+          "3-2": "B",
+          "All": "A"
+        },
+        "DA_GlassCannon_Gold": {
+          "rarity": "Gold",
+          "4-2": "A",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_PortableForge": {
+          "rarity": "Gold",
+          "4-2": "A",
+          "3-2": "A",
+          "2-1": "A",
+          "All": "A"
+        },
+        "DA_ArmedAndGenerous": {
+          "rarity": "Gold",
+          "4-2": "B",
+          "3-2": "B",
+          "2-1": "B",
+          "All": "A"
+        },
+        "DA_URF": {
+          "rarity": "Gold",
+          "4-2": "B",
+          "3-2": "B",
+          "2-1": "B",
+          "All": "A"
+        },
+        "DA_TonsOfStatsI": {
+          "rarity": "Gold",
+          "4-2": "B",
+          "3-2": "B",
+          "All": "A"
+        },
+        "DA_ZekesHeraldAugment": {
+          "rarity": "Gold",
+          "4-2": "B",
+          "3-2": "B",
+          "All": "A"
+        },
+        "DA_IonicSpark19_OurHeartsAligned": {
+          "rarity": "Gold",
+          "4-2": "B",
+          "3-2": "B",
+          "All": "A"
+        },
+        "DA_GroupHugII": {
+          "rarity": "Gold",
+          "4-2": "B",
+          "3-2": "B",
+          "All": "A"
+        },
+        "DA_FighterFlightII": {
+          "rarity": "Gold",
+          "4-2": "B",
+          "3-2": "B",
+          "All": "A"
+        },
+        "DA_Ascension": {
+          "rarity": "Gold",
+          "4-2": "B",
+          "3-2": "B",
+          "All": "A"
+        },
+        "DA_ElectrochargeII": {
+          "rarity": "Gold",
+          "4-2": "B",
+          "3-2": "B",
+          "2-1": "B",
+          "All": "A"
+        },
+        "DA_IonicSpark19_LightUpTheSky": {
+          "rarity": "Gold",
+          "4-2": "B",
+          "3-2": "B",
+          "2-1": "B",
+          "All": "A"
+        },
+        "DA_Augment19_Heartsteel_BigSolo": {
+          "rarity": "Gold",
+          "4-2": "B",
+          "3-2": "B",
+          "2-1": "A",
+          "All": "A"
+        },
+        "DA_VerticalityII": {
+          "rarity": "Gold",
+          "4-2": "B",
+          "3-2": "C",
+          "All": "B"
+        },
+        "DA_PandorasItemsIIPlusPlus": {
+          "rarity": "Gold",
+          "4-2": "B",
+          "All": "B"
+        },
+        "DA_CelestialBlessingII": {
+          "rarity": "Gold",
+          "4-2": "B",
+          "3-2": "B",
+          "All": "B"
+        },
+        "DA_HealingOrbsII": {
+          "rarity": "Gold",
+          "4-2": "B",
+          "3-2": "C",
+          "All": "B"
+        },
+        "DA_Classical19_CombatAugment": {
+          "rarity": "Gold",
+          "4-2": "B",
+          "3-2": "B",
+          "2-1": "B",
+          "All": "A"
+        },
+        "DA_ThatsThatEspresso": {
+          "rarity": "Gold",
+          "4-2": "B",
+          "3-2": "A",
+          "2-1": "A",
+          "All": "B"
+        },
+        "DA_Augment19_Manager_StakeholderMeetingLate": {
+          "rarity": "Gold",
+          "4-2": "B",
+          "All": "B"
+        },
+        "DA_DemonVision19_RockAllNite": {
+          "rarity": "Gold",
+          "4-2": "C",
+          "3-2": "C",
+          "2-1": "C",
+          "All": "A"
+        },
+        "DA_Staffsmith": {
+          "rarity": "Gold",
+          "4-2": "S",
+          "All": "S"
+        },
+        "DA_Swordsmith": {
+          "rarity": "Gold",
+          "4-2": "S",
+          "All": "S"
+        },
+        "DA_BeltSmith2": {
+          "rarity": "Gold",
+          "4-2": "S",
+          "All": "S"
+        },
+        "DA_DuoQueue": {
+          "rarity": "Gold",
+          "4-2": "S",
+          "All": "S"
+        },
+        "DA_HeroicGrabBagPlusPlus": {
+          "rarity": "Gold",
+          "4-2": "S",
+          "All": "A"
+        },
+        "DA_ArcaneViktory": {
+          "rarity": "Gold",
+          "4-2": "S",
+          "3-2": "A",
+          "All": "S"
+        },
+        "DA_JeweledLotus_I": {
+          "rarity": "Gold",
+          "4-2": "S",
+          "3-2": "S",
+          "All": "S"
+        },
+        "DA_BigGrabBag": {
+          "rarity": "Gold",
+          "4-2": "S",
+          "3-2": "S",
           "All": "S"
         },
         "DA_PrismaticDestinyPlus": {
@@ -17789,9 +17800,39 @@
           "2-1": "S",
           "All": "A"
         },
+        "DA_19_ChoreographerCirclet": {
+          "rarity": "Prismatic",
+          "3-2": "A",
+          "4-2": "A",
+          "All": "A"
+        },
+        "DA_MadScience": {
+          "rarity": "Prismatic",
+          "3-2": "A",
+          "4-2": "A",
+          "All": "A"
+        },
         "DA_Min_Max": {
           "rarity": "Prismatic",
           "3-2": "A",
+          "All": "A"
+        },
+        "DA_WandOverflow": {
+          "rarity": "Prismatic",
+          "3-2": "A",
+          "4-2": "A",
+          "All": "A"
+        },
+        "DA_SwordOverflow": {
+          "rarity": "Prismatic",
+          "3-2": "A",
+          "4-2": "A",
+          "All": "A"
+        },
+        "DA_BeltOverflow": {
+          "rarity": "Prismatic",
+          "3-2": "A",
+          "4-2": "A",
           "All": "A"
         },
         "DA_PrismaticTicket": {
@@ -17805,6 +17846,30 @@
           "3-2": "A",
           "All": "A"
         },
+        "DA_HoldTheLine": {
+          "rarity": "Prismatic",
+          "3-2": "A",
+          "4-2": "S",
+          "All": "S"
+        },
+        "DA_RadiantRascal": {
+          "rarity": "Prismatic",
+          "3-2": "A",
+          "4-2": "A",
+          "All": "A"
+        },
+        "DA_GiantAndMighty": {
+          "rarity": "Prismatic",
+          "3-2": "A",
+          "4-2": "A",
+          "All": "A"
+        },
+        "DA_BaronsLair": {
+          "rarity": "Prismatic",
+          "3-2": "A",
+          "4-2": "A",
+          "All": "A"
+        },
         "DA_NestingAnvils": {
           "rarity": "Prismatic",
           "3-2": "A",
@@ -17815,9 +17880,45 @@
           "3-2": "A",
           "All": "A"
         },
+        "DA_TonsOfStatsII": {
+          "rarity": "Prismatic",
+          "3-2": "A",
+          "4-2": "A",
+          "All": "A"
+        },
+        "DA_StrangeDuetIII": {
+          "rarity": "Prismatic",
+          "3-2": "A",
+          "4-2": "A",
+          "All": "A"
+        },
+        "DA_SweetTreats": {
+          "rarity": "Prismatic",
+          "3-2": "A",
+          "4-2": "A",
+          "All": "A"
+        },
         "DA_InvestedPlus": {
           "rarity": "Prismatic",
           "3-2": "B",
+          "All": "A"
+        },
+        "DA_UrfsGrabBag": {
+          "rarity": "Prismatic",
+          "3-2": "B",
+          "4-2": "B",
+          "All": "A"
+        },
+        "DA_19_KDACirclet": {
+          "rarity": "Prismatic",
+          "3-2": "B",
+          "4-2": "B",
+          "All": "A"
+        },
+        "DA_19_IllBeatsCirclet": {
+          "rarity": "Prismatic",
+          "3-2": "B",
+          "4-2": "A",
           "All": "A"
         },
         "DA_PandorasBox": {
@@ -17830,9 +17931,99 @@
           "3-2": "B",
           "All": "A"
         },
+        "DA_VerticalityIII": {
+          "rarity": "Prismatic",
+          "3-2": "B",
+          "4-2": "B",
+          "All": "A"
+        },
+        "DA_SoulAwakening": {
+          "rarity": "Prismatic",
+          "3-2": "B",
+          "4-2": "A",
+          "All": "A"
+        },
         "DA_LuxurySubscription": {
           "rarity": "Prismatic",
           "3-2": "B",
+          "All": "B"
+        },
+        "DA_LuckyGlovesPlus": {
+          "rarity": "Prismatic",
+          "3-2": "B",
+          "4-2": "B",
+          "All": "B"
+        },
+        "DA_CelestialBlessingIII": {
+          "rarity": "Prismatic",
+          "3-2": "B",
+          "4-2": "B",
+          "All": "B"
+        },
+        "DA_19_ManagerCirclet": {
+          "rarity": "Prismatic",
+          "3-2": "B",
+          "4-2": "B",
+          "All": "B"
+        },
+        "DA_19_PentakillCirclet": {
+          "rarity": "Prismatic",
+          "3-2": "B",
+          "4-2": "B",
+          "All": "B"
+        },
+        "DA_19_RenegadeCirclet": {
+          "rarity": "Prismatic",
+          "3-2": "B",
+          "4-2": "B",
+          "All": "B"
+        },
+        "DA_19_OceanSongCirclet": {
+          "rarity": "Prismatic",
+          "3-2": "B",
+          "4-2": "B",
+          "All": "B"
+        },
+        "DA_19_JazzCirclet": {
+          "rarity": "Prismatic",
+          "3-2": "B",
+          "4-2": "B",
+          "All": "B"
+        },
+        "DA_19_IonicSparkCirclet": {
+          "rarity": "Prismatic",
+          "3-2": "B",
+          "4-2": "B",
+          "All": "B"
+        },
+        "DA_19_DemonVisionCirclet": {
+          "rarity": "Prismatic",
+          "3-2": "B",
+          "4-2": "C",
+          "All": "B"
+        },
+        "DA_19_HeartsteelCirclet": {
+          "rarity": "Prismatic",
+          "3-2": "B",
+          "4-2": "B",
+          "All": "B"
+        },
+        "DA_19_VirtuososCirclet": {
+          "rarity": "Prismatic",
+          "3-2": "B",
+          "4-2": "B",
+          "All": "B"
+        },
+        "DA_19_HitmakerCirclet": {
+          "rarity": "Prismatic",
+          "3-2": "B",
+          "4-2": "B",
+          "All": "B"
+        },
+        "DA_19_SwiftstrikerCirclet": {
+          "rarity": "Prismatic",
+          "3-2": "B",
+          "4-2": "B",
           "All": "B"
         },
         "DA_Augment19_Manager_ManagementTrack": {
@@ -17846,15 +18037,75 @@
           "2-1": "B",
           "All": "B"
         },
+        "DA_19_TrueDamageCirclet": {
+          "rarity": "Prismatic",
+          "3-2": "C",
+          "4-2": "C",
+          "All": "B"
+        },
+        "DA_19_ArcanistCirclet": {
+          "rarity": "Prismatic",
+          "3-2": "C",
+          "4-2": "C",
+          "All": "B"
+        },
         "DA_19_KDAPrismaticTourPlus": {
           "rarity": "Prismatic",
           "3-2": "C",
+          "All": "B"
+        },
+        "DA_19_PentakillPrismaticTourPlus": {
+          "rarity": "Prismatic",
+          "3-2": "C",
+          "4-2": "C",
+          "All": "B"
+        },
+        "DA_19_HeartsteelPrismaticTourPlus": {
+          "rarity": "Prismatic",
+          "3-2": "C",
+          "4-2": "C",
+          "All": "B"
+        },
+        "DA_19_IonicSparkPrismaticTourPlus": {
+          "rarity": "Prismatic",
+          "3-2": "C",
+          "4-2": "C",
+          "All": "B"
+        },
+        "DA_19_MosherCirclet": {
+          "rarity": "Prismatic",
+          "3-2": "C",
+          "4-2": "C",
           "All": "B"
         },
         "DA_TheTraitTreePlus": {
           "rarity": "Prismatic",
           "3-2": "S",
           "All": "S"
+        },
+        "DA_RadiantRelic": {
+          "rarity": "Prismatic",
+          "3-2": "S",
+          "2-1": "S",
+          "4-2": "S",
+          "All": "S"
+        },
+        "DA_OneBuffTwoBuff": {
+          "rarity": "Prismatic",
+          "3-2": "S",
+          "4-2": "S",
+          "All": "A"
+        },
+        "DA_JeweledLotus_II": {
+          "rarity": "Prismatic",
+          "3-2": "S",
+          "4-2": "S",
+          "All": "S"
+        },
+        "DA_CheatCodePrismatic": {
+          "rarity": "Prismatic",
+          "2-1": "A",
+          "All": "A"
         },
         "DA_WorththeWaitII": {
           "rarity": "Prismatic",
@@ -17941,11 +18192,6 @@
           "2-1": "A",
           "All": "A"
         },
-        "DA_GoldenGamble": {
-          "rarity": "Prismatic",
-          "2-1": "A",
-          "All": "A"
-        },
         "DA_DeadlierCaps": {
           "rarity": "Prismatic",
           "2-1": "A",
@@ -17957,11 +18203,6 @@
           "All": "A"
         },
         "DA_LevelUp": {
-          "rarity": "Prismatic",
-          "2-1": "A",
-          "All": "A"
-        },
-        "DA_CheatCodePrismatic": {
           "rarity": "Prismatic",
           "2-1": "A",
           "All": "A"
@@ -18084,7 +18325,7 @@
         "DA_19_TrueDamageCrown": {
           "rarity": "Prismatic",
           "2-1": "S",
-          "All": "S"
+          "All": "A"
         },
         "DA_TacticiansKitchen": {
           "rarity": "Prismatic",
@@ -18121,12 +18362,379 @@
           "2-1": "S",
           "All": "A"
         },
-        "DA_PortableForge": {
-          "rarity": "Gold",
-          "2-1": "A",
+        "DA_GoldenGamble": {
+          "rarity": "Prismatic",
+          "2-1": "S",
+          "All": "S"
+        },
+        "DA_BlindBoxPlus": {
+          "rarity": "Silver",
           "3-2": "A",
-          "All": "A",
-          "4-2": "A"
+          "All": "A"
+        },
+        "DA_FourFourTime": {
+          "rarity": "Silver",
+          "3-2": "A",
+          "All": "B"
+        },
+        "DA_ReunionShowI": {
+          "rarity": "Silver",
+          "3-2": "A",
+          "All": "B"
+        },
+        "DA_TankApprentice": {
+          "rarity": "Silver",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_FighterApprentice": {
+          "rarity": "Silver",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_CasterApprentice": {
+          "rarity": "Silver",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_MarksmanApprentice": {
+          "rarity": "Silver",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_FeelingLucky": {
+          "rarity": "Silver",
+          "3-2": "A",
+          "All": "B"
+        },
+        "DA_MakeshiftArmorI": {
+          "rarity": "Silver",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_ChampDeliveryPlus": {
+          "rarity": "Silver",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_PandorasBench": {
+          "rarity": "Silver",
+          "3-2": "A",
+          "2-1": "A",
+          "All": "A"
+        },
+        "DA_LateGameSpecialist": {
+          "rarity": "Silver",
+          "3-2": "B",
+          "All": "A"
+        },
+        "DA_SilverDestinyPlus": {
+          "rarity": "Silver",
+          "3-2": "B",
+          "All": "B"
+        },
+        "DA_Dummify": {
+          "rarity": "Silver",
+          "3-2": "B",
+          "All": "B"
+        },
+        "DA_Kingslayer": {
+          "rarity": "Silver",
+          "3-2": "B",
+          "2-1": "A",
+          "All": "A"
+        },
+        "DA_CritQuintessencePlus": {
+          "rarity": "Silver",
+          "3-2": "B",
+          "All": "A"
+        },
+        "DA_Recombobulator": {
+          "rarity": "Silver",
+          "3-2": "C",
+          "All": "B"
+        },
+        "DA_BranchingOutPlus": {
+          "rarity": "Silver",
+          "3-2": "S",
+          "All": "S"
+        },
+        "DA_TeamBuilding": {
+          "rarity": "Silver",
+          "3-2": "S",
+          "2-1": "A",
+          "All": "A"
+        },
+        "DA_AugmentedPower": {
+          "rarity": "Silver",
+          "3-2": "S",
+          "All": "B"
+        },
+        "DA_CallToChaos": {
+          "rarity": "Prismatic",
+          "4-2": "A",
+          "All": "A"
+        },
+        "DA_MoneyMonsoon": {
+          "rarity": "Prismatic",
+          "4-2": "A",
+          "All": "A"
+        },
+        "DA_Royalties": {
+          "rarity": "Prismatic",
+          "4-2": "A",
+          "All": "A"
+        },
+        "DA_InvestedPlusPlus": {
+          "rarity": "Prismatic",
+          "4-2": "A",
+          "All": "A"
+        },
+        "DA_GoldenGamblePlusPlus": {
+          "rarity": "Prismatic",
+          "4-2": "A",
+          "All": "A"
+        },
+        "DA_NestingAnvilsPlus": {
+          "rarity": "Prismatic",
+          "4-2": "A",
+          "All": "A"
+        },
+        "DA_Augment19_Manager_ManagementTrackPlus": {
+          "rarity": "Prismatic",
+          "4-2": "B",
+          "All": "B"
+        },
+        "DA_BandOfThievesIIPlusPlus": {
+          "rarity": "Prismatic",
+          "4-2": "B",
+          "All": "B"
+        },
+        "DA_DuplicatorDeal": {
+          "rarity": "Prismatic",
+          "4-2": "B",
+          "All": "B"
+        },
+        "DA_GoldenEgg": {
+          "rarity": "Prismatic",
+          "4-2": "C",
+          "All": "C"
+        },
+        "DA_19_TrueDamagePrismaticTour": {
+          "rarity": "Prismatic",
+          "4-2": "C",
+          "All": "B"
+        },
+        "DA_CommerceCore": {
+          "rarity": "Prismatic",
+          "4-2": "S",
+          "All": "S"
+        },
+        "DA_19_PyramidScheme": {
+          "rarity": "Prismatic",
+          "4-2": "S",
+          "All": "A"
+        },
+        "DA_ThreeStepsAhead": {
+          "rarity": "Prismatic",
+          "4-2": "S",
+          "All": "B"
+        },
+        "DA_GoldDestinyPlus": {
+          "rarity": "Gold",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_Pinata": {
+          "rarity": "Gold",
+          "3-2": "A",
+          "2-1": "A",
+          "All": "A"
+        },
+        "DA_Renegade19_HighRolling": {
+          "rarity": "Gold",
+          "3-2": "A",
+          "2-1": "S",
+          "All": "A"
+        },
+        "DA_BlindBoxIIPlus": {
+          "rarity": "Gold",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_PandorasItemsIIPlus": {
+          "rarity": "Gold",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_ReunionShowII": {
+          "rarity": "Gold",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_MoneyHungryPlus": {
+          "rarity": "Gold",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_SlamminPlus": {
+          "rarity": "Gold",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_EpochPlus": {
+          "rarity": "Gold",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_CognitiveOverload": {
+          "rarity": "Gold",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_SeraphimsStaff": {
+          "rarity": "Gold",
+          "3-2": "A",
+          "2-1": "A",
+          "All": "A"
+        },
+        "DA_BoosterPackPlus": {
+          "rarity": "Gold",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_CryMeARiver": {
+          "rarity": "Gold",
+          "3-2": "A",
+          "2-1": "A",
+          "All": "A"
+        },
+        "DA_EpicRolldown": {
+          "rarity": "Gold",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_GainGold": {
+          "rarity": "Gold",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_AdvancedLoanPlus": {
+          "rarity": "Gold",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_Pilfer": {
+          "rarity": "Gold",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_18_WeightTheWorth": {
+          "rarity": "Gold",
+          "3-2": "A",
+          "All": "B"
+        },
+        "DA_TradeSectorPlus": {
+          "rarity": "Gold",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_SpiritOfRedemption": {
+          "rarity": "Gold",
+          "3-2": "A",
+          "2-1": "A",
+          "All": "A"
+        },
+        "DA_MagicRoll": {
+          "rarity": "Gold",
+          "3-2": "A",
+          "All": "A"
+        },
+        "DA_MakeshiftArmorII": {
+          "rarity": "Gold",
+          "3-2": "B",
+          "All": "A"
+        },
+        "DA_ArmorStand": {
+          "rarity": "Gold",
+          "3-2": "B",
+          "2-1": "B",
+          "All": "A"
+        },
+        "DA_ConstructACompanion": {
+          "rarity": "Gold",
+          "3-2": "B",
+          "All": "A"
+        },
+        "DA_Choreographer19_DanceParty": {
+          "rarity": "Gold",
+          "3-2": "B",
+          "All": "A"
+        },
+        "DA_Replication": {
+          "rarity": "Gold",
+          "3-2": "B",
+          "2-1": "A",
+          "All": "A"
+        },
+        "DA_HeroicGrabBagPlus": {
+          "rarity": "Gold",
+          "3-2": "B",
+          "All": "A"
+        },
+        "DA_Jazz19_DigOnThis": {
+          "rarity": "Gold",
+          "3-2": "B",
+          "2-1": "A",
+          "All": "A"
+        },
+        "DA_TheGoldenDragon": {
+          "rarity": "Gold",
+          "3-2": "B",
+          "All": "B"
+        },
+        "DA_BonusGiftPlus": {
+          "rarity": "Gold",
+          "3-2": "B",
+          "All": "B"
+        },
+        "DA_DoubleTrouble": {
+          "rarity": "Gold",
+          "3-2": "B",
+          "2-1": "B",
+          "All": "A"
+        },
+        "DA_18_FOURcing": {
+          "rarity": "Gold",
+          "3-2": "B",
+          "All": "A"
+        },
+        "DA_Augment19_Manager_StakeholderMeeting": {
+          "rarity": "Gold",
+          "3-2": "B",
+          "All": "B"
+        },
+        "DA_SoloPlate": {
+          "rarity": "Gold",
+          "3-2": "S",
+          "2-1": "S",
+          "All": "A"
+        },
+        "DA_PromisedProtection": {
+          "rarity": "Gold",
+          "3-2": "S",
+          "2-1": "S",
+          "All": "S"
+        },
+        "DA_SpreadingRootsPlus": {
+          "rarity": "Gold",
+          "3-2": "S",
+          "All": "S"
+        },
+        "DA_AllThatShimmers+": {
+          "rarity": "Gold",
+          "3-2": "S",
+          "All": "S"
         },
         "DA_BodyguardTraining": {
           "rarity": "Gold",
@@ -18136,12 +18744,6 @@
         "DA_CheatCodeGold": {
           "rarity": "Gold",
           "2-1": "A",
-          "All": "A"
-        },
-        "DA_SpiritOfRedemption": {
-          "rarity": "Gold",
-          "2-1": "A",
-          "3-2": "A",
           "All": "A"
         },
         "DA_CaretakersFavor": {
@@ -18159,13 +18761,6 @@
           "2-1": "A",
           "All": "A"
         },
-        "DA_Augment19_Heartsteel_BigSolo": {
-          "rarity": "Gold",
-          "2-1": "A",
-          "3-2": "B",
-          "All": "A",
-          "4-2": "B"
-        },
         "DA_BundleOShroomsGold": {
           "rarity": "Gold",
           "2-1": "A",
@@ -18176,27 +18771,9 @@
           "2-1": "A",
           "All": "A"
         },
-        "DA_Pinata": {
-          "rarity": "Gold",
-          "2-1": "A",
-          "3-2": "A",
-          "All": "A"
-        },
         "DA_Epoch": {
           "rarity": "Gold",
           "2-1": "A",
-          "All": "A"
-        },
-        "DA_Jazz19_DigOnThis": {
-          "rarity": "Gold",
-          "2-1": "A",
-          "3-2": "B",
-          "All": "A"
-        },
-        "DA_CryMeARiver": {
-          "rarity": "Gold",
-          "2-1": "A",
-          "3-2": "A",
           "All": "A"
         },
         "DA_FrontlineFoundation": {
@@ -18208,13 +18785,6 @@
           "rarity": "Gold",
           "2-1": "A",
           "All": "A"
-        },
-        "DA_ThatsThatEspresso": {
-          "rarity": "Gold",
-          "2-1": "A",
-          "3-2": "A",
-          "All": "B",
-          "4-2": "B"
         },
         "DA_SpeedyDoubleKill": {
           "rarity": "Gold",
@@ -18229,12 +18799,6 @@
         "DA_BacklineBlueprint": {
           "rarity": "Gold",
           "2-1": "A",
-          "All": "A"
-        },
-        "DA_Replication": {
-          "rarity": "Gold",
-          "2-1": "A",
-          "3-2": "B",
           "All": "A"
         },
         "DA_BoosterPack": {
@@ -18255,12 +18819,6 @@
         "DA_Slammin": {
           "rarity": "Gold",
           "2-1": "A",
-          "All": "A"
-        },
-        "DA_SeraphimsStaff": {
-          "rarity": "Gold",
-          "2-1": "A",
-          "3-2": "A",
           "All": "A"
         },
         "DA_CapitalGainsII": {
@@ -18287,40 +18845,6 @@
           "rarity": "Gold",
           "2-1": "B",
           "All": "A"
-        },
-        "DA_ArmorStand": {
-          "rarity": "Gold",
-          "2-1": "B",
-          "3-2": "B",
-          "All": "A"
-        },
-        "DA_Classical19_CombatAugment": {
-          "rarity": "Gold",
-          "2-1": "B",
-          "3-2": "B",
-          "All": "A",
-          "4-2": "B"
-        },
-        "DA_ArmedAndGenerous": {
-          "rarity": "Gold",
-          "2-1": "B",
-          "3-2": "B",
-          "All": "A",
-          "4-2": "B"
-        },
-        "DA_IonicSpark19_LightUpTheSky": {
-          "rarity": "Gold",
-          "2-1": "B",
-          "3-2": "B",
-          "All": "A",
-          "4-2": "B"
-        },
-        "DA_URF": {
-          "rarity": "Gold",
-          "2-1": "B",
-          "3-2": "B",
-          "All": "A",
-          "4-2": "B"
         },
         "DA_LateGameScaling": {
           "rarity": "Gold",
@@ -18367,13 +18891,6 @@
           "2-1": "B",
           "All": "B"
         },
-        "DA_Augment19_Heartsteel_SmallSquad": {
-          "rarity": "Gold",
-          "2-1": "B",
-          "3-2": "B",
-          "All": "A",
-          "4-2": "A"
-        },
         "DA_Glitterbomb19_RerollExe": {
           "rarity": "Gold",
           "2-1": "B",
@@ -18394,22 +18911,9 @@
           "2-1": "B",
           "All": "B"
         },
-        "DA_ZZRotAugment": {
-          "rarity": "Gold",
-          "2-1": "B",
-          "3-2": "B",
-          "All": "A",
-          "4-2": "A"
-        },
         "DA_WorththeWait": {
           "rarity": "Gold",
           "2-1": "B",
-          "All": "A"
-        },
-        "DA_DoubleTrouble": {
-          "rarity": "Gold",
-          "2-1": "B",
-          "3-2": "B",
           "All": "A"
         },
         "DA_BonusGift": {
@@ -18437,20 +18941,6 @@
           "2-1": "B",
           "All": "B"
         },
-        "DA_ElectrochargeII": {
-          "rarity": "Gold",
-          "2-1": "B",
-          "3-2": "B",
-          "All": "A",
-          "4-2": "B"
-        },
-        "DA_Omelas": {
-          "rarity": "Gold",
-          "2-1": "B",
-          "3-2": "B",
-          "All": "B",
-          "4-2": "A"
-        },
         "DA_Hustler": {
           "rarity": "Gold",
           "2-1": "C",
@@ -18466,13 +18956,6 @@
           "2-1": "C",
           "All": "A"
         },
-        "DA_DemonVision19_RockAllNite": {
-          "rarity": "Gold",
-          "2-1": "C",
-          "3-2": "C",
-          "All": "A",
-          "4-2": "C"
-        },
         "DA_Annie19_HeroAugment": {
           "rarity": "Gold",
           "2-1": "C",
@@ -18486,18 +18969,6 @@
         "DA_GoldDestiny": {
           "rarity": "Gold",
           "2-1": "S",
-          "All": "S"
-        },
-        "DA_SoloPlate": {
-          "rarity": "Gold",
-          "2-1": "S",
-          "3-2": "S",
-          "All": "A"
-        },
-        "DA_PromisedProtection": {
-          "rarity": "Gold",
-          "2-1": "S",
-          "3-2": "S",
           "All": "S"
         },
         "DA_Swiftstriker19_DeathByAThousandCuts": {
@@ -18515,314 +18986,14 @@
           "2-1": "S",
           "All": "A"
         },
-        "DA_Renegade19_HighRolling": {
-          "rarity": "Gold",
-          "2-1": "S",
-          "3-2": "A",
-          "All": "A"
-        },
         "DA_CalculatedLoss": {
           "rarity": "Gold",
           "2-1": "S",
           "All": "A"
         },
-        "DA_GoldDestinyPlus": {
+        "DA_19_HundredPercentChanceOfSlay": {
           "rarity": "Gold",
-          "3-2": "A",
-          "All": "A"
-        },
-        "DA_RanduinsOmenAugment": {
-          "rarity": "Gold",
-          "3-2": "A",
-          "All": "A",
-          "4-2": "A"
-        },
-        "DA_BlindBoxIIPlus": {
-          "rarity": "Gold",
-          "3-2": "A",
-          "All": "A"
-        },
-        "DA_PandorasItemsIIPlus": {
-          "rarity": "Gold",
-          "3-2": "A",
-          "All": "A"
-        },
-        "DA_ReunionShowII": {
-          "rarity": "Gold",
-          "3-2": "A",
-          "All": "A"
-        },
-        "DA_ArcaneViktory": {
-          "rarity": "Gold",
-          "3-2": "A",
-          "All": "S",
-          "4-2": "S"
-        },
-        "DA_MoneyHungryPlus": {
-          "rarity": "Gold",
-          "3-2": "A",
-          "All": "A"
-        },
-        "DA_SlamminPlus": {
-          "rarity": "Gold",
-          "3-2": "A",
-          "All": "A"
-        },
-        "DA_EpochPlus": {
-          "rarity": "Gold",
-          "3-2": "A",
-          "All": "A"
-        },
-        "DA_GlassCannon_Gold": {
-          "rarity": "Gold",
-          "3-2": "A",
-          "All": "A",
-          "4-2": "A"
-        },
-        "DA_ChaliceOfPowerAugment": {
-          "rarity": "Gold",
-          "3-2": "A",
-          "All": "A",
-          "4-2": "A"
-        },
-        "DA_CognitiveOverload": {
-          "rarity": "Gold",
-          "3-2": "A",
-          "All": "A"
-        },
-        "DA_CyberneticImplants_Gold": {
-          "rarity": "Gold",
-          "3-2": "A",
-          "All": "A",
-          "4-2": "A"
-        },
-        "DA_BoosterPackPlus": {
-          "rarity": "Gold",
-          "3-2": "A",
-          "All": "A"
-        },
-        "DA_KDA19_RunningWild": {
-          "rarity": "Gold",
-          "3-2": "A",
-          "All": "A",
-          "4-2": "A"
-        },
-        "DA_EpicRolldown": {
-          "rarity": "Gold",
-          "3-2": "A",
-          "All": "A"
-        },
-        "DA_GainGold": {
-          "rarity": "Gold",
-          "3-2": "A",
-          "All": "A"
-        },
-        "DA_SalvageBinPlus": {
-          "rarity": "Gold",
-          "3-2": "A",
-          "All": "A",
-          "4-2": "A"
-        },
-        "DA_AdvancedLoanPlus": {
-          "rarity": "Gold",
-          "3-2": "A",
-          "All": "A"
-        },
-        "DA_Pilfer": {
-          "rarity": "Gold",
-          "3-2": "A",
-          "All": "A"
-        },
-        "DA_18_WeightTheWorth": {
-          "rarity": "Gold",
-          "3-2": "A",
           "All": "B"
-        },
-        "DA_ItsMeBaby": {
-          "rarity": "Gold",
-          "3-2": "A",
-          "All": "A",
-          "4-2": "A"
-        },
-        "DA_TradeSectorPlus": {
-          "rarity": "Gold",
-          "3-2": "A",
-          "All": "A"
-        },
-        "DA_CyberneticUplink_Gold": {
-          "rarity": "Gold",
-          "3-2": "A",
-          "All": "A",
-          "4-2": "A"
-        },
-        "DA_ExclusiveCustomization": {
-          "rarity": "Gold",
-          "3-2": "A",
-          "All": "A",
-          "4-2": "A"
-        },
-        "DA_MagicRoll": {
-          "rarity": "Gold",
-          "3-2": "A",
-          "All": "A"
-        },
-        "DA_BattleOfTheBands": {
-          "rarity": "Gold",
-          "3-2": "A",
-          "All": "A",
-          "4-2": "A"
-        },
-        "DA_StrangeDuetII": {
-          "rarity": "Gold",
-          "3-2": "A",
-          "All": "A",
-          "4-2": "A"
-        },
-        "DA_ZekesHeraldAugment": {
-          "rarity": "Gold",
-          "3-2": "B",
-          "All": "A",
-          "4-2": "B"
-        },
-        "DA_MakeshiftArmorII": {
-          "rarity": "Gold",
-          "3-2": "B",
-          "All": "A"
-        },
-        "DA_TheDropGold": {
-          "rarity": "Gold",
-          "3-2": "B",
-          "All": "A",
-          "4-2": "A"
-        },
-        "DA_IonicSpark19_OurHeartsAligned": {
-          "rarity": "Gold",
-          "3-2": "B",
-          "All": "A",
-          "4-2": "B"
-        },
-        "DA_GroupHugII": {
-          "rarity": "Gold",
-          "3-2": "B",
-          "All": "A",
-          "4-2": "B"
-        },
-        "DA_ConstructACompanion": {
-          "rarity": "Gold",
-          "3-2": "B",
-          "All": "A"
-        },
-        "DA_Ascension": {
-          "rarity": "Gold",
-          "3-2": "B",
-          "All": "A",
-          "4-2": "B"
-        },
-        "DA_Choreographer19_DanceParty": {
-          "rarity": "Gold",
-          "3-2": "B",
-          "All": "A"
-        },
-        "DA_HeroicGrabBagPlus": {
-          "rarity": "Gold",
-          "3-2": "B",
-          "All": "A"
-        },
-        "DA_FighterFlightII": {
-          "rarity": "Gold",
-          "3-2": "B",
-          "All": "A",
-          "4-2": "B"
-        },
-        "DA_SubmitToThePit": {
-          "rarity": "Gold",
-          "3-2": "B",
-          "All": "A",
-          "4-2": "A"
-        },
-        "DA_19_RareCollection": {
-          "rarity": "Gold",
-          "3-2": "B",
-          "All": "A",
-          "4-2": "A"
-        },
-        "DA_TheGoldenDragon": {
-          "rarity": "Gold",
-          "3-2": "B",
-          "All": "B"
-        },
-        "DA_BonusGiftPlus": {
-          "rarity": "Gold",
-          "3-2": "B",
-          "All": "B"
-        },
-        "DA_CelestialBlessingII": {
-          "rarity": "Gold",
-          "3-2": "B",
-          "All": "B",
-          "4-2": "B"
-        },
-        "DA_PlotArmor": {
-          "rarity": "Gold",
-          "3-2": "B",
-          "All": "A",
-          "4-2": "A"
-        },
-        "DA_18_FOURcing": {
-          "rarity": "Gold",
-          "3-2": "B",
-          "All": "A"
-        },
-        "DA_TonsOfStatsI": {
-          "rarity": "Gold",
-          "3-2": "B",
-          "All": "A",
-          "4-2": "B"
-        },
-        "DA_Augment19_Manager_StakeholderMeeting": {
-          "rarity": "Gold",
-          "3-2": "B",
-          "All": "B"
-        },
-        "DA_HealingOrbsII": {
-          "rarity": "Gold",
-          "3-2": "C",
-          "All": "B",
-          "4-2": "B"
-        },
-        "DA_VerticalityII": {
-          "rarity": "Gold",
-          "3-2": "C",
-          "All": "B",
-          "4-2": "B"
-        },
-        "DA_SpreadingRootsPlus": {
-          "rarity": "Gold",
-          "3-2": "S",
-          "All": "S"
-        },
-        "DA_JeweledLotus_I": {
-          "rarity": "Gold",
-          "3-2": "S",
-          "All": "S",
-          "4-2": "S"
-        },
-        "DA_BigGrabBag": {
-          "rarity": "Gold",
-          "3-2": "S",
-          "All": "S",
-          "4-2": "S"
-        },
-        "DA_AllThatShimmers+": {
-          "rarity": "Gold",
-          "3-2": "S",
-          "All": "S"
-        },
-        "DA_TeamBuilding": {
-          "rarity": "Silver",
-          "2-1": "A",
-          "All": "A",
-          "3-2": "S"
         },
         "DA_CarveAPath": {
           "rarity": "Silver",
@@ -18853,12 +19024,6 @@
           "rarity": "Silver",
           "2-1": "A",
           "All": "A"
-        },
-        "DA_Kingslayer": {
-          "rarity": "Silver",
-          "2-1": "A",
-          "All": "A",
-          "3-2": "B"
         },
         "DA_ExtraBuckles": {
           "rarity": "Silver",
@@ -18904,12 +19069,6 @@
           "rarity": "Silver",
           "2-1": "A",
           "All": "A"
-        },
-        "DA_PandorasBench": {
-          "rarity": "Silver",
-          "2-1": "A",
-          "All": "A",
-          "3-2": "A"
         },
         "DA_Kennen19_HeroAugment": {
           "rarity": "Silver",
@@ -19020,169 +19179,10 @@
           "rarity": "Silver",
           "2-1": "S",
           "All": "S"
-        },
-        "DA_BoosterPackPlusPlus": {
-          "rarity": "Gold",
-          "All": "A",
-          "4-2": "A"
-        },
-        "DA_HeroicGrabBagPlusPlus": {
-          "rarity": "Gold",
-          "All": "A",
-          "4-2": "S"
-        },
-        "DA_GildedSteel": {
-          "rarity": "Gold",
-          "All": "A",
-          "4-2": "A"
-        },
-        "DA_GoodFOURtune": {
-          "rarity": "Gold",
-          "All": "A",
-          "4-2": "A"
-        },
-        "DA_GainGoldPlus": {
-          "rarity": "Gold",
-          "All": "A",
-          "4-2": "A"
-        },
-        "DA_KnowledgeDownloadII": {
-          "rarity": "Gold",
-          "All": "A",
-          "4-2": "A"
-        },
-        "DA_MaxBuild": {
-          "rarity": "Gold",
-          "All": "A",
-          "4-2": "A"
-        },
-        "DA_19_HundredPercentChanceOfSlay": {
-          "rarity": "Gold",
-          "All": "B"
-        },
-        "DA_PandorasItemsIIPlusPlus": {
-          "rarity": "Gold",
-          "All": "B",
-          "4-2": "B"
-        },
-        "DA_Augment19_Manager_StakeholderMeetingLate": {
-          "rarity": "Gold",
-          "All": "B",
-          "4-2": "B"
-        },
-        "DA_19_AimHigh": {
-          "rarity": "Gold",
-          "All": "B",
-          "4-2": "A"
-        },
-        "DA_DuoQueue": {
-          "rarity": "Gold",
-          "All": "S",
-          "4-2": "S"
-        },
-        "DA_Swordsmith": {
-          "rarity": "Gold",
-          "All": "S",
-          "4-2": "S"
-        },
-        "DA_Staffsmith": {
-          "rarity": "Gold",
-          "All": "S",
-          "4-2": "S"
-        },
-        "DA_BeltSmith2": {
-          "rarity": "Gold",
-          "All": "S",
-          "4-2": "S"
-        },
-        "DA_BlindBoxPlus": {
-          "rarity": "Silver",
-          "All": "A",
-          "3-2": "A"
-        },
-        "DA_CritQuintessencePlus": {
-          "rarity": "Silver",
-          "All": "A",
-          "3-2": "B"
-        },
-        "DA_TankApprentice": {
-          "rarity": "Silver",
-          "All": "A",
-          "3-2": "A"
-        },
-        "DA_FighterApprentice": {
-          "rarity": "Silver",
-          "All": "A",
-          "3-2": "A"
-        },
-        "DA_MarksmanApprentice": {
-          "rarity": "Silver",
-          "All": "A",
-          "3-2": "A"
-        },
-        "DA_CasterApprentice": {
-          "rarity": "Silver",
-          "All": "A",
-          "3-2": "A"
-        },
-        "DA_ChampDeliveryPlus": {
-          "rarity": "Silver",
-          "All": "A",
-          "3-2": "A"
-        },
-        "DA_MakeshiftArmorI": {
-          "rarity": "Silver",
-          "All": "A",
-          "3-2": "A"
-        },
-        "DA_LateGameSpecialist": {
-          "rarity": "Silver",
-          "All": "A",
-          "3-2": "B"
-        },
-        "DA_Dummify": {
-          "rarity": "Silver",
-          "All": "B",
-          "3-2": "B"
-        },
-        "DA_FeelingLucky": {
-          "rarity": "Silver",
-          "All": "B",
-          "3-2": "A"
-        },
-        "DA_SilverDestinyPlus": {
-          "rarity": "Silver",
-          "All": "B",
-          "3-2": "B"
-        },
-        "DA_AugmentedPower": {
-          "rarity": "Silver",
-          "All": "B",
-          "3-2": "S"
-        },
-        "DA_ReunionShowI": {
-          "rarity": "Silver",
-          "All": "B",
-          "3-2": "A"
-        },
-        "DA_FourFourTime": {
-          "rarity": "Silver",
-          "All": "B",
-          "3-2": "A"
-        },
-        "DA_Recombobulator": {
-          "rarity": "Silver",
-          "All": "B",
-          "3-2": "C"
-        },
-        "DA_BranchingOutPlus": {
-          "rarity": "Silver",
-          "All": "S",
-          "3-2": "S"
         }
       },
       "item_tierlists": {
-        "ornns": {
+        "craftables": {
           "A": [],
           "B": [],
           "C": [],
@@ -19219,6 +19219,12 @@
             "DA_Swiftstriker19_Emblem",
             "DA_Oceansong19_Emblem"
           ]
+        },
+        "ornns": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "S": []
         },
         "radiants": {
           "A": [
@@ -19265,15 +19271,241 @@
             "DA_GuinsoosRagebladeRadiant",
             "DA_ThiefsGlovesRadiant"
           ]
-        },
-        "craftables": {
-          "A": [],
-          "B": [],
-          "C": [],
-          "S": []
         }
       },
       "item_rank_by_id": {
+        "DA_SunfireCape": {
+          "type": "craftables",
+          "tier": "S"
+        },
+        "DA_IonicSpark": {
+          "type": "craftables",
+          "tier": "A"
+        },
+        "DA_Evenshroud": {
+          "type": "craftables",
+          "tier": "A"
+        },
+        "DA_BlueBuff": {
+          "type": "craftables",
+          "tier": "A"
+        },
+        "DA_NashorsTooth": {
+          "type": "craftables",
+          "tier": "B"
+        },
+        "DA_AdaptiveHelm": {
+          "type": "craftables",
+          "tier": "S"
+        },
+        "DA_Deathblade": {
+          "type": "craftables",
+          "tier": "A"
+        },
+        "DA_Bloodthirster": {
+          "type": "craftables",
+          "tier": "B"
+        },
+        "DA_SteraksGage": {
+          "type": "craftables",
+          "tier": "A"
+        },
+        "DA_HandOfJustice": {
+          "type": "craftables",
+          "tier": "A"
+        },
+        "DA_EdgeOfNight": {
+          "type": "craftables",
+          "tier": "A"
+        },
+        "DA_DragonsClaw": {
+          "type": "craftables",
+          "tier": "B"
+        },
+        "DA_ArchangelsStaff": {
+          "type": "craftables",
+          "tier": "S"
+        },
+        "DA_BrambleVest": {
+          "type": "craftables",
+          "tier": "A"
+        },
+        "DA_SteadfastHeart": {
+          "type": "craftables",
+          "tier": "A"
+        },
+        "DA_TitansResolve": {
+          "type": "craftables",
+          "tier": "S"
+        },
+        "DA_WarmogsArmor": {
+          "type": "craftables",
+          "tier": "B"
+        },
+        "DA_GuinsoosRageblade": {
+          "type": "craftables",
+          "tier": "B"
+        },
+        "DA_KrakensFury": {
+          "type": "craftables",
+          "tier": "A"
+        },
+        "DA_Quicksilver": {
+          "type": "craftables",
+          "tier": "A"
+        },
+        "DA_HextechGunblade": {
+          "type": "craftables",
+          "tier": "A"
+        },
+        "DA_GargoyleStoneplate": {
+          "type": "craftables",
+          "tier": "S"
+        },
+        "DA_SpearOfShojin": {
+          "type": "craftables",
+          "tier": "A"
+        },
+        "DA_SpiritVisage": {
+          "type": "craftables",
+          "tier": "S"
+        },
+        "DA_VoidStaff": {
+          "type": "craftables",
+          "tier": "S"
+        },
+        "DA_RedBuff": {
+          "type": "craftables",
+          "tier": "S"
+        },
+        "DA_Morellonomicon": {
+          "type": "craftables",
+          "tier": "S"
+        },
+        "DA_JeweledGauntlet": {
+          "type": "craftables",
+          "tier": "A"
+        },
+        "DA_Crownguard": {
+          "type": "craftables",
+          "tier": "S"
+        },
+        "DA_GiantSlayer": {
+          "type": "craftables",
+          "tier": "S"
+        },
+        "DA_ThiefsGloves": {
+          "type": "craftables",
+          "tier": "S"
+        },
+        "DA_StrikersFlail": {
+          "type": "craftables",
+          "tier": "S"
+        },
+        "DA_ProtectorsVow": {
+          "type": "craftables",
+          "tier": "A"
+        },
+        "DA_RabadonsDeathcap": {
+          "type": "craftables",
+          "tier": "A"
+        },
+        "DA_LastWhisper": {
+          "type": "craftables",
+          "tier": "S"
+        },
+        "DA_InfinityEdge": {
+          "type": "craftables",
+          "tier": "A"
+        },
+        "DA_Pentakill19_Emblem": {
+          "type": "emblems",
+          "tier": "A"
+        },
+        "DA_Oceansong19_Emblem": {
+          "type": "emblems",
+          "tier": "S"
+        },
+        "TFT_Emblem_CHANGEME": {
+          "type": "emblems",
+          "tier": "S"
+        },
+        "DA_KDA19_Emblem": {
+          "type": "emblems",
+          "tier": "A"
+        },
+        "DA_TrueDamage19_Emblem": {
+          "type": "emblems",
+          "tier": "A"
+        },
+        "DA_IonicSpark19_Emblem": {
+          "type": "emblems",
+          "tier": "B"
+        },
+        "DA_DemonVision19_Emblem": {
+          "type": "emblems",
+          "tier": "B"
+        },
+        "DA_Heartsteel19_Emblem": {
+          "type": "emblems",
+          "tier": "A"
+        },
+        "DA_Jazz19_Emblem": {
+          "type": "emblems",
+          "tier": "C"
+        },
+        "DA_Mosher19_Emblem": {
+          "type": "emblems",
+          "tier": "C"
+        },
+        "DA_Manager19_Emblem": {
+          "type": "emblems",
+          "tier": "A"
+        },
+        "DA_Arcanist19_Emblem": {
+          "type": "emblems",
+          "tier": "C"
+        },
+        "DA_Hitmaker19_Emblem": {
+          "type": "emblems",
+          "tier": "C"
+        },
+        "DA_Virtuosos19_Emblem": {
+          "type": "emblems",
+          "tier": "B"
+        },
+        "DA_GlitterBomb19_Emblem": {
+          "type": "emblems",
+          "tier": "C"
+        },
+        "DA_Choreographer19_Emblem": {
+          "type": "emblems",
+          "tier": "B"
+        },
+        "DA_Juggernaut19_Emblem": {
+          "type": "emblems",
+          "tier": "A"
+        },
+        "DA_Swiftstriker19_Emblem": {
+          "type": "emblems",
+          "tier": "S"
+        },
+        "DA_Bodyguard19_Emblem": {
+          "type": "emblems",
+          "tier": "S"
+        },
+        "DA_IllBeats19_Emblem": {
+          "type": "emblems",
+          "tier": "C"
+        },
+        "DA_Renegade19_Emblem": {
+          "type": "emblems",
+          "tier": "A"
+        },
+        "DA_Frontman19_Emblem": {
+          "type": "emblems",
+          "tier": "S"
+        },
         "DA_Artifact_GamblersBlade": {
           "type": "ornns",
           "tier": "A"
@@ -19400,94 +19632,6 @@
         },
         "DA_Item_Artifact_TalismanOfAscension": {
           "type": "ornns",
-          "tier": "S"
-        },
-        "DA_Pentakill19_Emblem": {
-          "type": "emblems",
-          "tier": "A"
-        },
-        "DA_Oceansong19_Emblem": {
-          "type": "emblems",
-          "tier": "S"
-        },
-        "TFT_Emblem_CHANGEME": {
-          "type": "emblems",
-          "tier": "S"
-        },
-        "DA_KDA19_Emblem": {
-          "type": "emblems",
-          "tier": "A"
-        },
-        "DA_TrueDamage19_Emblem": {
-          "type": "emblems",
-          "tier": "A"
-        },
-        "DA_IonicSpark19_Emblem": {
-          "type": "emblems",
-          "tier": "B"
-        },
-        "DA_DemonVision19_Emblem": {
-          "type": "emblems",
-          "tier": "B"
-        },
-        "DA_Heartsteel19_Emblem": {
-          "type": "emblems",
-          "tier": "A"
-        },
-        "DA_Jazz19_Emblem": {
-          "type": "emblems",
-          "tier": "C"
-        },
-        "DA_Mosher19_Emblem": {
-          "type": "emblems",
-          "tier": "C"
-        },
-        "DA_Manager19_Emblem": {
-          "type": "emblems",
-          "tier": "A"
-        },
-        "DA_Arcanist19_Emblem": {
-          "type": "emblems",
-          "tier": "C"
-        },
-        "DA_Hitmaker19_Emblem": {
-          "type": "emblems",
-          "tier": "C"
-        },
-        "DA_Virtuosos19_Emblem": {
-          "type": "emblems",
-          "tier": "B"
-        },
-        "DA_GlitterBomb19_Emblem": {
-          "type": "emblems",
-          "tier": "C"
-        },
-        "DA_Choreographer19_Emblem": {
-          "type": "emblems",
-          "tier": "B"
-        },
-        "DA_Juggernaut19_Emblem": {
-          "type": "emblems",
-          "tier": "A"
-        },
-        "DA_Swiftstriker19_Emblem": {
-          "type": "emblems",
-          "tier": "S"
-        },
-        "DA_Bodyguard19_Emblem": {
-          "type": "emblems",
-          "tier": "S"
-        },
-        "DA_IllBeats19_Emblem": {
-          "type": "emblems",
-          "tier": "C"
-        },
-        "DA_Renegade19_Emblem": {
-          "type": "emblems",
-          "tier": "A"
-        },
-        "DA_Frontman19_Emblem": {
-          "type": "emblems",
           "tier": "S"
         },
         "DA_SpearOfShojinRadiant": {
@@ -19633,150 +19777,6 @@
         "DA_ThiefsGlovesRadiant": {
           "type": "radiants",
           "tier": "S"
-        },
-        "DA_SunfireCape": {
-          "type": "craftables",
-          "tier": "S"
-        },
-        "DA_IonicSpark": {
-          "type": "craftables",
-          "tier": "A"
-        },
-        "DA_Evenshroud": {
-          "type": "craftables",
-          "tier": "A"
-        },
-        "DA_BlueBuff": {
-          "type": "craftables",
-          "tier": "A"
-        },
-        "DA_NashorsTooth": {
-          "type": "craftables",
-          "tier": "B"
-        },
-        "DA_AdaptiveHelm": {
-          "type": "craftables",
-          "tier": "S"
-        },
-        "DA_Deathblade": {
-          "type": "craftables",
-          "tier": "A"
-        },
-        "DA_Bloodthirster": {
-          "type": "craftables",
-          "tier": "B"
-        },
-        "DA_SteraksGage": {
-          "type": "craftables",
-          "tier": "A"
-        },
-        "DA_HandOfJustice": {
-          "type": "craftables",
-          "tier": "A"
-        },
-        "DA_EdgeOfNight": {
-          "type": "craftables",
-          "tier": "A"
-        },
-        "DA_DragonsClaw": {
-          "type": "craftables",
-          "tier": "B"
-        },
-        "DA_ArchangelsStaff": {
-          "type": "craftables",
-          "tier": "S"
-        },
-        "DA_BrambleVest": {
-          "type": "craftables",
-          "tier": "A"
-        },
-        "DA_SteadfastHeart": {
-          "type": "craftables",
-          "tier": "A"
-        },
-        "DA_TitansResolve": {
-          "type": "craftables",
-          "tier": "S"
-        },
-        "DA_WarmogsArmor": {
-          "type": "craftables",
-          "tier": "B"
-        },
-        "DA_GuinsoosRageblade": {
-          "type": "craftables",
-          "tier": "B"
-        },
-        "DA_KrakensFury": {
-          "type": "craftables",
-          "tier": "A"
-        },
-        "DA_Quicksilver": {
-          "type": "craftables",
-          "tier": "A"
-        },
-        "DA_HextechGunblade": {
-          "type": "craftables",
-          "tier": "A"
-        },
-        "DA_GargoyleStoneplate": {
-          "type": "craftables",
-          "tier": "S"
-        },
-        "DA_SpearOfShojin": {
-          "type": "craftables",
-          "tier": "A"
-        },
-        "DA_RedBuff": {
-          "type": "craftables",
-          "tier": "S"
-        },
-        "DA_SpiritVisage": {
-          "type": "craftables",
-          "tier": "S"
-        },
-        "DA_VoidStaff": {
-          "type": "craftables",
-          "tier": "S"
-        },
-        "DA_Morellonomicon": {
-          "type": "craftables",
-          "tier": "S"
-        },
-        "DA_JeweledGauntlet": {
-          "type": "craftables",
-          "tier": "A"
-        },
-        "DA_Crownguard": {
-          "type": "craftables",
-          "tier": "S"
-        },
-        "DA_GiantSlayer": {
-          "type": "craftables",
-          "tier": "S"
-        },
-        "DA_ThiefsGloves": {
-          "type": "craftables",
-          "tier": "S"
-        },
-        "DA_StrikersFlail": {
-          "type": "craftables",
-          "tier": "S"
-        },
-        "DA_ProtectorsVow": {
-          "type": "craftables",
-          "tier": "A"
-        },
-        "DA_RabadonsDeathcap": {
-          "type": "craftables",
-          "tier": "A"
-        },
-        "DA_LastWhisper": {
-          "type": "craftables",
-          "tier": "S"
-        },
-        "DA_InfinityEdge": {
-          "type": "craftables",
-          "tier": "A"
         }
       }
     },

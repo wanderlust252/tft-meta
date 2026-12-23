@@ -1,7 +1,7 @@
 {
   "source": "coachingtft",
   "source_url": "https://coachingtft.vn",
-  "scraped_at": "2026-12-22T09:52:44.973905+00:00",
+  "scraped_at": "2026-12-23T01:48:50.746276+00:00",
   "set": "TFTSet19",
   "total_comps": 90,
   "comps": [
@@ -4359,23 +4359,23 @@
       "damage_type": "",
       "style": "Đội hình triển khai xoay quanh tộc Ionic Spark mốc cao. Sử dụng Jinx và Aurora làm chủ lực chính giữa game và chuyển tiếp sang Gwen cuối game. Cuối game hạ mốc 5 Ionic Spark.",
       "champions": [
-        "Rell",
-        "Shyvana",
         "Tibbers",
+        "Shyvana",
+        "Annie",
         "Gwen",
         "KSante",
-        "Nunu Willump",
-        "Annie",
+        "Elise",
         "Jinx",
-        "Miss Fortune"
+        "Aurora"
       ],
       "traits": [
-        "Anima 1",
+        "Anima 2",
         "Challenger 1",
-        "Choose Trait 1",
-        "Gun Goddess 1",
+        "Coven 1",
         "Rogue 1",
-        "Space Groove 1"
+        "Space Groove 1",
+        "Vanguard 1",
+        "Voyager 1"
       ],
       "item_priorities": [
         {
@@ -5359,118 +5359,6 @@
       "top4_rate": 0.0
     },
     {
-      "id": "643",
-      "name": "Kennen Anh Hùng",
-      "patch": "19.2",
-      "tier": "B",
-      "category": "reroll",
-      "level_plan": "Cấp 5",
-      "difficulty": "Dễ chơi",
-      "damage_type": "",
-      "style": "Yêu cầu: Bắt buộc có lõi anh hùng của Kennen \"Anh Chàng Sấm Sét\". Nên lấy khi trong sàn đã có sẵn 2 bản sao của Kennen và mảnh trang bị liên quan. Roll 3* Kennen ở cấp 4/5, sau đó up cấp và kẹp thêm các tướng khác để hoàn thiện 6 Vệ Sĩ và tướng phụ sát thương ở hàng sau.",
-      "champions": [
-        "Kennen",
-        "Leona",
-        "Akali True Damage",
-        "Jax",
-        "Lillia",
-        "Ekko",
-        "Nasus",
-        "KSante"
-      ],
-      "traits": [
-        "Vanguard 2",
-        "Arbiter 1",
-        "Bastion 1",
-        "Defender 1",
-        "Executioner 1",
-        "Fae 1",
-        "Inferno 1",
-        "Space Groove 1",
-        "Stargazer 1"
-      ],
-      "item_priorities": [
-        {
-          "champion": "Leona",
-          "role": "Chống chịu",
-          "items": [
-            "Thú Tượng Thạch Giáp",
-            "Giáp Máu Warmog",
-            "Vương Miện Hộ Vệ"
-          ],
-          "alt_items": [
-            "Lời Thề Hộ Vệ",
-            "Giáp Lửa",
-            "Nỏ Sét Ionic"
-          ]
-        },
-        {
-          "champion": "Kennen",
-          "role": "Chủ lực",
-          "items": [
-            "Găng Bảo Thạch",
-            "Bàn Tay Công Lý",
-            "Chùy Phá Vệ"
-          ],
-          "alt_items": [
-            "Huyết Kiếm",
-            "Nanh Nashor",
-            "Áo Choàng Bóng Tối"
-          ]
-        },
-        {
-          "champion": "AkaliTrueDamage",
-          "role": "Phụ sát thương",
-          "items": [
-            "Áo Choàng Bóng Tối",
-            "Quỷ Thư Morello",
-            "Trượng Hư Vô"
-          ],
-          "alt_items": [
-            "Găng Bảo Thạch",
-            "Bàn Tay Công Lý",
-            "Mũ Phù Thủy Rabadon"
-          ]
-        },
-        {
-          "champion": "Kennen",
-          "role": "Tướng cầm Tạo Tác",
-          "items": [
-            "Giáp Tay Seeker|Găng Bảo Thạch|Bàn Tay Công Lý",
-            "Bàn Tay Công Lý Ánh Sáng|Găng Bảo Thạch|Chùy Phá Vệ",
-            "Lõi Bình Minh|Găng Bảo Thạch|Bàn Tay Công Lý"
-          ],
-          "alt_items": []
-        }
-      ],
-      "augments": [
-        {
-          "name": "Anh Chàng Sấm Sét",
-          "tier": "silver",
-          "round": "2.1",
-          "rank": "S"
-        },
-        {
-          "name": "Thuật Sư Tập Sự",
-          "tier": "silver",
-          "round": "3.2",
-          "rank": "S"
-        },
-        {
-          "name": "Kết Nối Gián Đoạn",
-          "tier": "silver",
-          "round": "4.2",
-          "rank": "S"
-        }
-      ],
-      "conditions": [],
-      "guide": "Yêu cầu: Bắt buộc có lõi anh hùng của Kennen \"Anh Chàng Sấm Sét\". Nên lấy khi trong sàn đã có sẵn 2 bản sao của Kennen và mảnh trang bị liên quan. Roll 3* Kennen ở cấp 4/5, sau đó up cấp và kẹp thêm các tướng khác để hoàn thiện 6 Vệ Sĩ và tướng phụ sát thương ở hàng sau.",
-      "rank_avg": 0.0,
-      "pick_rate": 0.0,
-      "win_rate": 0.0,
-      "top4_rate": 0.0
-    },
-    {
       "id": "591",
       "name": "Lillia Anh Hùng",
       "patch": "19.1",
@@ -5708,11 +5596,10 @@
       "style": "Ưu tiên 3 trang bị sát thương cho Malzahar để tích sát thương, roll ở 7 để nâng cấp 3 sao và hoàn thành nhiệm vụ tìm 5 Nhạc cụ để mở khóa Baron ở cuối game. (Không ưu tiên trang bị Giảm KP nhờ kỹ năng của Malzahar)",
       "champions": [
         "Amumu",
+        "Braum",
         "Ekko",
         "Neeko",
         "Lux",
-        "Dr Mundo",
-        "Baron Nashor",
         "Alune",
         "Malzahar"
       ],
@@ -6175,130 +6062,6 @@
       "level_plan": "Cấp 6",
       "difficulty": "Trung bình",
       "damage_type": "AD",
-      "style": "Yêu cầu: Bắt buộc có lõi anh hùng của Renekton và ưu tiên lấy khi trong sàn đã có sẵn 1 bản sao và mảnh trang bị liên quan. Mở khóa Ashe và roll ở 6 đến khi Renekton, Ashe lên 3 sao thì up cấp.",
-      "champions": [
-        "KSante",
-        "Galio",
-        "Taric",
-        "Renekton",
-        "Vi",
-        "Ashe",
-        "Jax",
-        "Bard"
-      ],
-      "traits": [
-        "Bastion 1",
-        "Blossom 1",
-        "Conduit 1",
-        "EmeraldAspect 1",
-        "Hunter 1",
-        "Juggernaut 1",
-        "Mecha 1",
-        "Meeple 1",
-        "Primal 1",
-        "Stargazer 1",
-        "Vanguard 1",
-        "Voyager 1"
-      ],
-      "item_priorities": [
-        {
-          "champion": "Zac",
-          "role": "Chống chịu",
-          "items": [
-            "Thú Tượng Thạch Giáp",
-            "Giáp Máu Warmog",
-            "Vương Miện Hộ Vệ"
-          ],
-          "alt_items": [
-            "Giáp Tâm Linh",
-            "Lời Thề Hộ Vệ",
-            "Trái Tim Kiên Định"
-          ]
-        },
-        {
-          "champion": "Renekton",
-          "role": "Chủ lực",
-          "items": [
-            "Vô Cực Kiếm",
-            "Móng Vuốt Sterak",
-            "Bàn Tay Công Lý"
-          ],
-          "alt_items": [
-            "Gươm Tử Thần",
-            "Huyết Kiếm",
-            "Quyền Năng Khổng Lồ"
-          ]
-        },
-        {
-          "champion": "Ashe",
-          "role": "Phụ sát thương",
-          "items": [
-            "Cuồng Đao Guinsoo",
-            "Cung Xanh",
-            "Bùa Đỏ"
-          ],
-          "alt_items": [
-            "Thịnh Nộ Thủy Quái",
-            "Vô Cực Kiếm",
-            "Gươm Tử Thần"
-          ]
-        },
-        {
-          "champion": "Renekton",
-          "role": "Tướng cầm Tạo Tác",
-          "items": [
-            "Đại Bác Hải Tặc|Vô Cực Kiếm|Bàn Tay Công Lý",
-            "Vô Cực Kiếm Ánh Sáng|Bàn Tay Công Lý|Gươm Tử Thần"
-          ],
-          "alt_items": [
-            "Vũ Khúc Tử Thần|Vô Cực Kiếm|Bàn Tay Công Lý"
-          ]
-        },
-        {
-          "champion": "Ashe",
-          "role": "Tướng cầm Tạo Tác",
-          "items": [],
-          "alt_items": [
-            "Đao Chớp|Cung Xanh|Bùa Đỏ"
-          ]
-        }
-      ],
-      "augments": [
-        {
-          "name": "Cứu Hộ Sẵn Sàng",
-          "tier": "gold",
-          "round": "2.1",
-          "rank": "S"
-        },
-        {
-          "name": "Thợ Rèn Kiếm II",
-          "tier": "gold",
-          "round": "3.2",
-          "rank": "S"
-        },
-        {
-          "name": "Túi Đồ Siêu Hùng++",
-          "tier": "gold",
-          "round": "4.2",
-          "rank": "S"
-        }
-      ],
-      "conditions": [],
-      "guide": "Yêu cầu: Bắt buộc có lõi anh hùng của Renekton và ưu tiên lấy khi trong sàn đã có sẵn 1 bản sao và mảnh trang bị liên quan. Mở khóa Ashe và roll ở 6 đến khi Renekton, Ashe lên 3 sao thì up cấp.",
-      "rank_avg": 0.0,
-      "pick_rate": 0.0,
-      "win_rate": 0.0,
-      "top4_rate": 0.0
-    },
-    {
-      "id": "648",
-      "name": "Renekton Anh Hùng",
-      "patch": "19.2",
-      "tier": "B",
-      "category": "reroll",
-      "level_plan": "Cấp 6",
-      "difficulty": "Trung bình",
-      "damage_type": "",
       "style": "Yêu cầu: Bắt buộc có lõi anh hùng của Renekton và ưu tiên lấy khi trong sàn đã có sẵn 1 bản sao và mảnh trang bị liên quan. Mở khóa Ashe và roll ở 6 đến khi Renekton, Ashe lên 3 sao thì up cấp.",
       "champions": [
         "KSante",
@@ -9776,6 +9539,118 @@
       "top4_rate": 0.0
     },
     {
+      "id": "643",
+      "name": "Kennen Anh Hùng",
+      "patch": "19.2",
+      "tier": "C",
+      "category": "reroll",
+      "level_plan": "Cấp 5",
+      "difficulty": "Dễ chơi",
+      "damage_type": "",
+      "style": "Yêu cầu: Bắt buộc có lõi anh hùng của Kennen \"Anh Chàng Sấm Sét\". Nên lấy khi trong sàn đã có sẵn 2 bản sao của Kennen và mảnh trang bị liên quan. Roll 3* Kennen ở cấp 4/5, sau đó up cấp và kẹp thêm các tướng khác để hoàn thiện 6 Vệ Sĩ và tướng phụ sát thương ở hàng sau.",
+      "champions": [
+        "Kennen",
+        "Leona",
+        "Akali True Damage",
+        "Jax",
+        "Lillia",
+        "Ekko",
+        "Nasus",
+        "KSante"
+      ],
+      "traits": [
+        "Vanguard 2",
+        "Arbiter 1",
+        "Bastion 1",
+        "Defender 1",
+        "Executioner 1",
+        "Fae 1",
+        "Inferno 1",
+        "Space Groove 1",
+        "Stargazer 1"
+      ],
+      "item_priorities": [
+        {
+          "champion": "Leona",
+          "role": "Chống chịu",
+          "items": [
+            "Thú Tượng Thạch Giáp",
+            "Giáp Máu Warmog",
+            "Vương Miện Hộ Vệ"
+          ],
+          "alt_items": [
+            "Lời Thề Hộ Vệ",
+            "Giáp Lửa",
+            "Nỏ Sét Ionic"
+          ]
+        },
+        {
+          "champion": "Kennen",
+          "role": "Chủ lực",
+          "items": [
+            "Găng Bảo Thạch",
+            "Bàn Tay Công Lý",
+            "Chùy Phá Vệ"
+          ],
+          "alt_items": [
+            "Huyết Kiếm",
+            "Nanh Nashor",
+            "Áo Choàng Bóng Tối"
+          ]
+        },
+        {
+          "champion": "AkaliTrueDamage",
+          "role": "Phụ sát thương",
+          "items": [
+            "Áo Choàng Bóng Tối",
+            "Quỷ Thư Morello",
+            "Trượng Hư Vô"
+          ],
+          "alt_items": [
+            "Găng Bảo Thạch",
+            "Bàn Tay Công Lý",
+            "Mũ Phù Thủy Rabadon"
+          ]
+        },
+        {
+          "champion": "Kennen",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Giáp Tay Seeker|Găng Bảo Thạch|Bàn Tay Công Lý",
+            "Bàn Tay Công Lý Ánh Sáng|Găng Bảo Thạch|Chùy Phá Vệ",
+            "Lõi Bình Minh|Găng Bảo Thạch|Bàn Tay Công Lý"
+          ],
+          "alt_items": []
+        }
+      ],
+      "augments": [
+        {
+          "name": "Anh Chàng Sấm Sét",
+          "tier": "silver",
+          "round": "2.1",
+          "rank": "S"
+        },
+        {
+          "name": "Thuật Sư Tập Sự",
+          "tier": "silver",
+          "round": "3.2",
+          "rank": "S"
+        },
+        {
+          "name": "Kết Nối Gián Đoạn",
+          "tier": "silver",
+          "round": "4.2",
+          "rank": "S"
+        }
+      ],
+      "conditions": [],
+      "guide": "Yêu cầu: Bắt buộc có lõi anh hùng của Kennen \"Anh Chàng Sấm Sét\". Nên lấy khi trong sàn đã có sẵn 2 bản sao của Kennen và mảnh trang bị liên quan. Roll 3* Kennen ở cấp 4/5, sau đó up cấp và kẹp thêm các tướng khác để hoàn thiện 6 Vệ Sĩ và tướng phụ sát thương ở hàng sau.",
+      "rank_avg": 0.0,
+      "pick_rate": 0.0,
+      "win_rate": 0.0,
+      "top4_rate": 0.0
+    },
+    {
       "id": "644",
       "name": "Lillia Anh Hùng",
       "patch": "19.2",
@@ -10351,6 +10226,130 @@
       ],
       "conditions": [],
       "guide": "Đội hình tập trung roll mạnh ở cấp 6 để hoàn thiện Nasus, Jax và Renata 3*, bạn cũng có thể chơi với Seraphine và nâng cấp lên 4 tướng 3*. Vi là lựa chọn tốt cuối game.",
+      "rank_avg": 0.0,
+      "pick_rate": 0.0,
+      "win_rate": 0.0,
+      "top4_rate": 0.0
+    },
+    {
+      "id": "648",
+      "name": "Renekton Anh Hùng",
+      "patch": "19.2",
+      "tier": "C",
+      "category": "reroll",
+      "level_plan": "Cấp 6",
+      "difficulty": "Trung bình",
+      "damage_type": "",
+      "style": "Yêu cầu: Bắt buộc có lõi anh hùng của Renekton và ưu tiên lấy khi trong sàn đã có sẵn 1 bản sao và mảnh trang bị liên quan. Mở khóa Ashe và roll ở 6 đến khi Renekton, Ashe lên 3 sao thì up cấp.",
+      "champions": [
+        "KSante",
+        "Galio",
+        "Taric",
+        "Renekton",
+        "Vi",
+        "Ashe",
+        "Jax",
+        "Bard"
+      ],
+      "traits": [
+        "Bastion 1",
+        "Blossom 1",
+        "Conduit 1",
+        "EmeraldAspect 1",
+        "Hunter 1",
+        "Juggernaut 1",
+        "Mecha 1",
+        "Meeple 1",
+        "Primal 1",
+        "Stargazer 1",
+        "Vanguard 1",
+        "Voyager 1"
+      ],
+      "item_priorities": [
+        {
+          "champion": "Zac",
+          "role": "Chống chịu",
+          "items": [
+            "Thú Tượng Thạch Giáp",
+            "Giáp Máu Warmog",
+            "Vương Miện Hộ Vệ"
+          ],
+          "alt_items": [
+            "Giáp Tâm Linh",
+            "Lời Thề Hộ Vệ",
+            "Trái Tim Kiên Định"
+          ]
+        },
+        {
+          "champion": "Renekton",
+          "role": "Chủ lực",
+          "items": [
+            "Vô Cực Kiếm",
+            "Móng Vuốt Sterak",
+            "Bàn Tay Công Lý"
+          ],
+          "alt_items": [
+            "Gươm Tử Thần",
+            "Huyết Kiếm",
+            "Quyền Năng Khổng Lồ"
+          ]
+        },
+        {
+          "champion": "Ashe",
+          "role": "Phụ sát thương",
+          "items": [
+            "Cuồng Đao Guinsoo",
+            "Cung Xanh",
+            "Bùa Đỏ"
+          ],
+          "alt_items": [
+            "Thịnh Nộ Thủy Quái",
+            "Vô Cực Kiếm",
+            "Gươm Tử Thần"
+          ]
+        },
+        {
+          "champion": "Renekton",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [
+            "Đại Bác Hải Tặc|Vô Cực Kiếm|Bàn Tay Công Lý",
+            "Vô Cực Kiếm Ánh Sáng|Bàn Tay Công Lý|Gươm Tử Thần"
+          ],
+          "alt_items": [
+            "Vũ Khúc Tử Thần|Vô Cực Kiếm|Bàn Tay Công Lý"
+          ]
+        },
+        {
+          "champion": "Ashe",
+          "role": "Tướng cầm Tạo Tác",
+          "items": [],
+          "alt_items": [
+            "Đao Chớp|Cung Xanh|Bùa Đỏ"
+          ]
+        }
+      ],
+      "augments": [
+        {
+          "name": "Cứu Hộ Sẵn Sàng",
+          "tier": "gold",
+          "round": "2.1",
+          "rank": "S"
+        },
+        {
+          "name": "Thợ Rèn Kiếm II",
+          "tier": "gold",
+          "round": "3.2",
+          "rank": "S"
+        },
+        {
+          "name": "Túi Đồ Siêu Hùng++",
+          "tier": "gold",
+          "round": "4.2",
+          "rank": "S"
+        }
+      ],
+      "conditions": [],
+      "guide": "Yêu cầu: Bắt buộc có lõi anh hùng của Renekton và ưu tiên lấy khi trong sàn đã có sẵn 1 bản sao và mảnh trang bị liên quan. Mở khóa Ashe và roll ở 6 đến khi Renekton, Ashe lên 3 sao thì up cấp.",
       "rank_avg": 0.0,
       "pick_rate": 0.0,
       "win_rate": 0.0,
