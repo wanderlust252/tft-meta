@@ -1,7 +1,7 @@
 {
   "source": "datatft",
   "source_url": "https://www.datatft.com/tip",
-  "scraped_at": "2026-12-22T09:52:45.429988+00:00",
+  "scraped_at": "2026-12-25T00:51:18.575338+00:00",
   "set": "TFTSet19",
   "total_tips": 47,
   "tips": [
@@ -25,7 +25,7 @@
       "description": "Fix: Fixed an issue where R&B couldn't be counted as an active trait for Smeech's unlock quest\nOriginal bug: When running 9 traits for the Smeech unlock quest, using R&B didn't register and couldn't unlock it",
       "author": "cyh",
       "update_time": "2026-12-21T08:38:57",
-      "likes": 0,
+      "likes": 1,
       "vip": false,
       "comment": ""
     },
@@ -75,7 +75,7 @@
       "description": "Fix: The TFT Mobile patch fixed an issue where the augment \"Promised Protection\" didn't stack its bonus effect from multiple items.\n\nOriginal PC vs. Mobile difference:\nOn PC, Protector's Vow's unique effect is applied to the item, so it triggers once per item equipped.\nOn TFT Mobile, Protector's Vow's unique effect is applied to the unit, so equipping multiple copies only triggers the health and mana bonus once.\n\nPromised Protection: 【Protector's Vow】 grants its holder 15% bonus mana from all sources and 175 max Health",
       "author": "云顶CPU",
       "update_time": "2026-12-17T20:57:34",
-      "likes": 18,
+      "likes": 19,
       "vip": false,
       "comment": ""
     },
@@ -88,7 +88,7 @@
       "description": "Fix: The \"crossed swords\" icon on the scoreboard that indicates possible upcoming opponents no longer rarely disappears\nOriginal bug: When fighting a mirror, the \"crossed swords\" icon for the matchup was very likely to be missing",
       "author": "",
       "update_time": "2026-12-14T17:47:04",
-      "likes": 0,
+      "likes": 1,
       "vip": false,
       "comment": ""
     },
@@ -132,7 +132,7 @@
       "description": "Fix: 【Thresh】's passive now correctly applies 【Intoxicated】 to enemies\nOld bug: Thresh's passive did not affect the farthest enemy\n\nThresh passive: Every 6 seconds, the farthest enemy not yet Intoxicated becomes Intoxicated for 12 seconds",
       "author": "云顶CPU",
       "update_time": "2026-12-14T17:41:09",
-      "likes": 3,
+      "likes": 4,
       "vip": false,
       "comment": ""
     },
@@ -237,7 +237,7 @@
       "description": "Bonus Gifts can combo with Weight The Worth\nFill your bench with units, and the units Weight The Worth gives become orbs. Each round triggers a ton of Bonus Gifts",
       "author": "Joyboy",
       "update_time": "2026-12-14T11:27:44",
-      "likes": 7,
+      "likes": 12,
       "vip": false,
       "comment": ""
     },
@@ -268,7 +268,7 @@
       "description": "NO SCOUT NO PIVOT, cannot remove Bard's Horn of the Traveler by swapping units in and out\n\nNO SCOUT NO PIVOT: After being fielded in a player combat round, units can no longer be returned to the bench or sold. After player combat rounds, your units gain 1% Health, 1% Attack Damage, and 1% Ability Power\nBard's Horn of the Traveler: Move Bard to the bench to remove this item!",
       "author": "熹徽微微",
       "update_time": "2026-12-14T09:01:21",
-      "likes": 10,
+      "likes": 11,
       "vip": false,
       "comment": ""
     },
@@ -312,7 +312,7 @@
       "description": "If you have The Golden Dragon along with two Mogul's Mail, you'll be down two unit slots.\n\nThe Golden Dragon: Gain 1 Mogul's Mail. Units holding Mogul's Mail occupy +1 unit slot but gain 600 Health and 15% damage reduction.",
       "author": "",
       "update_time": "2026-12-08T15:14:39",
-      "likes": 7,
+      "likes": 6,
       "vip": false,
       "comment": ""
     },
@@ -362,7 +362,7 @@
       "description": "The shield from Sterak's Gage is a large decaying shield, which normally gets wasted.\nGaren's trait Synthwave grants a 6-second shield at 35% health equal to 50% of the healing and shielding effects gained during this combat.\nGaren's trait can preserve the full Sterak's Gage shield, giving double value and synergy payoff, which supports a double Sterak's Gage build.\nhttps://www.datatft.com/explorer?share=AEAAAAAA0FViL2E4|BbE3CVi|F000",
       "author": "爱吃蓝莓",
       "update_time": "2026-12-08T12:54:11",
-      "likes": 20,
+      "likes": 21,
       "vip": false,
       "comment": ""
     },
@@ -491,7 +491,7 @@
       "description": "Fix: The max Health increase from Bramble Vest now correctly adds with other max Health increases instead of multiplying\nFar BUG: The percentage Health multiplier from Bramble Vest and Radiant Bramble Vest was calculated completely independently from common percentage Health multipliers, and each Bramble Vest also used its own separate multiplier",
       "author": "沈小夏-海克斯评价",
       "update_time": "2026-12-03T14:31:34",
-      "likes": 0,
+      "likes": 1,
       "vip": false,
       "comment": ""
     },
