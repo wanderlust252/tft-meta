@@ -1921,6 +1921,7 @@
         {
           "unit": "Draven",
           "items": [
+            "Deathblade",
             "InfinityEdge",
             "LastWhisper",
             "SpearOfShojin"
@@ -2546,9 +2547,9 @@
         {
           "unit": "Taliyah",
           "items": [
-            "JeweledGauntlet",
-            "RabadonsDeathcap",
-            "SpearOfShojin"
+            "AdaptiveHelm",
+            "Morellonomicon",
+            "VoidStaff"
           ],
           "avg_placement": 3.37,
           "place_change": -1.29,
@@ -2700,7 +2701,6 @@
         {
           "unit": "Nidalee",
           "items": [
-            "HandOfJustice",
             "JeweledGauntlet",
             "SpearOfShojin"
           ],
@@ -3171,9 +3171,9 @@
         {
           "unit": "Thresh",
           "items": [
-            "Crownguard",
             "GargoyleStoneplate",
-            "SpiritVisage"
+            "SpiritVisage",
+            "WarmogsArmor"
           ],
           "avg_placement": 3.53,
           "place_change": -1.4,
@@ -3213,7 +3213,7 @@
           "items": [
             "Bloodthirster",
             "JeweledGauntlet",
-            "StrikersFlail"
+            "NashorsTooth"
           ],
           "avg_placement": 4.3,
           "place_change": -0.71,
@@ -3233,6 +3233,7 @@
         {
           "unit": "KSante",
           "items": [
+            "AdaptiveHelm",
             "GargoyleStoneplate",
             "IonicSpark",
             "SpiritVisage"
@@ -3600,8 +3601,8 @@
           "unit": "Leona",
           "items": [
             "Crownguard",
-            "GargoyleStoneplate",
-            "SunfireCape"
+            "SpiritVisage",
+            "WarmogsArmor"
           ],
           "avg_placement": 4.59,
           "place_change": -0.33,
@@ -4495,9 +4496,9 @@
         {
           "unit": "Akali_TrueDamage",
           "items": [
+            "EdgeOfNight",
             "HandOfJustice",
-            "JeweledGauntlet",
-            "Quicksilver"
+            "HandOfJustice"
           ],
           "avg_placement": 3.72,
           "place_change": -1.88,
@@ -4809,6 +4810,7 @@
         {
           "unit": "Nasus",
           "items": [
+            "BrambleVest",
             "Crownguard",
             "GargoyleStoneplate",
             "WarmogsArmor"
@@ -4933,7 +4935,7 @@
         {
           "unit": "Karthus",
           "items": [
-            "ArchangelsStaff",
+            "BlueBuff",
             "GiantSlayer",
             "JeweledGauntlet"
           ],
@@ -5040,9 +5042,9 @@
         {
           "unit": "Elise",
           "items": [
+            "Crownguard",
             "Evenshroud",
-            "GargoyleStoneplate",
-            "SunfireCape"
+            "GargoyleStoneplate"
           ],
           "avg_placement": 5.0,
           "place_change": -1.17,
@@ -5085,7 +5087,8 @@
           "items": [
             "GargoyleStoneplate",
             "GargoyleStoneplate",
-            "SpiritVisage"
+            "GargoyleStoneplate",
+            "SteadfastHeart"
           ],
           "avg_placement": 4.92,
           "place_change": -0.67,
@@ -5095,7 +5098,7 @@
           "unit": "Lucian",
           "items": [
             "InfinityEdge",
-            "Mosher19_Emblem",
+            "LastWhisper",
             "SpearOfShojin"
           ],
           "avg_placement": 2.47,
