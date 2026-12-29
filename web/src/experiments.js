@@ -2148,6 +2148,83 @@ function renderYasuoTdRoute(){
         </div>
       </div>
     </section>
+
+    <section class="exp-section">
+      <div class="exp-sec-head">
+        <h2>${isVi ? "Lịch Trình Nổ Hũ & Toán Bling (2-1 → 4-2)" : "Cashout Timeline & Bling Math (2-1 → 4-2)"}</h2>
+      </div>
+      <div class="exp-audit-grid">
+        <div class="exp-audit-box warn">
+          <h3>${isVi ? "Điều Kiện Vào Bài & Cửa Sổ PvP" : "Entry Requirement & PvP Windows"}</h3>
+          <ul>
+            <li>${isVi ? "<strong>Bắt buộc 3 TD từ 2-1</strong> nếu muốn đi bài 10–11 thua chạm 500–600 Bling." : "<strong>3 TD at 2-1 is required</strong> for the 10–11 loss 500–600 Bling line."}</li>
+            <li>${isVi ? "<strong>Chỉ đếm round PvP:</strong> Vòng quái (2-7, 3-7, 4-7) và đi chợ (2-4, 3-4, 4-4) <em>không</em> tính vào chu kỳ 4 round." : "<strong>PvP rounds only:</strong> PvE (2-7, 3-7, 4-7) and carousels (2-4, 3-4, 4-4) do <em>not</em> count toward the 4-round window."}</li>
+            <li>${isVi ? "<strong>Cửa sổ #1 (hết 2-5):</strong> Bỏ qua (Keep Rising)." : "<strong>Window #1 (end of 2-5):</strong> Keep Rising."}</li>
+            <li>${isVi ? "<strong>Cửa sổ #2 (hết 3-3):</strong> Bỏ qua (Keep Rising) → thua tiếp 3-5, 3-6 (9–10 thua)." : "<strong>Window #2 (end of 3-3):</strong> Keep Rising → losses #9–#10 at 3-5/3-6."}</li>
+            <li>${isVi ? "<strong>4-1 → Cửa sổ #3 (hết 4-2):</strong> Lên Cấp 8 xả vàng, lật <strong>Mặt A</strong> thắng giữ máu rồi nổ hũ <strong>500–600+</strong>." : "<strong>4-1 → Window #3 (end of 4-2):</strong> Roll down Lv 8, flip to <strong>A-Side</strong>, win to defend, and cash out <strong>500–600+</strong>."}</li>
+            <li>${isVi ? "<strong>Đính chính Mặt B (live_catalog):</strong> Bản hiện tại ghi thắng nhầm trên Mặt B mất <strong>0% Bling</strong> (không phạt -50% như bản cũ), nhưng vẫn làm đứt chuỗi thua tích +4/trận." : "<strong>B-Side note (live_catalog):</strong> Current data lists winning on B-Side as losing <strong>0% Bling</strong> (not -50%), though it still breaks your +4/round loss streak."}</li>
+          </ul>
+        </div>
+        <div class="exp-audit-box good">
+          <h3>${isVi ? "Tại Sao Căn 500–600? (Bước Nhảy Giá Trị)" : "Why Aim for 500–600? (Value Jump)"}</h3>
+          <ul>
+            <li>${isVi ? "<strong>300+ (Tier 6 | ~26G):</strong> 2 mảnh + 10G / 1 đồ hoàn chỉnh + 10G / Ấn TD + 1 mảnh." : "<strong>300+ (Tier 6 | ~26G):</strong> 2 components + 10g / 1 item + 10g / TD Emblem + 1 component."}</li>
+            <li>${isVi ? "<strong>400+ (Tier 7 | ~40G):</strong> 4 mảnh + 8G / Xẻng + Chảo + 15G / Đe Tạo Tác + 1 đồ." : "<strong>400+ (Tier 7 | ~40G):</strong> 4 components + 8g / Spat + Pan + 15g / Artifact Anvil + 1 item."}</li>
+            <li>${isVi ? "<strong>500+ (Tier 8 | ~65G):</strong> Mốc đầu tiên <strong>chắc chắn</strong> có Rương Ánh Sáng May Mắn / Vương Miện." : "<strong>500+ (Tier 8 | ~65G):</strong> First tier with a <strong>guaranteed</strong> Radiant Lucky Chest / Crown."}</li>
+            <li>${isVi ? "<strong>600+ (Tier 9 | ~100G):</strong> Jackpot 25% ra Yasuo 2★ + Yone 2★ + đồ ánh sáng." : "<strong>600+ (Tier 9 | ~100G):</strong> 25% jackpot for Yasuo 2★ + Yone 2★ + Radiant Sterak's."}</li>
+            <li>${isVi ? "<strong>Toán chuẩn:</strong> 10 thua Mặt B = <code>400–440 Bling</code> + 1–2 thắng 5 TD Mặt A (~48/trận) → <strong>500+</strong>. Thua thêm trận #11 (462–506) + thắng 5 TD → <strong>600+</strong>." : "<strong>Math:</strong> 10 B-Side losses = <code>400–440 Bling</code> + 1–2 A-Side 5 TD wins (~48/round) → <strong>500+</strong>. An 11th loss (462–506) + win → <strong>600+</strong>."}</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="exp-section">
+      <div class="exp-sec-head">
+        <h2>${isVi ? "Nhánh Đảo Chiều: Đánh Chuỗi Thắng (Mặt A) → Lật Mặt B Lên Cấp 9" : "Alternative: A-Side Win Streak → Flip B-Side Fast 9"}</h2>
+      </div>
+      <div class="exp-audit-grid">
+        <div class="exp-audit-box good">
+          <h3>${isVi ? "Lộ Trình Mặt A → B (BV1Pz2wz7EJp / TFTAcademy)" : "A-Side → B-Side Line (BV1Pz2wz7EJp / TFTAcademy)"}</h3>
+          <ul>
+            <li>${isVi ? "Có đồ slam / tướng 2★ sớm thì <strong>không cần bán máu</strong>: chơi <strong>3 TD Mặt A</strong> (18% chuẩn, +2 Bling/mạng + 15 khi thắng ≈ 25/round)." : "With early slams/2★ upgrades, <strong>don't int HP</strong>: open <strong>3 TD A-Side</strong> (18% true dmg, +2/kill + 15/win ≈ 25/round)."}</li>
+            <li>${isVi ? "Đẩy <strong>Cấp 7 sớm từ 3-2</strong> mở Yasuo kích <strong>5 TD Mặt A</strong> (30% chuẩn, +4/mạng + 20 khi thắng ≈ <strong>48 Bling/round</strong>)." : "Push <strong>Lv 7 at 3-2</strong> for Yasuo and <strong>5 TD A-Side</strong> (30% true dmg, +4/kill + 20/win ≈ <strong>48 Bling/round</strong>)."}</li>
+            <li>${isVi ? "Sang <strong>Stage 4</strong> khi lobby spike: lật sang <strong>Mặt B thua 4–5 trận</strong> để ăn thêm Bling + <strong>+10 Máu & +10 XP</strong> (5 TD Mặt B), nổ hũ rồi phi thẳng <strong>Cấp 9</strong> kẹp <em>Smeech / Vi / Yasuo / TD Akali</em>." : "When the lobby spikes at <strong>Stage 4</strong>, flip to <strong>B-Side for 4–5 losses</strong> (+10 HP & +10 XP from 5 TD B-Side), cash out, and push <strong>Lv 9</strong> for <em>Smeech / Vi / Yasuo / TD Akali</em>."}</li>
+          </ul>
+        </div>
+        <div class="exp-audit-box warn">
+          <h3>${isVi ? "Chuỗi Thắng Đầu Game: Nổ 300 Hay 400?" : "Early Win Streak: Cash Out 300 or 400?"}</h3>
+          <ul>
+            <li>${isVi ? "<strong>Cửa sổ #2 (3-3):</strong> ~184–238 Bling → luôn bỏ qua (Keep Rising)." : "<strong>Window #2 (3-3):</strong> ~184–238 Bling → always Keep Rising."}</li>
+            <li>${isVi ? "<strong>Kẹt 3 TD tới 4-2:</strong> Thắng cả 12 trận cũng chỉ ~<strong>300 Bling (Tier 6)</strong> → chốt sớm nếu máu yếu hoặc chơi Reroll (<em>Sad Senna / Renegade</em>)." : "<strong>Stuck on 3 TD at 4-2:</strong> Even 12 wins is only ~<strong>300 Bling (Tier 6)</strong> → take it if low HP or playing Reroll (<em>Sad Senna / Renegade</em>)."}</li>
+            <li>${isVi ? "<strong>Lên 5 TD từ 3-2:</strong> 6w (3 TD) + 6w (5 TD) ≈ <strong>438 Bling (Tier 7)</strong> ngay ở <strong>4-2</strong>." : "<strong>5 TD online at 3-2:</strong> 6w (3 TD) + 6w (5 TD) ≈ <strong>438 Bling (Tier 7)</strong> by <strong>4-2</strong>."}</li>
+            <li>${isVi ? "<strong>Máu cao + lật Mặt B ở 4-1:</strong> Đợi <strong>Cửa sổ #4 (5-1)</strong> → ~<strong>494–540 Bling</strong> (chắc kèo <strong>400+</strong>, sát luôn <strong>500+</strong>) để cap Fast 9." : "<strong>Healthy HP + flip B-Side at 4-1:</strong> Hold for <strong>Window #4 (5-1)</strong> → ~<strong>494–540 Bling</strong> (safe <strong>400+</strong>, close to <strong>500+</strong>) to cap Fast 9."}</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="exp-section">
+      <div class="exp-sec-head">
+        <h2>${isVi ? "Checklist Xả Vàng Thủ 4-1 / 4-2 & Cửa Thoát Hiểm" : "4-1 / 4-2 Defend Rolldown Checklist & Bailouts"}</h2>
+      </div>
+      <div class="exp-audit-grid">
+        <div class="exp-audit-box good">
+          <h3>${isVi ? "Thứ Tự Xả Vàng Cấp 8 (4-1)" : "Lv 8 Rolldown Priority (4-1)"}</h3>
+          <ul>
+            <li>${isVi ? "<strong>Mở sẵn Yasuo trước 3-5/3-7:</strong> Xếp <em>Kennen 2★ + Qiyana 2★ + Senna 2★</em> (= 6★) ở Cấp 7. <em>TD Akali</em> tự mở ở 320 Bling (kẹp tạm Qiyana nếu chưa ra)." : "<strong>Pre-unlock Yasuo by 3-5/3-7:</strong> Field <em>Kennen 2★ + Qiyana 2★ + Senna 2★</em> (6★) at Lv 7. <em>TD Akali</em> unlocks automatically at 320 Bling (temp Qiyana if missed)."}</li>
+            <li>${isVi ? "<strong>Ưu tiên nâng 2★:</strong> Yasuo 2★ → Leona 2★ / Yorick 2★ → Yone 2★." : "<strong>2★ priority:</strong> Yasuo 2★ → Leona 2★ / Yorick 2★ → Yone 2★."}</li>
+            <li>${isVi ? "<strong>Đồ giữ round 4-1/4-2:</strong> Slam <em>Áo Choàng Bóng Tối (EoN)</em> trước cho Yasuo + <em>Giáp Vai (Evenshroud)</em> + <em>Giảm hồi máu (Burn)</em>. Scout né tank chính đối thủ." : "<strong>Items for 4-1/4-2:</strong> Slam <em>Edge of Night</em> first on Yasuo + <em>Evenshroud</em> + <em>Burn/Wound</em>. Scout and swap side away from main enemy tank."}</li>
+          </ul>
+        </div>
+        <div class="exp-audit-box warn">
+          <h3>${isVi ? "Cửa Thoát Hiểm An Toàn" : "Safe Bailout Lines"}</h3>
+          <ul>
+            <li>${isVi ? "<strong>Máu quá thấp ở 4-2:</strong> Không cố đợi 600 — chốt luôn <strong>400+ (Tier 7)</strong> để giữ mạng và nâng khung 2★." : "<strong>Low HP at 4-2:</strong> Don't greed for 600 — cash out at <strong>400+ (Tier 7)</strong> to stabilize your board."}</li>
+            <li>${isVi ? "<strong>Không có 3 TD ở 2-1:</strong> Chuyển thẳng sang <strong>Lộ Trình 2 (4 Đồ Tể — 3 Biên Đạo)</strong>, giữ kinh tế chuẩn lên Cấp 8." : "<strong>No 3 TD at 2-1:</strong> Pivot straight to <strong>Route 2 (4 Slayer — 3 Choreographer)</strong> with standard Lv 8 econ."}</li>
+          </ul>
+        </div>
+      </div>
+    </section>
   `;
 }
 
