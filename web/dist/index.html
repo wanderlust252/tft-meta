@@ -1721,7 +1721,14 @@ const EXP_UNITS = {
   Gwen: { name: "Gwen", cost: 5, icon: "/assets/champions/da_gwen19.png" },
   Shyvana: { name: "Shyvana", cost: 4, icon: "/assets/champions/da_shyvana19.png" },
   Tibbers: { name: "Tibbers", cost: 3, icon: "/assets/champions/da_tibbers19.png" },
-  Lux: { name: "Lux", cost: 2, icon: "/assets/champions/da_lux19.png" }
+  Lux: { name: "Lux", cost: 2, icon: "/assets/champions/da_lux19.png" },
+  Yasuo: { name: "Yasuo", cost: 4, icon: "/assets/champions/da_yasuo19.png" },
+  Ekko: { name: "Ekko", cost: 3, icon: "/assets/champions/da_ekko19.png" },
+  Kennen: { name: "Kennen", cost: 1, icon: "/assets/champions/da_kennen19.png" },
+  Qiyana: { name: "Qiyana", cost: 2, icon: "/assets/champions/da_qiyana19.png" },
+  AkaliTD: { name: "True Damage Akali", cost: 5, icon: "/assets/champions/da_akali_truedamage19.png" },
+  Briar: { name: "Briar", cost: 3, icon: "/assets/champions/da_briar19.png" },
+  Camille: { name: "Camille", cost: 2, icon: "/assets/champions/da_camille19.png" }
 };
 
 const EXP_ITEMS = {
@@ -2282,6 +2289,23 @@ const EXPERIMENT_ARTICLES = [
       summary: "Lối ra khi game trả nhiều lõi tiền buộc lên 9: khung def rẻ Lucian + Galio + K'Sante, sát thương AoE hủy diệt hàng sau từ MF + Nunu + Smeech, hack đồ 8-Bit mốc 125k/175k và chốt Rakan ở Lv 10."
     },
     renderBody: renderMfJazzExodiaArticleBody
+  },
+  {
+    slug: "yasuo-dual-playbook-192b",
+    tags: ["CN/MetaTFT", "Dual Route", "Patch 19.2B"],
+    updated: "2026-12-29",
+    readMinutes: 7,
+    coverIcon: "/assets/champions/da_yasuo19.png",
+    secondaryIcon: "/assets/champions/da_yone19.png",
+    en: {
+      title: "Yasuo Dual Playbook (19.2B): 5 True Damage Cashout & 4 Slayer Choreographer",
+      summary: "Two trending Set 19 Yasuo routes side-by-side: Tencent S-Tier 5 True Damage B-Side 500–600 Bling cashout, and the Bilibili/MetaTFT 4 Slayer + 3 Choreographer Yasuo/Yone duo carry board."
+    },
+    vi: {
+      title: "Giáo Án Yasuo Toàn Tập (19.2B): 5 True Damage Nổ Hũ & 4 Đồ Tể Biên Đạo",
+      summary: "Hai giáo án Yasuo đang hot nhất Mùa 19 trong một trang tương tác: bài Tier S Tencent 5 True Damage Mặt B nổ hũ 500–600 Bling và bài Bilibili/MetaTFT 4 Đồ Tể + 3 Biên Đạo song kiếm Yasuo + Yone."
+    },
+    renderBody: renderYasuoDualArticleBody
   }
 ];
 
@@ -3582,6 +3606,310 @@ function renderMfJazzExodiaArticleBody(){
             <ul>
               <li>${isVi ? "Mở Smeech (7G | Lv9+) đòi hỏi >= 9 hệ thường: Khung 9–10 tướng kèm Neeko (không có Smeech) đạt 8/9 hệ thường (Jazz, Frontman, Bodyguard, Manager, Encore, Hitmaker, R&B, Heartsteel). Cần có +1 Ấn hệ thường hoặc mượn tạm 1 tướng kích hệ thứ 9 (vd 3 K/DA hoặc 2 Prodigy) ở round mở Smeech rồi mới thay lại." : "Unlocking Smeech (7G | Lv9+) requires 9+ non-unique traits: the 9–10 unit board with Neeko hits 8/9 non-unique traits. Use 1 non-unique Emblem or a temporary 9th-trait unit on the unlock turn before swapping back."}</li>
               <li>${isVi ? "Thiếu Xuyên Giáp (% Sunder) nội tại cho Miss Fortune / Smeech: Giáp Lửa trên Leona đã lo Giảm hồi máu (cùng Flat Shred phép), nhưng nên ghép thêm Cung Xanh hoặc Giáp Vai Nguyệt Thần để Miss Fortune bắn xuyên dàn tank nhiều giáp." : "No innate Armor Sunder for Miss Fortune / Smeech: Sunfire on Leona covers Burn, so pair Last Whisper or Evenshroud against high-Armor frontlines."}</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
+  `;
+}
+
+let expYasuoRoute = "td_cashout";
+let expYasuoTdTab = "td_lv9";
+let expYasuoSlayerTab = "sl_lv8";
+
+const YASUO_TD_PRESETS = [
+  {
+    id: "td_early",
+    tab_en: "1. Stage 2–3 (B-Side)",
+    tab_vi: "1. Đầu trận (Mặt B)",
+    title_en: "3 True Damage B-Side Losestreak Opener (Accumulate Bling)",
+    title_vi: "Mở 3 True Damage Mặt B Đánh Chuỗi Thua (Tích Bling)",
+    code: "0240F421426000000000000000000000TFTSet19",
+    traits_en: "3 True Damage",
+    traits_vi: "3 True Damage",
+    note_en: "Flip the record to B-Side immediately and stockpile star levels on Kennen, Qiyana, and Senna to unlock Yasuo right at Lv 7. Kennen is manaless (0/0) — never put mana items on him.",
+    note_vi: "Lật Mặt B ngay khi có 3 True Damage và giữ sao Kennen, Qiyana, Senna để mở Yasuo đúng lúc lên Cấp 7. Lưu ý Kennen không dùng Mana (0/0) — tuyệt đối không gắn đồ hồi Mana.",
+    slots: [
+      { idx: 3, unit: "Kennen", items: [] },
+      { idx: 21, unit: "Senna", items: [] },
+      { idx: 22, unit: "Qiyana", items: [] }
+    ]
+  },
+  {
+    id: "td_lv8",
+    tab_en: "2. Lv 8 Spike (4-1)",
+    tab_vi: "2. Điểm gãy Lv 8 (4-1)",
+    title_en: "4-1 Stabilize & Cashout: 5 True Damage + Yorick Frontline",
+    title_vi: "Điểm gãy 4-1 Đổi Mặt A Nổ Hũ: 5 True Damage + Yorick",
+    code: "0240F3FC42643F43D43E4123EA000000TFTSet19",
+    traits_en: "5 True Damage • 2 Bodyguard • 2 Juggernaut • 2 Slayer • 1 Heartsteel",
+    traits_vi: "5 True Damage • 2 Bodyguard • 2 Juggernaut • 2 Slayer • 1 Heartsteel",
+    note_en: "Roll for Yasuo 2★ + Leona 2★ at 4-1, flip to A-Side and win 1–2 fights to cash out 500–600 Bling (600+ has a 25% roll for Yasuo 2★ + Yone 2★ + Radiant Sterak + HoJ + QSS). Keep K/DA Akali locked!",
+    note_vi: "Xả vàng 4-1 kiếm Yasuo 2★ + Leona 2★, lật sang Mặt A thắng 1–2 vòng để nổ hũ 500–600 Bling (mốc 600+ có 25% ra Yasuo 2★ + Yone 2★ + Sterak Ánh Sáng + HoJ + QSS). Tránh vô tình mở K/DA Akali!",
+    slots: [
+      { idx: 0, unit: "Yorick", items: ["Evenshroud", "Gargoyle"] },
+      { idx: 1, unit: "Ekko", items: [] },
+      { idx: 2, unit: "Kennen", items: [] },
+      { idx: 3, unit: "Yone", items: [] },
+      { idx: 4, unit: "Yasuo", items: ["EdgeOfNight", "HOJ", "IE"] },
+      { idx: 5, unit: "Leona", items: [] },
+      { idx: 13, unit: "AkaliTD", items: ["EdgeOfNight", "JG", "RedBuff"] },
+      { idx: 27, unit: "Senna", items: [] }
+    ]
+  },
+  {
+    id: "td_lv9",
+    tab_en: "3. Lv 9 Final (Tencent S)",
+    tab_vi: "3. Lv 9 Chốt (Tencent S)",
+    title_en: "Lv 9 Final Cap: 5 True Damage • 2 Bodyguard • 2 Manager • 2 Slayer • 2 Hitmaker",
+    title_vi: "Khung Lv 9 Chuẩn Tencent #3277: 5 True Damage • 2 Bodyguard • 2 Manager • 2 Slayer",
+    code: "024123FC40F43E43D3FB3EA42641A000TFTSet19",
+    traits_en: "5 True Damage • 2 Bodyguard • 2 Manager • 2 Slayer • 2 Hitmaker • 1 Heartsteel • 1 Record Mogul • 1 Freestyle • 1 8-Bit",
+    traits_vi: "5 True Damage • 2 Bodyguard • 2 Manager • 2 Slayer • 2 Hitmaker • 1 Heartsteel • 1 Record Mogul • 1 Freestyle • 1 8-Bit",
+    note_en: "Swap Yorick out for Dr. Mundo (5G) + Miss Fortune (5G). Evenshroud on Mundo covers Armor Sunder, Red Buff on TD Akali covers Wound/Burn. Flex Yasuo left/right to slice the enemy's weaker side.",
+    note_vi: "Thay Yorick bằng Dr. Mundo (5G) + thêm Miss Fortune (5G). Giáp Vai trên Mundo lo Xuyên Giáp, Bùa Đỏ trên Akali TD lo Giảm Hồi Máu. Đổi cánh Yasuo linh hoạt để cắt từ bên yếu của địch.",
+    slots: [
+      { idx: 0, unit: "Leona", items: [] },
+      { idx: 1, unit: "Ekko", items: [] },
+      { idx: 2, unit: "Kennen", items: [] },
+      { idx: 3, unit: "Yone", items: [] },
+      { idx: 4, unit: "Yasuo", items: ["EdgeOfNight", "HOJ", "IE"] },
+      { idx: 5, unit: "DrMundo", items: ["SpiritVisage", "Gargoyle", "Evenshroud"] },
+      { idx: 13, unit: "AkaliTD", items: ["EdgeOfNight", "JG", "RedBuff"] },
+      { idx: 21, unit: "Senna", items: [] },
+      { idx: 27, unit: "MissFortune", items: [] }
+    ]
+  }
+];
+
+const YASUO_SLAYER_PRESETS = [
+  {
+    id: "sl_mid",
+    tab_en: "1. Lv 6–7 Unlock Gate",
+    tab_vi: "1. Lv 6–7 Mở Yasuo",
+    title_en: "Slayer Star-Level Shell to Unlock Yasuo at Lv 7+",
+    title_vi: "Khung Đồ Tể Gom Đủ 6 Sao Ở Lv 7+ Để Mở Yasuo",
+    code: "0240E3F83F743941143D000000000000TFTSet19",
+    traits_en: "5 Slayer • 2 Heartsteel",
+    traits_vi: "5 Slayer • 2 Heartsteel",
+    note_en: "Because this line skips True Damage, you MUST field Slayer champions (Kayn, Camille, Briar, Viego) totaling 6 unique star levels at Lv 7+ before Yasuo appears in your shop.",
+    note_vi: "Vì bài này không đi qua True Damage, bạn BẮT BUỘC dùng các tướng Đồ Tể (Kayn, Camille, Briar, Viego) đạt tổng 6 cấp sao duy nhất từ Lv 7+ thì Yasuo mới mở trong cửa hàng.",
+    slots: [
+      { idx: 1, unit: "KSante", items: ["Evenshroud", "Sunfire"] },
+      { idx: 2, unit: "Camille", items: [] },
+      { idx: 3, unit: "Briar", items: [] },
+      { idx: 4, unit: "Viego", items: [] },
+      { idx: 5, unit: "Kayn", items: [] },
+      { idx: 6, unit: "Yasuo", items: ["EdgeOfNight", "HOJ", "IE"] }
+    ]
+  },
+  {
+    id: "sl_lv8",
+    tab_en: "2. Lv 8 Core (MetaTFT/CN)",
+    tab_vi: "2. Lv 8 Chuẩn (MetaTFT/CN)",
+    title_en: "4 Slayer • 3 Choreographer • 3 Heartsteel • 2 Bodyguard",
+    title_vi: "Khung Lv 8: 4 Đồ Tể • 3 Biên Đạo • 3 Heartsteel • 2 Hộ Vệ",
+    code: "023E940141140E41243943D43E000000TFTSet19",
+    traits_en: "4 Slayer • 3 Choreographer • 3 Heartsteel • 2 Bodyguard • 1 Synthwave",
+    traits_vi: "4 Đồ Tể • 3 Biên Đạo • 3 Heartsteel • 2 Hộ Vệ • 1 Synthwave",
+    note_en: "MetaTFT 'Mosher, Yone' & Bilibili BV1pyUtzoEpk core. Duo-carry Yasuo + Yone share identical AD fighter items. Only 1 defensive trait (2 Bodyguard) at Lv 8 — slam Evenshroud + Sunfire/Red Buff and cap defensive frontline at Lv 9.",
+    note_vi: "Khung chuẩn MetaTFT 'Mosher, Yone' & Bilibili BV1pyUtzoEpk. Yasuo + Yone dùng chung bộ đồ đấu sĩ AD. Lv 8 mới có 1 hệ thủ (2 Hộ Vệ) — ghép Giáp Vai + Giáp Lửa/Bùa Đỏ và kẹp thêm hệ thủ khi lên Lv 9.",
+    slots: [
+      { idx: 0, unit: "KSante", items: ["Sunfire"] },
+      { idx: 1, unit: "Garen", items: ["Warmog", "Gargoyle", "Evenshroud"] },
+      { idx: 2, unit: "Leona", items: [] },
+      { idx: 3, unit: "Kayn", items: [] },
+      { idx: 4, unit: "Viego", items: [] },
+      { idx: 5, unit: "Yasuo", items: ["EdgeOfNight", "HOJ", "IE"] },
+      { idx: 6, unit: "Yone", items: ["BT", "Sterak", "EdgeOfNight"] },
+      { idx: 21, unit: "Ahri", items: [] }
+    ]
+  }
+];
+
+function expSetYasuoRoute(route){
+  if(expYasuoRoute === route) return;
+  expYasuoRoute = route;
+  document.querySelectorAll(".exp-yasuo-route-btn").forEach(b => b.classList.toggle("active", b.dataset.yroute === route));
+  const box = $("#expYasuoRouteBody");
+  if(box) box.innerHTML = route === "td_cashout" ? renderYasuoTdRoute() : renderYasuoSlayerRoute();
+}
+
+function expSetYasuoTdTab(id){
+  if(expYasuoTdTab === id) return;
+  expYasuoTdTab = id;
+  document.querySelectorAll(".exp-ytd-tab").forEach(b => b.classList.toggle("active", b.dataset.ytdtab === id));
+  const preset = YASUO_TD_PRESETS.find(p => p.id === id) || YASUO_TD_PRESETS[2];
+  const panel = $("#expYasuoTdBoardPanel");
+  if(panel) panel.innerHTML = renderExpHexBoard(preset);
+}
+
+function expSetYasuoSlayerTab(id){
+  if(expYasuoSlayerTab === id) return;
+  expYasuoSlayerTab = id;
+  document.querySelectorAll(".exp-ysl-tab").forEach(b => b.classList.toggle("active", b.dataset.ysltab === id));
+  const preset = YASUO_SLAYER_PRESETS.find(p => p.id === id) || YASUO_SLAYER_PRESETS[1];
+  const panel = $("#expYasuoSlBoardPanel");
+  if(panel) panel.innerHTML = renderExpHexBoard(preset);
+}
+
+function renderYasuoTdRoute(){
+  const isVi = lang === "vi";
+  const activePreset = YASUO_TD_PRESETS.find(p => p.id === expYasuoTdTab) || YASUO_TD_PRESETS[2];
+  return `
+    <section class="exp-section">
+      <div class="exp-sec-head">
+        <div>
+          <h2>${isVi ? "Lộ Trình 1: 5 True Damage Yasuo Nổ Hũ (Tencent S-Tier #3277)" : "Route 1: 5 True Damage Yasuo Cashout (Tencent S-Tier #3277)"}</h2>
+          <p class="exp-muted">${isVi
+            ? "Mở 3 True Damage sớm, đánh chuỗi thua Mặt B gom 500–600 Bling, rồi xả vàng ở 4-1 lật Mặt A nổ hũ."
+            : "Early 3 True Damage B-Side losestreak to 500–600 Bling, then roll at 4-1 and flip to A-Side to cash out."}</p>
+        </div>
+      </div>
+      <div class="exp-mode-tabs">
+        ${YASUO_TD_PRESETS.map(p => `
+          <button type="button" class="pill exp-tab-btn exp-ytd-tab ${expYasuoTdTab === p.id ? "active" : ""}" data-ytdtab="${p.id}" onclick="expSetYasuoTdTab('${p.id}')">
+            ${esc(isVi ? p.tab_vi : p.tab_en)}
+          </button>
+        `).join("")}
+      </div>
+      <div id="expYasuoTdBoardPanel" class="exp-board-wrap">
+        ${renderExpHexBoard(activePreset)}
+      </div>
+    </section>
+
+    <section class="exp-section">
+      <div class="exp-sec-head">
+        <h2>${isVi ? "Mốc Nổ Hũ True Damage Đáng Căn (Client-Bin)" : "Key True Damage Cashout Tiers (Client-Bin)"}</h2>
+      </div>
+      <div class="exp-audit-grid">
+        <div class="exp-audit-box good">
+          <h3>${isVi ? "Mốc 500+ Bling (Tier 8)" : "500+ Bling (Tier 8)"}</h3>
+          <ul>
+            <li>${isVi ? "25%: 55 Vàng + Rương Trang Bị Ánh Sáng May Mắn" : "25%: 55g + Radiant Lucky Item Chest"}</li>
+            <li>${isVi ? "25%: Vương Miện Chiến Thuật + 10 Vàng + Rương Ánh Sáng" : "25%: Tactician's Crown + 10g + Radiant Lucky Chest"}</li>
+            <li>${isVi ? "25%: 2× Tướng 5G + Rương Ánh Sáng + 1 Đồ Ánh Sáng + Búa Rèn" : "25%: 2× 5-cost + Radiant Lucky Chest + Radiant Item + Reforger"}</li>
+            <li>${isVi ? "25%: 2× Đe Đồ Hoàn Chỉnh + 8 Vàng + Rương Ánh Sáng" : "25%: 2× Completed Item Anvil + 8g + Radiant Lucky Chest"}</li>
+          </ul>
+        </div>
+        <div class="exp-audit-box good">
+          <h3>${isVi ? "Mốc 600+ Bling (Tier 9 — Đỉnh Chóp)" : "600+ Bling (Tier 9 — Jackpot)"}</h3>
+          <ul>
+            <li>${isVi ? "25%: <strong>Yasuo 2★ + Yone 2★ + Sterak Ánh Sáng + HoJ + QSS + 20G</strong>" : "25%: <strong>Yasuo 2★ + Yone 2★ + Radiant Sterak's + HoJ + QSS + 20g</strong>"}</li>
+            <li>${isVi ? "25%: Akali 2★ + Vô Cực Ánh Sáng + 2× Đe Hoàn Chỉnh + 30G" : "25%: Akali 2★ + Radiant IE + 2× Completed Item Anvil + 30g"}</li>
+            <li>${isVi ? "25%: Vương Miện Chiến Thuật + 25G + Rương May Mắn + Rương Ánh Sáng" : "25%: Tactician's Crown + 25g + Lucky Chest + Radiant Lucky Chest"}</li>
+            <li>${isVi ? "25%: 3× Tướng 5G 2★ + 3 Đồ Hoàn Chỉnh + Rương Ánh Sáng + 10G" : "25%: 3× 5-cost 2★ + 3 Completed Items + Radiant Lucky Chest + 10g"}</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  `;
+}
+
+function renderYasuoSlayerRoute(){
+  const isVi = lang === "vi";
+  const activePreset = YASUO_SLAYER_PRESETS.find(p => p.id === expYasuoSlayerTab) || YASUO_SLAYER_PRESETS[1];
+  return `
+    <section class="exp-section">
+      <div class="exp-sec-head">
+        <div>
+          <h2>${isVi ? "Lộ Trình 2: 4 Đồ Tể — 3 Biên Đạo (MetaTFT / Bilibili 19.2B)" : "Route 2: 4 Slayer — 3 Choreographer (MetaTFT / Bilibili 19.2B)"}</h2>
+          <p class="exp-muted">${isVi
+            ? "Song kiếm Yasuo + Yone ăn chung đồ đấu sĩ AD, kẹp 4 Đồ Tể hút máu/tốc đánh & 3 Biên Đạo tăng sát thương hàng sau / khiên hàng trước."
+            : "Yasuo + Yone duo carry sharing AD fighter items, backed by 4 Slayer (AS + Omnivamp) and 3 Choreographer (row Shield / Damage Amp)."}</p>
+        </div>
+      </div>
+      <div class="exp-mode-tabs">
+        ${YASUO_SLAYER_PRESETS.map(p => `
+          <button type="button" class="pill exp-tab-btn exp-ysl-tab ${expYasuoSlayerTab === p.id ? "active" : ""}" data-ysltab="${p.id}" onclick="expSetYasuoSlayerTab('${p.id}')">
+            ${esc(isVi ? p.tab_vi : p.tab_en)}
+          </button>
+        `).join("")}
+      </div>
+      <div id="expYasuoSlBoardPanel" class="exp-board-wrap">
+        ${renderExpHexBoard(activePreset)}
+      </div>
+    </section>
+
+    <section class="exp-section">
+      <div class="exp-sec-head">
+        <h2>${isVi ? "Nguồn Gốc & Mã Đội Hình Bản TQ" : "Sources & CN JinChanChan Lineup Code"}</h2>
+      </div>
+      <div class="exp-audit-grid">
+        <div class="exp-audit-box good">
+          <h3>${isVi ? "Video Tham Khảo (Bilibili 19.2B)" : "Reference Videos (Bilibili 19.2B)"}</h3>
+          <ul>
+            <li><strong>BV1pyUtzoEpk</strong> — 洛城烟雨楼 (${isVi ? "四舞者亚索永恩 T0" : "4 Slayer Yasuo Yone T0"})</li>
+            <li><strong>BV1X1ULzqEtK</strong> — 铲铲回忆录 (${isVi ? "12K+ views, S级阵容" : "12K+ views, S-tier guide"})</li>
+            <li><strong>BV14rSVzxEPJ</strong> — 云顶铲学家 (${isVi ? "Phân nhánh Viego 3★ vs Yasuo/Yone Lv8" : "Viego 3★ vs Yasuo/Yone Lv8"})</li>
+          </ul>
+        </div>
+        <div class="exp-audit-box warn">
+          <h3>${isVi ? "Mã 金铲铲 (CN) Gốc" : "Original CN 金铲铲 Code"}</h3>
+          <p style="word-break:break-all;font-family:monospace;font-size:12px">MjIwMDQ2MDI3MjA4Mzk1NjkxNzk3NTA2NDA5MDUz</p>
+          <p class="exp-muted">${isVi
+            ? "Dùng mã Team Planner TFT ở bàn cờ phía trên khi chơi ĐTCL quốc tế."
+            : "Use the TFTSet19 Team Planner code in the board panel above for international TFT."}</p>
+        </div>
+      </div>
+    </section>
+  `;
+}
+
+function renderYasuoDualArticleBody(){
+  const isVi = lang === "vi";
+  return `
+    <div class="exp-article">
+      <div class="exp-hero">
+        <div class="exp-hero-text">
+          <div class="exp-eyebrow">${isVi ? "GIÁO ÁN THỬ NGHIỆM • PATCH 19.2B" : "EXPERIMENTAL PLAYBOOK • PATCH 19.2B"}</div>
+          <h1>${isVi
+            ? "Yasuo Toàn Tập: 5 True Damage Nổ Hũ & 4 Đồ Tể Biên Đạo"
+            : "Yasuo Dual Playbook: 5 True Damage Cashout & 4 Slayer Choreographer"}</h1>
+          <p>${isVi
+            ? "Tổng hợp và kiểm định CLI hai giáo án Yasuo (4G | True Damage, Slayer | Mana 0/30) đang thịnh hành nhất trên Tencent S19 API, Bilibili 19.2B và MetaTFT."
+            : "CLI-verified breakdown of the two trending Yasuo (4G | True Damage, Slayer | 0/30 Mana) lines across Tencent S19 API, Bilibili 19.2B, and MetaTFT."}</p>
+        </div>
+        <div class="exp-kpis">
+          <div class="exp-kpi"><span class="exp-kpi-val">6★</span><span class="exp-kpi-lbl">${isVi ? "Mở Lv7+ (TD/Slayer)" : "Lv7+ Unlock Stars"}</span></div>
+          <div class="exp-kpi"><span class="exp-kpi-val">0/30</span><span class="exp-kpi-lbl">${isVi ? "Mana (Chiêu 3 hất tung)" : "Mana (3rd Cast CC)"}</span></div>
+          <div class="exp-kpi"><span class="exp-kpi-val">500–600</span><span class="exp-kpi-lbl">${isVi ? "Mốc Bling Nổ Hũ" : "Bling Cashout Goal"}</span></div>
+        </div>
+      </div>
+
+      <section class="exp-section">
+        <div class="exp-mode-tabs">
+          <button type="button" class="pill exp-tab-btn exp-yasuo-route-btn ${expYasuoRoute === "td_cashout" ? "active" : ""}" data-yroute="td_cashout" onclick="expSetYasuoRoute('td_cashout')">
+            ${isVi ? "1. 5 True Damage Nổ Hũ (Tencent S)" : "1. 5 True Damage Cashout (Tencent S)"}
+          </button>
+          <button type="button" class="pill exp-tab-btn exp-yasuo-route-btn ${expYasuoRoute === "slayer_choreo" ? "active" : ""}" data-yroute="slayer_choreo" onclick="expSetYasuoRoute('slayer_choreo')">
+            ${isVi ? "2. 4 Đồ Tể Biên Đạo (MetaTFT/CN)" : "2. 4 Slayer Choreographer (MetaTFT/CN)"}
+          </button>
+        </div>
+        <div id="expYasuoRouteBody">
+          ${expYasuoRoute === "td_cashout" ? renderYasuoTdRoute() : renderYasuoSlayerRoute()}
+        </div>
+      </section>
+
+      <section class="exp-section">
+        <div class="exp-sec-head">
+          <h2>${isVi ? "Kiểm Định Chung Từ Engine Set 19 (CLI Audit)" : "Shared Set 19 Engine Audit"}</h2>
+        </div>
+        <div class="exp-audit-grid">
+          <div class="exp-audit-box warn">
+            <h3>${isVi ? "Tiện Ích Nội Tại & Tài Nguyên" : "Innate Utility & Resource Gates"}</h3>
+            <ul>
+              <li>${isVi ? "<strong>Bắt buộc ghép Burn + Sunder:</strong> Cả 2 khung tướng đều thiếu Giảm hồi máu và Xuyên giáp toàn đội (Yone chỉ có <em>Self Armor Pen</em>, Leona chỉ trừ kháng phép phẳng <em>Flat Shred</em>)." : "<strong>Must build Burn + Sunder:</strong> Both boards lack innate Wound/Burn and teamwide Armor Sunder (Yone is <em>Self Armor Pen</em> only, Leona is <em>Flat Shred</em> only)."}</li>
+              <li>${isVi ? "<strong>Kennen (0/0 Mana):</strong> Không dùng Mana — cấm gắn đồ hồi Mana ở bài True Damage." : "<strong>Kennen (0/0 Mana):</strong> Manaless — never equip mana items in the True Damage line."}</li>
+              <li>${isVi ? "<strong>Tránh khóa nhầm Akali:</strong> Mở K/DA Akali trước sẽ khóa vĩnh viễn True Damage Akali (320 Bling)." : "<strong>Akali Exclusivity:</strong> Unlocking K/DA Akali permanently locks out True Damage Akali (320 Bling)."}</li>
+            </ul>
+          </div>
+          <div class="exp-audit-box good">
+            <h3>${isVi ? "Bảo Vệ Bể Tướng 4G (Lv 7+)" : "4-Cost Shop Pool Hygiene (Lv 7+)"}</h3>
+            <ul>
+              <li>${isVi ? "Tránh vô tình mở khóa các tướng 4G ngoài bài khi đang roll Yasuo:" : "Avoid accidentally unlocking off-line 4-costs while rolling for Yasuo:"}</li>
+              <li><strong>Alistar</strong> (Giáp Lưới trên Caster/Marksman), <strong>Alune</strong> (4 Heartsteel/Prodigy), <strong>Jinx</strong> (3 đồ trên Ionic Spark/Hitmaker), <strong>Kayle</strong> (4 Pentakill/Swiftstriker), <strong>Vayne</strong> (5★ Rock/Trickshot).</li>
             </ul>
           </div>
         </div>
