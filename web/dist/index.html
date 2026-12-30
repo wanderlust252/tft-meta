@@ -4100,23 +4100,25 @@ const PATCH_ARTICLES = [
     stats: { traits: 0, champions: "2", augments: 0, items: 0 },
     tags: ["Hotfix", "Mid-Patch", "Set 19"],
     en: {
-      title: "Patch 19.2b — Holiday Mid-Patch Update (Dec 18)",
-      summary: "Final small balance patch before Riot's holiday break until Jan 6. Targets dominant 2-cost reroll foundations (Annie & Jax) and records three live bug fixes (Smeech R&B unlock, Locke crash, Double Up).",
+      title: "Patch 19.2b — Holiday Mid-Patch Update (Dec 18) & Bugfix Hotfixes",
+      summary: "Final small balance patch before Riot's holiday break until Jan 6. Targets dominant 2-cost reroll foundations (Annie & Jax) and records all live bug fixes & emergency exploit hotfixes (Smeech R&B unlock, Locke crash, Double Up, Hand of Justice on Renekton/Elise/Swain, Miss Fortune toggle, and Void Swarm disabled).",
       highlights: [
         "Annie Shield: 325/375/525 → 300/350/475 AP",
         "Jax Empowered Attack: 200/300/480 → 190/285/450 AP",
-        "Bugfix: Smeech counts R&B toward unlock again",
-        "Bugfix: Locke vs Yuumi/Draven crash & Double Up prop"
+        "Hotfix (unofficially called 19.2c): Fixed HoJ 50% HP bug (Renekton/Elise/Swain) & Miss Fortune reward-reset toggle",
+        "Disabled: Void Swarm augment temporarily disabled due to backline exploit",
+        "Bugfix: Smeech R&B unlock, Locke vs Yuumi/Draven crash & Double Up prop"
       ]
     },
     vi: {
-      title: "Bản 19.2b — Vá Nóng Giữa Kỳ Trước Nghỉ Lễ (18/12)",
-      summary: "Đợt cân bằng nhỏ cuối cùng trước kỳ nghỉ lễ đến 06/01 của Riot. Giảm sức mạnh 2 tướng reroll 2 vàng quá trội (Annie & Jax) kèm 3 bản sửa lỗi (Smeech R&B, crash Locke, Double Up).",
+      title: "Bản 19.2b — Vá Nóng Giữa Kỳ (18/12) & Hotfix Sửa Lỗi",
+      summary: "Đợt cân bằng nhỏ cuối cùng trước kỳ nghỉ lễ đến 06/01 của Riot. Giảm sức mạnh 2 tướng reroll 2 vàng quá trội (Annie & Jax) kèm toàn bộ sửa lỗi & hotfix exploit trên Live (Smeech R&B, crash Locke, Double Up, Bàn Tay Công Lý trên Renekton/Elise/Swain, toggle Miss Fortune và tạm khóa Void Swarm).",
       highlights: [
         "Annie Lá chắn: 325/375/525 → 300/350/475 SMPT",
         "Jax Đòn đánh cường hóa: 200/300/480 → 190/285/450 SMPT",
-        "Sửa lỗi: Smeech tính lại R&B vào điều kiện mở khóa",
-        "Sửa lỗi: Crash Locke vs Yuumi/Draven & vật thể Double Up"
+        "Hotfix (cộng đồng hay gọi 19.2c): Sửa lỗi HoJ 50% máu (Renekton/Elise/Swain) & toggle reset thưởng Miss Fortune",
+        "Tạm khóa: Lõi Void Swarm do exploit xếp bài tuyến sau địch",
+        "Sửa lỗi: Smeech R&B, crash Locke vs Yuumi/Draven & vật thể Double Up"
       ]
     },
     sections: {
@@ -4149,6 +4151,18 @@ const PATCH_ARTICLES = [
         vi: "Không đổi cân bằng (đã sửa lỗi tính R&B mở khóa Smeech ở mục Sửa lỗi)."
       },
       bugfixes: [
+        {
+          en: "[Emergency Hotfix / unofficial '19.2c'] Fixed a Hand of Justice exploit where certain units (notably Renekton, Elise, and Swain) had their health fluctuate/scale erratically after dropping below 50% HP.",
+          vi: "[Hotfix khẩn cấp / cộng đồng hay gọi 19.2c] Sửa lỗi exploit Bàn Tay Công Lý khiến một số tướng (đặc biệt là Renekton, Elise, Swain) bị biến động/phình máu bất thường khi rơi xuống dưới ngưỡng 50% máu."
+        },
+        {
+          en: "[Emergency Hotfix / unofficial '19.2c'] Miss Fortune can no longer be toggled to repeatedly reset her rewards.",
+          vi: "[Hotfix khẩn cấp / cộng đồng hay gọi 19.2c] Chặn lỗi thao tác bật/tắt (toggle) Miss Fortune để reset phần thưởng lặp lại."
+        },
+        {
+          en: "[Emergency Hotfix] Temporarily disabled the Void Swarm augment due to backline positioning exploits.",
+          vi: "[Hotfix khẩn cấp] Tạm khóa lõi Void Swarm do lỗi exploit xếp bài/triệu hồi sai vào tuyến sau địch."
+        },
         {
           en: "Smeech once again counts R&B towards his unlock condition (fixed shortly after 19.2 launch).",
           vi: "Smeech đã tính lại R&B vào điều kiện mở khóa (lỗi xuất hiện ngày đầu 19.2, đã được vá ngay sau đó)."
